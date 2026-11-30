@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0015
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+O termo inicial gera (2, 0). A primeira iteração encontra o setor 4, filho de 2, gerando (4, 1). A seguinte encontra 5, filho de 4, gerando (5, 2). Como 5 não tem filhos, a recursão termina. O conjunto possui três linhas e o maior nível é 2. O setor 1 é ancestral, e 3 e 6 não são descendentes de 2.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: considera apenas os setores 2 e 4 e deixa de percorrer o descendente 5.
+B) Não atende: há três linhas, mas o nível começa em zero, de modo que o máximo é 2.
+C) Não atende: nenhum quarto setor é alcançado pelo vínculo s.pai = a.id a partir de 2.
+D) Não atende: alcançar o nível 2 exige incluir também o setor 5, totalizando três linhas.
+E) Atende: os pares produzidos são (2, 0), (4, 1) e (5, 2).
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — WITH Queries | https://www.postgresql.org/docs/15/queries-with.html | Seção 7.8.2 Recursive Queries, Recursive Query Evaluation; termo inicial, tabela de trabalho e recorrência até não haver linhas novas. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions);. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 33; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de pergunta por dois componentes na ordem indicada e cinco pares de resposta; aplicação a quantidade e profundidade.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

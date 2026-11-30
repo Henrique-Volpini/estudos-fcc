@@ -1,0 +1,18 @@
+ID: BAN-DS-04-0018
+Matéria: 04 - Banco de Dados
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/04-banco-de-dados.txt
+Tópico do conteúdo: normalização;
+Objetivo da questão: Normalização: eliminar dependência transitiva sem perder associação
+Tarefa de origem: SIM-003; plano.json; Normalização: dependências transitivas e terceira forma normal
+Responsável pela elaboração: /root/elab_b
+Dificuldade estimada: difícil
+Estado: PENDENTE_REAUDITORIA
+Versão atual completa: v02
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v02/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v02/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando reauditoria dos três perfis na v02.
+Histórico:
+- 2026-11-30 | v01 | Elaboração concluída por /root/elab_b; conferência documental e analítica; enviada para auditoria.
+- 2026-11-30 | v02 em elaboração | Revisão formal iniciada por /root/elab_b em resposta aos pareceres de v01.
+- 2026-11-30 | v02 completa | /root/elab_b respondeu aos achados; v01 e seus pareceres preservados; nova versão encaminhada para os três auditores.

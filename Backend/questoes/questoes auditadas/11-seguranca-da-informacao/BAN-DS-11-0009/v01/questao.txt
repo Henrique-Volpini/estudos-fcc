@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0009
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: WAF e firewall de rede: escopos complementares
+
+ENUNCIADO
+Uma aplicação HTTPS é publicada atrás de um firewall que, no cenário, decide permitir ou bloquear conexões apenas por endereços IP, portas e protocolo de transporte. Uma conexão permitida pode conter um parâmetro HTTP com padrão de ataque à aplicação. A equipe deseja inspecionar o conteúdo das requisições web antes de encaminhá-las ao backend, com acesso autorizado ao HTTP decifrado.
+
+A medida que acrescenta esse controle ao cenário é
+
+A) restringir no firewall a porta de destino a 443, passando a considerar o parâmetro HTTP na mesma regra de transporte.
+B) posicionar e configurar um WAF para examinar as requisições HTTP e aplicar regras sobre seus parâmetros, mantendo os controles de rede.
+C) substituir o firewall por um resolvedor DNS filtrante, usando o nome da aplicação para decidir sobre o conteúdo de cada parâmetro.
+D) ampliar o prazo de validade do certificado TLS, permitindo que o firewall infira o conteúdo dos parâmetros pela identidade do servidor.
+E) registrar no servidor a porta TCP de origem do cliente, usando esse número como representação do conteúdo dos parâmetros recebidos.

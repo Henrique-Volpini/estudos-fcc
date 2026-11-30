@@ -1,0 +1,45 @@
+Simulado: SIM-003
+Questão: BAN-DS-05-0011
+Versão examinada: v01
+Responsável: /root/aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/controle.txt
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/questao.txt — v01, texto público.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/gabarito-comentado.txt — v01, somente seção de referências de estilo.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt
+- Backend/Agents/conteudo/referencias-fcc/fontes.json
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/primeiras-observacoes-estilo.json
+
+PRIMEIRA LEITURA SEM GABARITO
+Fragmento HTML e ação do usuário delimitados; alternativas apresentam pares nome/valor no mesmo vocabulário da submissão.
+Essa observação foi registrada antes da consulta às referências do elaborador. Não se resolveu a questão nem se procurou certificar a resposta.
+
+CRITÉRIOS EXAMINADOS
+- Sequência de leitura: atendida; primeira fase pública registrada individualmente antes da leitura adicional de estilo.
+- Identidade e origem da referência: atendidas dentro dos limites abaixo; exemplo efetivamente consultado, sem presumir que a lista do elaborador substitui sua leitura.
+- Tipo de comando e cenário: atendidos; A questão 43 usa fragmento de marcação e cinco representações candidatas. O formulário autoral e seus pares nome/valor aplicam coerentemente essa organização a outro efeito da marcação; as opções permanecem no mesmo nível de descrição.
+- Vocabulário, organização e alternativas: atendidos no escopo editorial; Fragmento HTML e ação do usuário delimitados; alternativas apresentam pares nome/valor no mesmo vocabulário da submissão.
+- Formato particular: o material técnico, as tabelas, as tuplas ou a notação de comandos, quando presentes, foram comparados como organização editorial; não se executou código nem se certificou o conteúdo.
+- Autoria e aplicação coerente dos traços: atendidas; não se identificou reprodução do texto ou dos dados dos exemplos consultados. Não se impôs formato universal, extensão fixa ou quota de modelos.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+- TRT da 4ª Região, Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação, 2022, A14, Tipo 001, questão 43, página 10.
+- Origem verificável: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; extração local Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; arquivo PDF com SHA256 conferido contra fontes.json. Origem é cópia secundária, sem certificação de integridade oficial da FCC.
+- Traço observado pelo auditor: Fragmento XML seguido de pedido de representação JSON entre cinco estruturas candidatas.
+- Comparação com esta questão: A questão 43 usa fragmento de marcação e cinco representações candidatas. O formulário autoral e seus pares nome/valor aplicam coerentemente essa organização a outro efeito da marcação; as opções permanecem no mesmo nível de descrição.
+- Limites: A amostra comprova somente traços editoriais localizados; não mede frequência de formatos, equivalência ao concurso-alvo, dificuldade nem correção técnica. Diferenças de assunto, número de campos ou comprimento não constituem, por si, incompatibilidade.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma impeditiva neste perfil. A aprovação não substitui os demais auditores nem a responsabilidade técnica do elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA exclusivamente em ESTILO_FCC: a leitura individual e a comparação com os exemplos identificados sustentam a construção editorial descrita. Não se identificou defeito impeditivo de comando, cenário, estrutura ou aplicação dos traços da amostra. Não há certificação técnica do gabarito, das normas ou dos resultados.

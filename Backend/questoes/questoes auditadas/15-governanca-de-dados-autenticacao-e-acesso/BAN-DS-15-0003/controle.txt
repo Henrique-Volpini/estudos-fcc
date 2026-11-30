@@ -1,0 +1,16 @@
+ID: BAN-DS-15-0003
+Matéria: 15 - Governança de dados, autenticação e controle de acesso
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/15-governanca-de-dados-autenticacao-e-acesso.txt
+Tópico do conteúdo: GOVERNANÇA DE DADOS, AUTENTICAÇÃO E CONTROLE DE ACESSO.
+Objetivo da questão: Autenticação, autorização e auditoria: funções distintas no controle de acesso
+Tarefa de origem: SIM-003; plano.json e delegação ao lote C.
+Responsável pela elaboração: /root/elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardam-se as três auditorias independentes.
+Histórico:
+- 2026-11-30, v01, elaboração autoral concluída por /root/elab_c; conferências documental, analítica e editorial registradas; sem autoaprovação.

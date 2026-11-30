@@ -1,0 +1,38 @@
+[
+  {
+    "id": "BAN-DS-04-0018",
+    "numero": 20,
+    "versao": "v02",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Enunciado e alternativas mantêm a identificação de atributos, dependências e objetivo de decomposição. Não há frase truncada, negação de comando ou opção duplicada. A primeira leitura não acessou comentários da nova versão.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-05-0011",
+    "numero": 21,
+    "versao": "v02",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Comando passou a pedir o conteúdo completo da lista, construção que comporta listas com um ou vários pares sem discordância de número. HTML, condições e cinco opções continuam identificados e legíveis.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "numero": 43,
+    "versao": "v02",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário identifica três exposições e os ambientes. Cinco conjuntos de medidas têm forma paralela e respondem ao mesmo comando afirmativo; diferenças de conteúdo não foram julgadas tecnicamente.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "numero": 45,
+    "versao": "v02",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Novo cenário delimita falhas persistentes de interpretação, consumidores saudáveis, ausência de dependência de ordem e recursos de limite/DLQ. Objetivos de continuidade, investigação e possível reprocessamento claros; opções são políticas completas.",
+    "defeitoImpeditivoObservado": false
+  }
+]

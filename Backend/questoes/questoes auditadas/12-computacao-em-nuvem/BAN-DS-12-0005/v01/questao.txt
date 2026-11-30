@@ -1,0 +1,15 @@
+ID: BAN-DS-12-0005
+Versão: v01
+Matéria: Computação em nuvem
+Tópico: Migração para nuvem: rehost e refactor
+
+ENUNCIADO
+Uma instituição define duas iniciativas de migração. Na iniciativa I, transferirá a aplicação e sua pilha atual para máquinas virtuais em nuvem, preservando a arquitetura e sem modificar o código. Na iniciativa II, redesenhará a aplicação para explorar serviços de nuvem, alterando a arquitetura e o código para separar processamento em componentes independentes.
+
+As estratégias I e II são classificadas, respectivamente, como
+
+A) refactor e rehost.
+B) retain e replatform.
+C) rehost e refactor.
+D) repurchase e retain.
+E) replatform e retire.

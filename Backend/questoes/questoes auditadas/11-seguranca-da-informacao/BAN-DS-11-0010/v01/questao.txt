@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0010
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: Zero Trust: verificação de acesso sem confiança por localização
+
+ENUNCIADO
+Uma instituição adota Zero Trust. Um notebook corporativo, conectado à LAN interna, possui uma sessão autenticada válida. Antes de conceder acesso a um novo recurso sensível, o mecanismo de política recebe informação de que esse dispositivo deixou de atender à postura de segurança exigida. A política estabelece que o recurso só pode ser acessado por dispositivos conformes.
+
+Nessas condições, o mecanismo deve
+
+A) conceder o acesso porque a localização na LAN interna fornece a confiança necessária até o encerramento da sessão.
+B) conceder o acesso porque o vínculo de propriedade do notebook prevalece sobre a política de postura do dispositivo.
+C) conceder o acesso e registrar o desvio, pois a autenticação válida substitui a autorização para novos recursos.
+D) conceder o acesso após repetir a senha do usuário, mantendo a postura do dispositivo fora da decisão de autorização.
+E) negar o acesso ao recurso conforme a política, considerando o estado do dispositivo além da identidade autenticada.

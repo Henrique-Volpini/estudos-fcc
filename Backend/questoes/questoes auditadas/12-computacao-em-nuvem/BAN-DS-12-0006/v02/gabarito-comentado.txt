@@ -1,0 +1,34 @@
+ID: BAN-DS-12-0006
+Versão: v02
+Gabarito proposto: B
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+A DLQ permite retirar do fluxo normal as mensagens que excedem a política de tentativas e preservá-las para diagnóstico. Retenção adequada e alerta dão à equipe tempo e sinal para analisar conteúdo e logs. A causa deve ser tratada antes de liberar um reprocessamento controlado; mover a mensagem não corrige seu esquema nem comprova sucesso de negócio. Expiração com perda do conteúdo dificulta investigação, retorno contínuo perpetua tentativas e mais consumidores não alteram a compatibilidade do esquema que todos utilizam. A ausência de dependência de ordem evita atribuir à DLQ uma garantia de ordenação não declarada.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: expiração remove mensagens antes da análise proposta e pode eliminar o conteúdo necessário à investigação; não substitui o isolamento operacional em DLQ.
+B) Atende: limita tentativas no fluxo principal, isola as falhas persistentes, preserva evidências para triagem e condiciona nova liberação ao tratamento da causa.
+C) Não atende: a devolução contínua sem correção apenas renova o ciclo de falhas; os mesmos consumidores não passam a compreender o esquema por receberem outra vez o conteúdo.
+D) Não atende: encaminhar à DLQ sinaliza insucesso de processamento, e não conclusão da operação de negócio. Emitir um alerta também não substitui a análise do conteúdo preservado.
+E) Não atende: ampliar capacidade pode ajudar um gargalo de carga, mas o cenário identifica incompatibilidade de esquema com consumidores saudáveis, que não é corrigida pela distribuição de trabalho.
+
+FONTES TÉCNICAS CONSULTADAS
+- AWS — Using dead-letter queues in Amazon SQS | https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html | Introdução e Using policies for dead-letter queues: isolamento de mensagens não processadas, análise de conteúdo/logs e limite de recebimentos; Understanding message retention periods: preservação por retenção. Conceito aplicado a serviço genérico, sem cobrar limites específicos AWS. Consulta efetiva via web em 2026-11-30.
+- AWS — Configure a dead-letter queue redrive in Amazon SQS | https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html | Introdução; Configuring a dead-letter queue redrive, controle de velocidade e observação de que redrive não filtra nem modifica mensagens. Fundamenta a separação entre mover para reprocessamento e corrigir o conteúdo ou a aplicação. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Cenário técnico com objetivo funcional, comando direto e cinco propostas comparáveis sobre o mecanismo apresentado; comparação editorial com a questão 32.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Revisão documental: fontes primárias indicadas efetivamente reabertas ou consultadas em 2026-11-30 nas seções registradas; conferidos os conceitos usados no novo cenário.
+- Revisão analítica: cinco alternativas e comentários reavaliados, com uma única resposta nas condições declaradas. Não houve execução de serviço de nuvem ou experimento de configuração.
+- Revisão editorial: leitura dos três pareceres v01 e resposta aos apontamentos; conferida a referência FCC TRT4/2022, A14 Tipo 001, questão 32, página 8. V01 e pareceres preservados; v02 não está aprovada.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando reauditoria da v02 nos três perfis.

@@ -1,0 +1,34 @@
+ID: BAN-DS-05-0011
+Versão: v02
+Gabarito proposto: E
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+O controle conta tem name, valor e está habilitado; readonly impede edição pelo usuário, mas não o exclui da lista de submissão. O controle perfil é excluído por disabled. O terceiro input não tem name e não produz par. O botão também não tem name. Assim, somente conta=17 é incluído.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: disabled exclui perfil da construção dos pares de submissão.
+B) Não atende: exclui conta indevidamente e inclui o controle desabilitado.
+C) Não atende: o tipo text não substitui o atributo name ausente no terceiro input.
+D) Não atende: inclui um controle desabilitado e inventa o nome text para outro.
+E) Atende: conta é o único controle nomeado e habilitado que gera um par no formulário apresentado.
+
+FONTES TÉCNICAS CONSULTADAS
+- WHATWG — HTML Standard: Form control infrastructure | https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#constructing-the-entry-list | Seção 4.10.22.4 Constructing the entry list: exclusão de controles disabled e sem name; seção 4.10.19.5 para disabled. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 43; página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento textual completo e cinco alternativas de representação de dados; aplicação autoral aos pares produzidos pela submissão de formulário.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 43, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+Revisão v02 em 2026-11-30: O comando solicita a alternativa com o conteúdo completo da lista de pares, sem flexionar o verbo de inclusão de acordo com a quantidade de entradas. Formulário, alternativas e resultado técnico preservados. Conferidos novamente solução e comentários A–E; não houve execução de código/SGBD nem necessidade de nova fonte técnica.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

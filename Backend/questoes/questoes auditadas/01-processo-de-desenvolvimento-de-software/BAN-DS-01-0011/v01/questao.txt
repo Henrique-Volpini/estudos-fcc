@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0011
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: Low-code e no-code: limites e responsabilidades
+
+ENUNCIADO
+Uma área de negócio criou, em plataforma low-code, um aplicativo de aprovação de reembolsos. As telas e os fluxos foram construídos visualmente; a integração com o cadastro corporativo utiliza um conector desenvolvido em código por uma equipe técnica. A aplicação será disponibilizada a outros departamentos e tratará dados com acesso restrito.
+
+Quanto às responsabilidades nesse desenvolvimento, é adequado
+
+A) definir responsáveis pelas regras e pela manutenção da solução, incluindo revisão de permissões, integrações e critérios de publicação.
+B) transferir à equipe do conector a responsabilidade por todas as regras de negócio, pois ela escreveu o único código textual da solução.
+C) considerar a publicação uma atribuição exclusiva dos criadores das telas, dispensando a participação dos responsáveis pelos dados.
+D) tratar a revisão de acessos como uma característica do conector, pois componentes visuais não precisam integrar o processo de avaliação.
+E) classificar a solução como desenvolvimento convencional após a criação do conector, encerrando a participação dos usuários de negócio.

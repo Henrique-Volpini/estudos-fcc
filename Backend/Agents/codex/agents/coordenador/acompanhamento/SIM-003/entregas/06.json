@@ -1,0 +1,259 @@
+{
+  "elaborador": "06",
+  "responsavel": "/root/elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-06-0009",
+      "numero": 26,
+      "materia": "Arquitetura de sistemas",
+      "topico": "DDD: raiz de agregado como fronteira de invariantes",
+      "versao": "v01",
+      "enunciado": "Em um modelo DDD, Pedido é a raiz de um agregado que contém seus Itens. A soma das quantidades dos itens não pode exceder o limite definido no Pedido, e essa regra deve permanecer satisfeita após toda alteração concluída. Os itens não são compartilhados com outros agregados. A equipe deseja impedir que qualquer cliente do modelo contorne a verificação, inclusive ao alterar um item existente.\n\nA organização coerente com essa responsabilidade do agregado é",
+      "alternativas": {
+        "A": "Manter a coleção mutável pública e validar o limite apenas na tela que envia cada alteração ao servidor.",
+        "B": "Encapsular os itens e alterar suas quantidades por operações do Pedido que preservem o limite do agregado.",
+        "C": "Permitir alteração direta de qualquer Item e conferir o limite ao carregar novamente o Pedido do banco.",
+        "D": "Delegar a regra ao relatório de conferência, que sinaliza pedidos excedidos depois do fechamento diário.",
+        "E": "Gravar cada Item independentemente e ajustar o total em um consumidor de eventos executado posteriormente."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: clientes podem modificar a coleção pública sem passar pela validação da tela.",
+        "B": "Atende: as operações da raiz controlam a mudança e preservam a invariante envolvendo os itens.",
+        "C": "Não atende: a alteração já pode concluir em estado inválido; conferir apenas na próxima carga não impede isso.",
+        "D": "Não atende: detecção diária permite violar o limite durante o intervalo, contrariando o requisito imediato.",
+        "E": "Não atende: o ajuste posterior admite temporariamente um agregado inválido após a gravação independente."
+      },
+      "resolucao": "A regra cruza o estado dos itens e do Pedido e foi exigida após cada alteração concluída. A raiz deve controlar as operações que modificam esse estado, sem expor uma via de mutação que a ignore. Validar apenas a interface ou detectar posteriormente admite estados inválidos por outros clientes do modelo. A estratégia não exige que toda regra de qualquer sistema fique em uma única entidade; aplica-se à fronteira declarada deste agregado.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Design validations in the domain model layer",
+          "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-model-layer-validations",
+          "localizador": "Introdução e Implement validations in the domain model layer; responsabilidade do agregado, especialmente da raiz, de preservar invariantes em mudanças de estado. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Referência de construção editorial consultada em 2026-11-30; Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0010",
+      "numero": 27,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Mensageria: reentrega e efeito idempotente com consumidores concorrentes",
+      "versao": "v01",
+      "enunciado": "Três instâncias de um serviço consomem uma mesma fila de comandos de lançamento. A fila utiliza entrega pelo menos uma vez: um comando pode reaparecer se não houver confirmação de consumo. Cada comando possui identificador estável e deve causar um único lançamento no banco compartilhado. O lançamento e o registro dos identificadores processados podem participar da mesma transação nesse banco.\n\nUma instância confirma a transação do lançamento e falha antes de confirmar o consumo. O mesmo comando é entregue a outra instância.\n\nPara impedir um segundo lançamento nesse cenário, preservando a possibilidade de reentrega, a aplicação deve",
+      "alternativas": {
+        "A": "confirmar o consumo antes de iniciar a transação e repetir o lançamento quando o identificador reaparecer.",
+        "B": "guardar os identificadores somente na memória de cada instância e consultar a memória do consumidor atual.",
+        "C": "reduzir o conjunto a um consumidor e executar de novo cada comando que a fila entregar a essa instância.",
+        "D": "registrar o identificador em uma transação e efetuar o lançamento em outra, sem vínculo atômico entre elas.",
+        "E": "registrar o identificador com unicidade e efetuar o lançamento na mesma transação, tratando repetições sem novo efeito."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: confirmar antes cria risco de perda caso a transação falhe; repetir o lançamento não deduplica.",
+        "B": "Não atende: a instância seguinte não possui necessariamente o registro que estava na memória da anterior.",
+        "C": "Não atende: um único consumidor também pode falhar após o commit e receber novamente o comando.",
+        "D": "Não atende: uma falha entre as duas transações pode deixar identificador sem lançamento ou lançamento sem proteção equivalente.",
+        "E": "Atende: o estado durável compartilhado reconhece a repetição e a atomicidade vincula deduplicação ao efeito."
+      },
+      "resolucao": "A reentrega não pode ser descartada apenas pela distribuição entre consumidores. A aplicação precisa reconhecer o mesmo identificador no estado compartilhado. A unicidade impede processamentos concorrentes do mesmo comando; a transação une o registro e o lançamento, evitando registrar um comando sem seu efeito ou produzir o efeito sem registrar a deduplicação. Na reentrega descrita, o identificador já está confirmado e o consumidor não realiza outro lançamento.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Competing Consumers pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+          "localizador": "Problems and considerations, Service resiliency requirements e Message ordering; processamento idempotente frente a repetição e consumidores concorrentes. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Amazon Builders’ Library — Making retries safe with idempotent APIs",
+          "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+          "localizador": "Reducing client complexity with idempotent API design; identificador de solicitação e operação ACID que combina seu registro com as mutações do efeito. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Referência de construção editorial consultada em 2026-11-30; Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0011",
+      "numero": 28,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Arquitetura multicamadas: dependências em camadas fechadas",
+      "versao": "v01",
+      "enunciado": "Uma aplicação adota explicitamente três camadas lógicas fechadas, nesta ordem de cima para baixo: Apresentação, Negócio e Acesso a Dados. Nesse projeto, uma camada só pode chamar diretamente a camada imediatamente inferior. A camada de Negócio aplica as regras antes de solicitar a persistência. Não há exceções a essa política de dependências.\n\nAo implementar a inclusão de um cadastro solicitada pela interface, o fluxo de chamadas diretas que respeita a organização estabelecida é",
+      "alternativas": {
+        "A": "Apresentação → Acesso a Dados → Negócio.",
+        "B": "Negócio → Apresentação → Acesso a Dados.",
+        "C": "Apresentação → Acesso a Dados, com a regra de negócio na interface.",
+        "D": "Apresentação → Negócio → Acesso a Dados.",
+        "E": "Acesso a Dados → Negócio → Apresentação."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: Apresentação salta Negócio, e a chamada de Acesso a Dados para Negócio sobe a ordem definida.",
+        "B": "Não atende: Negócio chama uma camada superior e o acesso posterior pula a camada intermediária.",
+        "C": "Não atende: pula Negócio e transfere sua regra para a interface, contrariando as duas restrições do projeto.",
+        "D": "Atende: cada chamada desce uma camada e a regra é aplicada antes da persistência.",
+        "E": "Não atende: a sequência sobe as camadas e não parte da interface solicitante."
+      },
+      "resolucao": "A política é de camadas fechadas: cada chamada desce somente para a camada vizinha. A interface inicia em Apresentação, que chama Negócio; após aplicar as regras, Negócio chama Acesso a Dados. A questão não generaliza essa política para toda arquitetura em camadas: camadas abertas admitem saltos, mas foram excluídas do cenário.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — N-tier architecture style",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier",
+          "localizador": "Closed layer architecture e Open layer architecture; diferença entre camadas lógicas e tiers físicos, chamadas apenas à camada imediatamente inferior no modelo fechado. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 11 ===, questão 50. Referência de construção editorial consultada em 2026-11-30; Cenário que delimita responsabilidades arquiteturais e pede a camada ou organização correspondente; a questão autoral explicita três camadas fechadas e compara fluxos."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas multicamadas, cliente-servidor e objetos distribuídos;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 50, página 11, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 50,
+          "pagina": 11,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário que delimita responsabilidades arquiteturais e pede a camada ou organização correspondente; a questão autoral explicita três camadas fechadas e compara fluxos.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0012",
+      "numero": 29,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Microsserviços: compensação após transações locais confirmadas",
+      "versao": "v01",
+      "enunciado": "Um processo distribuído possui duas etapas, coordenadas por uma saga:\n\n1. Reservas confirma em seu banco uma reserva de limite.\n2. Ordens tenta registrar a solicitação em seu próprio banco, mas essa etapa falha definitivamente sem registrar a ordem.\n\nCada serviço controla apenas a própria transação local; não há transação global, e a reserva confirmada não pode ser desfeita por ROLLBACK remoto. O negócio determina que uma solicitação sem ordem não pode manter o limite reservado.\n\nNesse caso, a atuação compatível com a saga é",
+      "alternativas": {
+        "A": "enviar ROLLBACK ao banco de Ordens para cancelar também o commit já realizado no banco de Reservas.",
+        "B": "considerar a saga concluída com sucesso, pois a confirmação da primeira etapa torna dispensável a segunda.",
+        "C": "solicitar a Reservas uma operação compensatória que libere o limite e acompanhar sua conclusão.",
+        "D": "apagar o registro de falha do coordenador para que a reserva existente seja convertida em uma ordem.",
+        "E": "transferir a reserva para o banco de Ordens, convertendo as duas transações locais em uma única transação retroativa."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: o cenário exclui uma transação global, e o rollback local de Ordens não cancela um commit em Reservas.",
+        "B": "Não atende: a falha definitiva deixa uma reserva sem ordem, estado proibido pelo requisito de negócio.",
+        "C": "Atende: a compensação é uma nova operação local que reverte o efeito de negócio da reserva e precisa ser concluída.",
+        "D": "Não atende: apagar o registro não registra a ordem nem libera o limite reservado.",
+        "E": "Não atende: mover dados não transforma retroativamente commits independentes em uma transação atômica global."
+      },
+      "resolucao": "A primeira transação já foi confirmada em outro serviço. A saga não a desfaz por rollback global: aciona uma nova operação de negócio compensatória no serviço Reservas para liberar o limite. É necessário acompanhar e, conforme a política operacional, retomar a compensação se ocorrer falha transitória. A ordem inexistente e o requisito de liberação impedem considerar o processo bem-sucedido.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Saga distributed transactions pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/saga",
+          "localizador": "Solution, compensating transactions e Problems and considerations: transações locais confirmadas, compensação por outra operação e possibilidade de falha da compensação. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Referência de construção editorial consultada em 2026-11-30; Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a serviços e a microsserviços em ambientes institucionais.. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    }
+  ]
+}

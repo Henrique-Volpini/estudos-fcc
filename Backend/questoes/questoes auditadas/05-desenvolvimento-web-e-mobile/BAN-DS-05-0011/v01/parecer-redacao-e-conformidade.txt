@@ -1,0 +1,49 @@
+Simulado: SIM-003
+Questão: BAN-DS-05-0011
+Versão examinada: v01
+Responsável: /root/aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-11-30
+Resultado: REVISAR
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/questao.txt (v01).
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/gabarito-comentado.txt (v01), componentes formais e comentários.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/controle.txt.
+ - Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/manifesto.json.
+- Lote público e primeiras-observacoes-redacao.json do acompanhamento SIM-003, para registro da primeira fase.
+
+PRIMEIRA LEITURA SEM GABARITO
+Formulário HTML mantém atributos significativos; ação do usuário e ausência de scripts delimitadas; alternativas em pares nome/valor. A concordância apontada abaixo foi percebida na revisão formal posterior, sem alterar este registro da impressão inicial.
+
+CRITÉRIOS EXAMINADOS
+- Clareza do cenário e do comando: atendido. Formulário HTML mantém atributos significativos; ação do usuário e ausência de scripts delimitadas; alternativas em pares nome/valor.
+- Ortografia, pontuação, concordância e consistência de termos: não atendido. O predicado singular do comando não se combina uniformemente com alternativas que apresentam um par e alternativas que apresentam vários pares. B/E apresentam um par; A/C/D apresentam múltiplos pares.
+- Negação, exceção e comando negativo: atendido. O comando não pede a alternativa INCORRETA ou uma EXCEÇÃO; negações existentes descrevem condições do cenário ou o caso de leitura.
+- Alternativas completas, paralelas e pertinentes ao comando: atendido com ressalva de concordância. Cinco opções A–E na ordem; não há duplicação textual de opções. A avaliação não determina a verdade técnica das alternativas.
+- Ausência de restos de template e metadados de resposta no texto público: atendido. Texto público lido sem resposta, comentários ou fontes; identificadores de variáveis e atributos preservados; não encontrados caracteres de substituição ou instruções internas.
+- Legibilidade de código, consultas, tabelas e idioma: atendido. Quebras de linha, nomes e símbolos foram preservados e interpretáveis na leitura; grafia técnica mantida. Inglês técnico não foi traduzido no texto-base.
+- ID, versão e localização de arquivos: atendido. BAN-DS-05-0011 e v01 coincidem em controle, enunciado, gabarito e pasta. Os dois caminhos atuais do controle existem e correspondem à versão examinada.
+- Cinco alternativas e gabarito separado: atendido. Enunciado tem A, B, C, D e E uma vez; arquivo separado indica uma única letra: E.
+- Resolução e comentários A–E: atendido. Resolução presente e cinco comentários não vazios vinculados às opções. Comentário da opção E: Atende: conta é o único controle nomeado e habilitado que gera um par no formulário apresentado.
+- Coerência textual da letra declarada: atendido. Gabarito E; somente o comentário E está marcado “Atende”, enquanto os demais estão marcados “Não atende”. Isso é coerência editorial, sem certificação da solução.
+- Fontes, localizadores e campos de pendências: atendido. Seções de fontes técnicas, referências reais de estilo FCC, verificações e pendências presentes e preenchidas. Localizadores e URLs/caminhos legíveis; sua validade técnica não foi certificada.
+- Revisão e preservação de versão anterior: não aplicável. Primeira versão v01; não houve pedido anterior de revisão desta versão no meu perfil.
+
+ACHADO 01
+Localização e trecho: questao.txt, frase final do ENUNCIADO: “é incluído”; alternativas A/C/D com listas de dois ou três pares nome/valor.
+Problema: O predicado singular do comando não se combina uniformemente com alternativas que apresentam um par e alternativas que apresentam vários pares. B/E apresentam um par; A/C/D apresentam múltiplos pares.
+Efeito: A leitura conjunta do comando e das opções gera discordância de número em parte das alternativas. O estudante deve comparar a construção dos pares, sem precisar reinterpretar o sujeito singular implícito para algumas opções.
+Ajuste solicitado: Reformular a ligação do comando com as opções de modo que a mesma construção gramatical comporte conjuntos com uma ou mais entradas. Preservar os dados e o objetivo técnico, com nova versão dos arquivos e reavaliação.
+Evidência: Comparação gramatical de “é incluído conta=17 e perfil=interno” com “é incluído conta=17”; a diferença de número está no próprio texto público e independe de resolver a submissão HTML.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: este perfil não compara aderência editorial com provas FCC. A existência dos registros de referência foi conferida como componente formal.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Reformular a ligação do comando com as opções de modo que a mesma construção gramatical comporte conjuntos com uma ou mais entradas. Preservar os dados e o objetivo técnico, com nova versão dos arquivos e reavaliação.
+
+JUSTIFICATIVA DA DECISÃO
+REVISAR: o achado de linguagem indicado precisa ser respondido pelo elaborador em nova versão antes da aprovação neste perfil.

@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0008
+Versão: v01
+Matéria: Redes de computadores
+Tópico: TCP: números de sequência e reconhecimento cumulativo
+
+ENUNCIADO
+Em uma conexão TCP já estabelecida, o receptor espera o byte de número de sequência 4000. Ele recebe integralmente, sem lacunas ou duplicações, dois segmentos de dados: o primeiro começa em 4000 e transporta 600 bytes; o segundo começa em 4600 e transporta 300 bytes. Não há SYN nem FIN nesses segmentos.
+
+Ao reconhecer cumulativamente todos esses dados, o valor do campo Acknowledgment Number enviado pelo receptor é
+
+A) 4900.
+B) 4899.
+C) 4600.
+D) 900.
+E) 4002.

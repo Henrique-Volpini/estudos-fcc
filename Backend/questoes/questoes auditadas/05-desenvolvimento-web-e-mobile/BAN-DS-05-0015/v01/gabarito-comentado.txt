@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0015
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+O namespace padrão urn:controle alcança o elemento item, que não tem prefixo. Ele não se aplica diretamente a atributos sem prefixo; por isso codigo="7" não pertence a namespace. O prefixo p vincula registro e p:codigo a urn:cadastro, mas não muda o namespace de item nem do atributo codigo sem prefixo.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: atribui o namespace do prefixo p a nomes que não usam esse prefixo.
+B) Não atende: o namespace padrão aplica-se a item, mas não ao atributo codigo sem prefixo.
+C) Não atende: item está no escopo do namespace padrão, e codigo sem prefixo não o herda.
+D) Atende: item usa urn:controle, enquanto codigo="7" é um atributo sem namespace.
+E) Não atende: o elemento item não possui p e usa o namespace padrão urn:controle.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — Namespaces in XML 1.0, Third Edition | https://www.w3.org/TR/xml-names/ | Seções 6.1 Namespace Scoping e 6.2 Namespace Defaulting; nome expandido de elementos e atributos e ausência de namespace em atributo sem prefixo. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: XML: criação, declaração, definição de elementos e atributos, e XML Schema;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 33; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Dois componentes de um fragmento técnico perguntados em ordem fixa, com cinco pares de alternativas; aplicação autoral a namespaces XML.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

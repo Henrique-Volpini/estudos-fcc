@@ -1,0 +1,45 @@
+Simulado: SIM-003
+Questão: BAN-DS-05-0015
+Versão examinada: v01
+Responsável: /root/aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/questao.txt (v01).
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/gabarito-comentado.txt (v01), componentes formais e comentários.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/controle.txt.
+ - Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/manifesto.json.
+- Lote público e primeiras-observacoes-redacao.json do acompanhamento SIM-003, para registro da primeira fase.
+
+PRIMEIRA LEITURA SEM GABARITO
+XML bem delimitado e dois alvos da pergunta identificados; alternativas na ordem namespace do elemento/atributo.
+
+CRITÉRIOS EXAMINADOS
+- Clareza do cenário e do comando: atendido. XML bem delimitado e dois alvos da pergunta identificados; alternativas na ordem namespace do elemento/atributo.
+- Ortografia, pontuação, concordância e consistência de termos: atendido. Leitura individual do texto público e dos comentários sem frase truncada, erro de referência impeditivo ou termo inconsistente.
+- Negação, exceção e comando negativo: atendido. O comando não pede a alternativa INCORRETA ou uma EXCEÇÃO; negações existentes descrevem condições do cenário ou o caso de leitura.
+- Alternativas completas, paralelas e pertinentes ao comando: atendido. Cinco opções A–E na ordem; não há duplicação textual de opções. A avaliação não determina a verdade técnica das alternativas.
+- Ausência de restos de template e metadados de resposta no texto público: atendido. Texto público lido sem resposta, comentários ou fontes; identificadores de variáveis e atributos preservados; não encontrados caracteres de substituição ou instruções internas.
+- Legibilidade de código, consultas, tabelas e idioma: atendido. Quebras de linha, nomes e símbolos foram preservados e interpretáveis na leitura; grafia técnica mantida. Inglês técnico não foi traduzido no texto-base.
+- ID, versão e localização de arquivos: atendido. BAN-DS-05-0015 e v01 coincidem em controle, enunciado, gabarito e pasta. Os dois caminhos atuais do controle existem e correspondem à versão examinada.
+- Cinco alternativas e gabarito separado: atendido. Enunciado tem A, B, C, D e E uma vez; arquivo separado indica uma única letra: D.
+- Resolução e comentários A–E: atendido. Resolução presente e cinco comentários não vazios vinculados às opções. Comentário da opção D: Atende: item usa urn:controle, enquanto codigo="7" é um atributo sem namespace.
+- Coerência textual da letra declarada: atendido. Gabarito D; somente o comentário D está marcado “Atende”, enquanto os demais estão marcados “Não atende”. Isso é coerência editorial, sem certificação da solução.
+- Fontes, localizadores e campos de pendências: atendido. Seções de fontes técnicas, referências reais de estilo FCC, verificações e pendências presentes e preenchidas. Localizadores e URLs/caminhos legíveis; sua validade técnica não foi certificada.
+- Revisão e preservação de versão anterior: não aplicável. Primeira versão v01; não houve pedido anterior de revisão desta versão no meu perfil.
+
+ACHADOS
+Nenhum achado impeditivo no escopo de redação e conformidade.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: este perfil não compara aderência editorial com provas FCC. A existência dos registros de referência foi conferida como componente formal.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva neste perfil. Não foi emitida certificação técnica de conceitos, cálculos, código ou fontes.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA: leitura individual concluída; comando, alternativas, identificação e componentes obrigatórios estão conformes no escopo deste perfil. Esta decisão não aprova outros perfis nem certifica a correção técnica do gabarito.

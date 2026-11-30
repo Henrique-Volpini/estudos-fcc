@@ -1,0 +1,17 @@
+ID: BAN-DS-06-0010
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Mensageria: reentrega e efeito idempotente com consumidores concorrentes
+
+ENUNCIADO
+Três instâncias de um serviço consomem uma mesma fila de comandos de lançamento. A fila utiliza entrega pelo menos uma vez: um comando pode reaparecer se não houver confirmação de consumo. Cada comando possui identificador estável e deve causar um único lançamento no banco compartilhado. O lançamento e o registro dos identificadores processados podem participar da mesma transação nesse banco.
+
+Uma instância confirma a transação do lançamento e falha antes de confirmar o consumo. O mesmo comando é entregue a outra instância.
+
+Para impedir um segundo lançamento nesse cenário, preservando a possibilidade de reentrega, a aplicação deve
+
+A) confirmar o consumo antes de iniciar a transação e repetir o lançamento quando o identificador reaparecer.
+B) guardar os identificadores somente na memória de cada instância e consultar a memória do consumidor atual.
+C) reduzir o conjunto a um consumidor e executar de novo cada comando que a fila entregar a essa instância.
+D) registrar o identificador em uma transação e efetuar o lançamento em outra, sem vínculo atômico entre elas.
+E) registrar o identificador com unicidade e efetuar o lançamento na mesma transação, tratando repetições sem novo efeito.

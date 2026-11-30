@@ -1,0 +1,27 @@
+ID: BAN-DS-05-0011
+Versão de origem: v01
+Nova versão: v02
+Responsável pela revisão: /root/elab_b
+Pareceres recebidos:
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-redacao-e-conformidade.txt | responsável: /root/aud_redacao
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-pistas-de-resposta-r02.txt | responsável: /root/aud_pistas
+
+APONTAMENTO 1
+Referência no parecer: ACHADO 01 de Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-redacao-e-conformidade.txt
+Problema apontado: O predicado singular é incluído favorece as alternativas com um par e não se combina uniformemente com as alternativas que enumeram vários pares.
+Resposta do elaborador: Concordância com o defeito de redação apontado. A alteração preserva o objetivo e a fundamentação técnica da questão.
+Alteração realizada: O comando solicita a alternativa com o conteúdo completo da lista de pares, sem flexionar o verbo de inclusão de acordo com a quantidade de entradas. Formulário, alternativas e resultado técnico preservados.
+Evidência: Leitura conjunta do novo comando com as cinco opções, contendo uma ou várias entradas; regras HTML do WHATWG já consultadas para disabled, readonly e ausência de name.
+Situação do apontamento: respondido para reavaliação.
+
+APONTAMENTO 2
+Referência no parecer: ACHADO 01 de Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-pistas-de-resposta-r02.txt; parecer r02 vigente, substitui o parecer inicial de pistas da v01.
+Problema apontado: O mesmo defeito de concordância permite eliminar pela forma as opções com vários pares.
+Resposta do elaborador: Concordância. O pedido neutro sobre o conteúdo da lista se aplica tanto a uma entrada quanto a várias, sem indicar cardinalidade pelo verbo.
+Alteração realizada: Reformulado o comando conforme APONTAMENTO 1, sem alterar alternativas ou gabarito.
+Evidência: As cinco alternativas completam a seleção pedida independentemente de sua quantidade de pares.
+Situação do apontamento: respondido para reavaliação.
+
+PENDÊNCIAS RESTANTES
+Nenhuma de elaboração. v02 completa em PENDENTE_REAUDITORIA; aguarda nova avaliação nos três perfis. Aprovações de v01 não aprovam v02.
+Conferência técnica do elaborador: cinco alternativas, resolução e comentários novamente examinados; gabarito preservado em E. Fontes técnicas anteriores efetivamente consultadas continuam pertinentes; a mudança é de redação.

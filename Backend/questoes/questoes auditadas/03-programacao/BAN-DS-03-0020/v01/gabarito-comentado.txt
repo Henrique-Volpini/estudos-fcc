@@ -1,0 +1,33 @@
+ID: BAN-DS-03-0020
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+O módulo de domínio passa a expressar a necessidade de envio em uma abstração sob seu controle. A implementação de infraestrutura depende dessa abstração e da biblioteca concreta. Assim, trocar o provedor afeta o adaptador, preservado o contrato, sem tornar o domínio dependente da biblioteca. Mudar diretórios, usar métodos estáticos ou inserir uma interface ainda localizada na biblioteca concreta não elimina a dependência indicada.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o local do arquivo não altera a referência do domínio à classe concreta do provedor.
+B) Não atende: a utilidade estática permanece na biblioteca de infraestrutura, à qual o domínio continua acoplado.
+C) Atende: a abstração pertence ao domínio e o adaptador depende dela, invertendo a direção da dependência em relação ao detalhe.
+D) Não atende: o domínio ainda depende da biblioteca do provedor para obter sua interface, contrariando a independência solicitada.
+E) Não atende: a construção da classe concreta mantém o conhecimento do provedor no domínio; a herança proposta não elimina essa dependência.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Architectural principles, Architect Modern Web Applications with ASP.NET Core and Azure. https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles Seção Dependency inversion: interfaces controladas pela camada de nível mais alto e implementações de detalhes dependentes dessas abstrações. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Cenário de sistema e cinco afirmações de comportamento ou configuração. Aplicação autoral: avaliar cinco reorganizações de uma dependência concreta à luz do objetivo único expresso. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário de sistema e cinco afirmações de comportamento ou configuração. Aplicação autoral: avaliar cinco reorganizações de uma dependência concreta à luz do objetivo único expresso.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

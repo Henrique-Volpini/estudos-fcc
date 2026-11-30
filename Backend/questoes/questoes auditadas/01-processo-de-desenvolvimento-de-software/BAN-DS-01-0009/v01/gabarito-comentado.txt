@@ -1,0 +1,34 @@
+ID: BAN-DS-01-0009
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+A mudança solicitada é estrutural: reduzir duplicação sem alterar o comportamento público. Pequenas transformações, acompanhadas da suíte existente, permitem detectar regressões e localizar a alteração que as introduziu. A aprovação dos testes fornece evidência limitada aos casos cobertos, sem provar ausência de defeitos. Incluir uma regra nova muda o objetivo; ajustar oráculos apenas para acompanhar o código elimina a proteção esperada.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: introduzir política nova altera comportamento, enquanto a tarefa delimita uma mudança estrutural com regras preservadas.
+B) Não atende: menos linhas não demonstram preservação de comportamento, e uma reescrita ampla dificulta localizar regressões.
+C) Não atende: o resultado esperado deve representar a regra vigente; modificá-lo para acomodar cada alteração pode ocultar regressões.
+D) Atende: os passos pequenos e a reexecução da suíte apoiam a preservação do comportamento durante a redução de duplicação.
+E) Não atende: limpar testes pode ser útil, mas não remove a duplicação das rotinas de produção solicitada no cenário.
+
+FONTES TÉCNICAS CONSULTADAS
+- Martin Fowler — Refactoring. https://refactoring.com/ Definição inicial e seção Automated tools are helpful, but not essential: transformações pequenas com preservação de comportamento e testes frequentes. Consulta efetiva em 30/11/2026.
+- Agile Alliance — Refactoring. https://agilealliance.org/glossary/refactoring/ What is Refactoring?; Common Pitfalls; Origins: salvaguardas de regressão e relação histórica com XP. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 48, página 11. Cenário de prática de engenharia com características delimitadas e cinco alternativas comparáveis. Aplicação autoral: selecionar a conduta que preserva o propósito da prática, em vez de identificar uma ferramenta por memorização. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 48; 11.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário de prática de engenharia com características delimitadas e cinco alternativas comparáveis. Aplicação autoral: selecionar a conduta que preserva o propósito da prática, em vez de identificar uma ferramenta por memorização.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

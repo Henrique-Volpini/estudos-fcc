@@ -1,0 +1,51 @@
+Simulado: SIM-003
+Questão: BAN-DS-05-0011
+Versão examinada: v02
+Responsável: /root/aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum da v02; parecer v01 preservado como histórico da versão anterior.
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/questao.txt (v02), após a primeira leitura do correspondente texto público.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/gabarito-comentado.txt (v02), componentes formais, resolução e comentários.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/controle.txt.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/resposta-a-revisao.txt.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-redacao-e-conformidade.txt.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-pistas-de-resposta-r02.txt.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v02/publico-revisadas.json, manifesto.json e primeiras-observacoes-redacao.json.
+
+PRIMEIRA LEITURA SEM GABARITO
+Comando passou a pedir o conteúdo completo da lista, construção que comporta listas com um ou vários pares sem discordância de número. HTML, condições e cinco opções continuam identificados e legíveis.
+
+CRITÉRIOS EXAMINADOS
+- Ortografia, pontuação e concordância: atendido. Nova leitura integral não identificou frase truncada, referência pronominal indefinida ou discordância impeditiva.
+- Comando claro: atendido. Comando passou a pedir o conteúdo completo da lista, construção que comporta listas com um ou vários pares sem discordância de número. HTML, condições e cinco opções continuam identificados e legíveis.
+- Negações e exceções: atendido. O comando é afirmativo; negativas do cenário delimitam suas condições e não pedem alternativa INCORRETA.
+- Identificação do cenário, tabelas e trechos fornecidos: atendido. Dados e elementos necessários à compreensão da tarefa identificados; não foi emitido juízo de suficiência técnica além da clareza da apresentação.
+- Alternativas completas, paralelas e relacionadas ao mesmo comando: atendido. A–E não repetidas; conteúdos individualmente legíveis e comparáveis na nova versão.
+- Restos de template, instruções internas e caracteres corrompidos: atendido. Não encontrados no texto público nem nos componentes examinados; identificadores e formatação técnica preservados.
+- ID e versão: atendido. BAN-DS-05-0011/v02 em controle, enunciado, gabarito e pasta; controle aponta para os dois arquivos v02 e registra PENDENTE_REAUDITORIA.
+- Cinco alternativas e gabarito separado: atendido. A–E uma vez no texto público; uma letra E indicada no arquivo separado, sem resposta incorporada ao enunciado.
+- Resolução e cinco comentários: atendido. Resolução não vazia e comentários A–E individualizados, correspondentes às opções atuais e com explicações concretas. O novo comando solicita o conteúdo completo da lista de pares. A construção se aplica igualmente às cinco listas, independentemente da quantidade de entradas, e resolve a discordância apontada por redação e pelo parecer complementar de pistas. O formulário, as opções e os comentários foram novamente lidos.
+- Coerência textual da letra: atendido. Somente E está tratada como “Atende”, em concordância com o campo Gabarito proposto; demais comentários começam com “Não atende”. Não foi recertificada a solução.
+- Fontes, localizadores e pendências: atendido. Fontes técnicas e editoriais, URLs/caminhos, seções localizadoras, verificações e pendências presentes e preenchidas; não foi certificada sua validade técnica.
+- Revisão e histórico: atendido. resposta-a-revisao.txt identifica origem v01, nova v02, responsáveis, pareceres recebidos, respostas e pendências. Arquivos e parecer do meu perfil em v01 continuam existentes e foram relidos. Aprovações antigas não foram transportadas automaticamente.
+
+RESPOSTA AOS APONTAMENTOS E NOVA AVALIAÇÃO
+O novo comando solicita o conteúdo completo da lista de pares. A construção se aplica igualmente às cinco listas, independentemente da quantidade de entradas, e resolve a discordância apontada por redação e pelo parecer complementar de pistas. O formulário, as opções e os comentários foram novamente lidos.
+Todos os critérios do perfil foram reavaliados na v02, inclusive os componentes sem alteração aparente.
+
+ACHADOS
+Nenhum achado impeditivo no escopo de redação e conformidade da v02.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: este perfil confere a presença do registro editorial, sem comparar a aderência com provas FCC.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva neste perfil. A fundamentação técnica continua de responsabilidade do elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA: nova leitura e conferência formal integral concluídas; os apontamentos recebidos foram respondidos e não foram identificados novos defeitos impeditivos neste perfil. A decisão refere-se exclusivamente à v02 e ao perfil REDACAO_E_CONFORMIDADE, sem certificar o gabarito ou aprovar outros perfis.

@@ -1,0 +1,32 @@
+ID: BAN-DS-03-0016
+Versão: v01
+Matéria: Programação
+Tópico: Java: fluxo de try, catch e finally
+
+ENUNCIADO
+Considere o programa Java 21, sem outras threads ou interrupção externa:
+
+public class Fluxo {
+    static int calcular() {
+        int n = 4;
+        try {
+            throw new IllegalArgumentException();
+        } catch (IllegalArgumentException e) {
+            return n++;
+        } finally {
+            n += 3;
+            System.out.print(n + ":");
+        }
+    }
+    public static void main(String[] args) {
+        System.out.print(calcular());
+    }
+}
+
+A saída produzida é
+
+A) 7:4
+B) 8:8
+C) 4:8
+D) 4:4
+E) 8:4

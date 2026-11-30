@@ -1,0 +1,40 @@
+{
+  "simulado": "SIM-003",
+  "responsavel": "/root/aud_pistas",
+  "papel": "AUDITOR",
+  "perfil": "PISTAS_DE_RESPOSTA",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0018",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma",
+      "sha256Textos": "595fe8362122d95c2b2f10b0d5e572928d122cc95cf5555a3f6aeb61baf0fa5b"
+    },
+    {
+      "id": "BAN-DS-05-0011",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma",
+      "sha256Textos": "88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49"
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma",
+      "sha256Textos": "034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e"
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma",
+      "sha256Textos": "ab18dac28f73fd8288a578d781935e37c69c2f8c2fdf7c2f4a21acede19cd914"
+    }
+  ]
+}

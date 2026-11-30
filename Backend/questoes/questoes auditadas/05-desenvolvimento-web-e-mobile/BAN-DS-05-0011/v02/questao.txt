@@ -1,0 +1,22 @@
+ID: BAN-DS-05-0011
+Versão: v02
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: HTML5: inclusão de controles na submissão de formulário
+
+ENUNCIADO
+Uma página HTML contém o formulário abaixo:
+
+<form action="/cadastro" method="post">
+  <input type="text" name="conta" value="17" readonly>
+  <input type="text" name="perfil" value="interno" disabled>
+  <input type="text" value="observacao">
+  <button type="submit">Enviar</button>
+</form>
+
+O usuário aciona Enviar. Não há JavaScript, outros controles nem alterações nos valores. Assinale a alternativa que apresenta o conteúdo completo da lista de pares nome/valor construída nessa submissão segundo as regras HTML.
+
+A) conta=17 e perfil=interno, apenas.
+B) perfil=interno, apenas.
+C) conta=17 e text=observacao, apenas.
+D) conta=17, perfil=interno e text=observacao.
+E) conta=17, apenas.

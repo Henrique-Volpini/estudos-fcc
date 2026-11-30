@@ -1,0 +1,15 @@
+ID: BAN-DS-13-0003
+Versão: v01
+Matéria: Git, Kubernetes, Rancher, deploy e CI/CD
+Tópico: Git: desfazer commit compartilhado com revert
+
+ENUNCIADO
+Em um repositório com Git 2.43.0, a branch main possui o histórico linear A—B—C, com HEAD em C. O commit B introduziu uma mudança que deve ser desfeita; C contém uma alteração independente que deve ser preservada. B e C já foram compartilhados. A árvore de trabalho está limpa e não haverá conflito ao aplicar a alteração inversa de B. A equipe exige preservar os commits publicados e registrar o desfazimento em um novo commit.
+
+O comando que atende diretamente a esses requisitos é
+
+A) git reset --hard A
+B) git checkout B
+C) git cherry-pick B
+D) git revert B
+E) git restore --source=A .

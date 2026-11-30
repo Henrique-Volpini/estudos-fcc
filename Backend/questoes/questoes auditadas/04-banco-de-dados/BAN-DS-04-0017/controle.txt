@@ -1,0 +1,16 @@
+ID: BAN-DS-04-0017
+Matéria: 04 - Banco de Dados
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/04-banco-de-dados.txt
+Tópico do conteúdo: H2 Database;
+Objetivo da questão: H2 Database: efeito de ON DELETE CASCADE
+Tarefa de origem: SIM-003; plano.json; H2 Database: restrições de integridade referencial
+Responsável pela elaboração: /root/elab_b
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0017/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0017/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando os três auditores de conformidade.
+Histórico:
+- 2026-11-30 | v01 | Elaboração concluída por /root/elab_b; conferência documental e analítica; enviada para auditoria.

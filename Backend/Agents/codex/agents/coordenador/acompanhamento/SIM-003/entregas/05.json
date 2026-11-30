@@ -1,0 +1,322 @@
+{
+  "elaborador": "05",
+  "responsavel": "/root/elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-05-0011",
+      "numero": 21,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "HTML5: inclusão de controles na submissão de formulário",
+      "versao": "v02",
+      "enunciado": "Uma página HTML contém o formulário abaixo:\n\n<form action=\"/cadastro\" method=\"post\">\n  <input type=\"text\" name=\"conta\" value=\"17\" readonly>\n  <input type=\"text\" name=\"perfil\" value=\"interno\" disabled>\n  <input type=\"text\" value=\"observacao\">\n  <button type=\"submit\">Enviar</button>\n</form>\n\nO usuário aciona Enviar. Não há JavaScript, outros controles nem alterações nos valores. Assinale a alternativa que apresenta o conteúdo completo da lista de pares nome/valor construída nessa submissão segundo as regras HTML.",
+      "alternativas": {
+        "A": "conta=17 e perfil=interno, apenas.",
+        "B": "perfil=interno, apenas.",
+        "C": "conta=17 e text=observacao, apenas.",
+        "D": "conta=17, perfil=interno e text=observacao.",
+        "E": "conta=17, apenas."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: disabled exclui perfil da construção dos pares de submissão.",
+        "B": "Não atende: exclui conta indevidamente e inclui o controle desabilitado.",
+        "C": "Não atende: o tipo text não substitui o atributo name ausente no terceiro input.",
+        "D": "Não atende: inclui um controle desabilitado e inventa o nome text para outro.",
+        "E": "Atende: conta é o único controle nomeado e habilitado que gera um par no formulário apresentado."
+      },
+      "resolucao": "O controle conta tem name, valor e está habilitado; readonly impede edição pelo usuário, mas não o exclui da lista de submissão. O controle perfil é excluído por disabled. O terceiro input não tem name e não produz par. O botão também não tem name. Assim, somente conta=17 é incluído.",
+      "fontes": [
+        {
+          "titulo": "WHATWG — HTML Standard: Form control infrastructure",
+          "url": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#constructing-the-entry-list",
+          "localizador": "Seção 4.10.22.4 Constructing the entry list: exclusão de controles disabled e sem name; seção 4.10.19.5 para disabled. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Referência de construção editorial consultada em 2026-11-30; Fragmento textual completo e cinco alternativas de representação de dados; aplicação autoral aos pares produzidos pela submissão de formulário."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 43, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.",
+        "Revisão v02 em 2026-11-30: O comando solicita a alternativa com o conteúdo completo da lista de pares, sem flexionar o verbo de inclusão de acordo com a quantidade de entradas. Formulário, alternativas e resultado técnico preservados. Conferidos novamente solução e comentários A–E; não houve execução de código/SGBD nem necessidade de nova fonte técnica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento textual completo e cinco alternativas de representação de dados; aplicação autoral aos pares produzidos pela submissão de formulário.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0012",
+      "numero": 22,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "Bootstrap 5: quantidade de colunas por linha em breakpoints",
+      "versao": "v01",
+      "enunciado": "Uma página utiliza o CSS padrão do Bootstrap 5.3, sem personalização de breakpoints ou outras regras que alterem o grid. Uma única row possui três elementos, todos com a mesma combinação de classes:\n\n<div class=\"container\">\n  <div class=\"row\">\n    <div class=\"col-12 col-md-6 col-lg-4\">Primeiro</div>\n    <div class=\"col-12 col-md-6 col-lg-4\">Segundo</div>\n    <div class=\"col-12 col-md-6 col-lg-4\">Terceiro</div>\n  </div>\n</div>\n\nPara larguras de viewport de 767 px, 800 px e 1000 px, a quantidade máxima desses elementos que cabe na mesma linha do grid é, respectivamente,",
+      "alternativas": {
+        "A": "1, 1 e 2.",
+        "B": "1, 2 e 3.",
+        "C": "2, 2 e 3.",
+        "D": "1, 3 e 3.",
+        "E": "3, 2 e 1."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: a 800 px md já está ativo, e a 1000 px lg já permite três elementos.",
+        "B": "Atende: as larguras utilizadas correspondem a 12, 6 e 4 das 12 colunas por elemento.",
+        "C": "Não atende: a 767 px col-12 mantém apenas um elemento por linha.",
+        "D": "Não atende: a 800 px col-md-6 ocupa metade da linha e permite dois, não três.",
+        "E": "Não atende: inverte a progressão; as classes reduzem a fração ocupada quando md e lg passam a valer."
+      },
+      "resolucao": "O grid padrão possui 12 colunas. A 767 px, md ainda não se aplica e col-12 ocupa a linha inteira: cabe um elemento. A 800 px, md já se aplica (mínimo 768 px), mas lg ainda não: col-md-6 permite dois. A 1000 px, lg se aplica (mínimo 992 px), e col-lg-4 permite três. O breakpoint considera a viewport, não a largura interna do container.",
+      "fontes": [
+        {
+          "titulo": "Bootstrap 5.3 — Grid system",
+          "url": "https://getbootstrap.com/docs/5.3/layout/grid/",
+          "localizador": "How it works, Grid options e Responsive classes; grid de 12 colunas, md a partir de 768 px e lg a partir de 992 px. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Referência de construção editorial consultada em 2026-11-30; Condições de um cenário técnico, ordem de correspondência explícita e cinco combinações de valores; aplicação autoral aos três tamanhos de viewport."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: desenvolvimento responsivo (mobile-first);. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Condições de um cenário técnico, ordem de correspondência explícita e cinco combinações de valores; aplicação autoral aos três tamanhos de viewport.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0013",
+      "numero": 23,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "Node.js: tratamento de rejeição de leitura assíncrona",
+      "versao": "v01",
+      "enunciado": "Um programa executado como módulo ECMAScript no Node.js 22 contém:\n\nimport { readFile } from 'node:fs/promises';\n\nasync function carregar() {\n  try {\n    const texto = await readFile('config-inexistente.txt', 'utf8');\n    return texto.trim();\n  } catch (erro) {\n    if (erro.code === 'ENOENT') return 'padrao';\n    throw erro;\n  }\n}\n\nconsole.log(await carregar());\n\nNa execução considerada, readFile rejeita sua Promise com um erro cujo code é ENOENT, e não ocorre outro erro. Nessas condições, o programa",
+      "alternativas": {
+        "A": "exibe undefined, porque o catch impede que carregar produza um valor.",
+        "B": "exibe um objeto Promise, porque funções async não permitem obter o valor com await.",
+        "C": "exibe padrao, porque a rejeição é tratada e carregar retorna esse texto.",
+        "D": "encerra com rejeição não tratada, porque erros de leitura não alcançam catch.",
+        "E": "exibe uma linha vazia, porque a rejeição faz readFile retornar uma string vazia."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: o return dentro de catch fornece padrao como resultado da função async.",
+        "B": "Não atende: o await externo obtém o valor de cumprimento da Promise, em vez de exibir a própria Promise.",
+        "C": "Atende: o ramo ENOENT retorna padrao, e o await externo entrega esse valor a console.log.",
+        "D": "Não atende: a operação é aguardada dentro de try, permitindo que catch trate sua rejeição.",
+        "E": "Não atende: rejeição não equivale a cumprimento com string vazia; o valor exibido vem do return de catch."
+      },
+      "resolucao": "await aguarda a Promise de readFile. A rejeição transfere o fluxo para catch. Como code é ENOENT, o return produz padrao e evita throw erro. Por ser async, carregar devolve uma Promise cumprida com esse texto. O await externo obtém o texto, que console.log exibe. A instrução texto.trim() não é executada.",
+      "fontes": [
+        {
+          "titulo": "Node.js 22 — File system",
+          "url": "https://nodejs.org/docs/latest-v22.x/api/fs.html",
+          "localizador": "Promise example, Promises API e fsPromises.readFile(path[, options]); retorno de Promise e exemplo de await dentro de try/catch. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Referência de construção editorial consultada em 2026-11-30; Fragmento de código completo com contexto de execução e cinco alternativas para seu comportamento; aplicação autoral à rejeição de uma operação assíncrona do Node.js."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 43, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento de código completo com contexto de execução e cinco alternativas para seu comportamento; aplicação autoral à rejeição de uma operação assíncrona do Node.js.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0014",
+      "numero": 24,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "WCAG 2.2: associação explícita entre rótulo visível e campo",
+      "versao": "v01",
+      "enunciado": "Ao revisar um formulário segundo as WCAG 2.2, uma Analista deve fornecer o rótulo visível Agência e associá-lo explicitamente a um único campo de texto por meio do elemento label e de seu atributo for. Os IDs são únicos na página e não há JavaScript ou atributos ARIA adicionais.\n\nO fragmento que estabelece corretamente essa associação é",
+      "alternativas": {
+        "A": "<label for=\"agencia\">Agência</label><input type=\"text\" id=\"agencia\" name=\"agencia\">",
+        "B": "<label for=\"numero\">Agência</label><input type=\"text\" id=\"agencia\" name=\"numero\">",
+        "C": "<label id=\"agencia\">Agência</label><input type=\"text\" id=\"numero\" name=\"agencia\">",
+        "D": "<label name=\"agencia\">Agência</label><input type=\"text\" id=\"agencia\" name=\"agencia\">",
+        "E": "<label for=\"agencia\">Agência</label><input type=\"text\" name=\"agencia\" title=\"Agência\">"
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: for=\"agencia\" aponta para o input cujo id é agencia, com rótulo visível.",
+        "B": "Não atende: for=\"numero\" não corresponde ao id agencia; name=\"numero\" não cria a associação.",
+        "C": "Não atende: um id no próprio label não estabelece a referência for ao campo.",
+        "D": "Não atende: name no label não tem a função de for e não associa o rótulo ao input.",
+        "E": "Não atende: o input não tem id agencia; name e title não satisfazem a associação explícita pedida."
+      },
+      "resolucao": "Na associação explícita, for do label deve corresponder exatamente ao id do controle. Isso ocorre em A, com agencia em ambos. name identifica dados de submissão, não substitui id nessa relação. A questão verifica essa técnica e o fornecimento do rótulo; não afirma que o fragmento sozinho certifique toda a conformidade WCAG 2.2.",
+      "fontes": [
+        {
+          "titulo": "W3C — WCAG 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/#labels-or-instructions",
+          "localizador": "Critério de sucesso 3.3.2 Labels or Instructions, nível A: rótulos ou instruções para conteúdo que requer entrada de dados. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "W3C WAI — Labeling Controls",
+          "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+          "localizador": "Associating labels explicitly; correspondência exata entre for do label e id do controle. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 44. Referência de construção editorial consultada em 2026-11-30; Requisito de interface seguido de cinco fragmentos de sintaxe comparáveis; aplicação autoral ao relacionamento entre elementos HTML."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 44, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 44,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Requisito de interface seguido de cinco fragmentos de sintaxe comparáveis; aplicação autoral ao relacionamento entre elementos HTML.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0015",
+      "numero": 25,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "XML: namespace padrão de elementos e atributo sem prefixo",
+      "versao": "v01",
+      "enunciado": "Considere o documento XML, interpretado segundo Namespaces in XML 1.0:\n\n<p:registro xmlns:p=\"urn:cadastro\" xmlns=\"urn:controle\" codigo=\"7\">\n  <item p:codigo=\"9\"/>\n</p:registro>\n\nO namespace do elemento item e o namespace do atributo codigo=\"7\" são, respectivamente,",
+      "alternativas": {
+        "A": "urn:cadastro e urn:cadastro.",
+        "B": "urn:controle e urn:controle.",
+        "C": "nenhum e urn:controle.",
+        "D": "urn:controle e nenhum.",
+        "E": "urn:cadastro e nenhum."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: atribui o namespace do prefixo p a nomes que não usam esse prefixo.",
+        "B": "Não atende: o namespace padrão aplica-se a item, mas não ao atributo codigo sem prefixo.",
+        "C": "Não atende: item está no escopo do namespace padrão, e codigo sem prefixo não o herda.",
+        "D": "Atende: item usa urn:controle, enquanto codigo=\"7\" é um atributo sem namespace.",
+        "E": "Não atende: o elemento item não possui p e usa o namespace padrão urn:controle."
+      },
+      "resolucao": "O namespace padrão urn:controle alcança o elemento item, que não tem prefixo. Ele não se aplica diretamente a atributos sem prefixo; por isso codigo=\"7\" não pertence a namespace. O prefixo p vincula registro e p:codigo a urn:cadastro, mas não muda o namespace de item nem do atributo codigo sem prefixo.",
+      "fontes": [
+        {
+          "titulo": "W3C — Namespaces in XML 1.0, Third Edition",
+          "url": "https://www.w3.org/TR/xml-names/",
+          "localizador": "Seções 6.1 Namespace Scoping e 6.2 Namespace Defaulting; nome expandido de elementos e atributos e ausência de namespace em atributo sem prefixo. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Referência de construção editorial consultada em 2026-11-30; Dois componentes de um fragmento técnico perguntados em ordem fixa, com cinco pares de alternativas; aplicação autoral a namespaces XML."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: XML: criação, declaração, definição de elementos e atributos, e XML Schema;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dois componentes de um fragmento técnico perguntados em ordem fixa, com cinco pares de alternativas; aplicação autoral a namespaces XML.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    }
+  ]
+}

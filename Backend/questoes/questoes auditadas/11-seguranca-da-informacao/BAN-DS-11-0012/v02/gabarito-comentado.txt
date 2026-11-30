@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0012
+Versão: v02
+Gabarito proposto: A
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+A05:2021 recomenda uma plataforma mínima, sem exemplos desnecessários, um processo repetível de configuração com credenciais distintas por ambiente e tratamento que evite divulgar detalhes internos ao usuário. A combina essas medidas; o diagnóstico continua disponível em registros internos protegidos. B introduz compartilhamento de credencial entre ambientes. C impede listar diretórios, mas não impede acessar os exemplos por suas URLs. D muda o identificador da conta, sem substituir sua credencial padrão. E condiciona a exposição à autenticação comum, o que não a transforma em um canal de diagnóstico interno autorizado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: remove os exemplos dispensáveis, substitui a credencial padrão por credenciais exclusivas de cada ambiente e separa o erro público do diagnóstico interno.
+B) Não atende: a credencial comum entre homologação e produção contraria a recomendação de credenciais distintas por ambiente, embora as outras duas medidas sejam adequadas.
+C) Não atende: desativar listagem não desinstala nem bloqueia uma aplicação de exemplo cuja URL seja conhecida. As outras duas medidas são compatíveis com o objetivo.
+D) Não atende: renomear o login não altera o segredo padrão ainda utilizado pela conta; a credencial conhecida continua sendo o problema, mesmo com outro identificador.
+E) Não atende: autenticar um usuário comum não o autoriza a receber detalhes internos da implementação. Esses detalhes devem servir ao diagnóstico em um canal interno protegido.
+
+FONTES TÉCNICAS CONSULTADAS
+- OWASP — Top 10:2021, A05 Security Misconfiguration | https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/index.html | Description, itens de recursos desnecessários, contas e credenciais padrão e erros com stack traces; How to Prevent, hardening repetível, plataforma mínima e credenciais diferentes por ambiente. Mantida a edição 2021. Consulta efetiva via web em 2026-11-30.
+- OWASP — Error Handling Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html | Objective e Proposition: resposta genérica ao usuário e detalhes de erro registrados no servidor para investigação. Fundamenta a separação entre erro público e diagnóstico interno. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Cenário técnico com objetivo funcional, comando direto e cinco propostas comparáveis sobre o mecanismo apresentado; comparação editorial com a questão 32.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Revisão documental: fontes primárias indicadas efetivamente reabertas ou consultadas em 2026-11-30 nas seções registradas; conferidos os conceitos usados no novo cenário.
+- Revisão analítica: cinco alternativas e comentários reavaliados, com uma única resposta nas condições declaradas. Não houve execução de serviço de nuvem ou experimento de configuração.
+- Revisão editorial: leitura dos três pareceres v01 e resposta aos apontamentos; conferida a referência FCC TRT4/2022, A14 Tipo 001, questão 32, página 8. V01 e pareceres preservados; v02 não está aprovada.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando reauditoria da v02 nos três perfis.

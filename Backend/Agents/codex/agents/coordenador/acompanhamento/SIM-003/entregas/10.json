@@ -1,0 +1,135 @@
+{
+  "elaborador": "10",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-10-0005",
+      "numero": 38,
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "QoS: modelagem e policiamento de tráfego",
+      "versao": "v01",
+      "enunciado": "Um enlace deve adequar rajadas de tráfego a um perfil de taxa contratado. Foram avaliadas duas configurações: I mantém temporariamente pacotes excedentes em um buffer, liberando-os depois na taxa permitida; II descarta imediatamente os pacotes classificados como excedentes, sem aguardar sua conformação. Considere que o buffer de I tem capacidade suficiente durante a rajada analisada.\n\nAs configurações I e II correspondem, respectivamente, a",
+      "alternativas": {
+        "A": "policing e shaping, sendo I responsável por descartar e II por retardar o tráfego excedente.",
+        "B": "classificação e marcação, sendo I responsável por escolher a fila e II por modificar o campo DSCP.",
+        "C": "shaping e marcação, sendo I responsável por retardar e II por alterar a prioridade do tráfego.",
+        "D": "policing e classificação, sendo I responsável por limitar a taxa e II por escolher a classe de serviço.",
+        "E": "shaping e policing, sendo I responsável por retardar e II por descartar o tráfego excedente."
+      },
+      "gabarito": "E",
+      "resolucao": "Shaping pode conformar o fluxo adiando pacotes em uma fila. No policiamento descrito em II, os pacotes fora do perfil são descartados. Não se afirma que todo policiamento só possa descartar, nem que um shaper nunca descarte: o cenário fixa as ações e assegura espaço no buffer na rajada considerada.",
+      "justificativas": {
+        "A": "Não atende: os nomes são trocados e a explicação também contraria as ações explicitamente descritas em I e II.",
+        "B": "Não atende: a descrição envolve retenção e descarte, não somente identificação de classes e alteração de marcações.",
+        "C": "Não atende: I é shaping, mas II elimina o pacote; não apenas altera um campo de prioridade.",
+        "D": "Não atende: I retém os pacotes para conformação e II os descarta; II não se limita a classificar.",
+        "E": "Atende: associa corretamente retenção para conformação e descarte dos pacotes fora do perfil."
+      },
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 2475: An Architecture for Differentiated Services",
+          "url": "https://www.rfc-editor.org/rfc/rfc2475",
+          "localizador": "Seções 2.3.3.3 Shapers e 2.3.3.4 Droppers, página 17. Retardo por shaping; descarte como policiamento; possibilidade de descarte por falta de buffer fora das premissas do cenário. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 58. Contexto de qualidade de serviço com alternativas técnicas comparáveis; os dois comportamentos e sua associação são autorais. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 58,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto de qualidade de serviço com alternativas técnicas comparáveis; os dois comportamentos e sua associação são autorais.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-10-0006",
+      "numero": 39,
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "Serviços de e-mail: papéis de SMTP e IMAP",
+      "versao": "v01",
+      "enunciado": "Uma instituição precisa de dois serviços de e-mail. O primeiro deve transferir mensagens entre servidores de correio. O segundo deve permitir que o cliente de um usuário consulte e manipule pastas e sinalizadores de mensagens mantidas no servidor, preservando a possibilidade de sincronização entre dispositivos.\n\nOs protocolos adequados para o primeiro e o segundo serviço são, respectivamente,",
+      "alternativas": {
+        "A": "IMAP e SMTP.",
+        "B": "SMTP e DNS.",
+        "C": "SMTP e IMAP.",
+        "D": "POP3 e SMTP.",
+        "E": "IMAP e POP3."
+      },
+      "gabarito": "C",
+      "resolucao": "SMTP fornece transporte e transferência de correio entre servidores. IMAP fornece acesso e manipulação de mensagens e pastas no servidor, incluindo sinalizadores e sincronização. O cenário não pede resolver nomes de domínio nem um protocolo apenas para obtenção de mensagens; por isso os papéis descritos determinam a dupla SMTP/IMAP.",
+      "justificativas": {
+        "A": "Não atende: inverte o transporte de correio por SMTP e o acesso às caixas por IMAP.",
+        "B": "Não atende: SMTP atende ao primeiro serviço, mas DNS não é protocolo de manipulação de pastas de uma caixa postal.",
+        "C": "Atende: associa SMTP à transferência e IMAP à consulta/manipulação das caixas e sincronização dos clientes.",
+        "D": "Não atende: POP3 não é protocolo de transferência entre servidores, e SMTP não fornece a manipulação de pastas solicitada.",
+        "E": "Não atende: IMAP não exerce o primeiro papel; POP3 não oferece o conjunto de manipulação de pastas solicitado no segundo."
+      },
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 5321: Simple Mail Transfer Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc5321",
+          "localizador": "Abstract e seção 1.1 Transport of Electronic Mail. Transporte de mensagens entre servidores. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "IETF — RFC 9051: Internet Message Access Protocol (IMAP) — Version 4rev2",
+          "url": "https://www.rfc-editor.org/rfc/rfc9051",
+          "localizador": "Abstract. Acesso, pastas, flags, sincronização e distinção em relação ao envio de correio. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Dois papéis técnicos explicitados, com comando de associação correta e respectivamente; alternativas formadas por pares de tecnologias. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dois papéis técnicos explicitados, com comando de associação correta e respectivamente; alternativas formadas por pares de tecnologias.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    }
+  ]
+}

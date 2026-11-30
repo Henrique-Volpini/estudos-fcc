@@ -1,0 +1,68 @@
+{
+  "elaborador": "15",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-15-0003",
+      "numero": 48,
+      "materia": "Governança de dados, autenticação e controle de acesso",
+      "topico": "Autenticação, autorização e auditoria: funções distintas no controle de acesso",
+      "versao": "v01",
+      "enunciado": "Em um sistema, três mecanismos atuam durante uma tentativa de exportação de dados. I verifica a prova apresentada para confirmar a identidade do usuário. II consulta a política e decide se esse usuário pode exportar aquele conjunto de dados. III registra usuário, operação, conjunto de dados, instante e resultado da decisão para posterior apuração.\n\nOs mecanismos I, II e III correspondem, respectivamente, a",
+      "alternativas": {
+        "A": "autorização, autenticação e auditoria.",
+        "B": "auditoria, autorização e autenticação.",
+        "C": "autenticação, auditoria e autorização.",
+        "D": "autorização, auditoria e autenticação.",
+        "E": "autenticação, autorização e auditoria."
+      },
+      "gabarito": "E",
+      "resolucao": "I verifica quem é o usuário, função de autenticação. II decide o que a identidade pode fazer sobre um recurso, função de autorização. III conserva o registro do evento para exame posterior, função de auditoria. Um registro de decisão não concede permissão e uma identidade autenticada não obtém, por isso apenas, autorização para todos os dados.",
+      "justificativas": {
+        "A": "Não atende: troca a verificação de identidade de I com a decisão de permissão de II.",
+        "B": "Não atende: I não é exame ou registro de eventos, e III não verifica a prova de identidade.",
+        "C": "Não atende: I está correto, mas II concede ou nega permissão e III registra o ocorrido, invertidos na alternativa.",
+        "D": "Não atende: todos os termos ficam deslocados: identidade em I, permissão em II e registro em III.",
+        "E": "Atende: distingue identidade, permissão sobre recurso e trilha de evidências na ordem explicitada."
+      },
+      "fontes": [
+        {
+          "titulo": "OWASP — Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "localizador": "Introduction: distinção entre autenticação e autorização; Implement Appropriate Logging: registros para investigação e auditoria. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 12 ===, questão 52. Associação correta e respectivamente entre três elementos explicitamente descritos, com cinco tuplas alternativas; comparação com o comando triplo da referência FCC. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 52,
+          "pagina": 12,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Associação correta e respectivamente entre três elementos explicitamente descritos, com cinco tuplas alternativas; comparação com o comando triplo da referência FCC.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    }
+  ]
+}

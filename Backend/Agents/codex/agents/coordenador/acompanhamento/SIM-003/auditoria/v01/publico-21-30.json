@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-05-0011",
+    "numero": 21,
+    "versao": "v02",
+    "enunciado": "Uma página HTML contém o formulário abaixo:\n\n<form action=\"/cadastro\" method=\"post\">\n  <input type=\"text\" name=\"conta\" value=\"17\" readonly>\n  <input type=\"text\" name=\"perfil\" value=\"interno\" disabled>\n  <input type=\"text\" value=\"observacao\">\n  <button type=\"submit\">Enviar</button>\n</form>\n\nO usuário aciona Enviar. Não há JavaScript, outros controles nem alterações nos valores. Assinale a alternativa que apresenta o conteúdo completo da lista de pares nome/valor construída nessa submissão segundo as regras HTML.",
+    "alternativas": {
+      "A": "conta=17 e perfil=interno, apenas.",
+      "B": "perfil=interno, apenas.",
+      "C": "conta=17 e text=observacao, apenas.",
+      "D": "conta=17, perfil=interno e text=observacao.",
+      "E": "conta=17, apenas."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0012",
+    "numero": 22,
+    "versao": "v01",
+    "enunciado": "Uma página utiliza o CSS padrão do Bootstrap 5.3, sem personalização de breakpoints ou outras regras que alterem o grid. Uma única row possui três elementos, todos com a mesma combinação de classes:\n\n<div class=\"container\">\n  <div class=\"row\">\n    <div class=\"col-12 col-md-6 col-lg-4\">Primeiro</div>\n    <div class=\"col-12 col-md-6 col-lg-4\">Segundo</div>\n    <div class=\"col-12 col-md-6 col-lg-4\">Terceiro</div>\n  </div>\n</div>\n\nPara larguras de viewport de 767 px, 800 px e 1000 px, a quantidade máxima desses elementos que cabe na mesma linha do grid é, respectivamente,",
+    "alternativas": {
+      "A": "1, 1 e 2.",
+      "B": "1, 2 e 3.",
+      "C": "2, 2 e 3.",
+      "D": "1, 3 e 3.",
+      "E": "3, 2 e 1."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0013",
+    "numero": 23,
+    "versao": "v01",
+    "enunciado": "Um programa executado como módulo ECMAScript no Node.js 22 contém:\n\nimport { readFile } from 'node:fs/promises';\n\nasync function carregar() {\n  try {\n    const texto = await readFile('config-inexistente.txt', 'utf8');\n    return texto.trim();\n  } catch (erro) {\n    if (erro.code === 'ENOENT') return 'padrao';\n    throw erro;\n  }\n}\n\nconsole.log(await carregar());\n\nNa execução considerada, readFile rejeita sua Promise com um erro cujo code é ENOENT, e não ocorre outro erro. Nessas condições, o programa",
+    "alternativas": {
+      "A": "exibe undefined, porque o catch impede que carregar produza um valor.",
+      "B": "exibe um objeto Promise, porque funções async não permitem obter o valor com await.",
+      "C": "exibe padrao, porque a rejeição é tratada e carregar retorna esse texto.",
+      "D": "encerra com rejeição não tratada, porque erros de leitura não alcançam catch.",
+      "E": "exibe uma linha vazia, porque a rejeição faz readFile retornar uma string vazia."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0014",
+    "numero": 24,
+    "versao": "v01",
+    "enunciado": "Ao revisar um formulário segundo as WCAG 2.2, uma Analista deve fornecer o rótulo visível Agência e associá-lo explicitamente a um único campo de texto por meio do elemento label e de seu atributo for. Os IDs são únicos na página e não há JavaScript ou atributos ARIA adicionais.\n\nO fragmento que estabelece corretamente essa associação é",
+    "alternativas": {
+      "A": "<label for=\"agencia\">Agência</label><input type=\"text\" id=\"agencia\" name=\"agencia\">",
+      "B": "<label for=\"numero\">Agência</label><input type=\"text\" id=\"agencia\" name=\"numero\">",
+      "C": "<label id=\"agencia\">Agência</label><input type=\"text\" id=\"numero\" name=\"agencia\">",
+      "D": "<label name=\"agencia\">Agência</label><input type=\"text\" id=\"agencia\" name=\"agencia\">",
+      "E": "<label for=\"agencia\">Agência</label><input type=\"text\" name=\"agencia\" title=\"Agência\">"
+    }
+  },
+  {
+    "id": "BAN-DS-05-0015",
+    "numero": 25,
+    "versao": "v01",
+    "enunciado": "Considere o documento XML, interpretado segundo Namespaces in XML 1.0:\n\n<p:registro xmlns:p=\"urn:cadastro\" xmlns=\"urn:controle\" codigo=\"7\">\n  <item p:codigo=\"9\"/>\n</p:registro>\n\nO namespace do elemento item e o namespace do atributo codigo=\"7\" são, respectivamente,",
+    "alternativas": {
+      "A": "urn:cadastro e urn:cadastro.",
+      "B": "urn:controle e urn:controle.",
+      "C": "nenhum e urn:controle.",
+      "D": "urn:controle e nenhum.",
+      "E": "urn:cadastro e nenhum."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0009",
+    "numero": 26,
+    "versao": "v01",
+    "enunciado": "Em um modelo DDD, Pedido é a raiz de um agregado que contém seus Itens. A soma das quantidades dos itens não pode exceder o limite definido no Pedido, e essa regra deve permanecer satisfeita após toda alteração concluída. Os itens não são compartilhados com outros agregados. A equipe deseja impedir que qualquer cliente do modelo contorne a verificação, inclusive ao alterar um item existente.\n\nA organização coerente com essa responsabilidade do agregado é",
+    "alternativas": {
+      "A": "Manter a coleção mutável pública e validar o limite apenas na tela que envia cada alteração ao servidor.",
+      "B": "Encapsular os itens e alterar suas quantidades por operações do Pedido que preservem o limite do agregado.",
+      "C": "Permitir alteração direta de qualquer Item e conferir o limite ao carregar novamente o Pedido do banco.",
+      "D": "Delegar a regra ao relatório de conferência, que sinaliza pedidos excedidos depois do fechamento diário.",
+      "E": "Gravar cada Item independentemente e ajustar o total em um consumidor de eventos executado posteriormente."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0010",
+    "numero": 27,
+    "versao": "v01",
+    "enunciado": "Três instâncias de um serviço consomem uma mesma fila de comandos de lançamento. A fila utiliza entrega pelo menos uma vez: um comando pode reaparecer se não houver confirmação de consumo. Cada comando possui identificador estável e deve causar um único lançamento no banco compartilhado. O lançamento e o registro dos identificadores processados podem participar da mesma transação nesse banco.\n\nUma instância confirma a transação do lançamento e falha antes de confirmar o consumo. O mesmo comando é entregue a outra instância.\n\nPara impedir um segundo lançamento nesse cenário, preservando a possibilidade de reentrega, a aplicação deve",
+    "alternativas": {
+      "A": "confirmar o consumo antes de iniciar a transação e repetir o lançamento quando o identificador reaparecer.",
+      "B": "guardar os identificadores somente na memória de cada instância e consultar a memória do consumidor atual.",
+      "C": "reduzir o conjunto a um consumidor e executar de novo cada comando que a fila entregar a essa instância.",
+      "D": "registrar o identificador em uma transação e efetuar o lançamento em outra, sem vínculo atômico entre elas.",
+      "E": "registrar o identificador com unicidade e efetuar o lançamento na mesma transação, tratando repetições sem novo efeito."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0011",
+    "numero": 28,
+    "versao": "v01",
+    "enunciado": "Uma aplicação adota explicitamente três camadas lógicas fechadas, nesta ordem de cima para baixo: Apresentação, Negócio e Acesso a Dados. Nesse projeto, uma camada só pode chamar diretamente a camada imediatamente inferior. A camada de Negócio aplica as regras antes de solicitar a persistência. Não há exceções a essa política de dependências.\n\nAo implementar a inclusão de um cadastro solicitada pela interface, o fluxo de chamadas diretas que respeita a organização estabelecida é",
+    "alternativas": {
+      "A": "Apresentação → Acesso a Dados → Negócio.",
+      "B": "Negócio → Apresentação → Acesso a Dados.",
+      "C": "Apresentação → Acesso a Dados, com a regra de negócio na interface.",
+      "D": "Apresentação → Negócio → Acesso a Dados.",
+      "E": "Acesso a Dados → Negócio → Apresentação."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0012",
+    "numero": 29,
+    "versao": "v01",
+    "enunciado": "Um processo distribuído possui duas etapas, coordenadas por uma saga:\n\n1. Reservas confirma em seu banco uma reserva de limite.\n2. Ordens tenta registrar a solicitação em seu próprio banco, mas essa etapa falha definitivamente sem registrar a ordem.\n\nCada serviço controla apenas a própria transação local; não há transação global, e a reserva confirmada não pode ser desfeita por ROLLBACK remoto. O negócio determina que uma solicitação sem ordem não pode manter o limite reservado.\n\nNesse caso, a atuação compatível com a saga é",
+    "alternativas": {
+      "A": "enviar ROLLBACK ao banco de Ordens para cancelar também o commit já realizado no banco de Reservas.",
+      "B": "considerar a saga concluída com sucesso, pois a confirmação da primeira etapa torna dispensável a segunda.",
+      "C": "solicitar a Reservas uma operação compensatória que libere o limite e acompanhar sua conclusão.",
+      "D": "apagar o registro de falha do coordenador para que a reserva existente seja convertida em uma ordem.",
+      "E": "transferir a reserva para o banco de Ordens, convertendo as duas transações locais em uma única transação retroativa."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0007",
+    "numero": 30,
+    "versao": "v01",
+    "enunciado": "Uma equipe mantém uma infraestrutura por arquivos declarativos versionados. A configuração aprovada estabelece três réplicas de um serviço. Durante uma intervenção, um administrador altera diretamente o ambiente para quatro réplicas, sem atualizar os arquivos. A equipe decide que a configuração aprovada continuará sendo a referência desejada e que mudanças deverão passar por revisão.\n\nNesse contexto, o tratamento compatível com infraestrutura como código é",
+    "alternativas": {
+      "A": "registrar quatro réplicas apenas no estado observado e considerar encerrada a divergência em relação à configuração aprovada.",
+      "B": "identificar a divergência, revisar o plano que compara configuração e ambiente e aplicar a reconciliação aprovada para três réplicas.",
+      "C": "alterar automaticamente os arquivos para quatro réplicas, incorporando a intervenção sem passar pelo processo de revisão.",
+      "D": "eliminar o registro de estado para que a próxima aplicação trate o serviço existente como recurso ainda não gerenciado.",
+      "E": "manter os arquivos com três réplicas e executar as próximas ampliações diretamente no ambiente, sem registrar as intervenções."
+    }
+  }
+]

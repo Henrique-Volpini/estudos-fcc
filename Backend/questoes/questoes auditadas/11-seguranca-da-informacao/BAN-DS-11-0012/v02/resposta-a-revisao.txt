@@ -1,0 +1,27 @@
+ID: BAN-DS-11-0012
+Versão de origem: v01
+Nova versão: v02
+Responsável pela revisão: /root/elab_c
+Pareceres recebidos:
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-estilo-fcc.txt; responsável /root/aud_estilo
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-pistas-de-resposta.txt; responsável /root/aud_pistas
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-redacao-e-conformidade.txt; responsável /root/aud_redacao
+
+APONTAMENTO 1
+Referência no parecer: ACHADO 01 de parecer-pistas-de-resposta.txt, v01, /root/aud_pistas.
+Problema apontado: quatro distratores afirmavam manter as exposições, enquanto só A propunha sua redução; a oposição lexical permitia favorecer A antes de discriminar medidas técnicas.
+Resposta do elaborador: concordo. A v01 usava intervenções de outras finalidades e não exigia comparar condutas pertinentes de configuração.
+Alteração realizada: reescrevi enunciado e as cinco opções. Todas são agora propostas comparáveis de hardening, com combinações de ações sobre exemplos, conta administrativa e tratamento de erros. Os distratores têm erros técnicos localizados: compartilhar credencial entre ambientes, confundir ocultação de listagem com remoção de aplicações, confundir renomeação do login com troca da credencial e divulgar diagnóstico a usuários comuns autenticados. Não se usa a declaração de manter exposições como chave de descarte. Reescrevi resolução e comentários de A a E e acrescentei fonte de tratamento de erros.
+Evidência: OWASP Top 10:2021, A05, Description e How to Prevent, e OWASP Error Handling Cheat Sheet, Objective e Proposition, consultados efetivamente em 2026-11-30; localizadores e URLs no gabarito v02. A letra A permanece por decisão técnica após nova conferência das cinco opções, sem tomar o parecer como certificação da resposta.
+Situação do apontamento: respondido para reavaliação; ainda sem aprovação da v02.
+
+APONTAMENTO 2
+Referência no parecer: parecer-estilo-fcc.txt e parecer-redacao-e-conformidade.txt, v01, /root/aud_estilo e /root/aud_redacao.
+Problema apontado: nenhum impeditivo nesses dois perfis para v01.
+Resposta do elaborador: as aprovações são preservadas exclusivamente como histórico da v01. Como o conteúdo mudou, solicito reavaliação integral dos três perfis para v02.
+Alteração realizada: identificação, fontes editoriais e estrutura da entrega conferidas novamente na nova versão.
+Evidência: arquivos v01 preservados; nova entrega v02 completa.
+Situação do apontamento: nova versão encaminhada para reavaliação, sem transferência de aprovação anterior.
+
+PENDÊNCIAS RESTANTES
+Nenhuma de elaboração. Os apontamentos foram respondidos para reavaliação. Aguardando ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE da v02; nenhuma aprovação de v01 vale automaticamente para a nova versão.

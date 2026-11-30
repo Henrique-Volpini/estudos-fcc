@@ -1,0 +1,135 @@
+{
+  "elaborador": "12",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-12-0005",
+      "numero": 44,
+      "materia": "Computação em nuvem",
+      "topico": "Migração para nuvem: rehost e refactor",
+      "versao": "v01",
+      "enunciado": "Uma instituição define duas iniciativas de migração. Na iniciativa I, transferirá a aplicação e sua pilha atual para máquinas virtuais em nuvem, preservando a arquitetura e sem modificar o código. Na iniciativa II, redesenhará a aplicação para explorar serviços de nuvem, alterando a arquitetura e o código para separar processamento em componentes independentes.\n\nAs estratégias I e II são classificadas, respectivamente, como",
+      "alternativas": {
+        "A": "refactor e rehost.",
+        "B": "retain e replatform.",
+        "C": "rehost e refactor.",
+        "D": "repurchase e retain.",
+        "E": "replatform e retire."
+      },
+      "gabarito": "C",
+      "resolucao": "I preserva a aplicação ao mudar o ambiente de execução para a nuvem, caracterizando rehost. II modifica arquitetura e código para aproveitar capacidades da nuvem, caracterizando refactor ou re-architect. O cenário não descreve manter a carga na origem, adquirir um produto substituto ou desativar a aplicação.",
+      "justificativas": {
+        "A": "Não atende: inverte a preservação arquitetural de I e a transformação arquitetural de II.",
+        "B": "Não atende: I migra a carga e não a retém; II redesenha a arquitetura, indo além de uma simples adaptação de plataforma.",
+        "C": "Atende: rehost corresponde à transferência preservando a aplicação e refactor à mudança arquitetural declarada.",
+        "D": "Não atende: I não compra produto substituto e II não mantém a carga inalterada na origem.",
+        "E": "Não atende: II não aposenta a aplicação; ela será redesenhada para continuar em operação."
+      },
+      "fontes": [
+        {
+          "titulo": "AWS — About the migration strategies",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+          "localizador": "Seções Rehost e Refactor or re-architect. Comparação conceitual de preservação e transformação da aplicação; nenhum serviço AWS específico é exigido. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Associação de dois cenários a duas classificações, com comando respectivamente e cinco pares de termos técnicos. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Associação de dois cenários a duas classificações, com comando respectivamente e cinco pares de termos técnicos.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "numero": 45,
+      "materia": "Computação em nuvem",
+      "topico": "Serviços gerenciados de mensageria: dead-letter queue e triagem de falhas persistentes",
+      "versao": "v02",
+      "enunciado": "Uma aplicação utiliza uma fila gerenciada e observa mensagens com um esquema de dados que os consumidores não conseguem interpretar. Essas mensagens continuam falhando mesmo quando os consumidores estão saudáveis; as demais são processadas normalmente. Não há dependência de ordem entre as mensagens. O serviço permite configurar um limite de tentativas e uma fila de mensagens mortas (dead-letter queue — DLQ).\n\nA equipe quer limitar o esforço gasto nas falhas persistentes, dar continuidade às demais mensagens e preservar informações para investigar a causa e, quando viável, reprocessar as rejeitadas. A política adequada é",
+      "alternativas": {
+        "A": "configurar retenção curta na fila principal e alerta de expiração, usando o vencimento das mensagens como condição para iniciar a investigação do conteúdo rejeitado.",
+        "B": "configurar limite de tentativas e DLQ com retenção e alerta, analisar as mensagens isoladas e seus logs e autorizar o reprocessamento depois de tratar a causa da rejeição.",
+        "C": "configurar DLQ e uma rotina de retorno contínuo à fila principal, usando cada retorno como nova oportunidade de os mesmos consumidores interpretarem o esquema recebido.",
+        "D": "configurar DLQ com retenção e alerta, interpretar a transferência como sucesso da operação de negócio e liberar as mensagens para descarte assim que o alerta for emitido.",
+        "E": "configurar mais consumidores na fila principal e ampliar as tentativas, usando a distribuição da carga como medida para eliminar as falhas de compatibilidade do esquema."
+      },
+      "gabarito": "B",
+      "resolucao": "A DLQ permite retirar do fluxo normal as mensagens que excedem a política de tentativas e preservá-las para diagnóstico. Retenção adequada e alerta dão à equipe tempo e sinal para analisar conteúdo e logs. A causa deve ser tratada antes de liberar um reprocessamento controlado; mover a mensagem não corrige seu esquema nem comprova sucesso de negócio. Expiração com perda do conteúdo dificulta investigação, retorno contínuo perpetua tentativas e mais consumidores não alteram a compatibilidade do esquema que todos utilizam. A ausência de dependência de ordem evita atribuir à DLQ uma garantia de ordenação não declarada.",
+      "justificativas": {
+        "A": "Não atende: expiração remove mensagens antes da análise proposta e pode eliminar o conteúdo necessário à investigação; não substitui o isolamento operacional em DLQ.",
+        "B": "Atende: limita tentativas no fluxo principal, isola as falhas persistentes, preserva evidências para triagem e condiciona nova liberação ao tratamento da causa.",
+        "C": "Não atende: a devolução contínua sem correção apenas renova o ciclo de falhas; os mesmos consumidores não passam a compreender o esquema por receberem outra vez o conteúdo.",
+        "D": "Não atende: encaminhar à DLQ sinaliza insucesso de processamento, e não conclusão da operação de negócio. Emitir um alerta também não substitui a análise do conteúdo preservado.",
+        "E": "Não atende: ampliar capacidade pode ajudar um gargalo de carga, mas o cenário identifica incompatibilidade de esquema com consumidores saudáveis, que não é corrigida pela distribuição de trabalho."
+      },
+      "fontes": [
+        {
+          "titulo": "AWS — Using dead-letter queues in Amazon SQS",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+          "localizador": "Introdução e Using policies for dead-letter queues: isolamento de mensagens não processadas, análise de conteúdo/logs e limite de recebimentos; Understanding message retention periods: preservação por retenção. Conceito aplicado a serviço genérico, sem cobrar limites específicos AWS. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "AWS — Configure a dead-letter queue redrive in Amazon SQS",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html",
+          "localizador": "Introdução; Configuring a dead-letter queue redrive, controle de velocidade e observação de que redrive não filtra nem modifica mensagens. Fundamenta a separação entre mover para reprocessamento e corrigir o conteúdo ou a aplicação. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário funcional seguido de cinco afirmações técnicas comparáveis; referência exclusivamente editorial conferida na revisão em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico com objetivo funcional, comando direto e cinco propostas comparáveis sobre o mecanismo apresentado; comparação editorial com a questão 32.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Revisão documental: fontes primárias indicadas efetivamente reabertas ou consultadas em 2026-11-30 nas seções registradas; conferidos os conceitos usados no novo cenário.",
+        "Revisão analítica: cinco alternativas e comentários reavaliados, com uma única resposta nas condições declaradas. Não houve execução de serviço de nuvem ou experimento de configuração.",
+        "Revisão editorial: leitura dos três pareceres v01 e resposta aos apontamentos; conferida a referência FCC TRT4/2022, A14 Tipo 001, questão 32, página 8. V01 e pareceres preservados; v02 não está aprovada."
+      ]
+    }
+  ]
+}

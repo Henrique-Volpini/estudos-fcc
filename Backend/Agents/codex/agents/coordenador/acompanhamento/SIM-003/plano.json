@@ -1,0 +1,3202 @@
+{
+  "simulado": "SIM-003",
+  "titulo": "Banestes - Desenvolvimento de Sistemas - Simulado 03",
+  "data": "2026-11-30",
+  "meta": 50,
+  "tipo": "conhecimentos_especificos",
+  "objetivo": "Treino autoral com rodízio de objetivos em relação a SIM-001 e SIM-002",
+  "distribuicao": "Quotas iniciais de treino preservadas; não representam incidência oficial da FCC",
+  "estado": "SIMULADO_PRONTO_NAO_RESOLVIDO",
+  "elaboradores": [
+    {
+      "codigo": "01",
+      "materia": "Processo de desenvolvimento de software",
+      "quantidade": 4,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/01-processo-de-desenvolvimento-de-software.txt",
+      "responsavel": "/root/elab_a",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-01-0009",
+        "BAN-DS-01-0010",
+        "BAN-DS-01-0011",
+        "BAN-DS-01-0012"
+      ],
+      "topicos": [
+        "XP: refatoração e testes de regressão",
+        "UML 2.5: composição e ciclo de vida",
+        "Low-code e no-code: limites e responsabilidades",
+        "Dicionário de dados e documentação de atributos"
+      ],
+      "totais": {
+        "APROVADA": 4
+      },
+      "indicadores": {
+        "planejadas": 4,
+        "elaboradas": 4,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 4
+      }
+    },
+    {
+      "codigo": "02",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "quantidade": 3,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/02-gestao-e-governanca-de-ti.txt",
+      "responsavel": "/root/elab_a",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-02-0007",
+        "BAN-DS-02-0008",
+        "BAN-DS-02-0009"
+      ],
+      "topicos": [
+        "TCO com custos de aquisição, operação e encerramento explicitados",
+        "Gestão de portfólio e alinhamento estratégico",
+        "Gestão de stakeholders e comunicação de projetos de TIC"
+      ],
+      "totais": {
+        "APROVADA": 3
+      },
+      "indicadores": {
+        "planejadas": 3,
+        "elaboradas": 3,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 3
+      }
+    },
+    {
+      "codigo": "03",
+      "materia": "Programação",
+      "quantidade": 7,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/03-programacao.txt",
+      "responsavel": "/root/elab_a",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-03-0015",
+        "BAN-DS-03-0016",
+        "BAN-DS-03-0017",
+        "BAN-DS-03-0018",
+        "BAN-DS-03-0019",
+        "BAN-DS-03-0020",
+        "BAN-DS-03-0021"
+      ],
+      "topicos": [
+        "Python: fatiamento de sequências",
+        "Java: fluxo de try, catch e finally",
+        "C#: implementação explícita de interfaces",
+        "C: repetição e aritmética inteira definida",
+        "PHP: operador de coalescência nula",
+        "SOLID: princípio da inversão de dependência",
+        "Testes unitários e isolamento de dependências"
+      ],
+      "totais": {
+        "APROVADA": 7
+      },
+      "indicadores": {
+        "planejadas": 7,
+        "elaboradas": 7,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 7
+      }
+    },
+    {
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "quantidade": 6,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/04-banco-de-dados.txt",
+      "responsavel": "/root/elab_b",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-04-0013",
+        "BAN-DS-04-0014",
+        "BAN-DS-04-0015",
+        "BAN-DS-04-0016",
+        "BAN-DS-04-0017",
+        "BAN-DS-04-0018"
+      ],
+      "topicos": [
+        "SQL: WHERE, GROUP BY e HAVING",
+        "SQL: subconsulta correlacionada com EXISTS",
+        "PostgreSQL 15: CTE recursiva",
+        "Oracle 19c: exceções em SELECT INTO no PL/SQL",
+        "H2 Database: restrições de integridade referencial",
+        "Normalização: dependências transitivas e terceira forma normal"
+      ],
+      "totais": {
+        "APROVADA": 6
+      },
+      "indicadores": {
+        "planejadas": 6,
+        "elaboradas": 6,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 6
+      }
+    },
+    {
+      "codigo": "05",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "quantidade": 5,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/05-desenvolvimento-web-e-mobile.txt",
+      "responsavel": "/root/elab_b",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-05-0011",
+        "BAN-DS-05-0012",
+        "BAN-DS-05-0013",
+        "BAN-DS-05-0014",
+        "BAN-DS-05-0015"
+      ],
+      "topicos": [
+        "HTML5: controles de formulário disabled e readonly",
+        "Bootstrap 5: breakpoints e grid responsivo",
+        "Node.js: operações assíncronas com promises e erros",
+        "WCAG 2.2: rótulos e identificação de campos de entrada",
+        "XML: namespaces e identificação de elementos"
+      ],
+      "totais": {
+        "APROVADA": 5
+      },
+      "indicadores": {
+        "planejadas": 5,
+        "elaboradas": 5,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 5
+      }
+    },
+    {
+      "codigo": "06",
+      "materia": "Arquitetura de sistemas",
+      "quantidade": 4,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/06-arquitetura-de-sistemas.txt",
+      "responsavel": "/root/elab_b",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-06-0009",
+        "BAN-DS-06-0010",
+        "BAN-DS-06-0011",
+        "BAN-DS-06-0012"
+      ],
+      "topicos": [
+        "DDD: agregados e preservação de invariantes",
+        "Filas: consumidores concorrentes e reentrega de mensagens",
+        "Arquitetura multicamadas: responsabilidades e dependências",
+        "Microsserviços: transações distribuídas e compensações"
+      ],
+      "totais": {
+        "APROVADA": 4
+      },
+      "indicadores": {
+        "planejadas": 4,
+        "elaboradas": 4,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 4
+      }
+    },
+    {
+      "codigo": "07",
+      "materia": "DevOps e DevSecOps",
+      "quantidade": 3,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/07-devops-e-devsecops.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-07-0007",
+        "BAN-DS-07-0008",
+        "BAN-DS-07-0009"
+      ],
+      "topicos": [
+        "Infraestrutura como código: drift e estado desejado",
+        "Docker: camadas e cache de construção",
+        "Canary release: decisão gradual baseada em métricas"
+      ],
+      "totais": {
+        "APROVADA": 3
+      },
+      "indicadores": {
+        "planejadas": 3,
+        "elaboradas": 3,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 3
+      }
+    },
+    {
+      "codigo": "08",
+      "materia": "Sistemas Operacionais",
+      "quantidade": 2,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/08-sistemas-operacionais.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-08-0005",
+        "BAN-DS-08-0006"
+      ],
+      "topicos": [
+        "Alocação de CPU: Round Robin em cenário completamente definido",
+        "Virtualização de servidores e containers: compartilhamento de kernel"
+      ],
+      "totais": {
+        "APROVADA": 2
+      },
+      "indicadores": {
+        "planejadas": 2,
+        "elaboradas": 2,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 2
+      }
+    },
+    {
+      "codigo": "09",
+      "materia": "Redes de computadores",
+      "quantidade": 3,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/09-redes-de-computadores.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-09-0007",
+        "BAN-DS-09-0008",
+        "BAN-DS-09-0009"
+      ],
+      "topicos": [
+        "ARP: encaminhamento para outra rede em Ethernet IPv4",
+        "TCP: números de sequência e reconhecimento cumulativo",
+        "UDP: fronteiras de datagramas e garantias de entrega"
+      ],
+      "totais": {
+        "APROVADA": 3
+      },
+      "indicadores": {
+        "planejadas": 3,
+        "elaboradas": 3,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 3
+      }
+    },
+    {
+      "codigo": "10",
+      "materia": "Serviços e gerenciamento de redes",
+      "quantidade": 2,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/10-servicos-e-gerenciamento-de-redes.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-10-0005",
+        "BAN-DS-10-0006"
+      ],
+      "topicos": [
+        "QoS: modelagem e policiamento de tráfego",
+        "Serviços de e-mail: papéis de SMTP e IMAP"
+      ],
+      "totais": {
+        "APROVADA": 2
+      },
+      "indicadores": {
+        "planejadas": 2,
+        "elaboradas": 2,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 2
+      }
+    },
+    {
+      "codigo": "11",
+      "materia": "Segurança da Informação",
+      "quantidade": 4,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/11-seguranca-da-informacao.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-11-0009",
+        "BAN-DS-11-0010",
+        "BAN-DS-11-0011",
+        "BAN-DS-11-0012"
+      ],
+      "topicos": [
+        "WAF e firewall de rede: escopos complementares",
+        "Zero Trust: verificação de acesso sem confiança por localização",
+        "IDS e IPS: detecção e prevenção em linha",
+        "OWASP Top 10:2021: falhas de configuração de segurança"
+      ],
+      "totais": {
+        "APROVADA": 4
+      },
+      "indicadores": {
+        "planejadas": 4,
+        "elaboradas": 4,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 4
+      }
+    },
+    {
+      "codigo": "12",
+      "materia": "Computação em nuvem",
+      "quantidade": 2,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/12-computacao-em-nuvem.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-12-0005",
+        "BAN-DS-12-0006"
+      ],
+      "topicos": [
+        "Migração para nuvem: rehost e refactor",
+        "Serviços gerenciados de mensageria: tratamento de falhas persistentes, dead-letter queue e triagem operacional"
+      ],
+      "totais": {
+        "APROVADA": 2
+      },
+      "indicadores": {
+        "planejadas": 2,
+        "elaboradas": 2,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 2
+      }
+    },
+    {
+      "codigo": "13",
+      "materia": "Git, Kubernetes, Rancher, deploy e CI/CD",
+      "quantidade": 1,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/13-git-kubernetes-rancher-deploy-e-cicd.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-13-0003"
+      ],
+      "topicos": [
+        "Git: desfazer commit compartilhado com revert"
+      ],
+      "totais": {
+        "APROVADA": 1
+      },
+      "indicadores": {
+        "planejadas": 1,
+        "elaboradas": 1,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 1
+      }
+    },
+    {
+      "codigo": "14",
+      "materia": "Levantamento de requisitos, testes, integração e documentação técnica",
+      "quantidade": 1,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/14-requisitos-testes-integracao-e-documentacao.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-14-0003"
+      ],
+      "topicos": [
+        "Testes de integração: contrato entre serviços e evidência observável"
+      ],
+      "totais": {
+        "APROVADA": 1
+      },
+      "indicadores": {
+        "planejadas": 1,
+        "elaboradas": 1,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 1
+      }
+    },
+    {
+      "codigo": "15",
+      "materia": "Governança de dados, autenticação e controle de acesso",
+      "quantidade": 1,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/15-governanca-de-dados-autenticacao-e-acesso.txt",
+      "responsavel": "/root/elab_c",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-15-0003"
+      ],
+      "topicos": [
+        "Autenticação, autorização e auditoria: funções distintas no controle de acesso"
+      ],
+      "totais": {
+        "APROVADA": 1
+      },
+      "indicadores": {
+        "planejadas": 1,
+        "elaboradas": 1,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 1
+      }
+    },
+    {
+      "codigo": "16",
+      "materia": "Inglês técnico",
+      "quantidade": 2,
+      "perfil": "Backend/Agents/codex/agents/elaboradores/16-ingles-tecnico.txt",
+      "responsavel": "/root/elab_a",
+      "dificuldade": "média, com algumas questões difíceis estimadas; raciocínio sem omissões",
+      "estado": "ELABORACAO_CONCLUIDA",
+      "ids": [
+        "BAN-DS-16-0005",
+        "BAN-DS-16-0006"
+      ],
+      "topicos": [
+        "Inglês técnico: condição e consequência em texto autoral sobre cache",
+        "Inglês técnico: significado contextual de termo em texto autoral sobre logs"
+      ],
+      "totais": {
+        "APROVADA": 2
+      },
+      "indicadores": {
+        "planejadas": 2,
+        "elaboradas": 2,
+        "aguardandoAuditoria": 0,
+        "emRevisao": 0,
+        "bloqueadas": 0,
+        "aprovadas": 2
+      }
+    }
+  ],
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0009",
+      "numero": 1,
+      "codigo": "01",
+      "materia": "Processo de desenvolvimento de software",
+      "topicoAtribuido": "XP: refatoração e testes de regressão",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009",
+      "controle": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "a990c62758ba76e349dbfb8c3d244b9c0394fcd249c521ac3b8dd8648e2db733",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "a990c62758ba76e349dbfb8c3d244b9c0394fcd249c521ac3b8dd8648e2db733",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "a990c62758ba76e349dbfb8c3d244b9c0394fcd249c521ac3b8dd8648e2db733",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0009"
+    },
+    {
+      "id": "BAN-DS-01-0010",
+      "numero": 2,
+      "codigo": "01",
+      "materia": "Processo de desenvolvimento de software",
+      "topicoAtribuido": "UML 2.5: composição e ciclo de vida",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010",
+      "controle": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "e7cbe276db0a7d02889fd01b4f326af6b70dbc17e12ef8137cc92f4cc3abe84f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "e7cbe276db0a7d02889fd01b4f326af6b70dbc17e12ef8137cc92f4cc3abe84f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "e7cbe276db0a7d02889fd01b4f326af6b70dbc17e12ef8137cc92f4cc3abe84f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010"
+    },
+    {
+      "id": "BAN-DS-01-0011",
+      "numero": 3,
+      "codigo": "01",
+      "materia": "Processo de desenvolvimento de software",
+      "topicoAtribuido": "Low-code e no-code: limites e responsabilidades",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011",
+      "controle": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "8704598e3e1cb02152f9fd64e72470b2444421c43ad5aa0248c26ca12bbd7714",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "8704598e3e1cb02152f9fd64e72470b2444421c43ad5aa0248c26ca12bbd7714",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "8704598e3e1cb02152f9fd64e72470b2444421c43ad5aa0248c26ca12bbd7714",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0011"
+    },
+    {
+      "id": "BAN-DS-01-0012",
+      "numero": 4,
+      "codigo": "01",
+      "materia": "Processo de desenvolvimento de software",
+      "topicoAtribuido": "Dicionário de dados e documentação de atributos",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012",
+      "controle": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "1d90e515a93a50f43ca7fde9f514f75459e57c69a36cf9075e057a4cba3862b7",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "1d90e515a93a50f43ca7fde9f514f75459e57c69a36cf9075e057a4cba3862b7",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "1d90e515a93a50f43ca7fde9f514f75459e57c69a36cf9075e057a4cba3862b7",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012"
+    },
+    {
+      "id": "BAN-DS-02-0007",
+      "numero": 5,
+      "codigo": "02",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topicoAtribuido": "TCO com custos de aquisição, operação e encerramento explicitados",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0007",
+      "controle": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "8a6fe5f84405d69d437441e0000a0d56230b26ef718984fc9d147444115836ff",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "8a6fe5f84405d69d437441e0000a0d56230b26ef718984fc9d147444115836ff",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "8a6fe5f84405d69d437441e0000a0d56230b26ef718984fc9d147444115836ff",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0007/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0007"
+    },
+    {
+      "id": "BAN-DS-02-0008",
+      "numero": 6,
+      "codigo": "02",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topicoAtribuido": "Gestão de portfólio e alinhamento estratégico",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0008",
+      "controle": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "d08c7338b1c50167afc384197a35b85c14938f78396fbce9bbd09acc77bcddd2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "d08c7338b1c50167afc384197a35b85c14938f78396fbce9bbd09acc77bcddd2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "d08c7338b1c50167afc384197a35b85c14938f78396fbce9bbd09acc77bcddd2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0008/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0008"
+    },
+    {
+      "id": "BAN-DS-02-0009",
+      "numero": 7,
+      "codigo": "02",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topicoAtribuido": "Gestão de stakeholders e comunicação de projetos de TIC",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0009",
+      "controle": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "2241a3db3c2968ec4404ead3fa0a3ad366e564bde45908978d1338ffbe419535",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "2241a3db3c2968ec4404ead3fa0a3ad366e564bde45908978d1338ffbe419535",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "2241a3db3c2968ec4404ead3fa0a3ad366e564bde45908978d1338ffbe419535",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0009/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0009"
+    },
+    {
+      "id": "BAN-DS-03-0015",
+      "numero": 8,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "Python: fatiamento de sequências",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0015",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0015/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0015/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "c9b2660a7b4847c0166b56387c8fbf76c0b7736d7f60408e1c21ca797f52ff32",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0015/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0015/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "c9b2660a7b4847c0166b56387c8fbf76c0b7736d7f60408e1c21ca797f52ff32",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0015/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0015/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "c9b2660a7b4847c0166b56387c8fbf76c0b7736d7f60408e1c21ca797f52ff32",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0015/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0015"
+    },
+    {
+      "id": "BAN-DS-03-0016",
+      "numero": 9,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "Java: fluxo de try, catch e finally",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0016",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0016/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0016/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "3f5a92fe21ea5c4e6523be4820f2909c574a03e826cc2c3fdb4b49a4ef5777d9",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0016/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0016/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "3f5a92fe21ea5c4e6523be4820f2909c574a03e826cc2c3fdb4b49a4ef5777d9",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0016/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0016/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "3f5a92fe21ea5c4e6523be4820f2909c574a03e826cc2c3fdb4b49a4ef5777d9",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0016/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0016"
+    },
+    {
+      "id": "BAN-DS-03-0017",
+      "numero": 10,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "C#: implementação explícita de interfaces",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0017",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0017/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0017/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "4ca96e01894fc4da1563af6f4edcca69643f865cfc6a0098dd9668bec3020c13",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0017/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0017/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "4ca96e01894fc4da1563af6f4edcca69643f865cfc6a0098dd9668bec3020c13",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0017/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0017/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "4ca96e01894fc4da1563af6f4edcca69643f865cfc6a0098dd9668bec3020c13",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0017/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0017"
+    },
+    {
+      "id": "BAN-DS-03-0018",
+      "numero": 11,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "C: repetição e aritmética inteira definida",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0018",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0018/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0018/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "259912f13ef48da12975ebac9e944d2168cfdb0db8b7413c3b357b37990d77aa",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0018/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0018/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "259912f13ef48da12975ebac9e944d2168cfdb0db8b7413c3b357b37990d77aa",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0018/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0018/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "259912f13ef48da12975ebac9e944d2168cfdb0db8b7413c3b357b37990d77aa",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0018/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0018"
+    },
+    {
+      "id": "BAN-DS-03-0019",
+      "numero": 12,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "PHP: operador de coalescência nula",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0019",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0019/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0019/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "6b561995a392138be7eec919a79694cae43462a5e67055df1610d4df5c5f3f8d",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0019/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0019/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "6b561995a392138be7eec919a79694cae43462a5e67055df1610d4df5c5f3f8d",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0019/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0019/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "6b561995a392138be7eec919a79694cae43462a5e67055df1610d4df5c5f3f8d",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0019/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0019"
+    },
+    {
+      "id": "BAN-DS-03-0020",
+      "numero": 13,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "SOLID: princípio da inversão de dependência",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0020",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0020/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0020/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "eeabdd615b8eaceb88b60eac5323edf80176e96006a1148d495c674ce3a91dff",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0020/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0020/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "eeabdd615b8eaceb88b60eac5323edf80176e96006a1148d495c674ce3a91dff",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0020/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0020/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "eeabdd615b8eaceb88b60eac5323edf80176e96006a1148d495c674ce3a91dff",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0020/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0020"
+    },
+    {
+      "id": "BAN-DS-03-0021",
+      "numero": 14,
+      "codigo": "03",
+      "materia": "Programação",
+      "topicoAtribuido": "Testes unitários e isolamento de dependências",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0021",
+      "controle": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0021/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0021/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "96c4f8eebbfb811ce72bb3805fafd504be0fcd0d202f4d67313cbc7b49e34f00",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0021/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0021/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "96c4f8eebbfb811ce72bb3805fafd504be0fcd0d202f4d67313cbc7b49e34f00",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0021/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0021/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "96c4f8eebbfb811ce72bb3805fafd504be0fcd0d202f4d67313cbc7b49e34f00",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0021/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0021"
+    },
+    {
+      "id": "BAN-DS-04-0013",
+      "numero": 15,
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "topicoAtribuido": "SQL: WHERE, GROUP BY e HAVING",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0013",
+      "controle": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0013/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0013/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "e7ea7b08a5a24430e192ab384285585f03ccafeca569675384f2645306175d43",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0013/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0013/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "e7ea7b08a5a24430e192ab384285585f03ccafeca569675384f2645306175d43",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0013/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0013/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "e7ea7b08a5a24430e192ab384285585f03ccafeca569675384f2645306175d43",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0013/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0013"
+    },
+    {
+      "id": "BAN-DS-04-0014",
+      "numero": 16,
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "topicoAtribuido": "SQL: subconsulta correlacionada com EXISTS",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0014",
+      "controle": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0014/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0014/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "24e0c7847423c622ed37e0fba3ec47b7f05c6cb48303283dbbee5d5f81c0e429",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0014/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0014/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "24e0c7847423c622ed37e0fba3ec47b7f05c6cb48303283dbbee5d5f81c0e429",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0014/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0014/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "24e0c7847423c622ed37e0fba3ec47b7f05c6cb48303283dbbee5d5f81c0e429",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0014/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0014"
+    },
+    {
+      "id": "BAN-DS-04-0015",
+      "numero": 17,
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "topicoAtribuido": "PostgreSQL 15: CTE recursiva",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0015",
+      "controle": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0015/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0015/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "3acf465cc1eb8473b6e2bdeb2604a58c4308496c6c8cbd3f077c0206afd7e8d5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0015/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0015/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "3acf465cc1eb8473b6e2bdeb2604a58c4308496c6c8cbd3f077c0206afd7e8d5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0015/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0015/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "3acf465cc1eb8473b6e2bdeb2604a58c4308496c6c8cbd3f077c0206afd7e8d5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0015/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0015"
+    },
+    {
+      "id": "BAN-DS-04-0016",
+      "numero": 18,
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "topicoAtribuido": "Oracle 19c: exceções em SELECT INTO no PL/SQL",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0016",
+      "controle": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0016/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0016/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "154362db270c55c61e05b5aa1909d57add58bdc6d0b383c31a635f9642f52030",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0016/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0016/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "154362db270c55c61e05b5aa1909d57add58bdc6d0b383c31a635f9642f52030",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0016/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0016/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "154362db270c55c61e05b5aa1909d57add58bdc6d0b383c31a635f9642f52030",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0016/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0016"
+    },
+    {
+      "id": "BAN-DS-04-0017",
+      "numero": 19,
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "topicoAtribuido": "H2 Database: restrições de integridade referencial",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0017",
+      "controle": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0017/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0017/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "136ddf41aad9e36ab54a3253bf156261b6cd4e5570b369640e20febf5e47f3b2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0017/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0017/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "136ddf41aad9e36ab54a3253bf156261b6cd4e5570b369640e20febf5e47f3b2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0017/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0017/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "136ddf41aad9e36ab54a3253bf156261b6cd4e5570b369640e20febf5e47f3b2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0017/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0017"
+    },
+    {
+      "id": "BAN-DS-04-0018",
+      "numero": 20,
+      "codigo": "04",
+      "materia": "Banco de Dados",
+      "topicoAtribuido": "Normalização: dependências transitivas e terceira forma normal",
+      "responsavel": "/root/elab_b",
+      "versao": "v02",
+      "pasta": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0018",
+      "controle": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0018/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "595fe8362122d95c2b2f10b0d5e572928d122cc95cf5555a3f6aeb61baf0fa5b",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "595fe8362122d95c2b2f10b0d5e572928d122cc95cf5555a3f6aeb61baf0fa5b",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "595fe8362122d95c2b2f10b0d5e572928d122cc95cf5555a3f6aeb61baf0fa5b",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v02/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v02",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "versaoEmElaboracao": null,
+      "historicoVersoes": [
+        {
+          "versao": "v01",
+          "estado": "EM_REVISAO",
+          "auditorias": {
+            "ESTILO_FCC": {
+              "responsavel": "/root/aud_estilo",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/parecer-estilo-fcc.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+              "pendencias": "nenhuma no escopo ESTILO_FCC",
+              "sha256Textos": "f4edb5c7744823cf7b5e3643c174f13e50788e4bcb92073097a50c57d5aa7ea9"
+            },
+            "PISTAS_DE_RESPOSTA": {
+              "responsavel": "/root/aud_pistas",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/parecer-pistas-de-resposta.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+              "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+              "sha256Textos": "f4edb5c7744823cf7b5e3643c174f13e50788e4bcb92073097a50c57d5aa7ea9"
+            },
+            "REDACAO_E_CONFORMIDADE": {
+              "responsavel": "/root/aud_redacao",
+              "resultado": "REVISAR",
+              "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/parecer-redacao-e-conformidade.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+              "pendencias": "Nomear precisamente o atributo omitido e a relação à qual o comentário se refere; revisar o comentário e sua representação no JSON em nova versão. A decisão técnica e a redação final pertencem ao elaborador.",
+              "sha256Textos": "f4edb5c7744823cf7b5e3643c174f13e50788e4bcb92073097a50c57d5aa7ea9"
+            }
+          },
+          "confirmacaoElaborador": {
+            "responsavel": "/root/elab_b",
+            "resultado": "ELABORACAO_CONCLUIDA",
+            "versao": "v01",
+            "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+            "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+          }
+        }
+      ],
+      "pastaOriginal": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018"
+    },
+    {
+      "id": "BAN-DS-05-0011",
+      "numero": 21,
+      "codigo": "05",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topicoAtribuido": "HTML5: controles de formulário disabled e readonly",
+      "responsavel": "/root/elab_b",
+      "versao": "v02",
+      "pasta": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011",
+      "controle": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v02",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "versaoEmElaboracao": null,
+      "historicoVersoes": [
+        {
+          "versao": "v01",
+          "estado": "EM_REVISAO",
+          "auditorias": {
+            "ESTILO_FCC": {
+              "responsavel": "/root/aud_estilo",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-estilo-fcc.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+              "pendencias": "nenhuma no escopo ESTILO_FCC",
+              "sha256Textos": "5f4203843c9d7b5c19eae53401dd4d21069044fd3d396ef53548367ad28c001f"
+            },
+            "PISTAS_DE_RESPOSTA": {
+              "responsavel": "/root/aud_pistas",
+              "resultado": "REVISAR",
+              "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-pistas-de-resposta-r02.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+              "pendencias": "ACHADO 01: reformular o comando com construção neutra quanto à quantidade de pares; a decisão deste r02 substitui o parecer anterior.",
+              "sha256Textos": "5f4203843c9d7b5c19eae53401dd4d21069044fd3d396ef53548367ad28c001f"
+            },
+            "REDACAO_E_CONFORMIDADE": {
+              "responsavel": "/root/aud_redacao",
+              "resultado": "REVISAR",
+              "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-redacao-e-conformidade.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+              "pendencias": "Reformular a ligação do comando com as opções de modo que a mesma construção gramatical comporte conjuntos com uma ou mais entradas. Preservar os dados e o objetivo técnico, com nova versão dos arquivos e reavaliação.",
+              "sha256Textos": "5f4203843c9d7b5c19eae53401dd4d21069044fd3d396ef53548367ad28c001f"
+            }
+          },
+          "confirmacaoElaborador": {
+            "responsavel": "/root/elab_b",
+            "resultado": "ELABORACAO_CONCLUIDA",
+            "versao": "v01",
+            "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+            "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+          }
+        }
+      ],
+      "pastaOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011"
+    },
+    {
+      "id": "BAN-DS-05-0012",
+      "numero": 22,
+      "codigo": "05",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topicoAtribuido": "Bootstrap 5: breakpoints e grid responsivo",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012",
+      "controle": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "a4a5d8f823bf412e47d5d6673718ed3e235a80291c119ead94082eb2edbf000e",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "a4a5d8f823bf412e47d5d6673718ed3e235a80291c119ead94082eb2edbf000e",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "a4a5d8f823bf412e47d5d6673718ed3e235a80291c119ead94082eb2edbf000e",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0012"
+    },
+    {
+      "id": "BAN-DS-05-0013",
+      "numero": 23,
+      "codigo": "05",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topicoAtribuido": "Node.js: operações assíncronas com promises e erros",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013",
+      "controle": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "52d6c5f7db282424c3d90e4a682884ae51d0dff547628ae81cc6d269afe41073",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "52d6c5f7db282424c3d90e4a682884ae51d0dff547628ae81cc6d269afe41073",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "52d6c5f7db282424c3d90e4a682884ae51d0dff547628ae81cc6d269afe41073",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0013"
+    },
+    {
+      "id": "BAN-DS-05-0014",
+      "numero": 24,
+      "codigo": "05",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topicoAtribuido": "WCAG 2.2: rótulos e identificação de campos de entrada",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014",
+      "controle": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "2c7a7aad4dbeff47974805ebcb7955e981fc2bbd519c4a691895fbe8d176c42c",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "2c7a7aad4dbeff47974805ebcb7955e981fc2bbd519c4a691895fbe8d176c42c",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "2c7a7aad4dbeff47974805ebcb7955e981fc2bbd519c4a691895fbe8d176c42c",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0014"
+    },
+    {
+      "id": "BAN-DS-05-0015",
+      "numero": 25,
+      "codigo": "05",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topicoAtribuido": "XML: namespaces e identificação de elementos",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015",
+      "controle": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "336ede0a70939ea060da028d049380b66335b3211c5745f13901a3a3fcf00734",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "336ede0a70939ea060da028d049380b66335b3211c5745f13901a3a3fcf00734",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "336ede0a70939ea060da028d049380b66335b3211c5745f13901a3a3fcf00734",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0015"
+    },
+    {
+      "id": "BAN-DS-06-0009",
+      "numero": 26,
+      "codigo": "06",
+      "materia": "Arquitetura de sistemas",
+      "topicoAtribuido": "DDD: agregados e preservação de invariantes",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0009",
+      "controle": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0009/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0009/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "63850b974b842811f102d2e7de0edeeceb6c5d0887035f033cddb53f5bed7fd0",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0009/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0009/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "63850b974b842811f102d2e7de0edeeceb6c5d0887035f033cddb53f5bed7fd0",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0009/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0009/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "63850b974b842811f102d2e7de0edeeceb6c5d0887035f033cddb53f5bed7fd0",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0009/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0009"
+    },
+    {
+      "id": "BAN-DS-06-0010",
+      "numero": 27,
+      "codigo": "06",
+      "materia": "Arquitetura de sistemas",
+      "topicoAtribuido": "Filas: consumidores concorrentes e reentrega de mensagens",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0010",
+      "controle": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0010/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0010/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "a2b3d92324326db3a51f815ddbc3a8420aa8998c823a3c3cc797c719311b2f0f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0010/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0010/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "a2b3d92324326db3a51f815ddbc3a8420aa8998c823a3c3cc797c719311b2f0f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0010/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0010/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "a2b3d92324326db3a51f815ddbc3a8420aa8998c823a3c3cc797c719311b2f0f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0010/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0010"
+    },
+    {
+      "id": "BAN-DS-06-0011",
+      "numero": 28,
+      "codigo": "06",
+      "materia": "Arquitetura de sistemas",
+      "topicoAtribuido": "Arquitetura multicamadas: responsabilidades e dependências",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0011",
+      "controle": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0011/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0011/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "ca75217bd2396332e21d75112b495fba646ba30ea9214eb15aca3d5e83700519",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0011/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0011/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "ca75217bd2396332e21d75112b495fba646ba30ea9214eb15aca3d5e83700519",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0011/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0011/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "ca75217bd2396332e21d75112b495fba646ba30ea9214eb15aca3d5e83700519",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0011/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0011"
+    },
+    {
+      "id": "BAN-DS-06-0012",
+      "numero": 29,
+      "codigo": "06",
+      "materia": "Arquitetura de sistemas",
+      "topicoAtribuido": "Microsserviços: transações distribuídas e compensações",
+      "responsavel": "/root/elab_b",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0012",
+      "controle": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0012/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0012/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "165e43c69640c71f51cd02a046191fb66d2fdc680416569be3b22e28f20cb352",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0012/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0012/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "165e43c69640c71f51cd02a046191fb66d2fdc680416569be3b22e28f20cb352",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0012/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0012/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "165e43c69640c71f51cd02a046191fb66d2fdc680416569be3b22e28f20cb352",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0012/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_b",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-b.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0012"
+    },
+    {
+      "id": "BAN-DS-07-0007",
+      "numero": 30,
+      "codigo": "07",
+      "materia": "DevOps e DevSecOps",
+      "topicoAtribuido": "Infraestrutura como código: drift e estado desejado",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0007",
+      "controle": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0007/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0007/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "90b59b3c6c1b4d53eed5aba9da3e3ba6d24e921605936067648ed6c7b474c8c5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0007/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0007/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "90b59b3c6c1b4d53eed5aba9da3e3ba6d24e921605936067648ed6c7b474c8c5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0007/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0007/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "90b59b3c6c1b4d53eed5aba9da3e3ba6d24e921605936067648ed6c7b474c8c5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0007/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0007"
+    },
+    {
+      "id": "BAN-DS-07-0008",
+      "numero": 31,
+      "codigo": "07",
+      "materia": "DevOps e DevSecOps",
+      "topicoAtribuido": "Docker: camadas e cache de construção",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0008",
+      "controle": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0008/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0008/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "a839490f88827081e66987404c1e20d7d81b9ba0987393c9d7751cd1b6633c19",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0008/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0008/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "a839490f88827081e66987404c1e20d7d81b9ba0987393c9d7751cd1b6633c19",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0008/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0008/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "a839490f88827081e66987404c1e20d7d81b9ba0987393c9d7751cd1b6633c19",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0008/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0008"
+    },
+    {
+      "id": "BAN-DS-07-0009",
+      "numero": 32,
+      "codigo": "07",
+      "materia": "DevOps e DevSecOps",
+      "topicoAtribuido": "Canary release: decisão gradual baseada em métricas",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0009",
+      "controle": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0009/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0009/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "13bf9e5c47ee2442c2fd98f865c8ca892fb44e942f03dddd97e41f89109d4f24",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0009/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0009/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "13bf9e5c47ee2442c2fd98f865c8ca892fb44e942f03dddd97e41f89109d4f24",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0009/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0009/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "13bf9e5c47ee2442c2fd98f865c8ca892fb44e942f03dddd97e41f89109d4f24",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0009/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0009"
+    },
+    {
+      "id": "BAN-DS-08-0005",
+      "numero": 33,
+      "codigo": "08",
+      "materia": "Sistemas Operacionais",
+      "topicoAtribuido": "Alocação de CPU: Round Robin em cenário completamente definido",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0005",
+      "controle": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0005/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0005/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "7e50a71110c9f08d2384d34003871cb18ba222baa481b4e5bedace5023759aca",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0005/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0005/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "7e50a71110c9f08d2384d34003871cb18ba222baa481b4e5bedace5023759aca",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0005/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0005/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "7e50a71110c9f08d2384d34003871cb18ba222baa481b4e5bedace5023759aca",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0005/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0005"
+    },
+    {
+      "id": "BAN-DS-08-0006",
+      "numero": 34,
+      "codigo": "08",
+      "materia": "Sistemas Operacionais",
+      "topicoAtribuido": "Virtualização de servidores e containers: compartilhamento de kernel",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0006",
+      "controle": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0006/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0006/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "d6ed76c3349169e49fc8dc977d37cb5bac76a85aef9d06bb040a0e8e9400d178",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0006/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0006/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "d6ed76c3349169e49fc8dc977d37cb5bac76a85aef9d06bb040a0e8e9400d178",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0006/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0006/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "d6ed76c3349169e49fc8dc977d37cb5bac76a85aef9d06bb040a0e8e9400d178",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0006/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0006"
+    },
+    {
+      "id": "BAN-DS-09-0007",
+      "numero": 35,
+      "codigo": "09",
+      "materia": "Redes de computadores",
+      "topicoAtribuido": "ARP: encaminhamento para outra rede em Ethernet IPv4",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0007",
+      "controle": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0007/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0007/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "183deabe22341b9d9b8f71eca897673021902f4b62612416e2ee37f8a4954cac",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0007/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0007/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "183deabe22341b9d9b8f71eca897673021902f4b62612416e2ee37f8a4954cac",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0007/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0007/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "183deabe22341b9d9b8f71eca897673021902f4b62612416e2ee37f8a4954cac",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0007/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0007"
+    },
+    {
+      "id": "BAN-DS-09-0008",
+      "numero": 36,
+      "codigo": "09",
+      "materia": "Redes de computadores",
+      "topicoAtribuido": "TCP: números de sequência e reconhecimento cumulativo",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0008",
+      "controle": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0008/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0008/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "a2a658c04033433b5a3571b450062b8f72a5a45c9b5ae1a5adbefcdcbda53bb2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0008/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0008/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "a2a658c04033433b5a3571b450062b8f72a5a45c9b5ae1a5adbefcdcbda53bb2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0008/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0008/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "a2a658c04033433b5a3571b450062b8f72a5a45c9b5ae1a5adbefcdcbda53bb2",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0008/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0008"
+    },
+    {
+      "id": "BAN-DS-09-0009",
+      "numero": 37,
+      "codigo": "09",
+      "materia": "Redes de computadores",
+      "topicoAtribuido": "UDP: fronteiras de datagramas e garantias de entrega",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0009",
+      "controle": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0009/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0009/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "ae5bfcab163225f58bf87e691aeb439500f01f6fec7df349fce8195cf2b1a6d5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0009/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0009/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "ae5bfcab163225f58bf87e691aeb439500f01f6fec7df349fce8195cf2b1a6d5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0009/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0009/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "ae5bfcab163225f58bf87e691aeb439500f01f6fec7df349fce8195cf2b1a6d5",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0009/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0009"
+    },
+    {
+      "id": "BAN-DS-10-0005",
+      "numero": 38,
+      "codigo": "10",
+      "materia": "Serviços e gerenciamento de redes",
+      "topicoAtribuido": "QoS: modelagem e policiamento de tráfego",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005",
+      "controle": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "9186d438ee14766e9088e6543379b2462452e2ea51fae697de368ece958cab6f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "9186d438ee14766e9088e6543379b2462452e2ea51fae697de368ece958cab6f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "9186d438ee14766e9088e6543379b2462452e2ea51fae697de368ece958cab6f",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005"
+    },
+    {
+      "id": "BAN-DS-10-0006",
+      "numero": 39,
+      "codigo": "10",
+      "materia": "Serviços e gerenciamento de redes",
+      "topicoAtribuido": "Serviços de e-mail: papéis de SMTP e IMAP",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006",
+      "controle": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "27d28b9416d9145feecdaa056d1f5b993094e8ca777e3cb7946e3e75c06da220",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "27d28b9416d9145feecdaa056d1f5b993094e8ca777e3cb7946e3e75c06da220",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "27d28b9416d9145feecdaa056d1f5b993094e8ca777e3cb7946e3e75c06da220",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0006"
+    },
+    {
+      "id": "BAN-DS-11-0009",
+      "numero": 40,
+      "codigo": "11",
+      "materia": "Segurança da Informação",
+      "topicoAtribuido": "WAF e firewall de rede: escopos complementares",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0009",
+      "controle": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0009/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0009/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "a8d0948018b964cc1c006e72299a1bb7f48de995e86fad6296865f319942dfde",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0009/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0009/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "a8d0948018b964cc1c006e72299a1bb7f48de995e86fad6296865f319942dfde",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0009/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0009/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "a8d0948018b964cc1c006e72299a1bb7f48de995e86fad6296865f319942dfde",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0009/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0009"
+    },
+    {
+      "id": "BAN-DS-11-0010",
+      "numero": 41,
+      "codigo": "11",
+      "materia": "Segurança da Informação",
+      "topicoAtribuido": "Zero Trust: verificação de acesso sem confiança por localização",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0010",
+      "controle": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0010/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0010/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "e779571593ea5e62f7ab4f5d9f1051539d90692e7f2d7c696d9f2d4e95bc85e1",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0010/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0010/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "e779571593ea5e62f7ab4f5d9f1051539d90692e7f2d7c696d9f2d4e95bc85e1",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0010/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0010/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "e779571593ea5e62f7ab4f5d9f1051539d90692e7f2d7c696d9f2d4e95bc85e1",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0010/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0010"
+    },
+    {
+      "id": "BAN-DS-11-0011",
+      "numero": 42,
+      "codigo": "11",
+      "materia": "Segurança da Informação",
+      "topicoAtribuido": "IDS e IPS: detecção e prevenção em linha",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0011",
+      "controle": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0011/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0011/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "74cfaaa374eeae5fa375fcab8f8df3a218f656827baadbcae5d5d0131383f447",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0011/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0011/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "74cfaaa374eeae5fa375fcab8f8df3a218f656827baadbcae5d5d0131383f447",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0011/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0011/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "74cfaaa374eeae5fa375fcab8f8df3a218f656827baadbcae5d5d0131383f447",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0011/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0011"
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "numero": 43,
+      "codigo": "11",
+      "materia": "Segurança da Informação",
+      "topicoAtribuido": "OWASP Top 10:2021: falhas de configuração de segurança",
+      "responsavel": "/root/elab_c",
+      "versao": "v02",
+      "pasta": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0012",
+      "controle": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0012/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v02",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "versaoEmElaboracao": null,
+      "historicoVersoes": [
+        {
+          "versao": "v01",
+          "estado": "EM_REVISAO",
+          "auditorias": {
+            "ESTILO_FCC": {
+              "responsavel": "/root/aud_estilo",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-estilo-fcc.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+              "pendencias": "nenhuma no escopo ESTILO_FCC",
+              "sha256Textos": "5795debc711f4610bb065c395bec9412c472deda10bb9abb6cfdc9983f816d29"
+            },
+            "PISTAS_DE_RESPOSTA": {
+              "responsavel": "/root/aud_pistas",
+              "resultado": "REVISAR",
+              "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-pistas-de-resposta.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+              "pendencias": "ACHADO 01: reformular os distratores de 11-0012 em nova versão e submeter novamente ao perfil.",
+              "sha256Textos": "5795debc711f4610bb065c395bec9412c472deda10bb9abb6cfdc9983f816d29"
+            },
+            "REDACAO_E_CONFORMIDADE": {
+              "responsavel": "/root/aud_redacao",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-redacao-e-conformidade.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+              "pendencias": "nenhuma",
+              "sha256Textos": "5795debc711f4610bb065c395bec9412c472deda10bb9abb6cfdc9983f816d29"
+            }
+          },
+          "confirmacaoElaborador": {
+            "responsavel": "/root/elab_c",
+            "resultado": "ELABORACAO_CONCLUIDA",
+            "versao": "v01",
+            "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+            "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+          }
+        }
+      ],
+      "pastaOriginal": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012"
+    },
+    {
+      "id": "BAN-DS-12-0005",
+      "numero": 44,
+      "codigo": "12",
+      "materia": "Computação em nuvem",
+      "topicoAtribuido": "Migração para nuvem: rehost e refactor",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0005",
+      "controle": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0005/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0005/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "6489e03f2abffa66ae2de4a250eaced52493addf56e6792cacd16c3541011156",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0005/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0005/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "6489e03f2abffa66ae2de4a250eaced52493addf56e6792cacd16c3541011156",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0005/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0005/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "6489e03f2abffa66ae2de4a250eaced52493addf56e6792cacd16c3541011156",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0005/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0005"
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "numero": 45,
+      "codigo": "12",
+      "materia": "Computação em nuvem",
+      "topicoAtribuido": "Serviços gerenciados de mensageria: tratamento de falhas persistentes, dead-letter queue e triagem operacional",
+      "responsavel": "/root/elab_c",
+      "versao": "v02",
+      "pasta": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0006",
+      "controle": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0006/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "ab18dac28f73fd8288a578d781935e37c69c2f8c2fdf7c2f4a21acede19cd914",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "ab18dac28f73fd8288a578d781935e37c69c2f8c2fdf7c2f4a21acede19cd914",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "ab18dac28f73fd8288a578d781935e37c69c2f8c2fdf7c2f4a21acede19cd914",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v02",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "topicoAtribuidoAnterior": "Serviços gerenciados de mensageria e responsabilidades da aplicação",
+      "ajusteCoordenacao": {
+        "versaoOrigem": "v01",
+        "motivo": "Objetivo duplicado com BAN-DS-06-0010, apontado independentemente pelos três auditores; rodízio de cobertura solicitado pelo coordenador.",
+        "novaVersaoSolicitada": "v02",
+        "responsavel": "/root/elab_c",
+        "estado": "CONCLUIDO_COM_REAUDITORIA",
+        "arquivo": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/pedido-revisao-cobertura.txt"
+      },
+      "versaoEmElaboracao": null,
+      "historicoVersoes": [
+        {
+          "versao": "v01",
+          "estado": "EM_REVISAO",
+          "auditorias": {
+            "ESTILO_FCC": {
+              "responsavel": "/root/aud_estilo",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-estilo-fcc.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+              "pendencias": "nenhuma no escopo ESTILO_FCC",
+              "sha256Textos": "2bad32cea8cc3a55a02f162e6b02d6b4c3a7f492c960b3a04592429a0052f392"
+            },
+            "PISTAS_DE_RESPOSTA": {
+              "responsavel": "/root/aud_pistas",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-pistas-de-resposta.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+              "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+              "sha256Textos": "2bad32cea8cc3a55a02f162e6b02d6b4c3a7f492c960b3a04592429a0052f392"
+            },
+            "REDACAO_E_CONFORMIDADE": {
+              "responsavel": "/root/aud_redacao",
+              "resultado": "APROVADA",
+              "parecer": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-redacao-e-conformidade.txt",
+              "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+              "pendencias": "nenhuma",
+              "sha256Textos": "2bad32cea8cc3a55a02f162e6b02d6b4c3a7f492c960b3a04592429a0052f392"
+            }
+          },
+          "confirmacaoElaborador": {
+            "responsavel": "/root/elab_c",
+            "resultado": "ELABORACAO_CONCLUIDA",
+            "versao": "v01",
+            "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+            "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+          }
+        }
+      ],
+      "pastaOriginal": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006"
+    },
+    {
+      "id": "BAN-DS-13-0003",
+      "numero": 46,
+      "codigo": "13",
+      "materia": "Git, Kubernetes, Rancher, deploy e CI/CD",
+      "topicoAtribuido": "Git: desfazer commit compartilhado com revert",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003",
+      "controle": "Backend/questoes/questoes auditadas/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "6f4093d070521fbe64ad93248910d687f34dc60fca6236ad787f947609d0b030",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "6f4093d070521fbe64ad93248910d687f34dc60fca6236ad787f947609d0b030",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "6f4093d070521fbe64ad93248910d687f34dc60fca6236ad787f947609d0b030",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0003"
+    },
+    {
+      "id": "BAN-DS-14-0003",
+      "numero": 47,
+      "codigo": "14",
+      "materia": "Levantamento de requisitos, testes, integração e documentação técnica",
+      "topicoAtribuido": "Testes de integração: contrato entre serviços e evidência observável",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003",
+      "controle": "Backend/questoes/questoes auditadas/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "0b1623be6acf8baf54709095733530fca59217bd6a4700f297bbdc62beb14402",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "0b1623be6acf8baf54709095733530fca59217bd6a4700f297bbdc62beb14402",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "0b1623be6acf8baf54709095733530fca59217bd6a4700f297bbdc62beb14402",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0003"
+    },
+    {
+      "id": "BAN-DS-15-0003",
+      "numero": 48,
+      "codigo": "15",
+      "materia": "Governança de dados, autenticação e controle de acesso",
+      "topicoAtribuido": "Autenticação, autorização e auditoria: funções distintas no controle de acesso",
+      "responsavel": "/root/elab_c",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003",
+      "controle": "Backend/questoes/questoes auditadas/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "b5fa7bbfab0ea3133d0b50c40f8b5b81194a022ed5d8feed88b78c1617fdc627",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "b5fa7bbfab0ea3133d0b50c40f8b5b81194a022ed5d8feed88b78c1617fdc627",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "b5fa7bbfab0ea3133d0b50c40f8b5b81194a022ed5d8feed88b78c1617fdc627",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_c",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-c.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0003"
+    },
+    {
+      "id": "BAN-DS-16-0005",
+      "numero": 49,
+      "codigo": "16",
+      "materia": "Inglês técnico",
+      "topicoAtribuido": "Inglês técnico: condição e consequência em texto autoral sobre cache",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0005",
+      "controle": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0005/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0005/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "18d5aa8dd95173a3c6768de83ccdba82c3b770c10779d2f8f9288c7875648a31",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0005/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "18d5aa8dd95173a3c6768de83ccdba82c3b770c10779d2f8f9288c7875648a31",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0005/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "18d5aa8dd95173a3c6768de83ccdba82c3b770c10779d2f8f9288c7875648a31",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005"
+    },
+    {
+      "id": "BAN-DS-16-0006",
+      "numero": 50,
+      "codigo": "16",
+      "materia": "Inglês técnico",
+      "topicoAtribuido": "Inglês técnico: significado contextual de termo em texto autoral sobre logs",
+      "responsavel": "/root/elab_a",
+      "versao": "v01",
+      "pasta": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0006",
+      "controle": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0006/controle.txt",
+      "estado": "APROVADA",
+      "auditorias": {
+        "ESTILO_FCC": {
+          "responsavel": "/root/aud_estilo",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0006/v01/parecer-estilo-fcc.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-estilo.json",
+          "pendencias": "nenhuma no escopo ESTILO_FCC",
+          "sha256Textos": "1ed776b298f795221facabbe61505f855386374ccb0018438ca3d841c1f21f8c",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0006/v01/parecer-estilo-fcc.txt"
+        },
+        "PISTAS_DE_RESPOSTA": {
+          "responsavel": "/root/aud_pistas",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0006/v01/parecer-pistas-de-resposta.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-pistas.json",
+          "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+          "sha256Textos": "1ed776b298f795221facabbe61505f855386374ccb0018438ca3d841c1f21f8c",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0006/v01/parecer-pistas-de-resposta.txt"
+        },
+        "REDACAO_E_CONFORMIDADE": {
+          "responsavel": "/root/aud_redacao",
+          "resultado": "APROVADA",
+          "parecer": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0006/v01/parecer-redacao-e-conformidade.txt",
+          "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/retornos-redacao.json",
+          "pendencias": "nenhuma",
+          "sha256Textos": "1ed776b298f795221facabbe61505f855386374ccb0018438ca3d841c1f21f8c",
+          "parecerOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0006/v01/parecer-redacao-e-conformidade.txt"
+        }
+      },
+      "confirmacaoElaborador": {
+        "responsavel": "/root/elab_a",
+        "resultado": "ELABORACAO_CONCLUIDA",
+        "versao": "v01",
+        "retorno": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/retornos-elab-a.json",
+        "origem": "Confirmação expressa na conversa pelo agente responsável, com retorno individual salvo."
+      },
+      "pastaOriginal": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0006"
+    }
+  ],
+  "historico": [
+    {
+      "data": "2026-11-30",
+      "evento": "Plano registrado antes das delegações; 50 IDs livres reservados; três lotes de autoria e três auditores independentes planejados."
+    },
+    {
+      "data": "2026-11-30",
+      "responsavel": "/root/elab_a",
+      "evento": "Delegação de elaboração enviada, recebida e em execução: blocos 01,02,03,16."
+    },
+    {
+      "data": "2026-11-30",
+      "responsavel": "/root/elab_b",
+      "evento": "Delegação de elaboração enviada, recebida e em execução: blocos 04,05,06."
+    },
+    {
+      "data": "2026-11-30",
+      "responsavel": "/root/elab_c",
+      "evento": "Delegação de elaboração enviada, recebida e em execução: blocos 07 a 15."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Conferência estrutural de 50 entregas; textos TXT e JSON comparados; lotes públicos sem gabarito preparados."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Conferência estrutural de 50 entregas; textos TXT e JSON comparados; lotes públicos sem gabarito preparados."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Recebidas e conferidas as três confirmações reais dos autores: A 16/16; B 15/15; C 19/19, todas v01 estáveis. Delegadas as 50 questões aos três auditores independentes."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Ajustado o recorte de BAN-DS-12-0006 para ampliar cobertura, preservados ID e quota do bloco12. Solicitada v02; v01 e todos seus pareceres serão preservados. Três novas avaliações serão exigidas para v02."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Auditoria inicial concluída: ESTILO_FCC 50 aprovações; PISTAS_DE_RESPOSTA 48 aprovações e2 revisões; REDACAO_E_CONFORMIDADE 48 aprovações e2 revisões. Total46 questões aprovadas nos3perfis; quatro revisões delegadas a /root/elab_b e /root/elab_c, incluindo o pedido de cobertura da coordenação.",
+      "ids": [
+        "BAN-DS-04-0018",
+        "BAN-DS-05-0011",
+        "BAN-DS-11-0012",
+        "BAN-DS-12-0006"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Conferência estrutural de 50 entregas; textos TXT e JSON comparados; lotes públicos sem gabarito preparados."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Recebidas e conferidas confirmações reais dos autores para todas as versões atuais; textos estáveis e encaminhados aos três perfis independentes.",
+      "versoes": {
+        "v01": 46,
+        "v02": 4
+      }
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Montagem de 50 questões aprovada no validador; cotejo exato de enunciados, opções, gabaritos, resoluções e comentários com os TXT; fontes preservadas."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "50 questões promovidas para auditadas; quatro arquivos completos publicados em simulados pendentes/SIM-003. Resolução do usuário não iniciada."
+    },
+    {
+      "data": "2026-11-30",
+      "evento": "Validação final aprovada: API reconhece SIM-003 pendente, 50 questões e 0 respostas; 150 pareceres vigentes; textos de todas as v01 e 9 arquivos dos simulados anteriores preservados."
+    }
+  ],
+  "entrega": "Backend/simulados/simulados pendentes/SIM-003",
+  "montagem": {
+    "estado": "CONCLUIDA_VALIDADA",
+    "quantidade": 50,
+    "pareceresVigentes": 150,
+    "validacaoEstrutural": "APROVADA",
+    "conferenciaFinal": "conferencia-final.json",
+    "verificacaoAplicacao": "verificacao-aplicacao.json"
+  },
+  "resolucaoUsuario": {
+    "estado": "NAO_INICIADA",
+    "respondidas": 0,
+    "situacao": "pendente"
+  }
+}

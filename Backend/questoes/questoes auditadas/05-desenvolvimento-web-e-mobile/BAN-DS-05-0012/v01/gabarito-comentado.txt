@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0012
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+O grid padrão possui 12 colunas. A 767 px, md ainda não se aplica e col-12 ocupa a linha inteira: cabe um elemento. A 800 px, md já se aplica (mínimo 768 px), mas lg ainda não: col-md-6 permite dois. A 1000 px, lg se aplica (mínimo 992 px), e col-lg-4 permite três. O breakpoint considera a viewport, não a largura interna do container.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a 800 px md já está ativo, e a 1000 px lg já permite três elementos.
+B) Atende: as larguras utilizadas correspondem a 12, 6 e 4 das 12 colunas por elemento.
+C) Não atende: a 767 px col-12 mantém apenas um elemento por linha.
+D) Não atende: a 800 px col-md-6 ocupa metade da linha e permite dois, não três.
+E) Não atende: inverte a progressão; as classes reduzem a fração ocupada quando md e lg passam a valer.
+
+FONTES TÉCNICAS CONSULTADAS
+- Bootstrap 5.3 — Grid system | https://getbootstrap.com/docs/5.3/layout/grid/ | How it works, Grid options e Responsive classes; grid de 12 colunas, md a partir de 768 px e lg a partir de 992 px. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: desenvolvimento responsivo (mobile-first);. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 33; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Condições de um cenário técnico, ordem de correspondência explícita e cinco combinações de valores; aplicação autoral aos três tamanhos de viewport.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

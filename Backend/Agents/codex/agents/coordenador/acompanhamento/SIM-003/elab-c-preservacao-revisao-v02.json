@@ -1,0 +1,40 @@
+{
+  "responsavel": "/root/elab_c",
+  "data": "2026-11-30",
+  "resultado": "ELABORACAO_CONCLUIDA",
+  "versoesAnterioresPreservadas": {
+    "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/gabarito-comentado.txt": "ae99dec6f538a918c077da5fc9d15ac5ab9a371b033a27e7af094ffef657ba3d",
+    "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-estilo-fcc.txt": "b7ec17403aec5c3ec07ea8787fa7f115bbc1fc52e750b9d33f1c3e20327e1a01",
+    "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-pistas-de-resposta.txt": "153903392033af1928b24a59a8dfece1f64fcbcdee875ea926f85bf50f3653a4",
+    "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-redacao-e-conformidade.txt": "2bd819b0ad5cb2a2aab6229bc1582b3afb980ae9783d42691bb8bfe85b067a22",
+    "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/questao.txt": "7a199f662679662c49292acdc1a38c92885207ca71e75a700bb87d20222df406",
+    "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/gabarito-comentado.txt": "b4a8df582a049c578e6192ccf1427611cd368328e89ad795d4cd0b63399a6fd0",
+    "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-estilo-fcc.txt": "06efb8285102f760042bc3c3398d77689db12dec13988d26daa3e4114030393a",
+    "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-pistas-de-resposta.txt": "a9107f1a577317915718a8558be82d48e9878534eb9ebcf196528e60802bc5f7",
+    "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-redacao-e-conformidade.txt": "4a19d2cf31f362ed0abbcdafe6b2f1bc1aae6b5f20c61053f76bcb363b6c1de3",
+    "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/questao.txt": "3450d23d7ce311a9deb0a97daa6f425a25b917e61e187a72768432da7d258226"
+  },
+  "questoesRevisadas": [
+    {
+      "id": "BAN-DS-11-0012",
+      "versao": "v02",
+      "arquivos": [
+        "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/questao.txt",
+        "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/gabarito-comentado.txt",
+        "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/resposta-a-revisao.txt"
+      ]
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "versao": "v02",
+      "arquivos": [
+        "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/questao.txt",
+        "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/gabarito-comentado.txt",
+        "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v02/resposta-a-revisao.txt"
+      ]
+    }
+  ],
+  "outrasQuestoesNosJSON": "objetos conferidos iguais ao original",
+  "retornosV01": "retornos-elab-c-v01.json",
+  "pendencias": "aguardando três reauditorias v02"
+}

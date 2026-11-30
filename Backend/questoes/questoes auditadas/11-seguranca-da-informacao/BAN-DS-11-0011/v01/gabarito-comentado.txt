@@ -1,0 +1,33 @@
+ID: BAN-DS-11-0011
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+X observa uma cópia e não tem, no cenário, outro canal de ação; portanto pode detectar e alertar, mas descartar a cópia não interrompe o pacote original. Y integra o caminho de encaminhamento e pode rejeitar tráfego. A capacidade de prevenção não significa que toda decisão será correta: falsos positivos e regras precisam ser considerados na operação.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: receber uma cópia não dá a X controle direto sobre o pacote original que percorre outro caminho.
+B) Não atende: troca as posições e capacidades descritas no enunciado.
+C) Não atende: eliminar a cópia não elimina o original, e a prevenção de Y decorre de estar em linha.
+D) Atende: distingue observação passiva de prevenção em linha, sem atribuir a X integrações de bloqueio ausentes do cenário.
+E) Não atende: a posição passiva ou em linha não impõe essa separação entre UDP e TCP.
+
+FONTES TÉCNICAS CONSULTADAS
+- NIST — SP 800-94, Guide to Intrusion Detection and Prevention Systems | https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-94.pdf | Seção 4.2.2 Network Architectures and Sensor Locations, páginas impressas 4-4 e 4-5; seção 4.3.4 Prevention Capabilities, páginas 4-12 e 4-13. Sensores passivos e em linha; capacidade de descarte de tráfego em linha. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.
+- Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.
+- Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio.
+
+PENDÊNCIAS
+Nenhuma.

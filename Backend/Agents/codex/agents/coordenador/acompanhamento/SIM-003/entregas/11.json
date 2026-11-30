@@ -1,0 +1,264 @@
+{
+  "elaborador": "11",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-11-0009",
+      "numero": 40,
+      "materia": "Segurança da Informação",
+      "topico": "WAF e firewall de rede: escopos complementares",
+      "versao": "v01",
+      "enunciado": "Uma aplicação HTTPS é publicada atrás de um firewall que, no cenário, decide permitir ou bloquear conexões apenas por endereços IP, portas e protocolo de transporte. Uma conexão permitida pode conter um parâmetro HTTP com padrão de ataque à aplicação. A equipe deseja inspecionar o conteúdo das requisições web antes de encaminhá-las ao backend, com acesso autorizado ao HTTP decifrado.\n\nA medida que acrescenta esse controle ao cenário é",
+      "alternativas": {
+        "A": "restringir no firewall a porta de destino a 443, passando a considerar o parâmetro HTTP na mesma regra de transporte.",
+        "B": "posicionar e configurar um WAF para examinar as requisições HTTP e aplicar regras sobre seus parâmetros, mantendo os controles de rede.",
+        "C": "substituir o firewall por um resolvedor DNS filtrante, usando o nome da aplicação para decidir sobre o conteúdo de cada parâmetro.",
+        "D": "ampliar o prazo de validade do certificado TLS, permitindo que o firewall infira o conteúdo dos parâmetros pela identidade do servidor.",
+        "E": "registrar no servidor a porta TCP de origem do cliente, usando esse número como representação do conteúdo dos parâmetros recebidos."
+      },
+      "gabarito": "B",
+      "resolucao": "O firewall foi expressamente limitado a informações de rede e transporte. Um WAF com acesso ao HTTP pode inspecionar aspectos da requisição, incluindo parâmetros, e aplicar regras específicas. Ele acrescenta uma camada de defesa; não elimina a necessidade de corrigir o código nem transforma números de porta ou certificados em análise de conteúdo.",
+      "justificativas": {
+        "A": "Não atende: limitar a porta a 443 não adiciona inspeção de parâmetros ao firewall com o escopo declarado.",
+        "B": "Atende: adiciona análise no nível HTTP, nas condições de decifragem autorizada fixadas pelo enunciado.",
+        "C": "Não atende: filtrar a resolução do nome não equivale a inspecionar parâmetros de requisições que já chegam ao serviço.",
+        "D": "Não atende: o prazo de validade do certificado não permite deduzir o conteúdo das mensagens cifradas nem analisar seu significado.",
+        "E": "Não atende: a porta de origem identifica um endpoint de transporte e não representa o texto dos parâmetros HTTP."
+      },
+      "fontes": [
+        {
+          "titulo": "AWS — What is AWS WAF?",
+          "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+          "localizador": "Seção What is AWS WAF?: monitoramento de HTTP/HTTPS e condições sobre query strings. Usada para fundamentar a capacidade de WAF, sem exigir produto específico. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "OWASP — Virtual Patching Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html",
+          "localizador": "Virtual Patching Tools e Implementation/Testing Phase. WAF como filtro de camada de aplicação; não substitui correção definitiva. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0010",
+      "numero": 41,
+      "materia": "Segurança da Informação",
+      "topico": "Zero Trust: verificação de acesso sem confiança por localização",
+      "versao": "v01",
+      "enunciado": "Uma instituição adota Zero Trust. Um notebook corporativo, conectado à LAN interna, possui uma sessão autenticada válida. Antes de conceder acesso a um novo recurso sensível, o mecanismo de política recebe informação de que esse dispositivo deixou de atender à postura de segurança exigida. A política estabelece que o recurso só pode ser acessado por dispositivos conformes.\n\nNessas condições, o mecanismo deve",
+      "alternativas": {
+        "A": "conceder o acesso porque a localização na LAN interna fornece a confiança necessária até o encerramento da sessão.",
+        "B": "conceder o acesso porque o vínculo de propriedade do notebook prevalece sobre a política de postura do dispositivo.",
+        "C": "conceder o acesso e registrar o desvio, pois a autenticação válida substitui a autorização para novos recursos.",
+        "D": "conceder o acesso após repetir a senha do usuário, mantendo a postura do dispositivo fora da decisão de autorização.",
+        "E": "negar o acesso ao recurso conforme a política, considerando o estado do dispositivo além da identidade autenticada."
+      },
+      "gabarito": "E",
+      "resolucao": "Zero Trust não concede confiança implícita apenas pela localização de rede ou pela propriedade do dispositivo. A autenticação da identidade não substitui a decisão de autorização sobre um recurso. Diante da política declarada e da informação de não conformidade, a decisão é negar esse acesso, ainda que a sessão permaneça válida para outros fins.",
+      "justificativas": {
+        "A": "Não atende: estar dentro da LAN não basta para dispensar as condições da política de acesso ao recurso.",
+        "B": "Não atende: a propriedade corporativa, isoladamente, não prevalece sobre a exigência de conformidade declarada.",
+        "C": "Não atende: autenticação e autorização são funções distintas; registrar o desvio não satisfaz a política.",
+        "D": "Não atende: repetir a senha não corrige nem dispensa a condição de postura que o cenário exige.",
+        "E": "Atende: aplica a política ao recurso considerando a informação atual do dispositivo e a identidade, sem confiança implícita pela rede."
+      },
+      "fontes": [
+        {
+          "titulo": "NIST — SP 800-207, Zero Trust Architecture",
+          "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+          "localizador": "Abstract: ausência de confiança implícita por localização física/de rede ou propriedade; autenticação e autorização de sujeito e dispositivo antes de acesso ao recurso. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0011",
+      "numero": 42,
+      "materia": "Segurança da Informação",
+      "topico": "IDS e IPS: detecção e prevenção em linha",
+      "versao": "v01",
+      "enunciado": "Uma equipe testa dois sensores de segurança de rede. O sensor X recebe somente cópias de pacotes de uma porta espelhada; sua configuração permite registrar eventos e emitir alertas, sem enviar comandos a outros equipamentos. O sensor Y fica no caminho dos pacotes e pode descartá-los segundo sua política.\n\nConsiderando apenas essas instalações e configurações, é correto afirmar que",
+      "alternativas": {
+        "A": "X e Y podem bloquear diretamente o mesmo pacote original antes de sua entrega, pois ambos recebem conteúdo de rede.",
+        "B": "X bloqueia diretamente o pacote original, enquanto Y se limita a observar cópias por estar instalado em linha.",
+        "C": "X descarta o pacote original quando elimina sua cópia, enquanto Y precisa de uma porta espelhada para realizar prevenção.",
+        "D": "X pode detectar e alertar sem bloquear diretamente o pacote original; Y pode exercer prevenção em linha, sujeita à política configurada.",
+        "E": "X pode prevenir apenas tráfego UDP e Y apenas tráfego TCP, pois a posição do sensor determina o protocolo que ele analisa."
+      },
+      "gabarito": "D",
+      "resolucao": "X observa uma cópia e não tem, no cenário, outro canal de ação; portanto pode detectar e alertar, mas descartar a cópia não interrompe o pacote original. Y integra o caminho de encaminhamento e pode rejeitar tráfego. A capacidade de prevenção não significa que toda decisão será correta: falsos positivos e regras precisam ser considerados na operação.",
+      "justificativas": {
+        "A": "Não atende: receber uma cópia não dá a X controle direto sobre o pacote original que percorre outro caminho.",
+        "B": "Não atende: troca as posições e capacidades descritas no enunciado.",
+        "C": "Não atende: eliminar a cópia não elimina o original, e a prevenção de Y decorre de estar em linha.",
+        "D": "Atende: distingue observação passiva de prevenção em linha, sem atribuir a X integrações de bloqueio ausentes do cenário.",
+        "E": "Não atende: a posição passiva ou em linha não impõe essa separação entre UDP e TCP."
+      },
+      "fontes": [
+        {
+          "titulo": "NIST — SP 800-94, Guide to Intrusion Detection and Prevention Systems",
+          "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-94.pdf",
+          "localizador": "Seção 4.2.2 Network Architectures and Sensor Locations, páginas impressas 4-4 e 4-5; seção 4.3.4 Prevention Capabilities, páginas 4-12 e 4-13. Sensores passivos e em linha; capacidade de descarte de tráfego em linha. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "numero": 43,
+      "materia": "Segurança da Informação",
+      "topico": "OWASP Top 10:2021: hardening, credenciais por ambiente e tratamento de erros",
+      "versao": "v02",
+      "enunciado": "Uma revisão encontra, em produção, aplicações de exemplo acessíveis, uma conta administrativa necessária que ainda utiliza a credencial padrão e respostas de erro que divulgam a pilha de execução a usuários comuns. A instituição prepara uma configuração de segurança repetível para homologação e produção, conforme as recomendações de prevenção da categoria A05:2021 do OWASP Top 10.\n\nO conjunto de medidas que atende a essas recomendações é",
+      "alternativas": {
+        "A": "excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+        "B": "excluir os exemplos do pacote de produção, adotar uma credencial administrativa comum aos dois ambientes e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+        "C": "desativar a listagem dos diretórios de exemplos, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+        "D": "excluir os exemplos do pacote de produção, alterar o nome de login da conta administrativa e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+        "E": "excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar os detalhes da pilha de execução aos clientes que já estejam autenticados."
+      },
+      "gabarito": "A",
+      "resolucao": "A05:2021 recomenda uma plataforma mínima, sem exemplos desnecessários, um processo repetível de configuração com credenciais distintas por ambiente e tratamento que evite divulgar detalhes internos ao usuário. A combina essas medidas; o diagnóstico continua disponível em registros internos protegidos. B introduz compartilhamento de credencial entre ambientes. C impede listar diretórios, mas não impede acessar os exemplos por suas URLs. D muda o identificador da conta, sem substituir sua credencial padrão. E condiciona a exposição à autenticação comum, o que não a transforma em um canal de diagnóstico interno autorizado.",
+      "justificativas": {
+        "A": "Atende: remove os exemplos dispensáveis, substitui a credencial padrão por credenciais exclusivas de cada ambiente e separa o erro público do diagnóstico interno.",
+        "B": "Não atende: a credencial comum entre homologação e produção contraria a recomendação de credenciais distintas por ambiente, embora as outras duas medidas sejam adequadas.",
+        "C": "Não atende: desativar listagem não desinstala nem bloqueia uma aplicação de exemplo cuja URL seja conhecida. As outras duas medidas são compatíveis com o objetivo.",
+        "D": "Não atende: renomear o login não altera o segredo padrão ainda utilizado pela conta; a credencial conhecida continua sendo o problema, mesmo com outro identificador.",
+        "E": "Não atende: autenticar um usuário comum não o autoriza a receber detalhes internos da implementação. Esses detalhes devem servir ao diagnóstico em um canal interno protegido."
+      },
+      "fontes": [
+        {
+          "titulo": "OWASP — Top 10:2021, A05 Security Misconfiguration",
+          "url": "https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/index.html",
+          "localizador": "Description, itens de recursos desnecessários, contas e credenciais padrão e erros com stack traces; How to Prevent, hardening repetível, plataforma mínima e credenciais diferentes por ambiente. Mantida a edição 2021. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "OWASP — Error Handling Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html",
+          "localizador": "Objective e Proposition: resposta genérica ao usuário e detalhes de erro registrados no servidor para investigação. Fundamenta a separação entre erro público e diagnóstico interno. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário funcional seguido de cinco afirmações técnicas comparáveis; referência exclusivamente editorial conferida na revisão em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico com objetivo funcional, comando direto e cinco propostas comparáveis sobre o mecanismo apresentado; comparação editorial com a questão 32.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Revisão documental: fontes primárias indicadas efetivamente reabertas ou consultadas em 2026-11-30 nas seções registradas; conferidos os conceitos usados no novo cenário.",
+        "Revisão analítica: cinco alternativas e comentários reavaliados, com uma única resposta nas condições declaradas. Não houve execução de serviço de nuvem ou experimento de configuração.",
+        "Revisão editorial: leitura dos três pareceres v01 e resposta aos apontamentos; conferida a referência FCC TRT4/2022, A14 Tipo 001, questão 32, página 8. V01 e pareceres preservados; v02 não está aprovada."
+      ]
+    }
+  ]
+}

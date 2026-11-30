@@ -1,0 +1,15 @@
+ID: BAN-DS-08-0005
+Versão: v01
+Matéria: Sistemas Operacionais
+Tópico: Alocação de CPU: Round Robin em cenário completamente definido
+
+ENUNCIADO
+Um escalonador utiliza Round Robin com quantum de 2 ms, uma única CPU e custo de troca de contexto nulo. Os processos P, Q e R chegam em t = 0, entram nessa ordem na fila e precisam, respectivamente, de 5, 3 e 1 ms de CPU. Não realizam entrada/saída, não chegam outros processos e um processo não concluído volta ao final da fila ao esgotar o quantum.
+
+Os instantes de conclusão de P, Q e R, em milissegundos a partir de t = 0, são, respectivamente,
+
+A) 5, 8 e 9.
+B) 8, 9 e 5.
+C) 9, 7 e 8.
+D) 7, 8 e 9.
+E) 9, 8 e 5.

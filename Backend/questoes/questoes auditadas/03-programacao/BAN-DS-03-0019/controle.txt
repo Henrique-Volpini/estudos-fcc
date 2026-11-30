@@ -1,0 +1,16 @@
+ID: BAN-DS-03-0019
+Matéria: 03 - Programação
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/03-programacao.txt
+Tópico do conteúdo: operadores e precedência;
+Objetivo da questão: PHP: operador de coalescência nula
+Tarefa de origem: SIM-003
+Responsável pela elaboração: /root/elab_a
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0019/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0019/v01/gabarito-comentado.txt
+Pendências: nenhuma na elaboração; aguardando os três auditores de conformidade.
+Histórico:
+- 2026-11-30, v01, elaboração autoral concluída por /root/elab_a; fontes consultadas, resolução e análise individual de A a E documentadas; encaminhada à auditoria sem autoaprovação.

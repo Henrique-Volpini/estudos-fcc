@@ -1,0 +1,20 @@
+ID: BAN-DS-06-0012
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Microsserviços: compensação após transações locais confirmadas
+
+ENUNCIADO
+Um processo distribuído possui duas etapas, coordenadas por uma saga:
+
+1. Reservas confirma em seu banco uma reserva de limite.
+2. Ordens tenta registrar a solicitação em seu próprio banco, mas essa etapa falha definitivamente sem registrar a ordem.
+
+Cada serviço controla apenas a própria transação local; não há transação global, e a reserva confirmada não pode ser desfeita por ROLLBACK remoto. O negócio determina que uma solicitação sem ordem não pode manter o limite reservado.
+
+Nesse caso, a atuação compatível com a saga é
+
+A) enviar ROLLBACK ao banco de Ordens para cancelar também o commit já realizado no banco de Reservas.
+B) considerar a saga concluída com sucesso, pois a confirmação da primeira etapa torna dispensável a segunda.
+C) solicitar a Reservas uma operação compensatória que libere o limite e acompanhar sua conclusão.
+D) apagar o registro de falha do coordenador para que a reserva existente seja convertida em uma ordem.
+E) transferir a reserva para o banco de Ordens, convertendo as duas transações locais em uma única transação retroativa.

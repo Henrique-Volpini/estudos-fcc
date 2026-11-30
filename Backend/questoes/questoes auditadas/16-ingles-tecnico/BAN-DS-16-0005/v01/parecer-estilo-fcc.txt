@@ -1,0 +1,45 @@
+Simulado: SIM-003
+Questão: BAN-DS-16-0005
+Versão examinada: v01
+Responsável: /root/aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005/controle.txt
+- Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005/v01/questao.txt — v01, texto público.
+- Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0005/v01/gabarito-comentado.txt — v01, somente seção de referências de estilo.
+- Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt
+- Backend/Agents/conteudo/referencias-fcc/fontes.json
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/primeiras-observacoes-estilo.json
+
+PRIMEIRA LEITURA SEM GABARITO
+Texto técnico autoral em inglês seguido de pergunta de compreensão em português; alternativas são consequências textuais em português.
+Essa observação foi registrada antes da consulta às referências do elaborador. Não se resolveu a questão nem se procurou certificar a resposta.
+
+CRITÉRIOS EXAMINADOS
+- Sequência de leitura: atendida; primeira fase pública registrada individualmente antes da leitura adicional de estilo.
+- Identidade e origem da referência: atendidas dentro dos limites abaixo; exemplo efetivamente consultado, sem presumir que a lista do elaborador substitui sua leitura.
+- Tipo de comando e cenário: atendidos; No acervo TRT7/2009, Q128173 associa texto em inglês a comando de compreensão e cinco consequências em português. A imagem do texto associado e as alternativas foram consultadas; o texto de dashboard usa conteúdo inteiramente distinto e pede consequência de uma condição explícita.
+- Vocabulário, organização e alternativas: atendidos no escopo editorial; Texto técnico autoral em inglês seguido de pergunta de compreensão em português; alternativas são consequências textuais em português.
+- Formato particular: compreensão de língua inglesa comparada a questões de inglês do acervo TRT7/2009, sem usar isoladamente referência de conhecimento técnico.
+- Autoria e aplicação coerente dos traços: atendidas; não se identificou reprodução do texto ou dos dados dos exemplos consultados. Não se impôs formato universal, extensão fixa ou quota de modelos.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+- TRT da 7ª Região, Analista Judiciário — Tecnologia da Informação, 2009; identificador do acervo Q128173; caderno e página do PDF original indisponíveis.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota local: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; consulta web do próprio auditor em 30/11/2026, itens Q128171 e Q128173 e imagem associada https://s3.amazonaws.com/qcon-assets-production/images/provas/1238/Imagem%20003.jpg; cópia de inspeção em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg
+- Traço observado pelo auditor: Texto em inglês acompanhado de comando e cinco alternativas em português, com objetivo de compreensão da língua.
+- Comparação com esta questão: No acervo TRT7/2009, Q128173 associa texto em inglês a comando de compreensão e cinco consequências em português. A imagem do texto associado e as alternativas foram consultadas; o texto de dashboard usa conteúdo inteiramente distinto e pede consequência de uma condição explícita.
+- Limites: Identificador do acervo secundário não é numeração original. A consulta permite comparar competência, comando e alternativas, sem inventar caderno, página ou frequência atual. Os textos do simulado são autorais e distintos do texto jornalístico da referência.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma impeditiva neste perfil. A aprovação não substitui os demais auditores nem a responsabilidade técnica do elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA exclusivamente em ESTILO_FCC: a leitura individual e a comparação com os exemplos identificados sustentam a construção editorial descrita. Não se identificou defeito impeditivo de comando, cenário, estrutura ou aplicação dos traços da amostra. Não há certificação técnica do gabarito, das normas ou dos resultados.

@@ -1,0 +1,51 @@
+Simulado: SIM-003
+Questão: BAN-DS-11-0012
+Versão examinada: v01
+Responsável: /root/aud_pistas
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-11-30
+Resultado: REVISAR
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade em PISTAS_DE_RESPOSTA; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/publico-41-50.json: texto público do ID, sem gabarito, na primeira leitura.
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/controle.txt: conferência de ID e versão completa após a primeira leitura.
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/questao.txt: correspondência do texto público e identificação v01.
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/gabarito-comentado.txt: somente a letra do campo Gabarito proposto foi exposta ao auditor na segunda fase; resolução e comentários não foram usados para resolver a questão.
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/primeiras-observacoes-pistas.json: registro individual salvo antes da consulta às respostas.
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/letras-consultadas-pistas.json: letras consultadas posteriormente e conferência de integridade.
+
+PRIMEIRA LEITURA SEM GABARITO
+Pista favorecendo A antes de conhecer o gabarito: A é a única opção que propõe remover/tratar/limitar as três exposições. B, C, D e E declaram explicitamente manter as configurações problemáticas, usando intervenções de disponibilidade, validade de TLS, retenção ou paginação. Basta opor reduzir do comando a manter das quatro opções, sem discriminar mecanismos de hardening ou categoria OWASP. Achado impeditivo por conjunto de distratores sem ação pertinente ao objetivo.
+
+CRITÉRIOS EXAMINADOS
+- Explicação, comentário ou exemplo resolvido no texto público: atendido; não foi encontrado resultado antecipado ou comentário de correção.
+- Correspondência exclusiva de palavras, siglas ou construções: não atendido no conjunto do comando e dos distratores; ver ACHADO 01.
+- Concordância e encaixe gramatical: atendido; as cinco alternativas podem responder ao comando sem depender de concordância exclusiva de uma opção.
+- Tratamento editorial singular, precisão ou detalhamento: não atendido no conjunto; A recebe a única intervenção voltada a reduzir as exposições, enquanto os quatro distratores explicitam preservá-las. A conclusão não se baseia apenas em comprimento.
+- Relação dos distratores com o comando e independência entre opções: não atendido; os quatro distratores mantêm as exposições e deslocam a ação para objetivos de disponibilidade, validade de certificado, retenção ou paginação. Ver ACHADO 01.
+- Marcas de correção, rótulos, comentários, formatação e metadados expostos: atendido; nenhum identificador público marca uma opção como resposta. Identificação de rastreamento e campos internos não foram tratados como enunciado.
+- Negação/EXCEÇÃO e composição das opções: não aplicável como comando negativo; o item não pede a INCORRETA nem uma EXCEÇÃO. Negativas presentes nas alternativas ou condições do cenário foram examinadas sem presumir defeito por sua presença.
+
+SEGUNDA FASE — COMPARAÇÃO COM O GABARITO PROPOSTO
+Letra declarada pelo elaborador: A.
+A alternativa favorecida na observação anterior era A; coincide com a letra declarada. A constatação é textual e não certifica que A esteja tecnicamente correta.
+
+ACHADO 01
+Localização e trecho: comando “reduzir diretamente essas exposições”; B “mantendo os mesmos exemplos, credenciais e mensagens”; C “mantendo as configurações encontradas”; D “mantendo as mensagens detalhadas”; E “mantendo a conta administrativa e os exemplos”. A é a única opção com remover/tratar/limitar.
+Problema: os quatro distratores declaram conservar as exposições que o comando manda reduzir e deslocam a intervenção para outras finalidades. Só A recebe uma ação editorialmente apresentada como tratamento das exposições.
+Efeito: é possível favorecer A apenas por opor reduzir a manter, sem distinguir práticas de configuração de segurança ou aplicar o conteúdo da categoria A05:2021. Não se trata apenas de uma opção mais longa ou de repetição isolada de termo.
+Ajuste solicitado: revisar o conjunto de distratores para apresentar condutas pertinentes de configuração/hardening e comparáveis à candidata a resposta, retirando as declarações de manutenção das exposições que tornam a eliminação automática. O elaborador deve decidir o texto e conferir novamente todas as alternativas e justificativas em nova versão; este parecer não altera nem escolhe o gabarito.
+Evidência: a observação individual registrada antes do acesso à letra já apontava A por essa oposição textual; a consulta posterior mostrou A como resposta proposta.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: este perfil não realizou comparação com provas FCC; essa avaliação cabe ao auditor de ESTILO_FCC.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+ACHADO 01: reformular os distratores de 11-0012 em nova versão e submeter novamente ao perfil.
+
+JUSTIFICATIVA DA DECISÃO
+REVISAR: o achado textual demonstrado oferece vantagem à alternativa A pelo conjunto de distratores, impedindo concluir a independência da resposta em relação a pistas de construção. A decisão vale somente para PISTAS_DE_RESPOSTA.
+
+SHA256 dos textos examinados: 5795debc711f4610bb065c395bec9412c472deda10bb9abb6cfdc9983f816d29

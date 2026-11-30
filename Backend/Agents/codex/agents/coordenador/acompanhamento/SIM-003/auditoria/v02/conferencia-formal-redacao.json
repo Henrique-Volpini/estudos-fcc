@@ -1,0 +1,38 @@
+[
+  {
+    "id": "BAN-DS-04-0018",
+    "versao": "v02",
+    "resultado": "APROVADA",
+    "criteriosExaminados": 12,
+    "respostaAosApontamentos": "O comentário B agora diz “a relação Equipamento omite codModelo” e nomeia nomeModelo em seguida. O atributo omitido e a relação de origem ficaram explícitos, eliminando a referência ambígua ao código do equipamento. Enunciado e opções foram reavaliados integralmente, embora não tenham mudado.",
+    "gabaritoDeclarado": "A",
+    "sha256Textos": "595fe8362122d95c2b2f10b0d5e572928d122cc95cf5555a3f6aeb61baf0fa5b"
+  },
+  {
+    "id": "BAN-DS-05-0011",
+    "versao": "v02",
+    "resultado": "APROVADA",
+    "criteriosExaminados": 12,
+    "respostaAosApontamentos": "O novo comando solicita o conteúdo completo da lista de pares. A construção se aplica igualmente às cinco listas, independentemente da quantidade de entradas, e resolve a discordância apontada por redação e pelo parecer complementar de pistas. O formulário, as opções e os comentários foram novamente lidos.",
+    "gabaritoDeclarado": "E",
+    "sha256Textos": "88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49"
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "versao": "v02",
+    "resultado": "APROVADA",
+    "criteriosExaminados": 12,
+    "respostaAosApontamentos": "Enunciado e cinco conjuntos de medidas foram reescritos; todos tratam de configuração, credenciais e erros com forma comparável. A resposta à revisão identifica o achado de pistas e descreve suas alterações. Resolução e comentários atuais se referem às novas opções, sem resquício do conjunto anterior.",
+    "gabaritoDeclarado": "A",
+    "sha256Textos": "034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e"
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "versao": "v02",
+    "resultado": "APROVADA",
+    "criteriosExaminados": 12,
+    "respostaAosApontamentos": "Novo cenário de falhas persistentes de esquema, limite de tentativas, DLQ e investigação. A resposta registra o pedido de cobertura da coordenação e a preservação da versão anterior. Resolução e comentários atuais correspondem ao novo cenário; não há remissão residual à cobrança 782 ou ao registro atômico da v01.",
+    "gabaritoDeclarado": "B",
+    "sha256Textos": "ab18dac28f73fd8288a578d781935e37c69c2f8c2fdf7c2f4a21acede19cd914"
+  }
+]

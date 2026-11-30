@@ -1,0 +1,15 @@
+ID: BAN-DS-08-0006
+Versão: v01
+Matéria: Sistemas Operacionais
+Tópico: Virtualização de servidores e containers: compartilhamento de kernel
+
+ENUNCIADO
+Em um servidor Linux, uma equipe compara duas alternativas: executar dois containers Linux convencionais diretamente no mesmo host, sem isolamento baseado em hipervisor, ou executar duas máquinas virtuais completas, cada qual com seu sistema operacional convidado.
+
+Quanto ao kernel utilizado pelos ambientes, é correto afirmar que
+
+A) os containers possuem kernels próprios, enquanto as máquinas virtuais utilizam obrigatoriamente o kernel do host.
+B) os containers e as máquinas virtuais utilizam o kernel do host, diferindo apenas no formato de suas imagens de disco.
+C) os containers compartilham o kernel do host, enquanto cada máquina virtual executa o kernel de seu sistema convidado.
+D) os containers compartilham entre si um kernel incluído na imagem, enquanto cada máquina virtual utiliza o kernel do host.
+E) os containers executam um kernel por aplicação, enquanto as máquinas virtuais compartilham o kernel de um único convidado.

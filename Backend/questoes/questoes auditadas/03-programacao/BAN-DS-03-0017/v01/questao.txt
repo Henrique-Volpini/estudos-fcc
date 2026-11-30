@@ -1,0 +1,32 @@
+ID: BAN-DS-03-0017
+Versão: v01
+Matéria: Programação
+Tópico: C#: implementação explícita de interfaces
+
+ENUNCIADO
+Em C# 12 com .NET 8, considere o programa:
+
+using System;
+
+interface ILeitura {
+    int Ler();
+}
+class Caixa : ILeitura {
+    public int Ler() => 7;
+    int ILeitura.Ler() => 3;
+}
+class Programa {
+    static void Main() {
+        Caixa c = new Caixa();
+        ILeitura i = c;
+        Console.Write($"{c.Ler()}:{i.Ler()}");
+    }
+}
+
+A saída produzida é
+
+A) 7:3
+B) 3:7
+C) 7:7
+D) 3:3
+E) O programa não compila por declarar as duas implementações de Ler.

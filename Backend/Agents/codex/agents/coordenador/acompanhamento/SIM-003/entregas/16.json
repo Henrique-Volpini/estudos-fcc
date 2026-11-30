@@ -1,0 +1,122 @@
+{
+  "elaborador": "16",
+  "responsavel": "/root/elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-16-0005",
+      "numero": 49,
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: condição e consequência em texto autoral sobre cache",
+      "versao": "v01",
+      "enunciado": "Considere o texto autoral abaixo.\n\nThe dashboard keeps a local copy of the latest report. Unless the operator selects Refresh, the dashboard will continue to show that copy, even if a newer report is available on the server. Selecting Refresh requests the newer report; it does not change the report stored on the server.\n\nDe acordo com o texto, se o operador não selecionar Refresh, o painel",
+      "alternativas": {
+        "A": "continuará exibindo a cópia local, mesmo que exista um relatório mais recente no servidor.",
+        "B": "solicitará o relatório mais recente assim que o servidor o disponibilizar.",
+        "C": "deixará de mostrar a cópia local quando o servidor receber um relatório novo.",
+        "D": "substituirá o relatório do servidor pela cópia que estiver armazenada localmente.",
+        "E": "exibirá a cópia local apenas depois de solicitar o relatório mais recente."
+      },
+      "gabarito": "A",
+      "resolucao": "Unless introduz a condição de exceção: o painel continua mostrando a cópia local se não ocorrer a seleção de Refresh. A expressão even if acrescenta que a disponibilidade de relatório novo no servidor não altera essa consequência. A última frase distingue solicitar uma versão nova de modificar o relatório no servidor. A leitura decorre inteiramente do texto, sem exigir conhecimento prévio de implementação de cache.",
+      "justificativas": {
+        "A": "Atende: expressa a consequência da ausência de Refresh e preserva a concessão indicada por even if.",
+        "B": "Não atende: atribui atualização automática ao painel; o texto vincula a solicitação à seleção de Refresh.",
+        "C": "Não atende: contradiz will continue to show that copy, inclusive quando houver versão mais recente.",
+        "D": "Não atende: o texto afirma que a solicitação não altera o relatório armazenado no servidor.",
+        "E": "Não atende: transforma a solicitação de relatório novo em condição da exibição local, relação que não aparece no texto."
+      },
+      "fontes": [
+        {
+          "titulo": "Merriam-Webster — unless",
+          "url": "https://www.merriam-webster.com/dictionary/unless",
+          "localizador": "Conjunction, sentido except on the condition that e except under the circumstances that. Aplicação ao período autoral; texto técnico fictício redigido pelo elaborador. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT7/2009, Analista Judiciário — TI, acervo Qconcursos",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "Questão do acervo Q128173; caderno e página originais indisponíveis. Comando de compreensão em português a partir de texto inglês, com cinco consequências possíveis. Aplicação: identificar a consequência de uma condição negativa explícita; texto de cache integralmente autoral. Consulta efetiva em 30/11/2026. Nota: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2009,
+          "caderno": "não disponível no acervo consultado",
+          "questao": "Q128173",
+          "pagina": "não disponível no acervo consultado",
+          "origem": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota local: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt",
+          "caracteristicaAplicada": "Comando de compreensão em português a partir de texto inglês, com cinco consequências possíveis. Aplicação: identificar a consequência de uma condição negativa explícita; texto de cache integralmente autoral.",
+          "limites": "Identificador do acervo Qconcursos; não se confunde com numeração original. Exemplos reais de comando e alternativas consultados em 30/11/2026; nenhum texto ou alternativa foi reproduzido."
+        }
+      ],
+      "topicoConteudo": "INGLÊS TÉCNICO.",
+      "objetivo": "Inglês técnico: condição e consequência em texto autoral sobre cache"
+    },
+    {
+      "id": "BAN-DS-16-0006",
+      "numero": 50,
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: significado contextual de termo em texto autoral sobre logs",
+      "versao": "v01",
+      "enunciado": "Considere o texto autoral abaixo.\n\nWhen the monitoring tool reaches its storage limit, it removes the oldest routine messages. However, it retains messages marked as critical until a reviewer closes the incident. These retained messages remain available for investigation even when newer routine messages have already been removed.\n\nNo contexto, o verbo retains significa",
+      "alternativas": {
+        "A": "classifica como rotineiras.",
+        "B": "transfere para o revisor.",
+        "C": "elimina por antiguidade.",
+        "D": "mantém armazenadas.",
+        "E": "reescreve com dados novos."
+      },
+      "gabarito": "D",
+      "resolucao": "O contraste com removes, introduzido por However, e a informação de que as mensagens continuam disponíveis para investigação mostram que retains significa conserva ou mantém. O texto distingue a remoção por limite de armazenamento da manutenção de mensagens críticas até o encerramento pelo revisor. Não afirma que as mensagens são transferidas ao revisor, reclassificadas ou reescritas.",
+      "justificativas": {
+        "A": "Não atende: critical identifica a classificação já atribuída; retains não significa converter essas mensagens em rotineiras.",
+        "B": "Não atende: o revisor encerra o incidente, mas não é indicado como destino de uma transferência de mensagens.",
+        "C": "Não atende: eliminação contraria remain available e a oposição introduzida por However.",
+        "D": "Atende: mantém armazenadas corresponde ao sentido contextual de conservar as mensagens disponíveis.",
+        "E": "Não atende: a chegada de mensagens novas não indica alteração do conteúdo das mensagens críticas."
+      },
+      "fontes": [
+        {
+          "titulo": "Merriam-Webster — retain",
+          "url": "https://www.merriam-webster.com/dictionary/retain",
+          "localizador": "Transitive verb, sentidos to keep in possession or use e to keep in mind or memory; aplica-se aqui o de conservar, apoiado pelo contexto autoral. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT7/2009, Analista Judiciário — TI, acervo Qconcursos",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "Questão do acervo Q128171; caderno e página originais indisponíveis. Pergunta em português sobre o significado contextual de verbo presente em texto inglês, com cinco alternativas em português. Aplicação: inferir retains por contraste e pela continuidade da disponibilidade dos registros; texto autoral. Consulta efetiva em 30/11/2026. Nota: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2009,
+          "caderno": "não disponível no acervo consultado",
+          "questao": "Q128171",
+          "pagina": "não disponível no acervo consultado",
+          "origem": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota local: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt",
+          "caracteristicaAplicada": "Pergunta em português sobre o significado contextual de verbo presente em texto inglês, com cinco alternativas em português. Aplicação: inferir retains por contraste e pela continuidade da disponibilidade dos registros; texto autoral.",
+          "limites": "Identificador do acervo Qconcursos; não se confunde com numeração original. Exemplos reais de comando e alternativas consultados em 30/11/2026; nenhum texto ou alternativa foi reproduzido."
+        }
+      ],
+      "topicoConteudo": "INGLÊS TÉCNICO.",
+      "objetivo": "Inglês técnico: significado contextual de termo em texto autoral sobre logs"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+ID: BAN-DS-03-0019
+Versão: v01
+Matéria: Programação
+Tópico: PHP: operador de coalescência nula
+
+ENUNCIADO
+Em PHP 8.2, considere o código:
+
+<?php
+$cfg = ["limite" => 0, "modo" => null];
+echo ($cfg["limite"] ?? 9) . ":";
+echo ($cfg["modo"] ?? "P") . ":";
+echo ($cfg["ausente"] ?? "X");
+?>
+
+O texto exibido pelas instruções echo é
+
+A) 9:P:X
+B) 0:P:X
+C) 0::X
+D) 9::X
+E) 0:P:

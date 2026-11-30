@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-07-0008",
+    "numero": 31,
+    "versao": "v01",
+    "enunciado": "Uma imagem é construída com Docker a partir do Dockerfile abaixo, em um único estágio.\n\nFROM node:22-alpine\nWORKDIR /app\nCOPY package.json package-lock.json ./\nRUN npm ci\nCOPY src/ ./src/\nRUN npm run build\n\nEntre duas construções, somente o conteúdo de um arquivo em src/ é alterado. A imagem base permanece exatamente a mesma, os dois arquivos de dependências não mudam, o cache anterior está disponível e nenhuma opção de desativação de cache é usada. Não há outras entradas de construção.\n\nNessas condições,",
+    "alternativas": {
+      "A": "o cache de RUN npm ci é invalidado, mas o de COPY src/ pode ser reutilizado porque o caminho de origem permanece igual.",
+      "B": "o cache de todas as instruções é invalidado, pois uma mudança no contexto afeta também as instruções anteriores a ela.",
+      "C": "o cache de COPY src/ permanece válido, mas o de RUN npm run build é invalidado porque comandos RUN não admitem cache.",
+      "D": "o cache de RUN npm ci pode ser reutilizado, enquanto COPY src/ e a instrução RUN posterior precisam produzir novas camadas.",
+      "E": "o cache das duas instruções RUN pode ser reutilizado, pois seus textos não mudaram, apesar da alteração na camada intermediária."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0009",
+    "numero": 32,
+    "versao": "v01",
+    "enunciado": "Uma implantação canário encaminha 5% das requisições para uma versão candidata. A política exige, para ampliar o tráfego, taxa de erros de no máximo 0,5% e latência p95 de no máximo 300 ms na candidata. Se qualquer limite for ultrapassado, a candidata deve ser retirada do tráfego. A janela de observação já foi considerada suficiente e representativa.\n\nNa janela, a versão de controle recebeu 10.000 requisições, com 10 erros e p95 de 240 ms; a candidata recebeu 500 requisições, com 10 erros e p95 de 270 ms.\n\nAplicando exclusivamente essa política, a decisão correta é",
+    "alternativas": {
+      "A": "retirar a candidata do tráfego, pois sua taxa de erros é 2%, superior ao limite, embora a latência esteja dentro do permitido.",
+      "B": "ampliar a candidata, pois a quantidade absoluta de erros é igual à do controle e a latência está dentro do permitido.",
+      "C": "ampliar a candidata, pois sua taxa de erros é 0,2% e ambas as métricas atendem aos limites de promoção.",
+      "D": "retirar a candidata do tráfego, pois sua taxa de erros é 0,1%, mas sua latência p95 excede 300 ms.",
+      "E": "manter a candidata em 5%, pois a taxa conjunta de erros das duas versões é inferior a 0,5%."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0005",
+    "numero": 33,
+    "versao": "v01",
+    "enunciado": "Um escalonador utiliza Round Robin com quantum de 2 ms, uma única CPU e custo de troca de contexto nulo. Os processos P, Q e R chegam em t = 0, entram nessa ordem na fila e precisam, respectivamente, de 5, 3 e 1 ms de CPU. Não realizam entrada/saída, não chegam outros processos e um processo não concluído volta ao final da fila ao esgotar o quantum.\n\nOs instantes de conclusão de P, Q e R, em milissegundos a partir de t = 0, são, respectivamente,",
+    "alternativas": {
+      "A": "5, 8 e 9.",
+      "B": "8, 9 e 5.",
+      "C": "9, 7 e 8.",
+      "D": "7, 8 e 9.",
+      "E": "9, 8 e 5."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0006",
+    "numero": 34,
+    "versao": "v01",
+    "enunciado": "Em um servidor Linux, uma equipe compara duas alternativas: executar dois containers Linux convencionais diretamente no mesmo host, sem isolamento baseado em hipervisor, ou executar duas máquinas virtuais completas, cada qual com seu sistema operacional convidado.\n\nQuanto ao kernel utilizado pelos ambientes, é correto afirmar que",
+    "alternativas": {
+      "A": "os containers possuem kernels próprios, enquanto as máquinas virtuais utilizam obrigatoriamente o kernel do host.",
+      "B": "os containers e as máquinas virtuais utilizam o kernel do host, diferindo apenas no formato de suas imagens de disco.",
+      "C": "os containers compartilham o kernel do host, enquanto cada máquina virtual executa o kernel de seu sistema convidado.",
+      "D": "os containers compartilham entre si um kernel incluído na imagem, enquanto cada máquina virtual utiliza o kernel do host.",
+      "E": "os containers executam um kernel por aplicação, enquanto as máquinas virtuais compartilham o kernel de um único convidado."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0007",
+    "numero": 35,
+    "versao": "v01",
+    "enunciado": "Um host H tem IPv4 192.0.2.10/24 e gateway padrão 192.0.2.1 em uma LAN Ethernet. Ele deve enviar um datagrama IPv4 ao servidor 198.51.100.20, situado em outra rede. A tabela de rotas seleciona o gateway informado; não há outra rota, NAT, proxy ARP ou túnel. A entrada ARP do gateway está ausente e H já conhece o endereço IP do servidor.\n\nPara a transmissão do primeiro quadro de dados nessa LAN, H deve",
+    "alternativas": {
+      "A": "resolver por ARP o MAC de 198.51.100.20 e usar esse MAC como destino do quadro, preservando o IP final do servidor.",
+      "B": "resolver por ARP o MAC de 192.0.2.1 e substituir o IP de destino do datagrama por 192.0.2.1.",
+      "C": "consultar o DNS para obter o MAC de 192.0.2.1 e preservar 198.51.100.20 como IP de destino do datagrama.",
+      "D": "resolver por ARP o MAC de 192.0.2.1 e usar esse MAC no quadro, preservando 198.51.100.20 como IP de destino.",
+      "E": "usar o MAC de broadcast no quadro de dados e manter esse endereço de enlace como destino até a rede remota."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0008",
+    "numero": 36,
+    "versao": "v01",
+    "enunciado": "Em uma conexão TCP já estabelecida, o receptor espera o byte de número de sequência 4000. Ele recebe integralmente, sem lacunas ou duplicações, dois segmentos de dados: o primeiro começa em 4000 e transporta 600 bytes; o segundo começa em 4600 e transporta 300 bytes. Não há SYN nem FIN nesses segmentos.\n\nAo reconhecer cumulativamente todos esses dados, o valor do campo Acknowledgment Number enviado pelo receptor é",
+    "alternativas": {
+      "A": "4900.",
+      "B": "4899.",
+      "C": "4600.",
+      "D": "900.",
+      "E": "4002."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0009",
+    "numero": 37,
+    "versao": "v01",
+    "enunciado": "Uma aplicação envia dois registros, cada um em um datagrama UDP distinto. O receptor dispõe de buffers suficientes para receber cada datagrama integralmente. Não há, na aplicação, confirmação, retransmissão, numeração ou reordenação dos registros.\n\nQuanto ao serviço oferecido pelo UDP, é correto afirmar que",
+    "alternativas": {
+      "A": "os dois registros são convertidos em fluxo de bytes, e o receptor deve reconstruir os limites usando separadores da aplicação.",
+      "B": "os limites dos datagramas são preservados, mas a aplicação pode precisar tratar perda, duplicação ou chegada fora de ordem.",
+      "C": "os limites dos datagramas são preservados, e o protocolo retransmite os registros cujo recebimento não foi confirmado.",
+      "D": "os registros são entregues na ordem de envio, mas o protocolo pode reuni-los em um único datagrama na recepção.",
+      "E": "os registros são entregues uma única vez, mas a aplicação deve confirmar cada um para liberar a conexão UDP."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0005",
+    "numero": 38,
+    "versao": "v01",
+    "enunciado": "Um enlace deve adequar rajadas de tráfego a um perfil de taxa contratado. Foram avaliadas duas configurações: I mantém temporariamente pacotes excedentes em um buffer, liberando-os depois na taxa permitida; II descarta imediatamente os pacotes classificados como excedentes, sem aguardar sua conformação. Considere que o buffer de I tem capacidade suficiente durante a rajada analisada.\n\nAs configurações I e II correspondem, respectivamente, a",
+    "alternativas": {
+      "A": "policing e shaping, sendo I responsável por descartar e II por retardar o tráfego excedente.",
+      "B": "classificação e marcação, sendo I responsável por escolher a fila e II por modificar o campo DSCP.",
+      "C": "shaping e marcação, sendo I responsável por retardar e II por alterar a prioridade do tráfego.",
+      "D": "policing e classificação, sendo I responsável por limitar a taxa e II por escolher a classe de serviço.",
+      "E": "shaping e policing, sendo I responsável por retardar e II por descartar o tráfego excedente."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0006",
+    "numero": 39,
+    "versao": "v01",
+    "enunciado": "Uma instituição precisa de dois serviços de e-mail. O primeiro deve transferir mensagens entre servidores de correio. O segundo deve permitir que o cliente de um usuário consulte e manipule pastas e sinalizadores de mensagens mantidas no servidor, preservando a possibilidade de sincronização entre dispositivos.\n\nOs protocolos adequados para o primeiro e o segundo serviço são, respectivamente,",
+    "alternativas": {
+      "A": "IMAP e SMTP.",
+      "B": "SMTP e DNS.",
+      "C": "SMTP e IMAP.",
+      "D": "POP3 e SMTP.",
+      "E": "IMAP e POP3."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0009",
+    "numero": 40,
+    "versao": "v01",
+    "enunciado": "Uma aplicação HTTPS é publicada atrás de um firewall que, no cenário, decide permitir ou bloquear conexões apenas por endereços IP, portas e protocolo de transporte. Uma conexão permitida pode conter um parâmetro HTTP com padrão de ataque à aplicação. A equipe deseja inspecionar o conteúdo das requisições web antes de encaminhá-las ao backend, com acesso autorizado ao HTTP decifrado.\n\nA medida que acrescenta esse controle ao cenário é",
+    "alternativas": {
+      "A": "restringir no firewall a porta de destino a 443, passando a considerar o parâmetro HTTP na mesma regra de transporte.",
+      "B": "posicionar e configurar um WAF para examinar as requisições HTTP e aplicar regras sobre seus parâmetros, mantendo os controles de rede.",
+      "C": "substituir o firewall por um resolvedor DNS filtrante, usando o nome da aplicação para decidir sobre o conteúdo de cada parâmetro.",
+      "D": "ampliar o prazo de validade do certificado TLS, permitindo que o firewall infira o conteúdo dos parâmetros pela identidade do servidor.",
+      "E": "registrar no servidor a porta TCP de origem do cliente, usando esse número como representação do conteúdo dos parâmetros recebidos."
+    }
+  }
+]

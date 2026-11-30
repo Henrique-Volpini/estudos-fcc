@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0016
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+A exceção explícita seleciona o catch. A expressão de retorno n++ produz o valor 4 e deixa n igual a 5. Antes de concluir o retorno, o finally soma 3 a n, que passa a 8, e imprime 8:. Como o finally termina normalmente, continua o retorno já determinado, de valor 4. O main o imprime, formando 8:4.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: ignora o incremento de n++ ao calcular o n usado no finally; ele já é 5 antes da soma de 3.
+B) Não atende: o finally modifica n, mas não recalcula a expressão de retorno já avaliada no catch.
+C) Não atende: o finally imprime antes de calcular() devolver o controle ao print do main, e o valor retornado é 4.
+D) Não atende: ignora os efeitos do incremento e da soma que antecedem a impressão no finally.
+E) Atende: o finally imprime 8: e, em seguida, o main imprime o valor 4 reservado pelo return.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle — Java Language Specification, Java SE 21. https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.20.2 Seções 14.17 Return e 14.20.2: execução de catch e finally, expressão de retorno avaliada antes da execução do finally que termina normalmente. Consulta efetiva em 30/11/2026.
+- Oracle — Java Language Specification, Java SE 21, capítulo 15. https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.14.2 Seção 15.14.2: valor da expressão pós-incremento é o valor anterior da variável; incremento posterior à obtenção desse valor. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico e cinco resultados escritos com estrutura semelhante. Aplicação autoral: programa pequeno, comando para saída e alternativas com dois números na mesma notação. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e cinco resultados escritos com estrutura semelhante. Aplicação autoral: programa pequeno, comando para saída e alternativas com dois números na mesma notação.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

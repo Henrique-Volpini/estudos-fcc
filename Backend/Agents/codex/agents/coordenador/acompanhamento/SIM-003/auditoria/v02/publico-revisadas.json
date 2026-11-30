@@ -1,0 +1,54 @@
+[
+  {
+    "id": "BAN-DS-04-0018",
+    "numero": 20,
+    "versao": "v02",
+    "enunciado": "Considere a relação Equipamento(idEquipamento, codModelo, nomeModelo, idSetor), já em primeira forma normal. Sua única chave candidata é idEquipamento. As dependências funcionais não triviais são geradas por:\n\nidEquipamento → codModelo, idSetor\ncodModelo → nomeModelo\n\nCada equipamento pertence a um único modelo e a um único setor; modelos diferentes podem ter o mesmo nome. Deseja-se eliminar a repetição do nome de um modelo entre seus equipamentos, mantendo o vínculo de cada equipamento com seu modelo e seu setor.\n\nA decomposição que atende a esse objetivo e coloca as relações resultantes em terceira forma normal, sem introduzir novos atributos, é",
+    "alternativas": {
+      "A": "Equipamento(idEquipamento, codModelo, idSetor) e Modelo(codModelo, nomeModelo).",
+      "B": "Equipamento(idEquipamento, nomeModelo, idSetor) e Modelo(codModelo, nomeModelo).",
+      "C": "Equipamento(idEquipamento, codModelo, nomeModelo) e Lotacao(idEquipamento, idSetor).",
+      "D": "Equipamento(idEquipamento, idSetor) e Modelo(codModelo, nomeModelo).",
+      "E": "Equipamento(idEquipamento, codModelo) e Descricao(idEquipamento, nomeModelo, idSetor)."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0011",
+    "numero": 21,
+    "versao": "v02",
+    "enunciado": "Uma página HTML contém o formulário abaixo:\n\n<form action=\"/cadastro\" method=\"post\">\n  <input type=\"text\" name=\"conta\" value=\"17\" readonly>\n  <input type=\"text\" name=\"perfil\" value=\"interno\" disabled>\n  <input type=\"text\" value=\"observacao\">\n  <button type=\"submit\">Enviar</button>\n</form>\n\nO usuário aciona Enviar. Não há JavaScript, outros controles nem alterações nos valores. Assinale a alternativa que apresenta o conteúdo completo da lista de pares nome/valor construída nessa submissão segundo as regras HTML.",
+    "alternativas": {
+      "A": "conta=17 e perfil=interno, apenas.",
+      "B": "perfil=interno, apenas.",
+      "C": "conta=17 e text=observacao, apenas.",
+      "D": "conta=17, perfil=interno e text=observacao.",
+      "E": "conta=17, apenas."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "numero": 43,
+    "versao": "v02",
+    "enunciado": "Uma revisão encontra, em produção, aplicações de exemplo acessíveis, uma conta administrativa necessária que ainda utiliza a credencial padrão e respostas de erro que divulgam a pilha de execução a usuários comuns. A instituição prepara uma configuração de segurança repetível para homologação e produção, conforme as recomendações de prevenção da categoria A05:2021 do OWASP Top 10.\n\nO conjunto de medidas que atende a essas recomendações é",
+    "alternativas": {
+      "A": "excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "B": "excluir os exemplos do pacote de produção, adotar uma credencial administrativa comum aos dois ambientes e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "C": "desativar a listagem dos diretórios de exemplos, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "D": "excluir os exemplos do pacote de produção, alterar o nome de login da conta administrativa e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "E": "excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar os detalhes da pilha de execução aos clientes que já estejam autenticados."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "numero": 45,
+    "versao": "v02",
+    "enunciado": "Uma aplicação utiliza uma fila gerenciada e observa mensagens com um esquema de dados que os consumidores não conseguem interpretar. Essas mensagens continuam falhando mesmo quando os consumidores estão saudáveis; as demais são processadas normalmente. Não há dependência de ordem entre as mensagens. O serviço permite configurar um limite de tentativas e uma fila de mensagens mortas (dead-letter queue — DLQ).\n\nA equipe quer limitar o esforço gasto nas falhas persistentes, dar continuidade às demais mensagens e preservar informações para investigar a causa e, quando viável, reprocessar as rejeitadas. A política adequada é",
+    "alternativas": {
+      "A": "configurar retenção curta na fila principal e alerta de expiração, usando o vencimento das mensagens como condição para iniciar a investigação do conteúdo rejeitado.",
+      "B": "configurar limite de tentativas e DLQ com retenção e alerta, analisar as mensagens isoladas e seus logs e autorizar o reprocessamento depois de tratar a causa da rejeição.",
+      "C": "configurar DLQ e uma rotina de retorno contínuo à fila principal, usando cada retorno como nova oportunidade de os mesmos consumidores interpretarem o esquema recebido.",
+      "D": "configurar DLQ com retenção e alerta, interpretar a transferência como sucesso da operação de negócio e liberar as mensagens para descarte assim que o alerta for emitido.",
+      "E": "configurar mais consumidores na fila principal e ampliar as tentativas, usando a distribuição da carga como medida para eliminar as falhas de compatibilidade do esquema."
+    }
+  }
+]

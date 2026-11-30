@@ -1,0 +1,15 @@
+ID: BAN-DS-12-0006
+Versão: v01
+Matéria: Computação em nuvem
+Tópico: Serviços gerenciados de mensageria e responsabilidades da aplicação
+
+ENUNCIADO
+Uma aplicação usa uma fila gerenciada cujo contrato prevê entrega de mensagens pelo menos uma vez, sem garantia de entrega única. Um consumidor registra a cobrança identificada por operação 782, mas falha antes de confirmar a mensagem; depois, a mesma mensagem é entregue novamente. O contrato não inclui uma transação distribuída entre a fila e o banco de cobranças.
+
+Para evitar uma segunda cobrança nessa situação, a aplicação deve
+
+A) confirmar cada mensagem antes de processá-la, transferindo ao provedor a responsabilidade por recuperar uma cobrança ainda não registrada.
+B) implementar processamento idempotente, associando a identidade da operação ao registro persistente de sua efetivação de forma atômica.
+C) eliminar a identidade da operação na reentrega, para que o consumidor trate o evento como uma nova cobrança independente.
+D) confiar na condição de serviço gerenciado, interpretando a nova entrega como prova de que a cobrança anterior foi desfeita.
+E) proibir novas leituras da fila após qualquer falha, deixando ao provedor a decisão de quais registros de negócio devem ser cobrados.

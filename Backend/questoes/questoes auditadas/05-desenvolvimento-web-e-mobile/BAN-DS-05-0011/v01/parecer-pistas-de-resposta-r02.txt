@@ -1,0 +1,46 @@
+Simulado: SIM-003
+Questão: BAN-DS-05-0011
+Versão examinada: v01
+Responsável: /root/aud_pistas
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-11-30
+Resultado: REVISAR
+Parecer anterior substituído: Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-pistas-de-resposta.txt
+Escopo: avaliação de conformidade em PISTAS_DE_RESPOSTA; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/questao.txt, v01: nova conferência do comando e das cinco alternativas.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/controle.txt: identificação e versão v01.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/gabarito-comentado.txt: apenas letra do gabarito proposto, já consultada na segunda fase original.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-pistas-de-resposta.txt: parecer preservado, agora substituído por este complemento.
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/primeiras-observacoes-pistas.json: observação inicial preservada.
+
+PRIMEIRA LEITURA SEM GABARITO
+A observação original, registrada antes da consulta à letra, não havia identificado vantagem textual. Ela permanece preservada no arquivo de primeiras observações e no parecer anterior. O achado deste complemento foi percebido após a segunda fase, em reexame independente provocado por mensagem do auditor /root/aud_redacao sobre o singular do comando. Não se apresenta essa observação posterior como leitura cega.
+
+CRITÉRIOS EXAMINADOS
+- Explicação, comentário ou exemplo resolvido: atendido; não há resultado antecipado.
+- Correspondência exclusiva de palavras ou siglas: atendido; nenhuma chave lexical independente identificada.
+- Concordância gramatical: não atendido; o comando singular é incluído restringe o encaixe das opções com múltiplos pares. Ver ACHADO 01.
+- Tratamento editorial singular: não atendido quanto ao encaixe de cardinalidade; B/E têm um par e A/C/D têm mais de um. Não se trata de tamanho ou precisão técnica.
+- Relação e eliminação dos distratores: não atendido no ponto gramatical; três opções podem ser descartadas pela forma do comando em vez de pelo conhecimento de submissão de formulários.
+- Marcas, rótulos, comentários ou metadados expostos: atendido; não há marca de correção.
+- Comando negativo/EXCEÇÃO: não aplicável; o comando é positivo.
+
+ACHADO 01
+Localização e trecho: final do enunciado, “é incluído”; A enumera conta=17 e perfil=interno; C enumera conta=17 e text=observacao; D enumera três pares. B e E apresentam apenas um par.
+Problema: o comando flexiona a inclusão no singular, mas três alternativas são sujeitos compostos que exigiriam flexão plural. Não há no texto uma expressão como o conjunto que torne todos os conteúdos singulares.
+Efeito: a leitura por concordância permite eliminar A, C e D e restringir a decisão a B/E sem saber quais controles HTML participam da submissão. A consulta da letra E, feita antes deste complemento, mostra que a resposta proposta está no subconjunto favorecido, sem certificar sua correção técnica.
+Ajuste solicitado: reformular o comando com uma construção que aceite igualmente um ou vários pares nome/valor. O elaborador deve preservar ou rever o restante conforme sua responsabilidade e entregar nova versão com resposta ao achado. O auditor não reescreve a questão nem escolhe seu gabarito.
+Evidência: oposição observável entre o singular da locução verbal e os três sujeitos compostos das alternativas. A dúvida foi comunicada pelo auditor de redação e confirmada por reexame do texto público.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável ao perfil PISTAS_DE_RESPOSTA.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+ACHADO 01: neutralizar a concordância do comando quanto à quantidade de pares e submeter nova versão à auditoria.
+
+JUSTIFICATIVA DA DECISÃO
+REVISAR: o achado complementar de concordância favorece um subconjunto de alternativas por construção textual. Este parecer substitui a aprovação anterior do mesmo perfil na v01. Não certifica conteúdo nem altera os resultados de outros perfis.
+
+SHA256 dos textos examinados: 5f4203843c9d7b5c19eae53401dd4d21069044fd3d396ef53548367ad28c001f

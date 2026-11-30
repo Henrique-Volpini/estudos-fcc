@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0006
+Versão: v01
+Matéria: Serviços e gerenciamento de redes
+Tópico: Serviços de e-mail: papéis de SMTP e IMAP
+
+ENUNCIADO
+Uma instituição precisa de dois serviços de e-mail. O primeiro deve transferir mensagens entre servidores de correio. O segundo deve permitir que o cliente de um usuário consulte e manipule pastas e sinalizadores de mensagens mantidas no servidor, preservando a possibilidade de sincronização entre dispositivos.
+
+Os protocolos adequados para o primeiro e o segundo serviço são, respectivamente,
+
+A) IMAP e SMTP.
+B) SMTP e DNS.
+C) SMTP e IMAP.
+D) POP3 e SMTP.
+E) IMAP e POP3.

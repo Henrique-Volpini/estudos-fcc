@@ -1,0 +1,33 @@
+ID: BAN-DS-02-0008
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+Alfa oferece a maior pontuação individual, mas o problema exige avaliar o conjunto viável. Alfa sozinha custa 4 e produz 8 pontos. Beta e Gama custam 3 + 2 = 5 e produzem 5 + 4 = 9 pontos. As combinações de Alfa com Beta ou Gama excedem o orçamento. Beta isolada produz 5 e Gama isolada produz 4, inferiores a 9. Logo Beta e Gama formam o conjunto ótimo sob a regra local declarada, que não é apresentada como regra universal de portfólio.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: embora viável e a melhor iniciativa isolada, Alfa rende 8 pontos, abaixo dos 9 de Beta e Gama.
+B) Não atende: custo 4 + 3 = 7, superior ao teto de 5.
+C) Não atende: custo 4 + 2 = 6, superior ao teto de 5.
+D) Atende: custo total 5 e contribuição de 9 pontos, maior soma entre os conjuntos viáveis.
+E) Não atende: Gama custa 2 e rende 4 pontos; é viável, mas não maximiza a contribuição estratégica.
+
+FONTES TÉCNICAS CONSULTADAS
+- PMI — Portfolio Management Practices, Disciplined Agile. https://www.pmi.org/disciplined-agile/process/portfolio-management/portfolio-management-practices Decision points 2, 4, 5 e 10: capacidade, priorização com orçamento limitado e governança do portfólio. A pontuação e a otimização aditiva são critérios fictícios dados no enunciado, não regra atribuída ao PMBOK. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 57, página 13. Dados de cenário e cinco resultados candidatos, com um único valor ou escolha atendendo ao comando. Aplicação autoral: comparar conjuntos de iniciativas pela regra local de decisão e pela restrição declarada. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 57; 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Dados de cenário e cinco resultados candidatos, com um único valor ou escolha atendendo ao comando. Aplicação autoral: comparar conjuntos de iniciativas pela regra local de decisão e pela restrição declarada.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

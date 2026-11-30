@@ -1,0 +1,35 @@
+ID: BAN-DS-04-0014
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: EXISTS correlacionado e multiplicidade de resultados
+
+ENUNCIADO
+No PostgreSQL 15, as tabelas cliente(id integer PRIMARY KEY) e pagamento(id integer PRIMARY KEY, cliente_id integer, quitado boolean) contêm somente:
+
+cliente: 1, 2, 3 e 4.
+
+pagamento:
+id | cliente_id | quitado
+10 | 1          | true
+11 | 1          | true
+12 | 2          | false
+13 | 4          | true
+
+Considere a consulta:
+
+SELECT c.id
+FROM cliente AS c
+WHERE EXISTS (
+  SELECT 1
+  FROM pagamento AS p
+  WHERE p.cliente_id = c.id AND p.quitado = true
+)
+ORDER BY c.id;
+
+Os valores retornados na coluna id são
+
+A) 1 e 4, uma vez cada.
+B) 1, 1 e 4, nessa ordem.
+C) 1, 2 e 4, uma vez cada.
+D) 1, 2, 3 e 4, uma vez cada.
+E) 4, uma única vez.

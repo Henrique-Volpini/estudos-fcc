@@ -1,0 +1,33 @@
+ID: BAN-DS-03-0015
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+O primeiro fatiamento começa no índice 6, avança de dois em dois no sentido decrescente e exclui o limite 0. Os índices visitados são 6, 4 e 2, produzindo [22, 16, 10]. Sobre essa nova lista, [1:] seleciona do índice 1 até o fim: [16, 10]. A origem não é modificada.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a primeira seleção começa no índice 6, cujo valor é 22, e não no índice 5, cujo valor é 19.
+B) Não atende: essa é a lista recorte antes do segundo fatiamento [1:].
+C) Atende: recorte é [22, 16, 10]; removendo o primeiro elemento pelo fatiamento, obtém-se [16, 10].
+D) Não atende: inclui o índice 0 apesar do limite exclusivo e ainda ignora o fatiamento final.
+E) Não atende: inclui o valor 4, do índice 0, que está excluído pelo limite da primeira seleção.
+
+FONTES TÉCNICAS CONSULTADAS
+- Python Software Foundation — Built-in Types, Python 3.12. https://docs.python.org/3.12/library/stdtypes.html#common-sequence-operations Common Sequence Operations, tabela s[i:j:k] e notas 3 a 5: origem zero, limite final exclusivo e passo negativo. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico explícito seguido de cinco representações de resultado. Aplicação autoral: apresentar código completo e escolher uma entre cinco saídas textuais; não se reproduzem dados ou expressões da referência. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico explícito seguido de cinco representações de resultado. Aplicação autoral: apresentar código completo e escolher uma entre cinco saídas textuais; não se reproduzem dados ou expressões da referência.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

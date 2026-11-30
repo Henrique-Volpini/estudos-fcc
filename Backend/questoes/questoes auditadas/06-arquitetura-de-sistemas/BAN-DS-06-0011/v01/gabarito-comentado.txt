@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0011
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+A política é de camadas fechadas: cada chamada desce somente para a camada vizinha. A interface inicia em Apresentação, que chama Negócio; após aplicar as regras, Negócio chama Acesso a Dados. A questão não generaliza essa política para toda arquitetura em camadas: camadas abertas admitem saltos, mas foram excluídas do cenário.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: Apresentação salta Negócio, e a chamada de Acesso a Dados para Negócio sobe a ordem definida.
+B) Não atende: Negócio chama uma camada superior e o acesso posterior pula a camada intermediária.
+C) Não atende: pula Negócio e transfere sua regra para a interface, contrariando as duas restrições do projeto.
+D) Atende: cada chamada desce uma camada e a regra é aplicada antes da persistência.
+E) Não atende: a sequência sobe as camadas e não parte da interface solicitante.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — N-tier architecture style | https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier | Closed layer architecture e Open layer architecture; diferença entre camadas lógicas e tiers físicos, chamadas apenas à camada imediatamente inferior no modelo fechado. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas multicamadas, cliente-servidor e objetos distribuídos;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 50; página 11.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário que delimita responsabilidades arquiteturais e pede a camada ou organização correspondente; a questão autoral explicita três camadas fechadas e compara fluxos.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 50, página 11, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

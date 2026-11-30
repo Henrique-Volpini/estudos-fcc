@@ -1,0 +1,130 @@
+{
+  "elaborador": "12",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-12-0005",
+      "numero": 44,
+      "materia": "Computação em nuvem",
+      "topico": "Migração para nuvem: rehost e refactor",
+      "versao": "v01",
+      "enunciado": "Uma instituição define duas iniciativas de migração. Na iniciativa I, transferirá a aplicação e sua pilha atual para máquinas virtuais em nuvem, preservando a arquitetura e sem modificar o código. Na iniciativa II, redesenhará a aplicação para explorar serviços de nuvem, alterando a arquitetura e o código para separar processamento em componentes independentes.\n\nAs estratégias I e II são classificadas, respectivamente, como",
+      "alternativas": {
+        "A": "refactor e rehost.",
+        "B": "retain e replatform.",
+        "C": "rehost e refactor.",
+        "D": "repurchase e retain.",
+        "E": "replatform e retire."
+      },
+      "gabarito": "C",
+      "resolucao": "I preserva a aplicação ao mudar o ambiente de execução para a nuvem, caracterizando rehost. II modifica arquitetura e código para aproveitar capacidades da nuvem, caracterizando refactor ou re-architect. O cenário não descreve manter a carga na origem, adquirir um produto substituto ou desativar a aplicação.",
+      "justificativas": {
+        "A": "Não atende: inverte a preservação arquitetural de I e a transformação arquitetural de II.",
+        "B": "Não atende: I migra a carga e não a retém; II redesenha a arquitetura, indo além de uma simples adaptação de plataforma.",
+        "C": "Atende: rehost corresponde à transferência preservando a aplicação e refactor à mudança arquitetural declarada.",
+        "D": "Não atende: I não compra produto substituto e II não mantém a carga inalterada na origem.",
+        "E": "Não atende: II não aposenta a aplicação; ela será redesenhada para continuar em operação."
+      },
+      "fontes": [
+        {
+          "titulo": "AWS — About the migration strategies",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+          "localizador": "Seções Rehost e Refactor or re-architect. Comparação conceitual de preservação e transformação da aplicação; nenhum serviço AWS específico é exigido. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Associação de dois cenários a duas classificações, com comando respectivamente e cinco pares de termos técnicos. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Associação de dois cenários a duas classificações, com comando respectivamente e cinco pares de termos técnicos.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "numero": 45,
+      "materia": "Computação em nuvem",
+      "topico": "Serviços gerenciados de mensageria e responsabilidades da aplicação",
+      "versao": "v01",
+      "enunciado": "Uma aplicação usa uma fila gerenciada cujo contrato prevê entrega de mensagens pelo menos uma vez, sem garantia de entrega única. Um consumidor registra a cobrança identificada por operação 782, mas falha antes de confirmar a mensagem; depois, a mesma mensagem é entregue novamente. O contrato não inclui uma transação distribuída entre a fila e o banco de cobranças.\n\nPara evitar uma segunda cobrança nessa situação, a aplicação deve",
+      "alternativas": {
+        "A": "confirmar cada mensagem antes de processá-la, transferindo ao provedor a responsabilidade por recuperar uma cobrança ainda não registrada.",
+        "B": "implementar processamento idempotente, associando a identidade da operação ao registro persistente de sua efetivação de forma atômica.",
+        "C": "eliminar a identidade da operação na reentrega, para que o consumidor trate o evento como uma nova cobrança independente.",
+        "D": "confiar na condição de serviço gerenciado, interpretando a nova entrega como prova de que a cobrança anterior foi desfeita.",
+        "E": "proibir novas leituras da fila após qualquer falha, deixando ao provedor a decisão de quais registros de negócio devem ser cobrados."
+      },
+      "gabarito": "B",
+      "resolucao": "A entrega repetida é permitida pelo contrato e a falha entre efeito e confirmação não desfaz o efeito anterior. O consumidor precisa reconhecer a mesma operação e evitar reaplicar sua cobrança. Vincular a identificação e o registro do efeito de modo atômico impede a janela em que duas tentativas tratariam a operação como inédita. Confirmar antes cria risco de perder o processamento após uma falha.",
+      "justificativas": {
+        "A": "Não atende: confirmar antes do efeito pode retirar a mensagem sem a cobrança ter sido concluída; o provedor não assume a transação de negócio.",
+        "B": "Atende: a identidade estável e o registro atômico permitem reconhecer repetição sem gerar novo efeito de cobrança.",
+        "C": "Não atende: remover a identidade impede detectar que a operação 782 já produziu seu efeito.",
+        "D": "Não atende: o contrato admite reentrega e não prevê desfazer automaticamente os registros do banco de cobranças.",
+        "E": "Não atende: paralisar leituras não soluciona a duplicação nem atribui ao provedor conhecimento dos efeitos de negócio."
+      },
+      "fontes": [
+        {
+          "titulo": "AWS — Amazon SQS at-least-once delivery",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues-at-least-once-delivery.html",
+          "localizador": "Parágrafos de armazenamento redundante e recomendação de aplicações idempotentes. Fundamenta o conceito de entrega pelo menos uma vez; o cenário usa contrato genérico e explicita ausência de transação distribuída. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "difícil",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    }
+  ]
+}

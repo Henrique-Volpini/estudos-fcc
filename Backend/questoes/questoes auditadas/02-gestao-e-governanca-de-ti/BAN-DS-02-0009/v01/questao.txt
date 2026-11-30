@@ -1,0 +1,15 @@
+ID: BAN-DS-02-0009
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: Gestão de stakeholders e comunicação de projetos de TIC
+
+ENUNCIADO
+Na implantação de um portal corporativo, a diretoria precisa acompanhar benefícios e decidir sobre riscos que excedem a alçada do projeto. Os atendentes precisam aprender o novo fluxo antes da entrada em produção. Já a equipe de suporte precisa conhecer procedimentos de diagnóstico e escalonamento. A comunicação atual limita-se ao envio, para todos, de uma lista semanal de tarefas concluídas.
+
+Para atender às necessidades apresentadas, a gestão da comunicação deve
+
+A) manter a lista única e acrescentar os detalhes de diagnóstico, considerando a ampliação do volume suficiente para atender aos três públicos.
+B) mapear as necessidades de cada público e definir conteúdo, canal, momento e responsável, incluindo meios de obter retorno sobre a compreensão.
+C) substituir a lista semanal por uma reunião na entrada em produção, concentrando decisões, capacitação e diagnóstico no mesmo encontro.
+D) priorizar os relatórios de benefícios à diretoria e deixar o treinamento e o diagnóstico para serem comunicados após os primeiros chamados.
+E) atribuir a cada público a seleção de informações nos registros técnicos do projeto, mantendo a equipe sem um planejamento comum de comunicação.

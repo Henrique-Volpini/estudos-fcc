@@ -1,0 +1,47 @@
+Simulado: SIM-003
+Questão: BAN-DS-01-0010
+Versão examinada: v01
+Responsável: /root/aud_pistas
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade em PISTAS_DE_RESPOSTA; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/publico-01-10.json: texto público do ID, sem gabarito, na primeira leitura.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/controle.txt: conferência de ID e versão completa após a primeira leitura.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/questao.txt: correspondência do texto público e identificação v01.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0010/v01/gabarito-comentado.txt: somente a letra do campo Gabarito proposto foi exposta ao auditor na segunda fase; resolução e comentários não foram usados para resolver a questão.
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/primeiras-observacoes-pistas.json: registro individual salvo antes da consulta às respostas.
+- C:/Users/O foda/OneDrive/Questões Banca FCC/Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/letras-consultadas-pistas.json: letras consultadas posteriormente e conferência de integridade.
+
+PRIMEIRA LEITURA SEM GABARITO
+As cinco opções relacionam a1, a2 e d1 ao mesmo evento; B tem ressalva causal também presente em outras opções. A hipótese de destacamento delimita o cenário e não é comentário corretivo. Sem vantagem gramatical identificada.
+
+CRITÉRIOS EXAMINADOS
+- Explicação, comentário ou exemplo resolvido no texto público: atendido; não foi encontrado resultado antecipado ou comentário de correção.
+- Correspondência exclusiva de palavras, siglas ou construções: atendido; a relação entre dados do cenário e conceitos das alternativas participa do objetivo avaliado, sem chave editorial exclusiva observada.
+- Concordância e encaixe gramatical: atendido; as cinco alternativas podem responder ao comando sem depender de concordância exclusiva de uma opção.
+- Tratamento editorial singular, precisão ou detalhamento: atendido; examinadas as diferenças de comprimento e explicação, sem vantagem concreta identificada somente pela forma. A observação individual acima registra as particularidades do item.
+- Relação dos distratores com o comando e independência entre opções: atendido no escopo de pistas; as opções são alternativas independentes para o resultado ou conduta solicitados e não dependem de defeito de linguagem para serem descartadas.
+- Marcas de correção, rótulos, comentários, formatação e metadados expostos: atendido; nenhum identificador público marca uma opção como resposta. Identificação de rastreamento e campos internos não foram tratados como enunciado.
+- Negação/EXCEÇÃO e composição das opções: não aplicável como comando negativo; o item não pede a INCORRETA nem uma EXCEÇÃO. Negativas presentes nas alternativas ou condições do cenário foram examinadas sem presumir defeito por sua presença.
+
+SEGUNDA FASE — COMPARAÇÃO COM O GABARITO PROPOSTO
+Letra declarada pelo elaborador: B.
+Nenhuma alternativa havia sido identificada como favorecida pela forma na primeira fase. A consulta à letra não acrescentou evidência de pista textual. Não foi realizada nova solução técnica.
+
+ACHADOS
+Nenhum achado impeditivo no escopo avaliado.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: este perfil não realizou comparação com provas FCC; essa avaliação cabe ao auditor de ESTILO_FCC.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+nenhuma no perfil PISTAS_DE_RESPOSTA
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em PISTAS_DE_RESPOSTA: realizada a primeira leitura individual, examinados os sete critérios do perfil e comparadas as observações com a letra proposta, sem defeito impeditivo de construção identificado. A observação individual registra a evidência específica do item. A decisão não aprova outros perfis nem certifica a correção técnica da resposta.
+
+SHA256 dos textos examinados: e7cbe276db0a7d02889fd01b4f326af6b70dbc17e12ef8137cc92f4cc3abe84f

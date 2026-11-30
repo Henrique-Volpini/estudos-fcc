@@ -1,0 +1,29 @@
+ID: BAN-DS-05-0013
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: Node.js: tratamento de rejeição de leitura assíncrona
+
+ENUNCIADO
+Um programa executado como módulo ECMAScript no Node.js 22 contém:
+
+import { readFile } from 'node:fs/promises';
+
+async function carregar() {
+  try {
+    const texto = await readFile('config-inexistente.txt', 'utf8');
+    return texto.trim();
+  } catch (erro) {
+    if (erro.code === 'ENOENT') return 'padrao';
+    throw erro;
+  }
+}
+
+console.log(await carregar());
+
+Na execução considerada, readFile rejeita sua Promise com um erro cujo code é ENOENT, e não ocorre outro erro. Nessas condições, o programa
+
+A) exibe undefined, porque o catch impede que carregar produza um valor.
+B) exibe um objeto Promise, porque funções async não permitem obter o valor com await.
+C) exibe padrao, porque a rejeição é tratada e carregar retorna esse texto.
+D) encerra com rejeição não tratada, porque erros de leitura não alcançam catch.
+E) exibe uma linha vazia, porque a rejeição faz readFile retornar uma string vazia.

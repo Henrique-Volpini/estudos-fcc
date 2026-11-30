@@ -1,0 +1,52 @@
+Simulado: SIM-003
+Questão: BAN-DS-05-0011
+Versão examinada: v02
+Responsável: /root/aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum nesta versão; o parecer v01 permanece como histórico da versão anterior.
+Escopo: avaliação de conformidade em ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/controle.txt
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/questao.txt — v02, primeira leitura pública integral.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/gabarito-comentado.txt — v02, seção de referências de estilo, após a primeira leitura.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v02/resposta-a-revisao.txt
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0011/v01/parecer-estilo-fcc.txt
+- Pareceres v01 de pistas e redação referidos na resposta à revisão, incluindo complementação r02 de pistas em 05-0011 quando pertinente.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v02/primeiras-observacoes-estilo.json
+
+PRIMEIRA LEITURA SEM GABARITO
+Formulário HTML completo e condições de submissão antecedem comando autônomo que pede a lista completa; cinco listas de pares nome/valor respondem à mesma tarefa, sem comentários de resolução no enunciado.
+O registro individual dessa fase foi salvo antes do acesso às novas referências, aos comentários e à resposta do elaborador. Não houve resolução técnica.
+
+CRITÉRIOS EXAMINADOS
+- Independência e ordem de leitura: atendidas, conforme registro prévio da primeira fase da v02.
+- Identidade e origem do exemplo: atendidas dentro do limite de cópia secundária identificada; o exemplo da questão 43 foi efetivamente relido, sem usar apenas a lista de referências do autor.
+- Comando e apresentação do cenário: atendidos; TRT4/2022, questão 43, página 10, apresenta um fragmento de marcação e pede uma representação entre cinco. O formulário e as cinco listas nome/valor da v02 conservam essa relação entre fragmento e representação. O novo comando autônomo solicita o conteúdo completo da lista e se relaciona igualmente com respostas de uma ou mais entradas; a avaliação de estilo não depende de certificar quais controles são submetidos.
+- Vocabulário, estrutura e organização das alternativas: atendidos; Formulário HTML completo e condições de submissão antecedem comando autônomo que pede a lista completa; cinco listas de pares nome/valor respondem à mesma tarefa, sem comentários de resolução no enunciado.
+- Formatos particulares: o HTML fornecido e a representação dos pares nome/valor mantêm legibilidade de fragmento técnico e alternativas de resultado.
+- Aplicação autoral e coerência do objetivo: atendidas no escopo editorial; não se identificou simples reprodução do texto ou dos dados do exemplo. Não se impuseram extensão fixa, dificuldade maior, quota de formatos ou regra universal da FCC.
+- Revisão e análise integral: A resposta cita o parecer de redação e a complementação vigente de pistas, ambos sobre a ligação gramatical singular. A nova formulação de pedido completo foi examinada com todas as alternativas; o resultado deste parecer é nova decisão de estilo, sem aprovar os demais perfis.
+
+ACHADOS
+Nenhum achado impeditivo em ESTILO_FCC na v02 examinada.
+
+REFERÊNCIAS DE ESTILO
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 43; página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; origem secundária identificada em fontes.json.
+- Traço observado: fragmento de marcação seguido de seleção de representação entre cinco opções.
+- Comparação individual: TRT4/2022, questão 43, página 10, apresenta um fragmento de marcação e pede uma representação entre cinco. O formulário e as cinco listas nome/valor da v02 conservam essa relação entre fragmento e representação. O novo comando autônomo solicita o conteúdo completo da lista e se relaciona igualmente com respostas de uma ou mais entradas; a avaliação de estilo não depende de certificar quais controles são submetidos.
+- Limites: comparação editorial localizada; a amostra não mede incidência atual ou dificuldade, não certifica conteúdo e não transforma um formato em regra universal. O PDF é cópia secundária, não apresentado como download oficial da FCC.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma impeditiva neste perfil. Os demais perfis devem concluir suas próprias avaliações da v02.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC após nova leitura integral do texto público e comparação efetiva com o exemplo identificado. A construção da v02 é coerente com os traços editoriais examinados e não apresentou defeito impeditivo neste escopo. A decisão é independente da aprovação histórica de v01 e não certifica tecnicamente a resposta.
+
+SHA256 dos textos examinados: 88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49

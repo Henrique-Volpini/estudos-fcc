@@ -1,0 +1,33 @@
+ID: BAN-DS-01-0010
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+Na composição, uma parte pertence a no máximo um todo composto por vez. Ao excluir o todo, suas partes ainda pertencentes à composição são excluídas. A UML admite retirar uma parte antes dessa exclusão; sob a permissão expressa do cenário, a1 escapa desse efeito. Já a2 continua parte de d1 e acompanha sua exclusão. Não se presume que a parte destacada precise ser apagada ou associada a outro todo.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a regra se aplica às partes que ainda integram o todo; o vínculo passado não basta para excluir a1.
+B) Atende: a2 ainda é parte de d1 e é excluído com ele; a1 foi destacado sob condições que permitem sua continuidade.
+C) Não atende: inverte o efeito da exclusão: a parte ainda composta é a2, não a1.
+D) Não atende: composição tem semântica de todo e parte, incluindo o efeito da exclusão; não se limita à navegabilidade.
+E) Não atende: a2 não pode ser parte de dois todos compostos simultaneamente; a exclusão com d1 não depende de outro vínculo.
+
+FONTES TÉCNICAS CONSULTADAS
+- OMG — Unified Modeling Language, versão 2.5, março de 2015. https://www.omg.org/spec/UML/2.5/PDF Seção 9.5.3, página impressa 110 (página 152 do PDF): composite aggregation, exclusão das partes e nota sobre retirada anterior de uma parte. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Contexto técnico seguido de alternativas declarativas sobre o comportamento de um mecanismo. Aplicação autoral: avaliar o efeito de uma sequência explícita sobre objetos de um modelo UML. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico seguido de alternativas declarativas sobre o comportamento de um mecanismo. Aplicação autoral: avaliar o efeito de uma sequência explícita sobre objetos de um modelo UML.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

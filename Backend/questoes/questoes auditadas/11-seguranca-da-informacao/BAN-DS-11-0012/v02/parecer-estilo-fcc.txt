@@ -1,0 +1,52 @@
+Simulado: SIM-003
+Questão: BAN-DS-11-0012
+Versão examinada: v02
+Responsável: /root/aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum nesta versão; o parecer v01 permanece como histórico da versão anterior.
+Escopo: avaliação de conformidade em ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/controle.txt
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/questao.txt — v02, primeira leitura pública integral.
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/gabarito-comentado.txt — v02, seção de referências de estilo, após a primeira leitura.
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/resposta-a-revisao.txt
+- Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v01/parecer-estilo-fcc.txt
+- Pareceres v01 de pistas e redação referidos na resposta à revisão, incluindo complementação r02 de pistas em 05-0011 quando pertinente.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v02/primeiras-observacoes-estilo.json
+
+PRIMEIRA LEITURA SEM GABARITO
+Três exposições de produção e a preparação de configuração repetível delimitam o cenário; as cinco alternativas são conjuntos paralelos de medidas sobre exemplos, credenciais e erros, com grau de detalhe comparável.
+O registro individual dessa fase foi salvo antes do acesso às novas referências, aos comentários e à resposta do elaborador. Não houve resolução técnica.
+
+CRITÉRIOS EXAMINADOS
+- Independência e ordem de leitura: atendidas, conforme registro prévio da primeira fase da v02.
+- Identidade e origem do exemplo: atendidas dentro do limite de cópia secundária identificada; o exemplo da questão 32 foi efetivamente relido, sem usar apenas a lista de referências do autor.
+- Comando e apresentação do cenário: atendidos; TRT4/2022, questão 32, página 8, combina contexto técnico com cinco descrições concorrentes do mecanismo. A v02 usa esse formato para conjuntos de três providências de configuração, agora comparáveis em escopo, extensão e vocabulário. O cenário, a credencial necessária e o público das mensagens de erro dão função ao comando; não se reproduz a configuração Spring Cloud do exemplo.
+- Vocabulário, estrutura e organização das alternativas: atendidos; Três exposições de produção e a preparação de configuração repetível delimitam o cenário; as cinco alternativas são conjuntos paralelos de medidas sobre exemplos, credenciais e erros, com grau de detalhe comparável.
+- Formatos particulares: as notações de relação, os conjuntos de medidas ou as sequências de política são apresentados de forma uniforme entre as cinco opções, segundo o objeto deste item.
+- Aplicação autoral e coerência do objetivo: atendidas no escopo editorial; não se identificou simples reprodução do texto ou dos dados do exemplo. Não se impuseram extensão fixa, dificuldade maior, quota de formatos ou regra universal da FCC.
+- Revisão e análise integral: A resposta identifica a oposição lexical apontada em pistas e descreve a reescrita do enunciado e de A a E. O novo conjunto foi relido integralmente como proposta editorial; não se valida tecnicamente nenhuma das práticas de hardening.
+
+ACHADOS
+Nenhum achado impeditivo em ESTILO_FCC na v02 examinada.
+
+REFERÊNCIAS DE ESTILO
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; origem secundária identificada em fontes.json.
+- Traço observado: introdução de objetivo funcional e mecanismo técnico seguida de cinco proposições concorrentes.
+- Comparação individual: TRT4/2022, questão 32, página 8, combina contexto técnico com cinco descrições concorrentes do mecanismo. A v02 usa esse formato para conjuntos de três providências de configuração, agora comparáveis em escopo, extensão e vocabulário. O cenário, a credencial necessária e o público das mensagens de erro dão função ao comando; não se reproduz a configuração Spring Cloud do exemplo.
+- Limites: comparação editorial localizada; a amostra não mede incidência atual ou dificuldade, não certifica conteúdo e não transforma um formato em regra universal. O PDF é cópia secundária, não apresentado como download oficial da FCC.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma impeditiva neste perfil. Os demais perfis devem concluir suas próprias avaliações da v02.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC após nova leitura integral do texto público e comparação efetiva com o exemplo identificado. A construção da v02 é coerente com os traços editoriais examinados e não apresentou defeito impeditivo neste escopo. A decisão é independente da aprovação histórica de v01 e não certifica tecnicamente a resposta.
+
+SHA256 dos textos examinados: 034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e

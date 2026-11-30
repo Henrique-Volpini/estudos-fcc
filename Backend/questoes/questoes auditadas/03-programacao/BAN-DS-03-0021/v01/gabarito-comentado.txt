@@ -1,0 +1,33 @@
+ID: BAN-DS-03-0021
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+A dependência relevante é a obtenção da data atual. Ao recebê-la por uma abstração substituível, o método pode usar o relógio real em produção e datas fixas durante os testes. Isso permite avaliar os três limites com repetibilidade e sem modificar o sistema operacional. A implementação controlada fornece dados de teste; ela não deve substituir a regra de vencimento que se deseja verificar.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: depender de dias reais torna os cenários lentos e sujeitos ao calendário, sem controle unitário da dependência.
+B) Não atende: uma espera temporal não assegura os valores específicos nem a repetibilidade exigida.
+C) Não atende: repetir até passar oculta falhas e mantém a dependência externa que deveria ser controlada.
+D) Não atende: eliminar cenários reduz a cobertura da regra, e usar a data real não garante resultados repetíveis.
+E) Atende: controla a fonte de tempo e preserva a regra sob teste, permitindo executar os três casos de forma determinística.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Unit testing best practices for .NET. https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices Characteristics of good unit tests: Isolated e Repeatable; seção Stub static references: isolamento de DateTime.Now por interface e implementação controlada. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 49, página 11. Problema de testabilidade descrito em cenário, seguido de cinco alternativas de abordagem. Aplicação autoral: identificar a forma de controlar uma dependência de tempo preservando a unidade sob teste. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 49; 11.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Problema de testabilidade descrito em cenário, seguido de cinco alternativas de abordagem. Aplicação autoral: identificar a forma de controlar uma dependência de tempo preservando a unidade sob teste.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

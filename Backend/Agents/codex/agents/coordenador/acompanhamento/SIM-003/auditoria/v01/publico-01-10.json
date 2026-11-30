@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-01-0009",
+    "numero": 1,
+    "versao": "v01",
+    "enunciado": "Uma equipe que adota XP precisa reduzir a duplicação em duas rotinas de cálculo de tarifas. As regras vigentes e os resultados públicos das rotinas devem ser preservados. Antes da alteração, a suíte automatizada de regressão passa integralmente.\n\nA conduta compatível com a refatoração nesse contexto é",
+    "alternativas": {
+      "A": "incluir a nova política de tarifas na extração do método e comparar os resultados apenas após a entrega da nova funcionalidade.",
+      "B": "reescrever as duas rotinas em um único passo e usar a redução de linhas como critério suficiente para aceitar a alteração.",
+      "C": "alterar os resultados esperados dos testes a cada mudança do código, mantendo a aprovação da suíte como objetivo principal.",
+      "D": "extrair o comportamento comum em passos pequenos e executar a suíte entre as alterações, investigando mudanças de resultado.",
+      "E": "preservar o código de produção e remover os casos de teste duplicados, considerando a limpeza da suíte equivalente à das rotinas."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0010",
+    "numero": 2,
+    "versao": "v01",
+    "enunciado": "Em um modelo UML 2.5, Dossie é o todo em uma composição com objetos do tipo Anexo. Um objeto Anexo pode ser destacado do seu Dossie antes da exclusão deste, e as demais restrições do modelo permitem que o objeto destacado permaneça existente.\n\nConsidere a sequência: o objeto a1 é destacado de d1; a2 continua como parte de d1; d1 é excluído. Não ocorrem outras operações de exclusão. De acordo com a semântica da composição,",
+    "alternativas": {
+      "A": "a1 e a2 são excluídos com d1, pois qualquer vínculo de composição anterior torna permanente a dependência de existência.",
+      "B": "a2 é excluído com d1, enquanto a1 não é excluído por essa operação, pois já havia sido removido da composição.",
+      "C": "a1 é excluído com d1, enquanto a2 permanece existente, pois somente partes destacadas participam da exclusão em cascata.",
+      "D": "a1 e a2 permanecem existentes, pois a composição restringe apenas a navegação entre as classes relacionadas.",
+      "E": "a2 só é excluído com d1 se também pertencer, nesse instante, a outro Dossie por uma segunda composição."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0011",
+    "numero": 3,
+    "versao": "v01",
+    "enunciado": "Uma área de negócio criou, em plataforma low-code, um aplicativo de aprovação de reembolsos. As telas e os fluxos foram construídos visualmente; a integração com o cadastro corporativo utiliza um conector desenvolvido em código por uma equipe técnica. A aplicação será disponibilizada a outros departamentos e tratará dados com acesso restrito.\n\nQuanto às responsabilidades nesse desenvolvimento, é adequado",
+    "alternativas": {
+      "A": "definir responsáveis pelas regras e pela manutenção da solução, incluindo revisão de permissões, integrações e critérios de publicação.",
+      "B": "transferir à equipe do conector a responsabilidade por todas as regras de negócio, pois ela escreveu o único código textual da solução.",
+      "C": "considerar a publicação uma atribuição exclusiva dos criadores das telas, dispensando a participação dos responsáveis pelos dados.",
+      "D": "tratar a revisão de acessos como uma característica do conector, pois componentes visuais não precisam integrar o processo de avaliação.",
+      "E": "classificar a solução como desenvolvimento convencional após a criação do conector, encerrando a participação dos usuários de negócio."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0012",
+    "numero": 4,
+    "versao": "v01",
+    "enunciado": "Duas equipes recebem a mesma coluna prazo em um arquivo de integração. Uma interpreta o valor 15 como quinze dias corridos; a outra, como quinze dias úteis. O arquivo contém números inteiros e o problema não decorre de falha de transmissão.\n\nPara documentar o atributo e evitar essa divergência de interpretação, o registro mais adequado no dicionário de dados é",
+    "alternativas": {
+      "A": "nome: prazo; tipo: inteiro; tamanho: quatro dígitos; exemplo: 15; responsável técnico: equipe de integração.",
+      "B": "nome: prazo; origem: sistema de contratos; destino: portal de consulta; horário de envio: 22 horas; exemplo: 15.",
+      "C": "nome: prazo; tipo: inteiro; intervalo observado: de 1 a 90; média histórica: 18; total de registros: 2.000.",
+      "D": "nome: prazo; tipo: inteiro; valor padrão: 15; forma de exibição: alinhamento à direita; separador de campos: ponto e vírgula.",
+      "E": "nome: prazo; significado: quantidade de dias corridos após a emissão; unidade: dia corrido; domínio: inteiros não negativos; nulo: não permitido."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0007",
+    "numero": 5,
+    "versao": "v01",
+    "enunciado": "Uma entidade calcula o custo total de propriedade (TCO) bruto de uma solução de TI por quatro anos. Para esse exercício, incluem-se aquisição, operação e encerramento, sem desconto a valor presente, tributos adicionais ou receitas de alienação. Os valores, em milhares de reais, são:\n\n• contrato inicial de licença e implantação: 72, já incluindo 8 de capacitação;\n• operação e suporte: 9 por ano, durante os quatro anos;\n• atualização extraordinária no terceiro ano: 11, não incluída no suporte;\n• migração de saída: 6, ao final do quarto ano;\n• descarte seguro: 2, ao final do quarto ano.\n\nSem contar uma mesma despesa duas vezes, o TCO informado é de",
+    "alternativas": {
+      "A": "R$ 116 mil.",
+      "B": "R$ 119 mil.",
+      "C": "R$ 127 mil.",
+      "D": "R$ 135 mil.",
+      "E": "R$ 118 mil."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0008",
+    "numero": 6,
+    "versao": "v01",
+    "enunciado": "Um comitê selecionará iniciativas de um portfólio digital usando exclusivamente a regra de decisão aprovada a seguir: maximizar a soma dos pontos de contribuição estratégica, respeitando orçamento total de 5 unidades. As iniciativas são indivisíveis, não têm dependências entre si e seus pontos são aditivos. Não há outros custos ou restrições.\n\nIniciativa | Custo | Pontos\nAlfa | 4 | 8\nBeta | 3 | 5\nGama | 2 | 4\n\nA seleção que atende à regra definida é",
+    "alternativas": {
+      "A": "Alfa, isoladamente.",
+      "B": "Alfa e Beta.",
+      "C": "Alfa e Gama.",
+      "D": "Beta e Gama.",
+      "E": "Gama, isoladamente."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0009",
+    "numero": 7,
+    "versao": "v01",
+    "enunciado": "Na implantação de um portal corporativo, a diretoria precisa acompanhar benefícios e decidir sobre riscos que excedem a alçada do projeto. Os atendentes precisam aprender o novo fluxo antes da entrada em produção. Já a equipe de suporte precisa conhecer procedimentos de diagnóstico e escalonamento. A comunicação atual limita-se ao envio, para todos, de uma lista semanal de tarefas concluídas.\n\nPara atender às necessidades apresentadas, a gestão da comunicação deve",
+    "alternativas": {
+      "A": "manter a lista única e acrescentar os detalhes de diagnóstico, considerando a ampliação do volume suficiente para atender aos três públicos.",
+      "B": "mapear as necessidades de cada público e definir conteúdo, canal, momento e responsável, incluindo meios de obter retorno sobre a compreensão.",
+      "C": "substituir a lista semanal por uma reunião na entrada em produção, concentrando decisões, capacitação e diagnóstico no mesmo encontro.",
+      "D": "priorizar os relatórios de benefícios à diretoria e deixar o treinamento e o diagnóstico para serem comunicados após os primeiros chamados.",
+      "E": "atribuir a cada público a seleção de informações nos registros técnicos do projeto, mantendo a equipe sem um planejamento comum de comunicação."
+    }
+  },
+  {
+    "id": "BAN-DS-03-0015",
+    "numero": 8,
+    "versao": "v01",
+    "enunciado": "Em Python 3.12, considere o código, sem entrada externa:\n\ndados = [4, 7, 10, 13, 16, 19, 22]\nrecorte = dados[6:0:-2]\nprint(recorte[1:])\n\nO valor exibido é",
+    "alternativas": {
+      "A": "[19, 13, 7]",
+      "B": "[22, 16, 10]",
+      "C": "[16, 10]",
+      "D": "[22, 16, 10, 4]",
+      "E": "[16, 10, 4]"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0016",
+    "numero": 9,
+    "versao": "v01",
+    "enunciado": "Considere o programa Java 21, sem outras threads ou interrupção externa:\n\npublic class Fluxo {\n    static int calcular() {\n        int n = 4;\n        try {\n            throw new IllegalArgumentException();\n        } catch (IllegalArgumentException e) {\n            return n++;\n        } finally {\n            n += 3;\n            System.out.print(n + \":\");\n        }\n    }\n    public static void main(String[] args) {\n        System.out.print(calcular());\n    }\n}\n\nA saída produzida é",
+    "alternativas": {
+      "A": "7:4",
+      "B": "8:8",
+      "C": "4:8",
+      "D": "4:4",
+      "E": "8:4"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0017",
+    "numero": 10,
+    "versao": "v01",
+    "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\n\ninterface ILeitura {\n    int Ler();\n}\nclass Caixa : ILeitura {\n    public int Ler() => 7;\n    int ILeitura.Ler() => 3;\n}\nclass Programa {\n    static void Main() {\n        Caixa c = new Caixa();\n        ILeitura i = c;\n        Console.Write($\"{c.Ler()}:{i.Ler()}\");\n    }\n}\n\nA saída produzida é",
+    "alternativas": {
+      "A": "7:3",
+      "B": "3:7",
+      "C": "7:7",
+      "D": "3:3",
+      "E": "O programa não compila por declarar as duas implementações de Ler."
+    }
+  }
+]

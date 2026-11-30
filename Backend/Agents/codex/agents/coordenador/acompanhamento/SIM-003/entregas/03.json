@@ -1,0 +1,424 @@
+{
+  "elaborador": "03",
+  "responsavel": "/root/elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-03-0015",
+      "numero": 8,
+      "materia": "Programação",
+      "topico": "Python: fatiamento de sequências",
+      "versao": "v01",
+      "enunciado": "Em Python 3.12, considere o código, sem entrada externa:\n\ndados = [4, 7, 10, 13, 16, 19, 22]\nrecorte = dados[6:0:-2]\nprint(recorte[1:])\n\nO valor exibido é",
+      "alternativas": {
+        "A": "[19, 13, 7]",
+        "B": "[22, 16, 10]",
+        "C": "[16, 10]",
+        "D": "[22, 16, 10, 4]",
+        "E": "[16, 10, 4]"
+      },
+      "gabarito": "C",
+      "resolucao": "O primeiro fatiamento começa no índice 6, avança de dois em dois no sentido decrescente e exclui o limite 0. Os índices visitados são 6, 4 e 2, produzindo [22, 16, 10]. Sobre essa nova lista, [1:] seleciona do índice 1 até o fim: [16, 10]. A origem não é modificada.",
+      "justificativas": {
+        "A": "Não atende: a primeira seleção começa no índice 6, cujo valor é 22, e não no índice 5, cujo valor é 19.",
+        "B": "Não atende: essa é a lista recorte antes do segundo fatiamento [1:].",
+        "C": "Atende: recorte é [22, 16, 10]; removendo o primeiro elemento pelo fatiamento, obtém-se [16, 10].",
+        "D": "Não atende: inclui o índice 0 apesar do limite exclusivo e ainda ignora o fatiamento final.",
+        "E": "Não atende: inclui o valor 4, do índice 0, que está excluído pelo limite da primeira seleção."
+      },
+      "fontes": [
+        {
+          "titulo": "Python Software Foundation — Built-in Types, Python 3.12",
+          "url": "https://docs.python.org/3.12/library/stdtypes.html#common-sequence-operations",
+          "localizador": "Common Sequence Operations, tabela s[i:j:k] e notas 3 a 5: origem zero, limite final exclusivo e passo negativo. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico explícito seguido de cinco representações de resultado. Aplicação autoral: apresentar código completo e escolher uma entre cinco saídas textuais; não se reproduzem dados ou expressões da referência. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico explícito seguido de cinco representações de resultado. Aplicação autoral: apresentar código completo e escolher uma entre cinco saídas textuais; não se reproduzem dados ou expressões da referência.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "conhecimento das linguagens PHP, Python, C, Java e C#;",
+      "objetivo": "Python: fatiamento de sequências"
+    },
+    {
+      "id": "BAN-DS-03-0016",
+      "numero": 9,
+      "materia": "Programação",
+      "topico": "Java: fluxo de try, catch e finally",
+      "versao": "v01",
+      "enunciado": "Considere o programa Java 21, sem outras threads ou interrupção externa:\n\npublic class Fluxo {\n    static int calcular() {\n        int n = 4;\n        try {\n            throw new IllegalArgumentException();\n        } catch (IllegalArgumentException e) {\n            return n++;\n        } finally {\n            n += 3;\n            System.out.print(n + \":\");\n        }\n    }\n    public static void main(String[] args) {\n        System.out.print(calcular());\n    }\n}\n\nA saída produzida é",
+      "alternativas": {
+        "A": "7:4",
+        "B": "8:8",
+        "C": "4:8",
+        "D": "4:4",
+        "E": "8:4"
+      },
+      "gabarito": "E",
+      "resolucao": "A exceção explícita seleciona o catch. A expressão de retorno n++ produz o valor 4 e deixa n igual a 5. Antes de concluir o retorno, o finally soma 3 a n, que passa a 8, e imprime 8:. Como o finally termina normalmente, continua o retorno já determinado, de valor 4. O main o imprime, formando 8:4.",
+      "justificativas": {
+        "A": "Não atende: ignora o incremento de n++ ao calcular o n usado no finally; ele já é 5 antes da soma de 3.",
+        "B": "Não atende: o finally modifica n, mas não recalcula a expressão de retorno já avaliada no catch.",
+        "C": "Não atende: o finally imprime antes de calcular() devolver o controle ao print do main, e o valor retornado é 4.",
+        "D": "Não atende: ignora os efeitos do incremento e da soma que antecedem a impressão no finally.",
+        "E": "Atende: o finally imprime 8: e, em seguida, o main imprime o valor 4 reservado pelo return."
+      },
+      "fontes": [
+        {
+          "titulo": "Oracle — Java Language Specification, Java SE 21",
+          "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.20.2",
+          "localizador": "Seções 14.17 Return e 14.20.2: execução de catch e finally, expressão de retorno avaliada antes da execução do finally que termina normalmente. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "Oracle — Java Language Specification, Java SE 21, capítulo 15",
+          "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.14.2",
+          "localizador": "Seção 15.14.2: valor da expressão pós-incremento é o valor anterior da variável; incremento posterior à obtenção desse valor. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico e cinco resultados escritos com estrutura semelhante. Aplicação autoral: programa pequeno, comando para saída e alternativas com dois números na mesma notação. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e cinco resultados escritos com estrutura semelhante. Aplicação autoral: programa pequeno, comando para saída e alternativas com dois números na mesma notação.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "tratamento de exceções;",
+      "objetivo": "Java: fluxo de try, catch e finally"
+    },
+    {
+      "id": "BAN-DS-03-0017",
+      "numero": 10,
+      "materia": "Programação",
+      "topico": "C#: implementação explícita de interfaces",
+      "versao": "v01",
+      "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\n\ninterface ILeitura {\n    int Ler();\n}\nclass Caixa : ILeitura {\n    public int Ler() => 7;\n    int ILeitura.Ler() => 3;\n}\nclass Programa {\n    static void Main() {\n        Caixa c = new Caixa();\n        ILeitura i = c;\n        Console.Write($\"{c.Ler()}:{i.Ler()}\");\n    }\n}\n\nA saída produzida é",
+      "alternativas": {
+        "A": "7:3",
+        "B": "3:7",
+        "C": "7:7",
+        "D": "3:3",
+        "E": "O programa não compila por declarar as duas implementações de Ler."
+      },
+      "gabarito": "A",
+      "resolucao": "A chamada c.Ler() encontra o método público de Caixa e retorna 7. Já a chamada i.Ler(), por uma referência ILeitura, utiliza a implementação explícita ILeitura.Ler e retorna 3. A implementação explícita pode coexistir com um método público de mesmo nome; seu acesso ocorre pela interface correspondente. Logo a saída é 7:3.",
+      "justificativas": {
+        "A": "Atende: a referência de classe usa o método público (7) e a de interface usa a implementação explícita (3).",
+        "B": "Não atende: troca as implementações selecionadas pelas referências de classe e interface.",
+        "C": "Não atende: a implementação explícita fornece a execução de ILeitura.Ler; a chamada via interface não usa o método público.",
+        "D": "Não atende: o método explícito não substitui a chamada pública c.Ler(), que continua retornando 7.",
+        "E": "Não atende: o nome qualificado ILeitura.Ler identifica uma implementação explícita válida, que pode coexistir com Caixa.Ler."
+      },
+      "fontes": [
+        {
+          "titulo": "Microsoft — Explicit Interface Implementation, C# Programming Guide",
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/explicit-interface-implementation",
+          "localizador": "Parágrafos sobre implementação explícita e acesso pela interface; exemplos de membros implementados de modo separado; aplicação documental ao caso de método público coexistente. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Material técnico delimitado e cinco representações alternativas. Aplicação autoral: seleção da saída de duas chamadas no código, com implementação explicitamente declarada. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Material técnico delimitado e cinco representações alternativas. Aplicação autoral: seleção da saída de duas chamadas no código, com implementação explicitamente declarada.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "definição de classes, interfaces, métodos e atributos;",
+      "objetivo": "C#: implementação explícita de interfaces"
+    },
+    {
+      "id": "BAN-DS-03-0018",
+      "numero": 11,
+      "materia": "Programação",
+      "topico": "C: repetição e aritmética inteira definida",
+      "versao": "v01",
+      "enunciado": "Considere o programa C11, sem entrada externa:\n\n#include <stdio.h>\n\nint main(void) {\n    int soma = 0;\n    int i;\n    for (i = 1; i <= 7; i++) {\n        if (i % 3 == 0) {\n            continue;\n        }\n        soma += i / 2;\n    }\n    printf(\"%d:%d\", soma, i);\n    return 0;\n}\n\nA saída produzida é",
+      "alternativas": {
+        "A": "11:8",
+        "B": "8:7",
+        "C": "9:8",
+        "D": "8:8",
+        "E": "1:3"
+      },
+      "gabarito": "D",
+      "resolucao": "Os valores 3 e 6 acionam continue e não contribuem para soma. Para i igual a 1, 2, 4, 5 e 7, a divisão inteira por 2 produz, respectivamente, 0, 1, 2, 2 e 3, totalizando 8. Depois da iteração com i = 7, o incremento leva i a 8; o teste 8 <= 7 é falso. A impressão é 8:8. Todos os operandos são pequenos e não há divisão por zero ou estouro.",
+      "justificativas": {
+        "A": "Não atende: 11 inclui indevidamente uma contribuição excluída pelo continue; a soma efetiva é 0 + 1 + 2 + 2 + 3.",
+        "B": "Não atende: a soma está correta, mas i é incrementado a 8 antes de o teste encerrar o laço.",
+        "C": "Não atende: a divisão inteira descarta a parte fracionária em cada parcela; a soma das parcelas é 8.",
+        "D": "Atende: os múltiplos de 3 são ignorados, a soma é 8 e o controle termina com i igual a 8.",
+        "E": "Não atende: esse resultado corresponde a tratar continue como break no primeiro múltiplo de 3; continue prossegue o laço."
+      },
+      "fontes": [
+        {
+          "titulo": "WG14 — N1570, Committee Draft de C11, 12/04/2011",
+          "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+          "localizador": "Seções 6.5.5 (divisão e resto inteiros), 6.8.5.3 (for) e 6.8.6.2 (continue). Rascunho do comitê consultado como fonte pública, sem apresentá-lo como exemplar comercial da norma. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico completo e alternativas com representações comparáveis. Aplicação autoral: laço e expressão inteiros com saída única e cinco resultados candidatos. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico completo e alternativas com representações comparáveis. Aplicação autoral: laço e expressão inteiros com saída única e cinco resultados candidatos.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "estruturas de controle e repetição;",
+      "objetivo": "C: repetição e aritmética inteira definida"
+    },
+    {
+      "id": "BAN-DS-03-0019",
+      "numero": 12,
+      "materia": "Programação",
+      "topico": "PHP: operador de coalescência nula",
+      "versao": "v01",
+      "enunciado": "Em PHP 8.2, considere o código:\n\n<?php\n$cfg = [\"limite\" => 0, \"modo\" => null];\necho ($cfg[\"limite\"] ?? 9) . \":\";\necho ($cfg[\"modo\"] ?? \"P\") . \":\";\necho ($cfg[\"ausente\"] ?? \"X\");\n?>\n\nO texto exibido pelas instruções echo é",
+      "alternativas": {
+        "A": "9:P:X",
+        "B": "0:P:X",
+        "C": "0::X",
+        "D": "9::X",
+        "E": "0:P:"
+      },
+      "gabarito": "B",
+      "resolucao": "O operador ?? usa o operando da direita quando o valor da esquerda é nulo ou não existe. O valor inteiro 0 de limite existe e não é null, logo é preservado. modo tem null e produz P; ausente não é uma chave definida e produz X. As concatenações explícitas acrescentam os dois sinais de dois-pontos, resultando em 0:P:X.",
+      "justificativas": {
+        "A": "Não atende: 0 não é null; trocá-lo por 9 confundiria coalescência nula com uma seleção baseada em valor falso.",
+        "B": "Atende: preserva o zero, substitui o null por P e a chave não definida por X.",
+        "C": "Não atende: modo é null, portanto a expressão com ?? resulta em P, não em conteúdo vazio.",
+        "D": "Não atende: além de substituir indevidamente o zero, deixa de aplicar P ao valor null.",
+        "E": "Não atende: a chave ausente ativa o valor alternativo X, que deve aparecer após o segundo separador."
+      },
+      "fontes": [
+        {
+          "titulo": "PHP Group — PHP Manual, Comparison Operators",
+          "url": "https://www.php.net/manual/en/language.operators.comparison.php",
+          "localizador": "Seção Null Coalescing Operator, exemplo 7 e explicação: ?? usa o segundo operando para null e para chaves inexistentes, sem warning por essa ausência. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico com cinco alternativas de estrutura uniforme. Aplicação autoral: comparar saídas de expressões de uma linguagem, com valores e chaves declarados no próprio código. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico com cinco alternativas de estrutura uniforme. Aplicação autoral: comparar saídas de expressões de uma linguagem, com valores e chaves declarados no próprio código.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "operadores e precedência;",
+      "objetivo": "PHP: operador de coalescência nula"
+    },
+    {
+      "id": "BAN-DS-03-0020",
+      "numero": 13,
+      "materia": "Programação",
+      "topico": "SOLID: princípio da inversão de dependência",
+      "versao": "v01",
+      "enunciado": "A classe de domínio EmissorDeAvisos referencia diretamente a biblioteca ClienteSmtpAcme. Uma troca do provedor de e-mail exige recompilar o módulo de domínio. A equipe pretende aplicar o princípio da inversão de dependência para que esse módulo permaneça independente da biblioteca do provedor.\n\nA reorganização compatível com esse objetivo é",
+      "alternativas": {
+        "A": "mover ClienteSmtpAcme para um subdiretório do módulo de domínio e manter EmissorDeAvisos chamando diretamente seus métodos.",
+        "B": "substituir as chamadas a ClienteSmtpAcme por métodos estáticos de uma classe UtilSmtp que continua pertencendo à biblioteca do provedor.",
+        "C": "definir no módulo de domínio uma abstração de envio e implementá-la em um adaptador de infraestrutura que referencia a biblioteca do provedor.",
+        "D": "definir uma interface na biblioteca ClienteSmtpAcme e fazer o módulo de domínio referenciar essa mesma biblioteca para utilizá-la.",
+        "E": "fazer ClienteSmtpAcme herdar de EmissorDeAvisos e manter o módulo de domínio responsável por construir a classe concreta do provedor."
+      },
+      "gabarito": "C",
+      "resolucao": "O módulo de domínio passa a expressar a necessidade de envio em uma abstração sob seu controle. A implementação de infraestrutura depende dessa abstração e da biblioteca concreta. Assim, trocar o provedor afeta o adaptador, preservado o contrato, sem tornar o domínio dependente da biblioteca. Mudar diretórios, usar métodos estáticos ou inserir uma interface ainda localizada na biblioteca concreta não elimina a dependência indicada.",
+      "justificativas": {
+        "A": "Não atende: o local do arquivo não altera a referência do domínio à classe concreta do provedor.",
+        "B": "Não atende: a utilidade estática permanece na biblioteca de infraestrutura, à qual o domínio continua acoplado.",
+        "C": "Atende: a abstração pertence ao domínio e o adaptador depende dela, invertendo a direção da dependência em relação ao detalhe.",
+        "D": "Não atende: o domínio ainda depende da biblioteca do provedor para obter sua interface, contrariando a independência solicitada.",
+        "E": "Não atende: a construção da classe concreta mantém o conhecimento do provedor no domínio; a herança proposta não elimina essa dependência."
+      },
+      "fontes": [
+        {
+          "titulo": "Microsoft — Architectural principles, Architect Modern Web Applications with ASP.NET Core and Azure",
+          "url": "https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+          "localizador": "Seção Dependency inversion: interfaces controladas pela camada de nível mais alto e implementações de detalhes dependentes dessas abstrações. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Cenário de sistema e cinco afirmações de comportamento ou configuração. Aplicação autoral: avaliar cinco reorganizações de uma dependência concreta à luz do objetivo único expresso. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário de sistema e cinco afirmações de comportamento ou configuração. Aplicação autoral: avaliar cinco reorganizações de uma dependência concreta à luz do objetivo único expresso.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "princípios de orientação a objetos e princípios SOLID;",
+      "objetivo": "SOLID: princípio da inversão de dependência"
+    },
+    {
+      "id": "BAN-DS-03-0021",
+      "numero": 14,
+      "materia": "Programação",
+      "topico": "Testes unitários e isolamento de dependências",
+      "versao": "v01",
+      "enunciado": "Um método calcula se uma parcela está vencida comparando sua data de vencimento com a data atual obtida do relógio do sistema. A equipe quer testar a regra para datas anteriores, iguais e posteriores ao vencimento, com resultados repetíveis e sem alterar a data do computador.\n\nPara isolar essa dependência nos testes unitários, a equipe deve",
+      "alternativas": {
+        "A": "executar o método em três dias consecutivos e usar a diferença entre os resultados como substituta das datas de teste.",
+        "B": "incluir uma espera de 24 horas entre os testes e manter o acesso direto do método ao relógio real.",
+        "C": "repetir cada teste até obter a data necessária e considerar válida a primeira execução que produzir o resultado esperado.",
+        "D": "usar a data real como resultado esperado de todos os testes, removendo os cenários cuja execução dependa de outra data.",
+        "E": "fornecer ao método uma abstração de relógio e, nos testes, usar uma implementação controlada com a data de cada cenário."
+      },
+      "gabarito": "E",
+      "resolucao": "A dependência relevante é a obtenção da data atual. Ao recebê-la por uma abstração substituível, o método pode usar o relógio real em produção e datas fixas durante os testes. Isso permite avaliar os três limites com repetibilidade e sem modificar o sistema operacional. A implementação controlada fornece dados de teste; ela não deve substituir a regra de vencimento que se deseja verificar.",
+      "justificativas": {
+        "A": "Não atende: depender de dias reais torna os cenários lentos e sujeitos ao calendário, sem controle unitário da dependência.",
+        "B": "Não atende: uma espera temporal não assegura os valores específicos nem a repetibilidade exigida.",
+        "C": "Não atende: repetir até passar oculta falhas e mantém a dependência externa que deveria ser controlada.",
+        "D": "Não atende: eliminar cenários reduz a cobertura da regra, e usar a data real não garante resultados repetíveis.",
+        "E": "Atende: controla a fonte de tempo e preserva a regra sob teste, permitindo executar os três casos de forma determinística."
+      },
+      "fontes": [
+        {
+          "titulo": "Microsoft — Unit testing best practices for .NET",
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+          "localizador": "Characteristics of good unit tests: Isolated e Repeatable; seção Stub static references: isolamento de DateTime.Now por interface e implementação controlada. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 49, página 11. Problema de testabilidade descrito em cenário, seguido de cinco alternativas de abordagem. Aplicação autoral: identificar a forma de controlar uma dependência de tempo preservando a unidade sob teste. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 49,
+          "pagina": 11,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Problema de testabilidade descrito em cenário, seguido de cinco alternativas de abordagem. Aplicação autoral: identificar a forma de controlar uma dependência de tempo preservando a unidade sob teste.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "testes automatizados unitários e de integração;",
+      "objetivo": "Testes unitários e isolamento de dependências"
+    }
+  ]
+}

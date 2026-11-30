@@ -1,0 +1,19 @@
+ID: BAN-DS-03-0015
+Versão: v01
+Matéria: Programação
+Tópico: Python: fatiamento de sequências
+
+ENUNCIADO
+Em Python 3.12, considere o código, sem entrada externa:
+
+dados = [4, 7, 10, 13, 16, 19, 22]
+recorte = dados[6:0:-2]
+print(recorte[1:])
+
+O valor exibido é
+
+A) [19, 13, 7]
+B) [22, 16, 10]
+C) [16, 10]
+D) [22, 16, 10, 4]
+E) [16, 10, 4]

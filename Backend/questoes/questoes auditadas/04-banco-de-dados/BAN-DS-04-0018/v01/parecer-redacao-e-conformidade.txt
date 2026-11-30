@@ -1,0 +1,49 @@
+Simulado: SIM-003
+Questão: BAN-DS-04-0018
+Versão examinada: v01
+Responsável: /root/aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-11-30
+Resultado: REVISAR
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/questao.txt (v01).
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/gabarito-comentado.txt (v01), componentes formais e comentários.
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/controle.txt.
+ - Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/manifesto.json.
+- Lote público e primeiras-observacoes-redacao.json do acompanhamento SIM-003, para registro da primeira fase.
+
+PRIMEIRA LEITURA SEM GABARITO
+Atributos, chave e dependências funcionais apresentados; comando restringe decomposição sem novos atributos e com vínculo preservado.
+
+CRITÉRIOS EXAMINADOS
+- Clareza do cenário e do comando: atendido. Atributos, chave e dependências funcionais apresentados; comando restringe decomposição sem novos atributos e com vínculo preservado.
+- Ortografia, pontuação, concordância e consistência de termos: não atendido. A designação do atributo é ambígua e contradiz a leitura literal da lista apresentada na alternativa B: Equipamento(idEquipamento, nomeModelo, idSetor) conserva idEquipamento. A continuação sobre nomes repetidos não esclarece a referência da expressão “código do equipamento”.
+- Negação, exceção e comando negativo: atendido. O comando não pede a alternativa INCORRETA ou uma EXCEÇÃO; negações existentes descrevem condições do cenário ou o caso de leitura.
+- Alternativas completas, paralelas e pertinentes ao comando: atendido. Cinco opções A–E na ordem; não há duplicação textual de opções. A avaliação não determina a verdade técnica das alternativas.
+- Ausência de restos de template e metadados de resposta no texto público: atendido. Texto público lido sem resposta, comentários ou fontes; identificadores de variáveis e atributos preservados; não encontrados caracteres de substituição ou instruções internas.
+- Legibilidade de código, consultas, tabelas e idioma: atendido. Quebras de linha, nomes e símbolos foram preservados e interpretáveis na leitura; grafia técnica mantida. Inglês técnico não foi traduzido no texto-base.
+- ID, versão e localização de arquivos: atendido. BAN-DS-04-0018 e v01 coincidem em controle, enunciado, gabarito e pasta. Os dois caminhos atuais do controle existem e correspondem à versão examinada.
+- Cinco alternativas e gabarito separado: atendido. Enunciado tem A, B, C, D e E uma vez; arquivo separado indica uma única letra: A.
+- Resolução e comentários A–E: não atendido integralmente. Resolução presente e cinco comentários não vazios vinculados às opções. Comentário da opção A: Atende: separa codModelo → nomeModelo e preserva codModelo e idSetor em cada equipamento. Há ambiguidade de referência no comentário B, detalhada no achado.
+- Coerência textual da letra declarada: atendido. Gabarito A; somente o comentário A está marcado “Atende”, enquanto os demais estão marcados “Não atende”. Isso é coerência editorial, sem certificação da solução.
+- Fontes, localizadores e campos de pendências: atendido. Seções de fontes técnicas, referências reais de estilo FCC, verificações e pendências presentes e preenchidas. Localizadores e URLs/caminhos legíveis; sua validade técnica não foi certificada.
+- Revisão e preservação de versão anterior: não aplicável. Primeira versão v01; não houve pedido anterior de revisão desta versão no meu perfil.
+
+ACHADO 01
+Localização e trecho: gabarito-comentado.txt, ANÁLISE INDIVIDUAL DAS ALTERNATIVAS, comentário B: “remove o código do equipamento”.
+Problema: A designação do atributo é ambígua e contradiz a leitura literal da lista apresentada na alternativa B: Equipamento(idEquipamento, nomeModelo, idSetor) conserva idEquipamento. A continuação sobre nomes repetidos não esclarece a referência da expressão “código do equipamento”.
+Efeito: O estudante pode entender que o comentário atribui à alternativa a remoção do identificador idEquipamento, que permanece escrito nela. Isso prejudica a ligação entre a explicação e a opção comentada.
+Ajuste solicitado: Nomear precisamente o atributo omitido e a relação à qual o comentário se refere; revisar o comentário e sua representação no JSON em nova versão. A decisão técnica e a redação final pertencem ao elaborador.
+Evidência: Cotejo textual do nome idEquipamento conservado em B com a expressão “remove o código do equipamento” do respectivo comentário; não se trata de recertificação da decomposição ou do gabarito.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: este perfil não compara aderência editorial com provas FCC. A existência dos registros de referência foi conferida como componente formal.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nomear precisamente o atributo omitido e a relação à qual o comentário se refere; revisar o comentário e sua representação no JSON em nova versão. A decisão técnica e a redação final pertencem ao elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+REVISAR: o achado de linguagem indicado precisa ser respondido pelo elaborador em nova versão antes da aprovação neste perfil.

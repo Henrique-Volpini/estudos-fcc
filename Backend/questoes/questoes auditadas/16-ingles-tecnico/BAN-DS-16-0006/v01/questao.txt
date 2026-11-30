@@ -1,0 +1,17 @@
+ID: BAN-DS-16-0006
+Versão: v01
+Matéria: Inglês técnico
+Tópico: Inglês técnico: significado contextual de termo em texto autoral sobre logs
+
+ENUNCIADO
+Considere o texto autoral abaixo.
+
+When the monitoring tool reaches its storage limit, it removes the oldest routine messages. However, it retains messages marked as critical until a reviewer closes the incident. These retained messages remain available for investigation even when newer routine messages have already been removed.
+
+No contexto, o verbo retains significa
+
+A) classifica como rotineiras.
+B) transfere para o revisor.
+C) elimina por antiguidade.
+D) mantém armazenadas.
+E) reescreve com dados novos.

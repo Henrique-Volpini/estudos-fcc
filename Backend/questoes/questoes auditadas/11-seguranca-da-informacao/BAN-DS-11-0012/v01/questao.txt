@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0012
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: OWASP Top 10:2021: falhas de configuração de segurança
+
+ENUNCIADO
+Uma revisão encontra, no ambiente de produção de uma aplicação, páginas de exemplo desnecessárias, uma conta administrativa com credencial padrão e mensagens de erro que exibem detalhes internos da pilha de execução. O objetivo é reduzir diretamente essas exposições, segundo a categoria A05:2021 do OWASP Top 10.
+
+A ação compatível com esse objetivo é
+
+A) aplicar um processo repetível de hardening que remova exemplos desnecessários, trate contas padrão e limite os detalhes de erro enviados ao cliente.
+B) aumentar o número de réplicas da aplicação, mantendo os mesmos exemplos, credenciais e mensagens para reduzir o impacto de indisponibilidade.
+C) instalar um certificado TLS de maior prazo de validade, mantendo as configurações encontradas para reduzir o custo de manutenção.
+D) reduzir a retenção dos logs de auditoria, mantendo as mensagens detalhadas no cliente para transferir a investigação ao usuário.
+E) adicionar um controle de paginação à API, mantendo a conta administrativa e os exemplos para reduzir o volume de cada resposta.

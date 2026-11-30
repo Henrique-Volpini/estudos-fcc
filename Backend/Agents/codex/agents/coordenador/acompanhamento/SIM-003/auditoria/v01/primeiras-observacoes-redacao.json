@@ -1,0 +1,452 @@
+[
+  {
+    "id": "BAN-DS-01-0009",
+    "numero": 1,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de refatoração distingue preservação de comportamento e mudança funcional; comando afirmativo e cinco ações completas.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-01-0010",
+    "numero": 2,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Objetos a1/a2 e sequência de operações identificados; Dossie é identificador do modelo, sem correção ortográfica aplicável.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-01-0011",
+    "numero": 3,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário low-code identifica atores e integração; comando de responsabilidades claro, alternativas respondem ao mesmo pedido.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-01-0012",
+    "numero": 4,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Ambiguidade de domínio é o objeto explícito do exercício; solicita registro do dicionário, com alternativas de estrutura comparável.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-02-0007",
+    "numero": 5,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Horizonte de quatro anos, unidade monetária e capacitação já incluída declarados; nenhuma instrução conflitante.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-02-0008",
+    "numero": 6,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Tabela custo/pontos legível; regra de seleção, orçamento e indivisibilidade delimitados, comando singular.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-02-0009",
+    "numero": 7,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Três públicos e suas necessidades nomeados; pedido de conduta de comunicação compreensível, sem referências pronominais indefinidas.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0015",
+    "numero": 8,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código Python indentado e versão identificada; solicita valor exibido, opções no formato de listas.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0016",
+    "numero": 9,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Programa Java completo e formatado; condições de execução e pedido de saída explícitos, opções na mesma notação.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0017",
+    "numero": 10,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Programa C# com interfaces e classes identificado; comando de saída admite opção que alega não compilação, sem frase truncada.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0018",
+    "numero": 11,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Programa C11 e fluxo de repetição legíveis; saída pedida como par separado por dois-pontos, alternativas comparáveis.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0019",
+    "numero": 12,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código PHP e versão delimitados; alternativas são textos exibidos com separadores preservados.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0020",
+    "numero": 13,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Dependência atual e objetivo de reorganização explícitos; cinco propostas completas relacionadas ao mesmo módulo.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-03-0021",
+    "numero": 14,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Datas anteriores, iguais e posteriores delimitam cenário de teste; comando pede isolamento da dependência, sem dupla instrução.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-04-0013",
+    "numero": 15,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Tabela de movimento, consulta e ordenação completos; alternativas apresentam linhas retornadas com mesma notação.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-04-0014",
+    "numero": 16,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Dados de cliente/pagamento e consulta correlacionada identificados; comando pede valores e preserva distinção textual de multiplicidade.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-04-0015",
+    "numero": 17,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "CTE recursiva formatada, hierarquia sem ciclos e par solicitado explícitos; alternativas em ordem quantidade/nível.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-04-0016",
+    "numero": 18,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Bloco PL/SQL com subbloco e tratamento legíveis; estado inicial e DBMS_OUTPUT habilitado informados.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-04-0017",
+    "numero": 19,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "DDL, linhas iniciais e exclusão identificados; pedido de contagens na ordem equipe/tarefa inequívoco.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-04-0018",
+    "numero": 20,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Atributos, chave e dependências funcionais apresentados; comando restringe decomposição sem novos atributos e com vínculo preservado.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-05-0011",
+    "numero": 21,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Formulário HTML mantém atributos significativos; ação do usuário e ausência de scripts delimitadas; alternativas em pares nome/valor.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-05-0012",
+    "numero": 22,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Grid Bootstrap com classes completas e larguras de viewport explícitas; tripla de quantidades solicitada na ordem indicada.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-05-0013",
+    "numero": 23,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Módulo Node.js inclui importação e await; erro ENOENT dado como premissa; alternativas descrevem comportamento do programa.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-05-0014",
+    "numero": 24,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Objetivo de associação explícita por label/for delimitado; cinco fragmentos completos e legíveis, IDs sem duplicação declarados.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-05-0015",
+    "numero": 25,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "XML bem delimitado e dois alvos da pergunta identificados; alternativas na ordem namespace do elemento/atributo.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-06-0009",
+    "numero": 26,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Raiz, itens e limite do agregado identificados; comando pede organização que preserve responsabilidade, alternativas paralelas.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-06-0010",
+    "numero": 27,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Fila, transação e momento de falha descritos; comando pede impedir segundo efeito, mantendo reentrega. Sem problema de linguagem.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-06-0011",
+    "numero": 28,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Política de três camadas fechadas é explícita; solicita fluxo de chamadas diretas com nomes e setas consistentes.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-06-0012",
+    "numero": 29,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Etapas numeradas, falha definitiva e regra de liberação identificadas; pedido de atuação da saga claro.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-07-0007",
+    "numero": 30,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Estado aprovado versus alteração direta distinguidos; pedido de tratamento de divergência inequívoco.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-07-0008",
+    "numero": 31,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Dockerfile e hipóteses de cache apresentados; pronome instrução posterior remete claramente ao RUN após COPY src/.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-07-0009",
+    "numero": 32,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Critérios de erro/latência e regra de decisão expressos; dados das duas versões claramente separados, sem comando negativo.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-08-0005",
+    "numero": 33,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Ordem inicial, quantum, CPU, custo e retorno à fila informados; pedido de instantes em ordem P/Q/R explícito.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-08-0006",
+    "numero": 34,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Duas alternativas de isolamento e exclusão de hipervisor para containers delimitadas; pergunta sobre kernel clara.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-09-0007",
+    "numero": 35,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Endereços, rota e ausência de ARP especificados; pergunta distingue primeiro quadro de dados e datagrama final.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-09-0008",
+    "numero": 36,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Sequência inicial, tamanhos e exclusão de SYN/FIN declarados; solicita campo específico sem ambiguidade textual.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-09-0009",
+    "numero": 37,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Aplicação e capacidades de buffer descritas; pergunta circunscrita ao serviço UDP, alternativas com afirmações completas.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-10-0005",
+    "numero": 38,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Configurações I/II com comportamentos distintos identificadas; comando pede classificação na mesma ordem.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-10-0006",
+    "numero": 39,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Dois serviços de e-mail descritos separadamente; alternativas são pares de protocolos na ordem solicitada.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-11-0009",
+    "numero": 40,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário delimita camada do firewall e acesso ao HTTP decifrado; comando de acréscimo de controle explícito.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-11-0010",
+    "numero": 41,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Política e alteração de postura do dispositivo delimitadas; pergunta de decisão clara, alternativas gramaticalmente completas.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-11-0011",
+    "numero": 42,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Posições e capacidades dos sensores X/Y explícitas; comando limitado às instalações descritas, sem pressuposto linguístico oculto.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "numero": 43,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Exposições de configuração listadas e objetivo de redução direta indicado; cinco ações completas, sem instrução interna.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-12-0005",
+    "numero": 44,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Iniciativas I/II descritas e classificação solicitada na mesma ordem; termos técnicos preservados.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "numero": 45,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Contrato de entrega e falha descritos; pedido de prevenção de segunda cobrança claro. Observação de coordenação: objetivo semelhante ao número 27, fora do defeito formal desta questão.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-13-0003",
+    "numero": 46,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Histórico A—B—C, commit alvo, estado limpo e preservação exigida explícitos; alternativas são comandos Git.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-14-0003",
+    "numero": 47,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Serviços, campo, unidade e objetivo de evidência de integração delimitados; cobrança de teste distingue-se de cobrança real na redação.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-15-0003",
+    "numero": 48,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Mecanismos I/II/III têm sujeitos e funções identificáveis; comando e alternativas preservam ordem tripla.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-16-0005",
+    "numero": 49,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Texto inglês e comando português coerentes; negação se não selecionar é condição do caso, não pedido de alternativa INCORRETA.",
+    "defeitoImpeditivoObservado": false
+  },
+  {
+    "id": "BAN-DS-16-0006",
+    "numero": 50,
+    "versao": "v01",
+    "responsavel": "/root/aud_redacao",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Texto inglês oferece contexto do verbo; comando pede significado contextual e alternativas completam a mesma expressão.",
+    "defeitoImpeditivoObservado": false
+  }
+]

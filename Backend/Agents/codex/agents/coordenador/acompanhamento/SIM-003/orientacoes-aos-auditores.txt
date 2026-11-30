@@ -1,0 +1,40 @@
+SIM-003 — ENCAMINHAMENTO À AUDITORIA
+Data de produção: 2026-11-30.
+
+Responsáveis pelos perfis, todos distintos entre si e dos autores:
+- /root/aud_estilo: ESTILO_FCC.
+- /root/aud_pistas: PISTAS_DE_RESPOSTA.
+- /root/aud_redacao: REDACAO_E_CONFORMIDADE.
+
+Autores reais: /root/elab_a (01,02,03,16); /root/elab_b (04,05,06); /root/elab_c (07–15).
+As confirmações e os pareceres devem ser emitidos pelo próprio responsável designado.
+Os responsáveis acima só têm avaliação concluída quando entregarem seus retornos identificados; a atribuição neste documento não representa aprovação.
+
+Ler regras gerais/auditores.txt, modelo-de-parecer.txt e o próprio perfil em auditores/.
+O manifesto de auditoria indica ID, número, versão exata e arquivos reais de cada questão, além do hash dos textos.
+Primeiro ler os lotes publico-*.json, que contêm apenas identificação de rastreamento, enunciado e alternativas. Registrar observações por ID antes de acessar gabarito, comentários ou referências do elaborador. A indicação interna do tópico e demais metadados de produção não fazem parte desta primeira leitura.
+Depois acessar exclusivamente os componentes adicionais previstos no perfil: referências reais da FCC para estilo; letra da resposta para comparação das pistas; presença e identificação dos componentes para redação/conformidade.
+Auditores de conformidade não resolvem nem certificam o gabarito técnico.
+
+Examinar as 50 questões individualmente em todos os critérios do próprio perfil. Não inferir aprovação pela ausência de resposta, existência de um script ou validação estrutural.
+Registrar achados impeditivos acionáveis. Aprovar somente se a análise de fato sustentar a decisão no escopo do perfil. Em caso de REVISAR ou BLOQUEADA, identificar ID, versão, localização, efeito e ajuste solicitado.
+Preservar arquivos dos autores e outros auditores. Parecer na pasta exata da versão examinada, com o nome indicado nas regras. Complementação da mesma versão recebe sufixo sequencial; revisões do autor exigem reavaliação de todos os perfis da nova versão.
+
+Salvar a confirmação estruturada do próprio perfil em auditoria/retornos-estilo.json, retornos-pistas.json ou retornos-redacao.json:
+{
+  "simulado": "SIM-003",
+  "responsavel": "identificação real do auditor",
+  "perfil": "perfil designado",
+  "questoes": [
+    {
+      "id": "ID real",
+      "versao": "versão examinada",
+      "resultado": "APROVADA, REVISAR ou BLOQUEADA",
+      "parecer": "caminho real do parecer",
+      "pendencias": "descrição concreta ou nenhuma",
+      "sha256Textos": "hash da versão efetivamente examinada, conforme manifesto"
+    }
+  ]
+}
+Este trecho é somente o contrato do retorno; não deve ser copiado com valores de exemplo.
+No retorno à conversa, confirmar explicitamente decisões e caminhos e informar qual arquivo registra cada ID e versão.

@@ -1,0 +1,33 @@
+ID: BAN-DS-16-0006
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+O contraste com removes, introduzido por However, e a informação de que as mensagens continuam disponíveis para investigação mostram que retains significa conserva ou mantém. O texto distingue a remoção por limite de armazenamento da manutenção de mensagens críticas até o encerramento pelo revisor. Não afirma que as mensagens são transferidas ao revisor, reclassificadas ou reescritas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: critical identifica a classificação já atribuída; retains não significa converter essas mensagens em rotineiras.
+B) Não atende: o revisor encerra o incidente, mas não é indicado como destino de uma transferência de mensagens.
+C) Não atende: eliminação contraria remain available e a oposição introduzida por However.
+D) Atende: mantém armazenadas corresponde ao sentido contextual de conservar as mensagens disponíveis.
+E) Não atende: a chegada de mensagens novas não indica alteração do conteúdo das mensagens críticas.
+
+FONTES TÉCNICAS CONSULTADAS
+- Merriam-Webster — retain. https://www.merriam-webster.com/dictionary/retain Transitive verb, sentidos to keep in possession or use e to keep in mind or memory; aplica-se aqui o de conservar, apoiado pelo contexto autoral. Consulta efetiva em 30/11/2026.
+- FCC — TRT7/2009, Analista Judiciário — TI, acervo Qconcursos. https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16 Questão do acervo Q128171; caderno e página originais indisponíveis. Pergunta em português sobre o significado contextual de verbo presente em texto inglês, com cinco alternativas em português. Aplicação: inferir retains por contraste e pela continuidade da disponibilidade dos registros; texto autoral. Consulta efetiva em 30/11/2026. Nota: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 7ª Região; Analista Judiciário — Tecnologia da Informação; 2009.
+- Caderno, questão e página: não disponível no acervo consultado; Q128171; não disponível no acervo consultado.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota local: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt
+- Característica observada e aplicação nesta questão autoral: Pergunta em português sobre o significado contextual de verbo presente em texto inglês, com cinco alternativas em português. Aplicação: inferir retains por contraste e pela continuidade da disponibilidade dos registros; texto autoral.
+- Limites da referência: Identificador do acervo Qconcursos; não se confunde com numeração original. Exemplos reais de comando e alternativas consultados em 30/11/2026; nenhum texto ou alternativa foi reproduzido.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

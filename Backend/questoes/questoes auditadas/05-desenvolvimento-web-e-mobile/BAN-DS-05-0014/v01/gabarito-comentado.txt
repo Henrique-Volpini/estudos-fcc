@@ -1,0 +1,34 @@
+ID: BAN-DS-05-0014
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+Na associação explícita, for do label deve corresponder exatamente ao id do controle. Isso ocorre em A, com agencia em ambos. name identifica dados de submissão, não substitui id nessa relação. A questão verifica essa técnica e o fornecimento do rótulo; não afirma que o fragmento sozinho certifique toda a conformidade WCAG 2.2.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: for="agencia" aponta para o input cujo id é agencia, com rótulo visível.
+B) Não atende: for="numero" não corresponde ao id agencia; name="numero" não cria a associação.
+C) Não atende: um id no próprio label não estabelece a referência for ao campo.
+D) Não atende: name no label não tem a função de for e não associa o rótulo ao input.
+E) Não atende: o input não tem id agencia; name e title não satisfazem a associação explícita pedida.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — WCAG 2.2 | https://www.w3.org/TR/WCAG22/#labels-or-instructions | Critério de sucesso 3.3.2 Labels or Instructions, nível A: rótulos ou instruções para conteúdo que requer entrada de dados. Consulta efetiva em 2026-11-30.
+- W3C WAI — Labeling Controls | https://www.w3.org/WAI/tutorials/forms/labels/ | Associating labels explicitly; correspondência exata entre for do label e id do controle. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 44; página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Requisito de interface seguido de cinco fragmentos de sintaxe comparáveis; aplicação autoral ao relacionamento entre elementos HTML.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 44, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

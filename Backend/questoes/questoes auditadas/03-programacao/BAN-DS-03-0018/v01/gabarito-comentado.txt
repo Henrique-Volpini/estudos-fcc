@@ -1,0 +1,33 @@
+ID: BAN-DS-03-0018
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+Os valores 3 e 6 acionam continue e não contribuem para soma. Para i igual a 1, 2, 4, 5 e 7, a divisão inteira por 2 produz, respectivamente, 0, 1, 2, 2 e 3, totalizando 8. Depois da iteração com i = 7, o incremento leva i a 8; o teste 8 <= 7 é falso. A impressão é 8:8. Todos os operandos são pequenos e não há divisão por zero ou estouro.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 11 inclui indevidamente uma contribuição excluída pelo continue; a soma efetiva é 0 + 1 + 2 + 2 + 3.
+B) Não atende: a soma está correta, mas i é incrementado a 8 antes de o teste encerrar o laço.
+C) Não atende: a divisão inteira descarta a parte fracionária em cada parcela; a soma das parcelas é 8.
+D) Atende: os múltiplos de 3 são ignorados, a soma é 8 e o controle termina com i igual a 8.
+E) Não atende: esse resultado corresponde a tratar continue como break no primeiro múltiplo de 3; continue prossegue o laço.
+
+FONTES TÉCNICAS CONSULTADAS
+- WG14 — N1570, Committee Draft de C11, 12/04/2011. https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf Seções 6.5.5 (divisão e resto inteiros), 6.8.5.3 (for) e 6.8.6.2 (continue). Rascunho do comitê consultado como fonte pública, sem apresentá-lo como exemplar comercial da norma. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico completo e alternativas com representações comparáveis. Aplicação autoral: laço e expressão inteiros com saída única e cinco resultados candidatos. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico completo e alternativas com representações comparáveis. Aplicação autoral: laço e expressão inteiros com saída única e cinco resultados candidatos.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

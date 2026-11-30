@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0012
+Versão: v02
+Matéria: Segurança da Informação
+Tópico: OWASP Top 10:2021: hardening, credenciais por ambiente e tratamento de erros
+
+ENUNCIADO
+Uma revisão encontra, em produção, aplicações de exemplo acessíveis, uma conta administrativa necessária que ainda utiliza a credencial padrão e respostas de erro que divulgam a pilha de execução a usuários comuns. A instituição prepara uma configuração de segurança repetível para homologação e produção, conforme as recomendações de prevenção da categoria A05:2021 do OWASP Top 10.
+
+O conjunto de medidas que atende a essas recomendações é
+
+A) excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+B) excluir os exemplos do pacote de produção, adotar uma credencial administrativa comum aos dois ambientes e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+C) desativar a listagem dos diretórios de exemplos, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+D) excluir os exemplos do pacote de produção, alterar o nome de login da conta administrativa e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+E) excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar os detalhes da pilha de execução aos clientes que já estejam autenticados.

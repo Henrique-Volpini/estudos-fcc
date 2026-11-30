@@ -1,0 +1,15 @@
+ID: BAN-DS-06-0009
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: DDD: raiz de agregado como fronteira de invariantes
+
+ENUNCIADO
+Em um modelo DDD, Pedido é a raiz de um agregado que contém seus Itens. A soma das quantidades dos itens não pode exceder o limite definido no Pedido, e essa regra deve permanecer satisfeita após toda alteração concluída. Os itens não são compartilhados com outros agregados. A equipe deseja impedir que qualquer cliente do modelo contorne a verificação, inclusive ao alterar um item existente.
+
+A organização coerente com essa responsabilidade do agregado é
+
+A) Manter a coleção mutável pública e validar o limite apenas na tela que envia cada alteração ao servidor.
+B) Encapsular os itens e alterar suas quantidades por operações do Pedido que preservem o limite do agregado.
+C) Permitir alteração direta de qualquer Item e conferir o limite ao carregar novamente o Pedido do banco.
+D) Delegar a regra ao relatório de conferência, que sinaliza pedidos excedidos depois do fechamento diário.
+E) Gravar cada Item independentemente e ajustar o total em um consumidor de eventos executado posteriormente.

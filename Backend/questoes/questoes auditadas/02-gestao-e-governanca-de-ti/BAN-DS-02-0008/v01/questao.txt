@@ -1,0 +1,20 @@
+ID: BAN-DS-02-0008
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: Gestão de portfólio e alinhamento estratégico
+
+ENUNCIADO
+Um comitê selecionará iniciativas de um portfólio digital usando exclusivamente a regra de decisão aprovada a seguir: maximizar a soma dos pontos de contribuição estratégica, respeitando orçamento total de 5 unidades. As iniciativas são indivisíveis, não têm dependências entre si e seus pontos são aditivos. Não há outros custos ou restrições.
+
+Iniciativa | Custo | Pontos
+Alfa | 4 | 8
+Beta | 3 | 5
+Gama | 2 | 4
+
+A seleção que atende à regra definida é
+
+A) Alfa, isoladamente.
+B) Alfa e Beta.
+C) Alfa e Gama.
+D) Beta e Gama.
+E) Gama, isoladamente.

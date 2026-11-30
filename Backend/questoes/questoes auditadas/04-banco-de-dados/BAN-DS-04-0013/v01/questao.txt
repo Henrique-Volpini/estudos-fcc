@@ -1,0 +1,35 @@
+ID: BAN-DS-04-0013
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: filtros de linhas e de grupos em SQL
+
+ENUNCIADO
+No PostgreSQL 15, a tabela movimento(agencia text, valor integer, situacao text) contém somente as linhas abaixo, sem valores nulos:
+
+agencia | valor | situacao
+A       | 60    | confirmado
+A       | 40    | confirmado
+A       | 100   | cancelado
+B       | 120   | confirmado
+B       | 1     | cancelado
+C       | 40    | confirmado
+C       | 50    | confirmado
+D       | 100   | confirmado
+D       | 20    | confirmado
+
+Um Analista executa:
+
+SELECT agencia, SUM(valor) AS total
+FROM movimento
+WHERE situacao = 'confirmado'
+GROUP BY agencia
+HAVING SUM(valor) >= 100 AND COUNT(*) >= 2
+ORDER BY agencia;
+
+As linhas retornadas, na ordem apresentada pela consulta, são
+
+A) (A, 200) e (D, 120).
+B) (A, 100), (B, 120) e (D, 120).
+C) (A, 100), (C, 90) e (D, 120).
+D) (A, 100) e (D, 120).
+E) (B, 120) e (D, 120).

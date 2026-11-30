@@ -1,0 +1,192 @@
+{
+  "elaborador": "09",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-09-0007",
+      "numero": 35,
+      "materia": "Redes de computadores",
+      "topico": "ARP: encaminhamento para outra rede em Ethernet IPv4",
+      "versao": "v01",
+      "enunciado": "Um host H tem IPv4 192.0.2.10/24 e gateway padrão 192.0.2.1 em uma LAN Ethernet. Ele deve enviar um datagrama IPv4 ao servidor 198.51.100.20, situado em outra rede. A tabela de rotas seleciona o gateway informado; não há outra rota, NAT, proxy ARP ou túnel. A entrada ARP do gateway está ausente e H já conhece o endereço IP do servidor.\n\nPara a transmissão do primeiro quadro de dados nessa LAN, H deve",
+      "alternativas": {
+        "A": "resolver por ARP o MAC de 198.51.100.20 e usar esse MAC como destino do quadro, preservando o IP final do servidor.",
+        "B": "resolver por ARP o MAC de 192.0.2.1 e substituir o IP de destino do datagrama por 192.0.2.1.",
+        "C": "consultar o DNS para obter o MAC de 192.0.2.1 e preservar 198.51.100.20 como IP de destino do datagrama.",
+        "D": "resolver por ARP o MAC de 192.0.2.1 e usar esse MAC no quadro, preservando 198.51.100.20 como IP de destino.",
+        "E": "usar o MAC de broadcast no quadro de dados e manter esse endereço de enlace como destino até a rede remota."
+      },
+      "gabarito": "D",
+      "resolucao": "A seleção de rota define 192.0.2.1 como próximo salto na LAN. O ARP resolve o endereço de enlace desse próximo salto. No quadro de dados, o MAC de destino é o do gateway; no datagrama, o IP de destino continua sendo 198.51.100.20. O pedido ARP pode ser broadcast, o que não transforma o quadro de dados em broadcast nem alcança por ARP a rede remota.",
+      "justificativas": {
+        "A": "Não atende: o servidor não está na LAN diretamente conectada; o próximo salto selecionado é o gateway local.",
+        "B": "Não atende: o MAC do gateway é adequado, mas o endereço IP final do datagrama não é trocado pelo IP do próximo salto.",
+        "C": "Não atende: DNS resolve nomes e registros, não substitui a resolução ARP do MAC de um vizinho Ethernet.",
+        "D": "Atende: distingue o destino de enlace do primeiro salto e o destino IP final do datagrama.",
+        "E": "Não atende: confunde o broadcast do pedido de resolução com o quadro de dados e com encaminhamento entre redes."
+      },
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 826: An Ethernet Address Resolution Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc826",
+          "localizador": "Seção Packet Generation, trecho em que o roteamento seleciona o próximo salto e a resolução obtém o endereço Ethernet desse alvo local. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-09-0008",
+      "numero": 36,
+      "materia": "Redes de computadores",
+      "topico": "TCP: números de sequência e reconhecimento cumulativo",
+      "versao": "v01",
+      "enunciado": "Em uma conexão TCP já estabelecida, o receptor espera o byte de número de sequência 4000. Ele recebe integralmente, sem lacunas ou duplicações, dois segmentos de dados: o primeiro começa em 4000 e transporta 600 bytes; o segundo começa em 4600 e transporta 300 bytes. Não há SYN nem FIN nesses segmentos.\n\nAo reconhecer cumulativamente todos esses dados, o valor do campo Acknowledgment Number enviado pelo receptor é",
+      "alternativas": {
+        "A": "4900.",
+        "B": "4899.",
+        "C": "4600.",
+        "D": "900.",
+        "E": "4002."
+      },
+      "gabarito": "A",
+      "resolucao": "O primeiro segmento contém os bytes 4000 a 4599. O segundo contém os bytes 4600 a 4899. O reconhecimento cumulativo informa o próximo byte esperado, não o último recebido: 4000 + 600 + 300 = 4900. Não há consumo adicional de número de sequência por SYN ou FIN no cenário.",
+      "justificativas": {
+        "A": "Atende: 4900 é o próximo número de sequência esperado após receber continuamente os 900 bytes.",
+        "B": "Não atende: 4899 é o último byte recebido, mas o campo ACK aponta o próximo esperado.",
+        "C": "Não atende: 4600 reconheceria apenas o primeiro segmento; o segundo também foi recebido integralmente.",
+        "D": "Não atende: 900 é a quantidade de bytes recebidos, não o valor absoluto do próximo número de sequência.",
+        "E": "Não atende: TCP numera bytes; o reconhecimento não avança apenas uma unidade por segmento recebido."
+      },
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 9293: Transmission Control Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293",
+          "localizador": "Seção 3.4 Sequence Numbers. ACK X confirma todos os octetos anteriores a X; numeração é por octeto de dados. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Problema numérico de protocolo com comando direto e cinco valores alternativos; preserva o formato editorial, com protocolo e dados autorais. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Problema numérico de protocolo com comando direto e cinco valores alternativos; preserva o formato editorial, com protocolo e dados autorais.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-09-0009",
+      "numero": 37,
+      "materia": "Redes de computadores",
+      "topico": "UDP: fronteiras de datagramas e garantias de entrega",
+      "versao": "v01",
+      "enunciado": "Uma aplicação envia dois registros, cada um em um datagrama UDP distinto. O receptor dispõe de buffers suficientes para receber cada datagrama integralmente. Não há, na aplicação, confirmação, retransmissão, numeração ou reordenação dos registros.\n\nQuanto ao serviço oferecido pelo UDP, é correto afirmar que",
+      "alternativas": {
+        "A": "os dois registros são convertidos em fluxo de bytes, e o receptor deve reconstruir os limites usando separadores da aplicação.",
+        "B": "os limites dos datagramas são preservados, mas a aplicação pode precisar tratar perda, duplicação ou chegada fora de ordem.",
+        "C": "os limites dos datagramas são preservados, e o protocolo retransmite os registros cujo recebimento não foi confirmado.",
+        "D": "os registros são entregues na ordem de envio, mas o protocolo pode reuni-los em um único datagrama na recepção.",
+        "E": "os registros são entregues uma única vez, mas a aplicação deve confirmar cada um para liberar a conexão UDP."
+      },
+      "gabarito": "B",
+      "resolucao": "UDP oferece transporte por datagramas, preservando suas fronteiras, em vez do fluxo de bytes do TCP. Por si, não garante entrega, proteção contra duplicatas ou ordem. A aplicação descrita não acrescenta mecanismos para essas propriedades, e UDP não exige estabelecimento ou liberação de uma conexão por confirmações de registros.",
+      "justificativas": {
+        "A": "Não atende: descreve fluxo de bytes; UDP mantém os datagramas como unidades de transporte.",
+        "B": "Atende: mantém a unidade de mensagem e distingue essa propriedade das garantias que UDP não oferece.",
+        "C": "Não atende: UDP não dispõe do mecanismo de confirmação e retransmissão de dados afirmado na alternativa.",
+        "D": "Não atende: não há garantia de ordem e o protocolo não transforma os dois datagramas recebidos em um único registro.",
+        "E": "Não atende: UDP não garante entrega única nem exige liberação de conexão por ACKs da aplicação."
+      },
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 768: User Datagram Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc768",
+          "localizador": "Introduction; Fields — Length; User Interface. Modo datagrama, ausência de garantia de entrega e de proteção contra duplicação; interface de envio e recepção por datagrama. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "BAN-DS-01-0009",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: os passos pequenos e a reexecução da suíte apoiam a preservação do comportamento durante a redução de duplicação.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-01-0010",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: a2 ainda é parte de d1 e é excluído com ele; a1 foi destacado sob condições que permitem sua continuidade.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-01-0011",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: integra a autoria visual e a extensão técnica a uma definição de responsabilidades e a controles de publicação e acesso.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-01-0012",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: a definição inclui dias corridos e o marco de emissão, resolvendo diretamente as interpretações divergentes.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-02-0007",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: 72 + (4 × 9) + 11 + 6 + 2 = 127 mil, sem duplicar a capacitação.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-02-0008",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: custo total 5 e contribuição de 9 pontos, maior soma entre os conjuntos viáveis.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-02-0009",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: relaciona necessidades, conteúdo, meios, tempo, atribuição e retorno, permitindo preparar cada grupo para sua participação.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0015",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: recorte é [22, 16, 10]; removendo o primeiro elemento pelo fatiamento, obtém-se [16, 10].",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0016",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: o finally imprime 8: e, em seguida, o main imprime o valor 4 reservado pelo return.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0017",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: a referência de classe usa o método público (7) e a de interface usa a implementação explícita (3).",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0018",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: os múltiplos de 3 são ignorados, a soma é 8 e o controle termina com i igual a 8.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0019",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: preserva o zero, substitui o null por P e a chave não definida por X.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0020",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: a abstração pertence ao domínio e o adaptador depende dela, invertendo a direção da dependência em relação ao detalhe.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-03-0021",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: controla a fonte de tempo e preserva a regra sob teste, permitindo executar os três casos de forma determinística.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-04-0013",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: A e D são os únicos grupos que satisfazem as duas condições de HAVING.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-04-0014",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: somente 1 e 4 possuem correspondência quitada e cada linha externa é mantida uma vez.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-04-0015",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: os pares produzidos são (2, 0), (4, 1) e (5, 2).",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-04-0016",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: o bloco interno resulta em 13 e o bloco externo calcula 13 × 2 = 26.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-04-0017",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: permanecem a equipe 2 e a tarefa 12, uma linha em cada tabela.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-04-0018",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: separa codModelo → nomeModelo e preserva codModelo e idSetor em cada equipamento.",
+    "criteriosExaminados": 12,
+    "resultado": "REVISAR"
+  },
+  {
+    "id": "BAN-DS-05-0011",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: conta é o único controle nomeado e habilitado que gera um par no formulário apresentado.",
+    "criteriosExaminados": 12,
+    "resultado": "REVISAR"
+  },
+  {
+    "id": "BAN-DS-05-0012",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: as larguras utilizadas correspondem a 12, 6 e 4 das 12 colunas por elemento.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-05-0013",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: o ramo ENOENT retorna padrao, e o await externo entrega esse valor a console.log.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-05-0014",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: for=\"agencia\" aponta para o input cujo id é agencia, com rótulo visível.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-05-0015",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: item usa urn:controle, enquanto codigo=\"7\" é um atributo sem namespace.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-06-0009",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: as operações da raiz controlam a mudança e preservam a invariante envolvendo os itens.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-06-0010",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: o estado durável compartilhado reconhece a repetição e a atomicidade vincula deduplicação ao efeito.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-06-0011",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: cada chamada desce uma camada e a regra é aplicada antes da persistência.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-06-0012",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: a compensação é uma nova operação local que reverte o efeito de negócio da reserva e precisa ser concluída.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-07-0007",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: combina detecção do drift, revisão dos efeitos e retorno ao estado desejado explicitamente mantido pela equipe.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-07-0008",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: a camada de dependências conserva suas entradas; a cópia do código alterado e a compilação posterior ficam fora do cache anterior.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-07-0009",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: calcula a taxa no denominador da candidata e aplica a condição de retirada por qualquer limite excedido.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-08-0005",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: os intervalos de execução indicados na resolução respeitam a ordem da fila e o quantum, com término antecipado de R e Q.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-08-0006",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: expressa o compartilhamento no caso convencional de containers e a presença do kernel convidado em cada VM.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-09-0007",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: distingue o destino de enlace do primeiro salto e o destino IP final do datagrama.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-09-0008",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: 4900 é o próximo número de sequência esperado após receber continuamente os 900 bytes.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-09-0009",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: mantém a unidade de mensagem e distingue essa propriedade das garantias que UDP não oferece.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-10-0005",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: associa corretamente retenção para conformação e descarte dos pacotes fora do perfil.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-10-0006",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: associa SMTP à transferência e IMAP à consulta/manipulação das caixas e sincronização dos clientes.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-11-0009",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: adiciona análise no nível HTTP, nas condições de decifragem autorizada fixadas pelo enunciado.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-11-0010",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: aplica a política ao recurso considerando a informação atual do dispositivo e a identidade, sem confiança implícita pela rede.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-11-0011",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: distingue observação passiva de prevenção em linha, sem atribuir a X integrações de bloqueio ausentes do cenário.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: remove os recursos dispensáveis, trata o acesso padrão e evita divulgar informações internas nos erros.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-12-0005",
+    "gabaritoDeclarado": "C",
+    "comentarioCorrespondente": "Atende: rehost corresponde à transferência preservando a aplicação e refactor à mudança arquitetural declarada.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "gabaritoDeclarado": "B",
+    "comentarioCorrespondente": "Atende: a identidade estável e o registro atômico permitem reconhecer repetição sem gerar novo efeito de cobrança.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-13-0003",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: cria um commit que reverte o efeito de B sem reescrever o histórico compartilhado.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-14-0003",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: exercita a comunicação relevante e compara entrada, recepção e efeito com uma expectativa observável do contrato.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-15-0003",
+    "gabaritoDeclarado": "E",
+    "comentarioCorrespondente": "Atende: distingue identidade, permissão sobre recurso e trilha de evidências na ordem explicitada.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-16-0005",
+    "gabaritoDeclarado": "A",
+    "comentarioCorrespondente": "Atende: expressa a consequência da ausência de Refresh e preserva a concessão indicada por even if.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  },
+  {
+    "id": "BAN-DS-16-0006",
+    "gabaritoDeclarado": "D",
+    "comentarioCorrespondente": "Atende: mantém armazenadas corresponde ao sentido contextual de conservar as mensagens disponíveis.",
+    "criteriosExaminados": 12,
+    "resultado": "APROVADA"
+  }
+]

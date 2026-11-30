@@ -1,0 +1,29 @@
+ID: BAN-DS-04-0017
+Versão: v01
+Matéria: Banco de Dados
+Tópico: H2 Database: efeito de ON DELETE CASCADE
+
+ENUNCIADO
+Em uma base H2 Database 2.x, com a integridade referencial habilitada, são criadas as tabelas:
+
+CREATE TABLE equipe (
+  id INTEGER PRIMARY KEY
+);
+CREATE TABLE tarefa (
+  id INTEGER PRIMARY KEY,
+  equipe_id INTEGER NOT NULL,
+  FOREIGN KEY (equipe_id) REFERENCES equipe(id)
+    ON DELETE CASCADE
+);
+
+São inseridas as equipes 1 e 2 e as tarefas (10, 1), (11, 1) e (12, 2), nessa ordem, sem outras linhas. Não existem gatilhos nem outras restrições. Executa-se então, com sucesso:
+
+DELETE FROM equipe WHERE id = 1;
+
+As quantidades de linhas que permanecem em equipe e tarefa são, respectivamente,
+
+A) 1 e 3.
+B) 1 e 1.
+C) 2 e 1.
+D) 0 e 0.
+E) 1 e 2.

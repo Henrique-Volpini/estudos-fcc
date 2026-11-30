@@ -1,0 +1,193 @@
+{
+  "elaborador": "02",
+  "responsavel": "/root/elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-02-0007",
+      "numero": 5,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "TCO com custos de aquisição, operação e encerramento explicitados",
+      "versao": "v01",
+      "enunciado": "Uma entidade calcula o custo total de propriedade (TCO) bruto de uma solução de TI por quatro anos. Para esse exercício, incluem-se aquisição, operação e encerramento, sem desconto a valor presente, tributos adicionais ou receitas de alienação. Os valores, em milhares de reais, são:\n\n• contrato inicial de licença e implantação: 72, já incluindo 8 de capacitação;\n• operação e suporte: 9 por ano, durante os quatro anos;\n• atualização extraordinária no terceiro ano: 11, não incluída no suporte;\n• migração de saída: 6, ao final do quarto ano;\n• descarte seguro: 2, ao final do quarto ano.\n\nSem contar uma mesma despesa duas vezes, o TCO informado é de",
+      "alternativas": {
+        "A": "R$ 116 mil.",
+        "B": "R$ 119 mil.",
+        "C": "R$ 127 mil.",
+        "D": "R$ 135 mil.",
+        "E": "R$ 118 mil."
+      },
+      "gabarito": "C",
+      "resolucao": "A operação acumulada é 4 × 9 = 36. Somando as despesas independentes: 72 + 36 + 11 + 6 + 2 = 127, em milhares de reais. Os 8 de capacitação já integram os 72 do contrato e não são adicionados outra vez. Os custos finais pertencem ao horizonte e ao escopo expressos. Trata-se de soma bruta de custos, sem aplicação de ROI ou desconto financeiro.",
+      "justificativas": {
+        "A": "Não atende: 116 resulta de omitir a atualização extraordinária de 11.",
+        "B": "Não atende: 119 resulta de excluir os 8 de encerramento, formados por migração e descarte.",
+        "C": "Atende: 72 + (4 × 9) + 11 + 6 + 2 = 127 mil, sem duplicar a capacitação.",
+        "D": "Não atende: 135 adiciona novamente os 8 de capacitação que já estavam no contrato inicial.",
+        "E": "Não atende: 118 corresponde à operação por três anos, omitindo uma das quatro parcelas anuais de 9."
+      },
+      "fontes": [
+        {
+          "titulo": "Defense Security Cooperation Agency — Life Cycle Cost, DSCA Manual 5105.38-M",
+          "url": "https://samm.dsca.mil/glossary/life-cycle-cost",
+          "localizador": "Definition: custos de aquisição e propriedade durante a vida útil, incluindo suporte e descarte quando aplicável. Fundamentação conceitual do ciclo de custos; valores e escopo bruto são definidos no próprio exercício. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "U.S. Department of State — 5 FAM 910, IT Acquisition Policies",
+          "url": "https://fam.state.gov/FAM/05FAM/05FAM0910.html",
+          "localizador": "Seções 912.1 e 914.1: ciclo de vida de TI, custos totais de operação e consideração do custo de propriedade e de mudança de fornecedor. Não é regra jurídica aplicável ao concurso. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 57, página 13. Contexto técnico seguido de comando para identificar valor e cinco alternativas numéricas. Aplicação autoral: dados financeiros fictícios completamente explicitados e seleção de total único. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico seguido de comando para identificar valor e cinco alternativas numéricas. Aplicação autoral: dados financeiros fictícios completamente explicitados e seleção de total único.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "gestão financeira de TI (TCO, ROI, CAPEX, OPEX e FinOps);",
+      "objetivo": "TCO com custos de aquisição, operação e encerramento explicitados"
+    },
+    {
+      "id": "BAN-DS-02-0008",
+      "numero": 6,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "Gestão de portfólio e alinhamento estratégico",
+      "versao": "v01",
+      "enunciado": "Um comitê selecionará iniciativas de um portfólio digital usando exclusivamente a regra de decisão aprovada a seguir: maximizar a soma dos pontos de contribuição estratégica, respeitando orçamento total de 5 unidades. As iniciativas são indivisíveis, não têm dependências entre si e seus pontos são aditivos. Não há outros custos ou restrições.\n\nIniciativa | Custo | Pontos\nAlfa | 4 | 8\nBeta | 3 | 5\nGama | 2 | 4\n\nA seleção que atende à regra definida é",
+      "alternativas": {
+        "A": "Alfa, isoladamente.",
+        "B": "Alfa e Beta.",
+        "C": "Alfa e Gama.",
+        "D": "Beta e Gama.",
+        "E": "Gama, isoladamente."
+      },
+      "gabarito": "D",
+      "resolucao": "Alfa oferece a maior pontuação individual, mas o problema exige avaliar o conjunto viável. Alfa sozinha custa 4 e produz 8 pontos. Beta e Gama custam 3 + 2 = 5 e produzem 5 + 4 = 9 pontos. As combinações de Alfa com Beta ou Gama excedem o orçamento. Beta isolada produz 5 e Gama isolada produz 4, inferiores a 9. Logo Beta e Gama formam o conjunto ótimo sob a regra local declarada, que não é apresentada como regra universal de portfólio.",
+      "justificativas": {
+        "A": "Não atende: embora viável e a melhor iniciativa isolada, Alfa rende 8 pontos, abaixo dos 9 de Beta e Gama.",
+        "B": "Não atende: custo 4 + 3 = 7, superior ao teto de 5.",
+        "C": "Não atende: custo 4 + 2 = 6, superior ao teto de 5.",
+        "D": "Atende: custo total 5 e contribuição de 9 pontos, maior soma entre os conjuntos viáveis.",
+        "E": "Não atende: Gama custa 2 e rende 4 pontos; é viável, mas não maximiza a contribuição estratégica."
+      },
+      "fontes": [
+        {
+          "titulo": "PMI — Portfolio Management Practices, Disciplined Agile",
+          "url": "https://www.pmi.org/disciplined-agile/process/portfolio-management/portfolio-management-practices",
+          "localizador": "Decision points 2, 4, 5 e 10: capacidade, priorização com orçamento limitado e governança do portfólio. A pontuação e a otimização aditiva são critérios fictícios dados no enunciado, não regra atribuída ao PMBOK. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 57, página 13. Dados de cenário e cinco resultados candidatos, com um único valor ou escolha atendendo ao comando. Aplicação autoral: comparar conjuntos de iniciativas pela regra local de decisão e pela restrição declarada. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dados de cenário e cinco resultados candidatos, com um único valor ou escolha atendendo ao comando. Aplicação autoral: comparar conjuntos de iniciativas pela regra local de decisão e pela restrição declarada.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "gestão de portfólio de projetos e produtos digitais;",
+      "objetivo": "Gestão de portfólio e alinhamento estratégico"
+    },
+    {
+      "id": "BAN-DS-02-0009",
+      "numero": 7,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "Gestão de stakeholders e comunicação de projetos de TIC",
+      "versao": "v01",
+      "enunciado": "Na implantação de um portal corporativo, a diretoria precisa acompanhar benefícios e decidir sobre riscos que excedem a alçada do projeto. Os atendentes precisam aprender o novo fluxo antes da entrada em produção. Já a equipe de suporte precisa conhecer procedimentos de diagnóstico e escalonamento. A comunicação atual limita-se ao envio, para todos, de uma lista semanal de tarefas concluídas.\n\nPara atender às necessidades apresentadas, a gestão da comunicação deve",
+      "alternativas": {
+        "A": "manter a lista única e acrescentar os detalhes de diagnóstico, considerando a ampliação do volume suficiente para atender aos três públicos.",
+        "B": "mapear as necessidades de cada público e definir conteúdo, canal, momento e responsável, incluindo meios de obter retorno sobre a compreensão.",
+        "C": "substituir a lista semanal por uma reunião na entrada em produção, concentrando decisões, capacitação e diagnóstico no mesmo encontro.",
+        "D": "priorizar os relatórios de benefícios à diretoria e deixar o treinamento e o diagnóstico para serem comunicados após os primeiros chamados.",
+        "E": "atribuir a cada público a seleção de informações nos registros técnicos do projeto, mantendo a equipe sem um planejamento comum de comunicação."
+      },
+      "gabarito": "B",
+      "resolucao": "Os públicos têm finalidades e momentos diferentes: decisão de governança, preparação operacional e suporte. Um plano de comunicação relaciona stakeholders, necessidades, atividades e fases do projeto. O planejamento deve permitir retorno para verificar compreensão e ajustar a abordagem. Apenas aumentar o conteúdo comum, concentrar tudo em um encontro tardio ou distribuir a busca por informações não atende às necessidades explicitadas.",
+      "justificativas": {
+        "A": "Não atende: aumentar a lista técnica não adapta a comunicação aos objetivos e momentos distintos dos públicos.",
+        "B": "Atende: relaciona necessidades, conteúdo, meios, tempo, atribuição e retorno, permitindo preparar cada grupo para sua participação.",
+        "C": "Não atende: a entrada em produção já é tardia para preparar os atendentes, e um único encontro não supre os diferentes propósitos.",
+        "D": "Não atende: posterga a preparação operacional e de suporte até ocorrerem problemas, contrariando as necessidades indicadas.",
+        "E": "Não atende: a pesquisa individual em registros técnicos não substitui a coordenação das comunicações necessárias ao projeto."
+      },
+      "fontes": [
+        {
+          "titulo": "Governo de Victoria — Stakeholder engagement plan, HCD Playbook",
+          "url": "https://www.vic.gov.au/stakeholder-engagement-plan",
+          "localizador": "Output, Outcomes, Use when e Key terminology: planejar como, quando e por que envolver e comunicar stakeholders, articulando atividades às fases e necessidades. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "Government Data Quality Hub — The Government Data Quality Framework",
+          "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+          "localizador": "Práticas 2.1 e 3.2: compreender necessidades e manter canais de comunicação com stakeholders ao longo do ciclo. Apoio à comunicação com retorno; sem atribuir exigência a versão de guia não consultada. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Situação de trabalho em TI e cinco alternativas declarativas respondendo a um mesmo comando. Aplicação autoral: selecionar a resposta de planejamento que atende aos públicos e aos momentos descritos. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Situação de trabalho em TI e cinco alternativas declarativas respondendo a um mesmo comando. Aplicação autoral: selecionar a resposta de planejamento que atende aos públicos e aos momentos descritos.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "gestão de stakeholders e comunicação;",
+      "objetivo": "Gestão de stakeholders e comunicação de projetos de TIC"
+    }
+  ]
+}

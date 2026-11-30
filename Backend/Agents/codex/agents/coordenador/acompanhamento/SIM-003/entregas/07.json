@@ -1,0 +1,192 @@
+{
+  "elaborador": "07",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-07-0007",
+      "numero": 30,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Infraestrutura como código: drift e estado desejado",
+      "versao": "v01",
+      "enunciado": "Uma equipe mantém uma infraestrutura por arquivos declarativos versionados. A configuração aprovada estabelece três réplicas de um serviço. Durante uma intervenção, um administrador altera diretamente o ambiente para quatro réplicas, sem atualizar os arquivos. A equipe decide que a configuração aprovada continuará sendo a referência desejada e que mudanças deverão passar por revisão.\n\nNesse contexto, o tratamento compatível com infraestrutura como código é",
+      "alternativas": {
+        "A": "registrar quatro réplicas apenas no estado observado e considerar encerrada a divergência em relação à configuração aprovada.",
+        "B": "identificar a divergência, revisar o plano que compara configuração e ambiente e aplicar a reconciliação aprovada para três réplicas.",
+        "C": "alterar automaticamente os arquivos para quatro réplicas, incorporando a intervenção sem passar pelo processo de revisão.",
+        "D": "eliminar o registro de estado para que a próxima aplicação trate o serviço existente como recurso ainda não gerenciado.",
+        "E": "manter os arquivos com três réplicas e executar as próximas ampliações diretamente no ambiente, sem registrar as intervenções."
+      },
+      "gabarito": "B",
+      "resolucao": "A alteração fora do fluxo criou drift entre a declaração e o ambiente. Como a decisão é preservar três réplicas como estado desejado, o fluxo deve detectar a diferença, revisar seus efeitos e aplicar a reconciliação. Atualizar somente a representação do estado observado não altera a declaração aprovada nem resolve, por si, a divergência.",
+      "justificativas": {
+        "A": "Não atende: conhecer ou registrar o estado real não transforma quatro réplicas no estado desejado aprovado.",
+        "B": "Atende: combina detecção do drift, revisão dos efeitos e retorno ao estado desejado explicitamente mantido pela equipe.",
+        "C": "Não atende: troca a referência desejada sem a revisão exigida no cenário, em vez de reconciliar o ambiente com ela.",
+        "D": "Não atende: remover o vínculo de gerenciamento não equivale a reconciliar o recurso e pode levar a propostas inadequadas de criação.",
+        "E": "Não atende: perpetua alterações fora do fluxo e amplia a diferença entre os arquivos versionados e o ambiente."
+      },
+      "fontes": [
+        {
+          "titulo": "HashiCorp — Manage resource drift",
+          "url": "https://developer.hashicorp.com/terraform/tutorials/state/resource-drift",
+          "localizador": "Introdução; Run a refresh-only plan; Add the security group to configuration. Distingue estado observado, configuração e reconciliação, sem exigir sintaxe Terraform no enunciado. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-07-0008",
+      "numero": 31,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Docker: camadas e cache de construção",
+      "versao": "v01",
+      "enunciado": "Uma imagem é construída com Docker a partir do Dockerfile abaixo, em um único estágio.\n\nFROM node:22-alpine\nWORKDIR /app\nCOPY package.json package-lock.json ./\nRUN npm ci\nCOPY src/ ./src/\nRUN npm run build\n\nEntre duas construções, somente o conteúdo de um arquivo em src/ é alterado. A imagem base permanece exatamente a mesma, os dois arquivos de dependências não mudam, o cache anterior está disponível e nenhuma opção de desativação de cache é usada. Não há outras entradas de construção.\n\nNessas condições,",
+      "alternativas": {
+        "A": "o cache de RUN npm ci é invalidado, mas o de COPY src/ pode ser reutilizado porque o caminho de origem permanece igual.",
+        "B": "o cache de todas as instruções é invalidado, pois uma mudança no contexto afeta também as instruções anteriores a ela.",
+        "C": "o cache de COPY src/ permanece válido, mas o de RUN npm run build é invalidado porque comandos RUN não admitem cache.",
+        "D": "o cache de RUN npm ci pode ser reutilizado, enquanto COPY src/ e a instrução RUN posterior precisam produzir novas camadas.",
+        "E": "o cache das duas instruções RUN pode ser reutilizado, pois seus textos não mudaram, apesar da alteração na camada intermediária."
+      },
+      "gabarito": "D",
+      "resolucao": "As entradas de COPY package.json package-lock.json permanecem iguais, assim como sua cadeia anterior; a camada de instalação pode ser reaproveitada. A alteração de conteúdo em src/ invalida COPY src/. A invalidação alcança as instruções posteriores na cadeia, incluindo RUN npm run build, mesmo que o texto desse RUN permaneça igual.",
+      "justificativas": {
+        "A": "Não atende: o conteúdo copiado, e não apenas o nome do diretório, participa da decisão de cache. A instalação vem antes da mudança.",
+        "B": "Não atende: mudanças em entradas usadas por uma instrução posterior não invalidam indiscriminadamente camadas anteriores independentes.",
+        "C": "Não atende: COPY src/ foi afetado; RUN admite cache quando sua instrução e dependências anteriores permanecem compatíveis.",
+        "D": "Atende: a camada de dependências conserva suas entradas; a cópia do código alterado e a compilação posterior ficam fora do cache anterior.",
+        "E": "Não atende: uma instrução RUN posterior depende da cadeia de camadas anterior, que mudou com COPY src/."
+      },
+      "fontes": [
+        {
+          "titulo": "Docker Docs — Build cache invalidation",
+          "url": "https://docs.docker.com/build/cache/invalidation/",
+          "localizador": "General rules; RUN instructions. Conferidas as regras para COPY, camadas anteriores e instruções subsequentes. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Fragmento técnico completo seguido de cinco alternativas que descrevem seu resultado; o exemplo FCC apresenta XML/JSON e orienta somente a organização editorial. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico completo seguido de cinco alternativas que descrevem seu resultado; o exemplo FCC apresenta XML/JSON e orienta somente a organização editorial.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-07-0009",
+      "numero": 32,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Canary release: decisão gradual baseada em métricas",
+      "versao": "v01",
+      "enunciado": "Uma implantação canário encaminha 5% das requisições para uma versão candidata. A política exige, para ampliar o tráfego, taxa de erros de no máximo 0,5% e latência p95 de no máximo 300 ms na candidata. Se qualquer limite for ultrapassado, a candidata deve ser retirada do tráfego. A janela de observação já foi considerada suficiente e representativa.\n\nNa janela, a versão de controle recebeu 10.000 requisições, com 10 erros e p95 de 240 ms; a candidata recebeu 500 requisições, com 10 erros e p95 de 270 ms.\n\nAplicando exclusivamente essa política, a decisão correta é",
+      "alternativas": {
+        "A": "retirar a candidata do tráfego, pois sua taxa de erros é 2%, superior ao limite, embora a latência esteja dentro do permitido.",
+        "B": "ampliar a candidata, pois a quantidade absoluta de erros é igual à do controle e a latência está dentro do permitido.",
+        "C": "ampliar a candidata, pois sua taxa de erros é 0,2% e ambas as métricas atendem aos limites de promoção.",
+        "D": "retirar a candidata do tráfego, pois sua taxa de erros é 0,1%, mas sua latência p95 excede 300 ms.",
+        "E": "manter a candidata em 5%, pois a taxa conjunta de erros das duas versões é inferior a 0,5%."
+      },
+      "gabarito": "A",
+      "resolucao": "A taxa da candidata é 10/500 × 100 = 2%. Seu p95, de 270 ms, atende ao limite de 300 ms, mas a regra exige os dois critérios. Como 2% supera 0,5%, a política determina retirar a candidata. A taxa do controle é 10/10.000 × 100 = 0,1%; a igualdade da contagem bruta não implica taxas iguais.",
+      "justificativas": {
+        "A": "Atende: calcula a taxa no denominador da candidata e aplica a condição de retirada por qualquer limite excedido.",
+        "B": "Não atende: dez erros em quinhentas requisições têm peso diferente de dez em dez mil; a candidata excede o limite.",
+        "C": "Não atende: dez divididos por quinhentos correspondem a 2%, não a 0,2%.",
+        "D": "Não atende: inverte os resultados. A latência de 270 ms é menor que 300 ms e a taxa da candidata é 2%.",
+        "E": "Não atende: a política avalia a candidata separadamente e não permite compensar seu resultado com o tráfego do controle."
+      },
+      "fontes": [
+        {
+          "titulo": "Google — The Site Reliability Workbook, Chapter 16: Canarying Releases",
+          "url": "https://sre.google/workbook/canarying-releases/",
+          "localizador": "Definição de canarying; Selecting and Evaluating Metrics; Metrics Should Be Representative and Attributable. O cenário fixa seus próprios limites; a fonte não prescreve os números utilizados. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Cenário técnico com valores suficientes e comando para determinar a consequência; cinco respostas comparáveis sobre o resultado calculado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico com valores suficientes e comando para determinar a consequência; cinco respostas comparáveis sobre o resultado calculado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    }
+  ]
+}

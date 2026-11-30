@@ -1,0 +1,34 @@
+ID: BAN-DS-01-0012
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+A divergência é semântica, não de representação numérica ou transporte. O registro E identifica o evento de referência, a unidade e o significado do atributo, além de explicitar domínio e nulidade. Os demais registros trazem metadados úteis para outras finalidades, mas não esclarecem a contagem de dias corridos ou úteis. O exemplo não pretende impor uma estrutura única de dicionário; seleciona o registro que resolve a ambiguidade informada.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: tipo, tamanho e exemplo não estabelecem se a contagem usa dias corridos ou úteis.
+B) Não atende: origem, destino e horário descrevem a integração, sem definir o significado da quantidade transmitida.
+C) Não atende: estatísticas dos valores observados não definem unidade nem regra de contagem.
+D) Não atende: valor padrão e apresentação não esclarecem a unidade temporal nem o marco da contagem.
+E) Atende: a definição inclui dias corridos e o marco de emissão, resolvendo diretamente as interpretações divergentes.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — Metadata Vocabulary for Tabular Data, Recommendation de 17/12/2015. https://www.w3.org/TR/tabular-metadata/ Introdução; seções 5.6 Columns, 5.7 Inherited Properties e 5.11 Datatypes: descrição, tipo e restrições como metadados interpretativos. Consulta efetiva em 30/11/2026.
+- Government Data Quality Hub — The Government Data Quality Framework: guidance. https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework-guidance Seção Metadata: importância da informação sobre estrutura, conteúdo e processos para interpretar os dados. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Contexto delimitado e alternativas que descrevem propriedades comparáveis. Aplicação autoral: contrastar cinco registros documentais de um atributo, com um único problema semântico a solucionar. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto delimitado e alternativas que descrevem propriedades comparáveis. Aplicação autoral: contrastar cinco registros documentais de um atributo, com um único problema semântico a solucionar.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

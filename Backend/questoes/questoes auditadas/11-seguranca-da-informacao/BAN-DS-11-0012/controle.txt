@@ -1,0 +1,18 @@
+ID: BAN-DS-11-0012
+Matéria: 11 - Segurança da Informação
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/11-seguranca-da-informacao.txt
+Tópico do conteúdo: sistemas de proteção: firewall, WAF, UTM, DMZ, proxy, NAC, antivírus e antispam; IDS e IPS; Zero Trust; segurança de APIs e aplicações web conforme OWASP Top 10:2021.
+Objetivo da questão: OWASP Top 10:2021: hardening, credenciais por ambiente e tratamento de erros
+Tarefa de origem: SIM-003; plano.json e delegação ao lote C.
+Responsável pela elaboração: /root/elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_REAUDITORIA
+Versão atual completa: v02
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0012/v02/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando as três reauditorias independentes da v02.
+Histórico:
+- 2026-11-30, v01, elaboração autoral concluída por /root/elab_c; conferências documental, analítica e editorial registradas; sem autoaprovação.
+- 2026-11-30, v02 em elaboração por /root/elab_c; recebido pedido formal de revisão; v01 e pareceres preservados.
+- 2026-11-30, v02 completa entregue por /root/elab_c; cenário, alternativas, resolução e fontes revisados; resposta-a-revisao.txt salva; PENDENTE_REAUDITORIA sem transferência das aprovações v01.

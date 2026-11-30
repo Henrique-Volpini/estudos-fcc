@@ -1,0 +1,21 @@
+ID: BAN-DS-02-0007
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: TCO com custos de aquisição, operação e encerramento explicitados
+
+ENUNCIADO
+Uma entidade calcula o custo total de propriedade (TCO) bruto de uma solução de TI por quatro anos. Para esse exercício, incluem-se aquisição, operação e encerramento, sem desconto a valor presente, tributos adicionais ou receitas de alienação. Os valores, em milhares de reais, são:
+
+• contrato inicial de licença e implantação: 72, já incluindo 8 de capacitação;
+• operação e suporte: 9 por ano, durante os quatro anos;
+• atualização extraordinária no terceiro ano: 11, não incluída no suporte;
+• migração de saída: 6, ao final do quarto ano;
+• descarte seguro: 2, ao final do quarto ano.
+
+Sem contar uma mesma despesa duas vezes, o TCO informado é de
+
+A) R$ 116 mil.
+B) R$ 119 mil.
+C) R$ 127 mil.
+D) R$ 135 mil.
+E) R$ 118 mil.

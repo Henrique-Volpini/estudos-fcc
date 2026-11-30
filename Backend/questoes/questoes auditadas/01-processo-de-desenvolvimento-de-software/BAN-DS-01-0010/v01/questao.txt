@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0010
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: UML 2.5: composição e ciclo de vida
+
+ENUNCIADO
+Em um modelo UML 2.5, Dossie é o todo em uma composição com objetos do tipo Anexo. Um objeto Anexo pode ser destacado do seu Dossie antes da exclusão deste, e as demais restrições do modelo permitem que o objeto destacado permaneça existente.
+
+Considere a sequência: o objeto a1 é destacado de d1; a2 continua como parte de d1; d1 é excluído. Não ocorrem outras operações de exclusão. De acordo com a semântica da composição,
+
+A) a1 e a2 são excluídos com d1, pois qualquer vínculo de composição anterior torna permanente a dependência de existência.
+B) a2 é excluído com d1, enquanto a1 não é excluído por essa operação, pois já havia sido removido da composição.
+C) a1 é excluído com d1, enquanto a2 permanece existente, pois somente partes destacadas participam da exclusão em cascata.
+D) a1 e a2 permanecem existentes, pois a composição restringe apenas a navegação entre as classes relacionadas.
+E) a2 só é excluído com d1 se também pertencer, nesse instante, a outro Dossie por uma segunda composição.

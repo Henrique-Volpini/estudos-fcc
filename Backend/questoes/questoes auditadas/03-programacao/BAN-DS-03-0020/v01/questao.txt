@@ -1,0 +1,15 @@
+ID: BAN-DS-03-0020
+Versão: v01
+Matéria: Programação
+Tópico: SOLID: princípio da inversão de dependência
+
+ENUNCIADO
+A classe de domínio EmissorDeAvisos referencia diretamente a biblioteca ClienteSmtpAcme. Uma troca do provedor de e-mail exige recompilar o módulo de domínio. A equipe pretende aplicar o princípio da inversão de dependência para que esse módulo permaneça independente da biblioteca do provedor.
+
+A reorganização compatível com esse objetivo é
+
+A) mover ClienteSmtpAcme para um subdiretório do módulo de domínio e manter EmissorDeAvisos chamando diretamente seus métodos.
+B) substituir as chamadas a ClienteSmtpAcme por métodos estáticos de uma classe UtilSmtp que continua pertencendo à biblioteca do provedor.
+C) definir no módulo de domínio uma abstração de envio e implementá-la em um adaptador de infraestrutura que referencia a biblioteca do provedor.
+D) definir uma interface na biblioteca ClienteSmtpAcme e fazer o módulo de domínio referenciar essa mesma biblioteca para utilizá-la.
+E) fazer ClienteSmtpAcme herdar de EmissorDeAvisos e manter o módulo de domínio responsável por construir a classe concreta do provedor.

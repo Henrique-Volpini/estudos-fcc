@@ -1,0 +1,17 @@
+ID: BAN-DS-16-0005
+Versão: v01
+Matéria: Inglês técnico
+Tópico: Inglês técnico: condição e consequência em texto autoral sobre cache
+
+ENUNCIADO
+Considere o texto autoral abaixo.
+
+The dashboard keeps a local copy of the latest report. Unless the operator selects Refresh, the dashboard will continue to show that copy, even if a newer report is available on the server. Selecting Refresh requests the newer report; it does not change the report stored on the server.
+
+De acordo com o texto, se o operador não selecionar Refresh, o painel
+
+A) continuará exibindo a cópia local, mesmo que exista um relatório mais recente no servidor.
+B) solicitará o relatório mais recente assim que o servidor o disponibilizar.
+C) deixará de mostrar a cópia local quando o servidor receber um relatório novo.
+D) substituirá o relatório do servidor pela cópia que estiver armazenada localmente.
+E) exibirá a cópia local apenas depois de solicitar o relatório mais recente.

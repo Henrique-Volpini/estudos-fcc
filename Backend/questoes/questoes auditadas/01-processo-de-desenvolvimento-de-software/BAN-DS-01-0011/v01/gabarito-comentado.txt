@@ -1,0 +1,33 @@
+ID: BAN-DS-01-0011
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+O uso de componentes visuais não elimina a gestão da solução durante seu ciclo de vida. Uma aplicação pode combinar trabalho de usuários de negócio e extensões técnicas; essa combinação requer atribuições claras e controles de publicação e acesso. O cenário não atribui a um único grupo todas as regras nem autoriza excluir os responsáveis pelos dados. A orientação de Power Platform é usada como exemplo documentado de governança de low-code, sem impor um produto ao enunciado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: integra a autoria visual e a extensão técnica a uma definição de responsabilidades e a controles de publicação e acesso.
+B) Não atende: escrever o conector não torna a equipe técnica responsável por definir todas as regras de reembolso da área.
+C) Não atende: a ampliação do público e os dados restritos exigem coordenação; criar telas não concede autoridade exclusiva de publicação.
+D) Não atende: permissões e exposição de dados também dependem do aplicativo e dos fluxos, além do conector.
+E) Não atende: uma extensão em código não elimina o caráter low-code nem torna dispensável a contribuição dos usuários de negócio.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Define roles and responsibilities, Power Platform adoption guidance. https://learn.microsoft.com/en-us/power-platform/guidance/adoption/roles Introdução; Goal clarity; Role clarity e tabela de funções: responsabilidades, governança e colaboração com citizen makers. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Cenário de TI com comando único e cinco afirmações no mesmo nível de análise. Aplicação autoral: comparar atribuições de responsabilidade numa solução visual com extensão técnica. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário de TI com comando único e cinco afirmações no mesmo nível de análise. Aplicação autoral: comparar atribuições de responsabilidade numa solução visual com extensão técnica.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

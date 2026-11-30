@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0012
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+A primeira transação já foi confirmada em outro serviço. A saga não a desfaz por rollback global: aciona uma nova operação de negócio compensatória no serviço Reservas para liberar o limite. É necessário acompanhar e, conforme a política operacional, retomar a compensação se ocorrer falha transitória. A ordem inexistente e o requisito de liberação impedem considerar o processo bem-sucedido.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o cenário exclui uma transação global, e o rollback local de Ordens não cancela um commit em Reservas.
+B) Não atende: a falha definitiva deixa uma reserva sem ordem, estado proibido pelo requisito de negócio.
+C) Atende: a compensação é uma nova operação local que reverte o efeito de negócio da reserva e precisa ser concluída.
+D) Não atende: apagar o registro não registra a ordem nem libera o limite reservado.
+E) Não atende: mover dados não transforma retroativamente commits independentes em uma transação atômica global.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Saga distributed transactions pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/saga | Solution, compensating transactions e Problems and considerations: transações locais confirmadas, compensação por outra operação e possibilidade de falha da compensação. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a serviços e a microsserviços em ambientes institucionais.. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

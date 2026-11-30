@@ -1,0 +1,33 @@
+ID: BAN-DS-07-0009
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+A taxa da candidata é 10/500 × 100 = 2%. Seu p95, de 270 ms, atende ao limite de 300 ms, mas a regra exige os dois critérios. Como 2% supera 0,5%, a política determina retirar a candidata. A taxa do controle é 10/10.000 × 100 = 0,1%; a igualdade da contagem bruta não implica taxas iguais.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: calcula a taxa no denominador da candidata e aplica a condição de retirada por qualquer limite excedido.
+B) Não atende: dez erros em quinhentas requisições têm peso diferente de dez em dez mil; a candidata excede o limite.
+C) Não atende: dez divididos por quinhentos correspondem a 2%, não a 0,2%.
+D) Não atende: inverte os resultados. A latência de 270 ms é menor que 300 ms e a taxa da candidata é 2%.
+E) Não atende: a política avalia a candidata separadamente e não permite compensar seu resultado com o tráfego do controle.
+
+FONTES TÉCNICAS CONSULTADAS
+- Google — The Site Reliability Workbook, Chapter 16: Canarying Releases | https://sre.google/workbook/canarying-releases/ | Definição de canarying; Selecting and Evaluating Metrics; Metrics Should Be Representative and Attributable. O cenário fixa seus próprios limites; a fonte não prescreve os números utilizados. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Cenário técnico com valores suficientes e comando para determinar a consequência; cinco respostas comparáveis sobre o resultado calculado.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.
+- Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.
+- Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio.
+
+PENDÊNCIAS
+Nenhuma.

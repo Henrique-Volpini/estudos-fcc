@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0012
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: Dicionário de dados e documentação de atributos
+
+ENUNCIADO
+Duas equipes recebem a mesma coluna prazo em um arquivo de integração. Uma interpreta o valor 15 como quinze dias corridos; a outra, como quinze dias úteis. O arquivo contém números inteiros e o problema não decorre de falha de transmissão.
+
+Para documentar o atributo e evitar essa divergência de interpretação, o registro mais adequado no dicionário de dados é
+
+A) nome: prazo; tipo: inteiro; tamanho: quatro dígitos; exemplo: 15; responsável técnico: equipe de integração.
+B) nome: prazo; origem: sistema de contratos; destino: portal de consulta; horário de envio: 22 horas; exemplo: 15.
+C) nome: prazo; tipo: inteiro; intervalo observado: de 1 a 90; média histórica: 18; total de registros: 2.000.
+D) nome: prazo; tipo: inteiro; valor padrão: 15; forma de exibição: alinhamento à direita; separador de campos: ponto e vírgula.
+E) nome: prazo; significado: quantidade de dias corridos após a emissão; unidade: dia corrido; domínio: inteiros não negativos; nulo: não permitido.

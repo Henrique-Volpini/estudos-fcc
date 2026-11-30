@@ -1,0 +1,459 @@
+{
+  "simulado": "SIM-003",
+  "responsavel": "/root/aud_pistas",
+  "perfil": "PISTAS_DE_RESPOSTA",
+  "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+  "data": "2026-11-30",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0009",
+      "versao": "v01",
+      "numero": 1,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Alternativas em condutas paralelas. D propõe passos e suíte, mas sua escolha depende de distinguir refatoração de mudança funcional e de ajuste indevido dos testes; a preservação de resultados é premissa legítima. Nenhuma marca editorial exclusiva de resposta.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-01-0010",
+      "versao": "v01",
+      "numero": 2,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "As cinco opções relacionam a1, a2 e d1 ao mesmo evento; B tem ressalva causal também presente em outras opções. A hipótese de destacamento delimita o cenário e não é comentário corretivo. Sem vantagem gramatical identificada.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-01-0011",
+      "versao": "v01",
+      "numero": 3,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "As cinco condutas tratam da distribuição de responsabilidades. A não é singular por formato; as limitações das outras opções são posições de governança a avaliar, sem marca textual que identifique um gabarito.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-01-0012",
+      "versao": "v01",
+      "numero": 4,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Todos os registros usam o mesmo estilo de dicionário de dados. E fornece semântica/unidade; a relação com a divergência de interpretação é o objetivo de conhecimento solicitado, não metadado corretivo. As opções têm campos e extensão comparáveis.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-02-0007",
+      "versao": "v01",
+      "numero": 5,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Cinco valores em reais no mesmo formato. A informação de capacitação incluída é premissa de contagem, sem exemplo resolvido. A ausência de ordenação crescente da última opção não indica correção.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-02-0008",
+      "versao": "v01",
+      "numero": 6,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Cinco seleções de iniciativas no mesmo formato. Restrições e pontos são dados necessários à decisão; nenhuma soma, marca de correção ou justificativa aparece nas opções.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-02-0009",
+      "versao": "v01",
+      "numero": 7,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "As cinco alternativas são ações de comunicação com construção paralela. B menciona planejamento e retorno, mas a distinção em relação às demais depende de avaliar necessidades dos públicos; não há concordância exclusiva ou anotação corretiva.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0015",
+      "versao": "v01",
+      "numero": 8,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Alternativas são listas numéricas com a mesma grafia. Elementos e comprimentos diferentes decorrem dos possíveis recortes, sem destaque ou etiqueta de resposta no código.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0016",
+      "versao": "v01",
+      "numero": 9,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Todas as alternativas apresentam dois números separados por dois-pontos. Identificadores e versão delimitam o programa; não há execução demonstrada nem comentário que forneça a saída.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0017",
+      "versao": "v01",
+      "numero": 10,
+      "fontePublica": "publico-01-10.json",
+      "observacao": "Quatro opções de saída e uma de não compilação; a opção E tem extensão maior por expressar outro resultado possível, sem tratamento de correção. A distinção depende da linguagem.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0018",
+      "versao": "v01",
+      "numero": 11,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Cinco saídas numéricas no mesmo padrão. O programa não traz comentários com resultado ou nomes que identifiquem a alternativa. Nenhuma opção favorecida por concordância.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0019",
+      "versao": "v01",
+      "numero": 12,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Cinco saídas textuais que diferem em zero e campos vazios. O caractere separador é visível em todas. Nomes dos campos são dados do código, sem indício de gabarito.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0020",
+      "versao": "v01",
+      "numero": 13,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Alternativas descrevem cinco reorganizações de dependências. C é detalhada, assim como as demais. A ocorrência de abstração/interface em C e D impede usar palavra isolada como chave editorial; exige avaliar a posição da abstração.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-03-0021",
+      "versao": "v01",
+      "numero": 14,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "E contém uma solução de controle de tempo e as outras descrevem abordagens de teste. Embora algumas condutas sejam fáceis de descartar, todas tratam da dependência temporal; não há defeito gramatical ou anotação que revele a resposta. As condições de repetibilidade são parte legítima do objetivo.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-04-0013",
+      "versao": "v01",
+      "numero": 15,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Cinco conjuntos de linhas no mesmo formato. Quantidade de tuplas varia conforme filtros e agregação; não constitui por si uma pista. Consulta sem comentário corretivo.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-04-0014",
+      "versao": "v01",
+      "numero": 16,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Cinco sequências de IDs com indicação de multiplicidade. As diferenças são o objeto da subconsulta; nenhuma alternativa tem marca de resposta nem relação de dependência com outra.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-04-0015",
+      "versao": "v01",
+      "numero": 17,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Cinco pares de inteiros, todos com sintaxe idêntica. Hipótese sem ciclos permite compreender a consulta; não existe resultado antecipado no texto público.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-04-0016",
+      "versao": "v01",
+      "numero": 18,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Cinco valores numéricos no mesmo padrão. A identificação de NO_DATA_FOUND pertence ao código e ao raciocínio pretendido; não há exemplo de execução ou indicação de qual número é correto.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-04-0017",
+      "versao": "v01",
+      "numero": 19,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "As opções são pares de quantidades homogêneos. O comando ON DELETE CASCADE é dado necessário da questão e não anotação editorial. Não há marcação diferenciada de uma opção.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-04-0018",
+      "versao": "v01",
+      "numero": 20,
+      "fontePublica": "publico-11-20.json",
+      "observacao": "Todas as opções mostram duas relações. A preservação do vínculo pede análise das dependências e da decomposição; nenhuma usa justificativa corretiva ou rótulo de qualidade.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-05-0011",
+      "versao": "v01",
+      "numero": 21,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "As cinco opções enumeram pares nome/valor. O termo apenas aparece em várias, sem exclusividade reveladora. A estrutura do HTML contém dados técnicos a interpretar, sem comentários de resposta.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-05-0012",
+      "versao": "v01",
+      "numero": 22,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "Cinco triplas numéricas paralelas. Classes e larguras são insumos do raciocínio; nenhuma regra de breakpoint já resolvida ou marca de opção correta é apresentada.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-05-0013",
+      "versao": "v01",
+      "numero": 23,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "As cinco alternativas associam saída e explicação em forma paralela. A repetição de padrao em uma alternativa corresponde a uma possível execução do código, como undefined/Promise nas outras; não identifica a resposta pela redação isolada.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-05-0014",
+      "versao": "v01",
+      "numero": 24,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "Cinco fragmentos HTML no mesmo formato. A palavra for no comando explicita o mecanismo a avaliar; alternativas A, B e E contêm for. Não há correspondência exclusiva suficiente para dispensar conhecer a associação com id.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-05-0015",
+      "versao": "v01",
+      "numero": 25,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "As cinco opções são pares de namespaces, com nenhum em várias posições. A quantidade de ocorrências de prefixos no XML não recebe tratamento corretivo ou comentário de solução.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-06-0009",
+      "versao": "v01",
+      "numero": 26,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "Cinco formas de organizar mutações em um agregado. O requisito após toda alteração é premissa de negócio explícita; exige escolher o ponto de proteção e não funciona como marca editorial. Sem concordância exclusiva.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-06-0010",
+      "versao": "v01",
+      "numero": 27,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "As cinco opções descrevem confirmação, memória ou transações. E tem detalhe de unicidade/atomicidade, mas D também explora separação transacional; a distinção faz parte do objetivo. Sem etiqueta ou exemplo resolvido. Observação externa ao perfil: cenário muito semelhante a 12-0006.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-06-0011",
+      "versao": "v01",
+      "numero": 28,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "Alternativas usam sequências de camadas no mesmo padrão, salvo C com condição de regra na interface. A política no enunciado é deliberadamente declarada e deve ser aplicada, não é vazamento acidental.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-06-0012",
+      "versao": "v01",
+      "numero": 29,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "As cinco condutas tratam de etapas locais e coordenação. A premissa sobre ROLLBACK delimita o cenário; a escolha entre compensação e outras condutas depende de interpretar o mecanismo solicitado. Não há marca de gabarito.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-07-0007",
+      "versao": "v01",
+      "numero": 30,
+      "fontePublica": "publico-21-30.json",
+      "observacao": "Cinco tratamentos da divergência entre arquivos e ambiente. A aprovação de três réplicas é dado legítimo da decisão; B não tem precisão editorial exclusiva, pois outras opções descrevem operações concretas. Sem pista gramatical.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-07-0008",
+      "versao": "v01",
+      "numero": 31,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Cinco afirmações sobre cache de instruções, com consequências contrastantes. D não se destaca por formatação ou extensão singular. As hipóteses do contexto são necessárias à avaliação técnica.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-07-0009",
+      "versao": "v01",
+      "numero": 32,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Cinco decisões justificadas por métricas em padrão comparável. O valor de 2% em A é informação de alternativa a conferir; não está resolvido no cenário. Não se pode selecionar por comprimento ou concordância.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-08-0005",
+      "versao": "v01",
+      "numero": 33,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Cinco triplas de tempos no mesmo formato. A regra de fila detalhada é necessária ao cálculo e não privilegia editorialmente uma opção. Sem saída de simulação embutida.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-08-0006",
+      "versao": "v01",
+      "numero": 34,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "As cinco opções comparam kernel dos dois ambientes com estrutura semelhante. C não recebe destaque ou precisão isolada. As exclusões de hipervisor delimitam o cenário técnico.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-09-0007",
+      "versao": "v01",
+      "numero": 35,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "As cinco alternativas propõem resoluções e destinos em rede. B e D partilham gateway; A e D preservam IP final. Essas distribuições não oferecem correspondência exclusiva de palavras. Sem rótulo corretivo.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-09-0008",
+      "versao": "v01",
+      "numero": 36,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Cinco números em formato idêntico. As condições de recebimento e ausência de SYN/FIN delimitam o cálculo; nenhuma opção está indicada por exemplo ou comentário.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-09-0009",
+      "versao": "v01",
+      "numero": 37,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "As cinco afirmações comparam fronteiras, entrega e confirmação. B e C repetem limites preservados, impedindo usar essa expressão como pista exclusiva. O restante depende de conhecer o serviço UDP.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-10-0005",
+      "versao": "v01",
+      "numero": 38,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Todas as opções apresentam dois nomes e consequências. I e II são descrições operacionais a classificar; o uso de retardar/descartar nas alternativas não é correção inserida no enunciado. Sem vantagem de concordância.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-10-0006",
+      "versao": "v01",
+      "numero": 39,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Cinco pares de protocolos com mesmo formato. SMTP e IMAP aparecem em posições diferentes em várias opções. As descrições dos serviços são o objetivo de conhecimento e não rótulos de resposta.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-11-0009",
+      "versao": "v01",
+      "numero": 40,
+      "fontePublica": "publico-31-40.json",
+      "observacao": "Cinco medidas de configuração de segurança com construção comparável. B contém WAF, mas a associação a HTTP precisa do conhecimento pretendido; não há sigla definida no comando que funcione como chave exclusiva. As demais medidas são afirmações técnicas a avaliar.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-11-0010",
+      "versao": "v01",
+      "numero": 41,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "E é a única negativa e quatro opções concedem acesso, mas a negação decorre da aplicação explícita da política a um dispositivo não conforme. A polaridade é o resultado da decisão pedida, não uma diferença gramatical acidental. Nenhuma marca de correção.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-11-0011",
+      "versao": "v01",
+      "numero": 42,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco comparações entre X e Y com capacidades e posição. D é um pouco mais detalhada, mas outras têm dois predicados e não há indício de resposta por tamanho. As propriedades de instalação são dados de análise.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "versao": "v01",
+      "numero": 43,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Pista favorecendo A antes de conhecer o gabarito: A é a única opção que propõe remover/tratar/limitar as três exposições. B, C, D e E declaram explicitamente manter as configurações problemáticas, usando intervenções de disponibilidade, validade de TLS, retenção ou paginação. Basta opor reduzir do comando a manter das quatro opções, sem discriminar mecanismos de hardening ou categoria OWASP. Achado impeditivo por conjunto de distratores sem ação pertinente ao objetivo.",
+      "alternativaFavorecidaPelaForma": "A",
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-12-0005",
+      "versao": "v01",
+      "numero": 44,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "As cinco opções são pares de estratégias em inglês. Termos não são definidos no enunciado e aparecem em combinações diversas, sem correspondência literal exclusiva. Exige classificação conceitual.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "versao": "v01",
+      "numero": 45,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco condutas sobre fila e cobrança. B detalha atomicidade, também contraposta a confirmação antecipada ou reprocessamento; não há tratamento editorial que identifique uma opção sem conhecer efeitos da reentrega. Observação externa ao perfil: repete o núcleo do cenário de 06-0010.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-13-0003",
+      "versao": "v01",
+      "numero": 46,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco comandos Git na mesma formatação. O requisito de novo commit é premissa de seleção, sem traduzir o nome do comando. Diferenças de extensão são sintaxe das operações e não destaque editorial.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-14-0003",
+      "versao": "v01",
+      "numero": 47,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco propostas de teste com execução/observação diferentes. A trata da comunicação real em ambiente controlado; outras apresentam tipos de verificação relacionados a testes. Seu comprimento não é isoladamente revelador. Sem marcas de correção.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-15-0003",
+      "versao": "v01",
+      "numero": 48,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco permutações dos três mecanismos em mesmo padrão. A presença dos conceitos descritivos é o objeto da classificação; nenhuma opção contém explicação extra ou formatação singular.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-16-0005",
+      "versao": "v01",
+      "numero": 49,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco paráfrases em português do trecho autoral. A repete local/servidor, mas outras também usam os termos. A relação condicional em inglês constitui a competência pedida; não há tradução prévia embutida no comando.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    },
+    {
+      "id": "BAN-DS-16-0006",
+      "versao": "v01",
+      "numero": 50,
+      "fontePublica": "publico-41-50.json",
+      "observacao": "Cinco significados verbais de extensão próxima. Remain available reforça semanticamente retains no texto em inglês, contexto legítimo para vocabulário e não comentário corretivo em português. Sem metadado de resposta.",
+      "alternativaFavorecidaPelaForma": null,
+      "gabaritoConsultadoNestaFase": false
+    }
+  ]
+}

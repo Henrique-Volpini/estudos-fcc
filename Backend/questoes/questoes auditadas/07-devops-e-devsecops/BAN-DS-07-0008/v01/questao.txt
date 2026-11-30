@@ -1,0 +1,24 @@
+ID: BAN-DS-07-0008
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Docker: camadas e cache de construção
+
+ENUNCIADO
+Uma imagem é construída com Docker a partir do Dockerfile abaixo, em um único estágio.
+
+FROM node:22-alpine
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY src/ ./src/
+RUN npm run build
+
+Entre duas construções, somente o conteúdo de um arquivo em src/ é alterado. A imagem base permanece exatamente a mesma, os dois arquivos de dependências não mudam, o cache anterior está disponível e nenhuma opção de desativação de cache é usada. Não há outras entradas de construção.
+
+Nessas condições,
+
+A) o cache de RUN npm ci é invalidado, mas o de COPY src/ pode ser reutilizado porque o caminho de origem permanece igual.
+B) o cache de todas as instruções é invalidado, pois uma mudança no contexto afeta também as instruções anteriores a ela.
+C) o cache de COPY src/ permanece válido, mas o de RUN npm run build é invalidado porque comandos RUN não admitem cache.
+D) o cache de RUN npm ci pode ser reutilizado, enquanto COPY src/ e a instrução RUN posterior precisam produzir novas camadas.
+E) o cache das duas instruções RUN pode ser reutilizado, pois seus textos não mudaram, apesar da alteração na camada intermediária.

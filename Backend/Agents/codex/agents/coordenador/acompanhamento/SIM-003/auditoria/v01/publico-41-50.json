@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-11-0010",
+    "numero": 41,
+    "versao": "v01",
+    "enunciado": "Uma instituição adota Zero Trust. Um notebook corporativo, conectado à LAN interna, possui uma sessão autenticada válida. Antes de conceder acesso a um novo recurso sensível, o mecanismo de política recebe informação de que esse dispositivo deixou de atender à postura de segurança exigida. A política estabelece que o recurso só pode ser acessado por dispositivos conformes.\n\nNessas condições, o mecanismo deve",
+    "alternativas": {
+      "A": "conceder o acesso porque a localização na LAN interna fornece a confiança necessária até o encerramento da sessão.",
+      "B": "conceder o acesso porque o vínculo de propriedade do notebook prevalece sobre a política de postura do dispositivo.",
+      "C": "conceder o acesso e registrar o desvio, pois a autenticação válida substitui a autorização para novos recursos.",
+      "D": "conceder o acesso após repetir a senha do usuário, mantendo a postura do dispositivo fora da decisão de autorização.",
+      "E": "negar o acesso ao recurso conforme a política, considerando o estado do dispositivo além da identidade autenticada."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0011",
+    "numero": 42,
+    "versao": "v01",
+    "enunciado": "Uma equipe testa dois sensores de segurança de rede. O sensor X recebe somente cópias de pacotes de uma porta espelhada; sua configuração permite registrar eventos e emitir alertas, sem enviar comandos a outros equipamentos. O sensor Y fica no caminho dos pacotes e pode descartá-los segundo sua política.\n\nConsiderando apenas essas instalações e configurações, é correto afirmar que",
+    "alternativas": {
+      "A": "X e Y podem bloquear diretamente o mesmo pacote original antes de sua entrega, pois ambos recebem conteúdo de rede.",
+      "B": "X bloqueia diretamente o pacote original, enquanto Y se limita a observar cópias por estar instalado em linha.",
+      "C": "X descarta o pacote original quando elimina sua cópia, enquanto Y precisa de uma porta espelhada para realizar prevenção.",
+      "D": "X pode detectar e alertar sem bloquear diretamente o pacote original; Y pode exercer prevenção em linha, sujeita à política configurada.",
+      "E": "X pode prevenir apenas tráfego UDP e Y apenas tráfego TCP, pois a posição do sensor determina o protocolo que ele analisa."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "numero": 43,
+    "versao": "v02",
+    "enunciado": "Uma revisão encontra, em produção, aplicações de exemplo acessíveis, uma conta administrativa necessária que ainda utiliza a credencial padrão e respostas de erro que divulgam a pilha de execução a usuários comuns. A instituição prepara uma configuração de segurança repetível para homologação e produção, conforme as recomendações de prevenção da categoria A05:2021 do OWASP Top 10.\n\nO conjunto de medidas que atende a essas recomendações é",
+    "alternativas": {
+      "A": "excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "B": "excluir os exemplos do pacote de produção, adotar uma credencial administrativa comum aos dois ambientes e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "C": "desativar a listagem dos diretórios de exemplos, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "D": "excluir os exemplos do pacote de produção, alterar o nome de login da conta administrativa e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.",
+      "E": "excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar os detalhes da pilha de execução aos clientes que já estejam autenticados."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0005",
+    "numero": 44,
+    "versao": "v01",
+    "enunciado": "Uma instituição define duas iniciativas de migração. Na iniciativa I, transferirá a aplicação e sua pilha atual para máquinas virtuais em nuvem, preservando a arquitetura e sem modificar o código. Na iniciativa II, redesenhará a aplicação para explorar serviços de nuvem, alterando a arquitetura e o código para separar processamento em componentes independentes.\n\nAs estratégias I e II são classificadas, respectivamente, como",
+    "alternativas": {
+      "A": "refactor e rehost.",
+      "B": "retain e replatform.",
+      "C": "rehost e refactor.",
+      "D": "repurchase e retain.",
+      "E": "replatform e retire."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "numero": 45,
+    "versao": "v02",
+    "enunciado": "Uma aplicação utiliza uma fila gerenciada e observa mensagens com um esquema de dados que os consumidores não conseguem interpretar. Essas mensagens continuam falhando mesmo quando os consumidores estão saudáveis; as demais são processadas normalmente. Não há dependência de ordem entre as mensagens. O serviço permite configurar um limite de tentativas e uma fila de mensagens mortas (dead-letter queue — DLQ).\n\nA equipe quer limitar o esforço gasto nas falhas persistentes, dar continuidade às demais mensagens e preservar informações para investigar a causa e, quando viável, reprocessar as rejeitadas. A política adequada é",
+    "alternativas": {
+      "A": "configurar retenção curta na fila principal e alerta de expiração, usando o vencimento das mensagens como condição para iniciar a investigação do conteúdo rejeitado.",
+      "B": "configurar limite de tentativas e DLQ com retenção e alerta, analisar as mensagens isoladas e seus logs e autorizar o reprocessamento depois de tratar a causa da rejeição.",
+      "C": "configurar DLQ e uma rotina de retorno contínuo à fila principal, usando cada retorno como nova oportunidade de os mesmos consumidores interpretarem o esquema recebido.",
+      "D": "configurar DLQ com retenção e alerta, interpretar a transferência como sucesso da operação de negócio e liberar as mensagens para descarte assim que o alerta for emitido.",
+      "E": "configurar mais consumidores na fila principal e ampliar as tentativas, usando a distribuição da carga como medida para eliminar as falhas de compatibilidade do esquema."
+    }
+  },
+  {
+    "id": "BAN-DS-13-0003",
+    "numero": 46,
+    "versao": "v01",
+    "enunciado": "Em um repositório com Git 2.43.0, a branch main possui o histórico linear A—B—C, com HEAD em C. O commit B introduziu uma mudança que deve ser desfeita; C contém uma alteração independente que deve ser preservada. B e C já foram compartilhados. A árvore de trabalho está limpa e não haverá conflito ao aplicar a alteração inversa de B. A equipe exige preservar os commits publicados e registrar o desfazimento em um novo commit.\n\nO comando que atende diretamente a esses requisitos é",
+    "alternativas": {
+      "A": "git reset --hard A",
+      "B": "git checkout B",
+      "C": "git cherry-pick B",
+      "D": "git revert B",
+      "E": "git restore --source=A ."
+    }
+  },
+  {
+    "id": "BAN-DS-14-0003",
+    "numero": 47,
+    "versao": "v01",
+    "enunciado": "O serviço de Pedidos envia ao serviço de Cobranças um JSON com o campo valorCentavos, inteiro. O contrato documentado estabelece que 1250 representa R$ 12,50. Após uma mudança de serialização, há suspeita de que a comunicação entre as versões implantáveis dos dois serviços esteja convertendo esse valor de forma inadequada. A equipe quer evidência de integração, sem executar uma cobrança real.\n\nO teste que melhor atende a esse objetivo é",
+    "alternativas": {
+      "A": "executar as versões reais dos dois serviços em ambiente controlado, enviar um pedido de 1250 centavos e verificar o valor recebido e registrado na cobrança de teste.",
+      "B": "substituir o cliente de Cobranças por um mock que retorna sucesso e verificar somente se o método de Pedidos foi chamado uma vez.",
+      "C": "comparar o texto dos dois manuais de interface e considerar a equivalência das descrições como execução da comunicação entre os serviços.",
+      "D": "executar um teste unitário de soma de inteiros em Pedidos, sem utilizar o serializador nem o componente de comunicação HTTP.",
+      "E": "gerar carga sintética contra um endpoint de saúde de Cobranças e inferir a interpretação monetária a partir do tempo de resposta."
+    }
+  },
+  {
+    "id": "BAN-DS-15-0003",
+    "numero": 48,
+    "versao": "v01",
+    "enunciado": "Em um sistema, três mecanismos atuam durante uma tentativa de exportação de dados. I verifica a prova apresentada para confirmar a identidade do usuário. II consulta a política e decide se esse usuário pode exportar aquele conjunto de dados. III registra usuário, operação, conjunto de dados, instante e resultado da decisão para posterior apuração.\n\nOs mecanismos I, II e III correspondem, respectivamente, a",
+    "alternativas": {
+      "A": "autorização, autenticação e auditoria.",
+      "B": "auditoria, autorização e autenticação.",
+      "C": "autenticação, auditoria e autorização.",
+      "D": "autorização, auditoria e autenticação.",
+      "E": "autenticação, autorização e auditoria."
+    }
+  },
+  {
+    "id": "BAN-DS-16-0005",
+    "numero": 49,
+    "versao": "v01",
+    "enunciado": "Considere o texto autoral abaixo.\n\nThe dashboard keeps a local copy of the latest report. Unless the operator selects Refresh, the dashboard will continue to show that copy, even if a newer report is available on the server. Selecting Refresh requests the newer report; it does not change the report stored on the server.\n\nDe acordo com o texto, se o operador não selecionar Refresh, o painel",
+    "alternativas": {
+      "A": "continuará exibindo a cópia local, mesmo que exista um relatório mais recente no servidor.",
+      "B": "solicitará o relatório mais recente assim que o servidor o disponibilizar.",
+      "C": "deixará de mostrar a cópia local quando o servidor receber um relatório novo.",
+      "D": "substituirá o relatório do servidor pela cópia que estiver armazenada localmente.",
+      "E": "exibirá a cópia local apenas depois de solicitar o relatório mais recente."
+    }
+  },
+  {
+    "id": "BAN-DS-16-0006",
+    "numero": 50,
+    "versao": "v01",
+    "enunciado": "Considere o texto autoral abaixo.\n\nWhen the monitoring tool reaches its storage limit, it removes the oldest routine messages. However, it retains messages marked as critical until a reviewer closes the incident. These retained messages remain available for investigation even when newer routine messages have already been removed.\n\nNo contexto, o verbo retains significa",
+    "alternativas": {
+      "A": "classifica como rotineiras.",
+      "B": "transfere para o revisor.",
+      "C": "elimina por antiguidade.",
+      "D": "mantém armazenadas.",
+      "E": "reescreve com dados novos."
+    }
+  }
+]

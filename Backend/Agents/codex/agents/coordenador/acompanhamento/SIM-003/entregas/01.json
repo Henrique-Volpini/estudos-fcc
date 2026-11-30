@@ -1,0 +1,252 @@
+{
+  "elaborador": "01",
+  "responsavel": "/root/elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0009",
+      "numero": 1,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "XP: refatoração e testes de regressão",
+      "versao": "v01",
+      "enunciado": "Uma equipe que adota XP precisa reduzir a duplicação em duas rotinas de cálculo de tarifas. As regras vigentes e os resultados públicos das rotinas devem ser preservados. Antes da alteração, a suíte automatizada de regressão passa integralmente.\n\nA conduta compatível com a refatoração nesse contexto é",
+      "alternativas": {
+        "A": "incluir a nova política de tarifas na extração do método e comparar os resultados apenas após a entrega da nova funcionalidade.",
+        "B": "reescrever as duas rotinas em um único passo e usar a redução de linhas como critério suficiente para aceitar a alteração.",
+        "C": "alterar os resultados esperados dos testes a cada mudança do código, mantendo a aprovação da suíte como objetivo principal.",
+        "D": "extrair o comportamento comum em passos pequenos e executar a suíte entre as alterações, investigando mudanças de resultado.",
+        "E": "preservar o código de produção e remover os casos de teste duplicados, considerando a limpeza da suíte equivalente à das rotinas."
+      },
+      "gabarito": "D",
+      "resolucao": "A mudança solicitada é estrutural: reduzir duplicação sem alterar o comportamento público. Pequenas transformações, acompanhadas da suíte existente, permitem detectar regressões e localizar a alteração que as introduziu. A aprovação dos testes fornece evidência limitada aos casos cobertos, sem provar ausência de defeitos. Incluir uma regra nova muda o objetivo; ajustar oráculos apenas para acompanhar o código elimina a proteção esperada.",
+      "justificativas": {
+        "A": "Não atende: introduzir política nova altera comportamento, enquanto a tarefa delimita uma mudança estrutural com regras preservadas.",
+        "B": "Não atende: menos linhas não demonstram preservação de comportamento, e uma reescrita ampla dificulta localizar regressões.",
+        "C": "Não atende: o resultado esperado deve representar a regra vigente; modificá-lo para acomodar cada alteração pode ocultar regressões.",
+        "D": "Atende: os passos pequenos e a reexecução da suíte apoiam a preservação do comportamento durante a redução de duplicação.",
+        "E": "Não atende: limpar testes pode ser útil, mas não remove a duplicação das rotinas de produção solicitada no cenário."
+      },
+      "fontes": [
+        {
+          "titulo": "Martin Fowler — Refactoring",
+          "url": "https://refactoring.com/",
+          "localizador": "Definição inicial e seção Automated tools are helpful, but not essential: transformações pequenas com preservação de comportamento e testes frequentes. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "Agile Alliance — Refactoring",
+          "url": "https://agilealliance.org/glossary/refactoring/",
+          "localizador": "What is Refactoring?; Common Pitfalls; Origins: salvaguardas de regressão e relação histórica com XP. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 48, página 11. Cenário de prática de engenharia com características delimitadas e cinco alternativas comparáveis. Aplicação autoral: selecionar a conduta que preserva o propósito da prática, em vez de identificar uma ferramenta por memorização. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 48,
+          "pagina": 11,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário de prática de engenharia com características delimitadas e cinco alternativas comparáveis. Aplicação autoral: selecionar a conduta que preserva o propósito da prática, em vez de identificar uma ferramenta por memorização.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "métodos ágeis (Scrum, Kanban, XP e similares);",
+      "objetivo": "XP: refatoração e testes de regressão"
+    },
+    {
+      "id": "BAN-DS-01-0010",
+      "numero": 2,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "UML 2.5: composição e ciclo de vida",
+      "versao": "v01",
+      "enunciado": "Em um modelo UML 2.5, Dossie é o todo em uma composição com objetos do tipo Anexo. Um objeto Anexo pode ser destacado do seu Dossie antes da exclusão deste, e as demais restrições do modelo permitem que o objeto destacado permaneça existente.\n\nConsidere a sequência: o objeto a1 é destacado de d1; a2 continua como parte de d1; d1 é excluído. Não ocorrem outras operações de exclusão. De acordo com a semântica da composição,",
+      "alternativas": {
+        "A": "a1 e a2 são excluídos com d1, pois qualquer vínculo de composição anterior torna permanente a dependência de existência.",
+        "B": "a2 é excluído com d1, enquanto a1 não é excluído por essa operação, pois já havia sido removido da composição.",
+        "C": "a1 é excluído com d1, enquanto a2 permanece existente, pois somente partes destacadas participam da exclusão em cascata.",
+        "D": "a1 e a2 permanecem existentes, pois a composição restringe apenas a navegação entre as classes relacionadas.",
+        "E": "a2 só é excluído com d1 se também pertencer, nesse instante, a outro Dossie por uma segunda composição."
+      },
+      "gabarito": "B",
+      "resolucao": "Na composição, uma parte pertence a no máximo um todo composto por vez. Ao excluir o todo, suas partes ainda pertencentes à composição são excluídas. A UML admite retirar uma parte antes dessa exclusão; sob a permissão expressa do cenário, a1 escapa desse efeito. Já a2 continua parte de d1 e acompanha sua exclusão. Não se presume que a parte destacada precise ser apagada ou associada a outro todo.",
+      "justificativas": {
+        "A": "Não atende: a regra se aplica às partes que ainda integram o todo; o vínculo passado não basta para excluir a1.",
+        "B": "Atende: a2 ainda é parte de d1 e é excluído com ele; a1 foi destacado sob condições que permitem sua continuidade.",
+        "C": "Não atende: inverte o efeito da exclusão: a parte ainda composta é a2, não a1.",
+        "D": "Não atende: composição tem semântica de todo e parte, incluindo o efeito da exclusão; não se limita à navegabilidade.",
+        "E": "Não atende: a2 não pode ser parte de dois todos compostos simultaneamente; a exclusão com d1 não depende de outro vínculo."
+      },
+      "fontes": [
+        {
+          "titulo": "OMG — Unified Modeling Language, versão 2.5, março de 2015",
+          "url": "https://www.omg.org/spec/UML/2.5/PDF",
+          "localizador": "Seção 9.5.3, página impressa 110 (página 152 do PDF): composite aggregation, exclusão das partes e nota sobre retirada anterior de uma parte. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Contexto técnico seguido de alternativas declarativas sobre o comportamento de um mecanismo. Aplicação autoral: avaliar o efeito de uma sequência explícita sobre objetos de um modelo UML. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico seguido de alternativas declarativas sobre o comportamento de um mecanismo. Aplicação autoral: avaliar o efeito de uma sequência explícita sobre objetos de um modelo UML.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "UML 2.5;",
+      "objetivo": "UML 2.5: composição e ciclo de vida"
+    },
+    {
+      "id": "BAN-DS-01-0011",
+      "numero": 3,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Low-code e no-code: limites e responsabilidades",
+      "versao": "v01",
+      "enunciado": "Uma área de negócio criou, em plataforma low-code, um aplicativo de aprovação de reembolsos. As telas e os fluxos foram construídos visualmente; a integração com o cadastro corporativo utiliza um conector desenvolvido em código por uma equipe técnica. A aplicação será disponibilizada a outros departamentos e tratará dados com acesso restrito.\n\nQuanto às responsabilidades nesse desenvolvimento, é adequado",
+      "alternativas": {
+        "A": "definir responsáveis pelas regras e pela manutenção da solução, incluindo revisão de permissões, integrações e critérios de publicação.",
+        "B": "transferir à equipe do conector a responsabilidade por todas as regras de negócio, pois ela escreveu o único código textual da solução.",
+        "C": "considerar a publicação uma atribuição exclusiva dos criadores das telas, dispensando a participação dos responsáveis pelos dados.",
+        "D": "tratar a revisão de acessos como uma característica do conector, pois componentes visuais não precisam integrar o processo de avaliação.",
+        "E": "classificar a solução como desenvolvimento convencional após a criação do conector, encerrando a participação dos usuários de negócio."
+      },
+      "gabarito": "A",
+      "resolucao": "O uso de componentes visuais não elimina a gestão da solução durante seu ciclo de vida. Uma aplicação pode combinar trabalho de usuários de negócio e extensões técnicas; essa combinação requer atribuições claras e controles de publicação e acesso. O cenário não atribui a um único grupo todas as regras nem autoriza excluir os responsáveis pelos dados. A orientação de Power Platform é usada como exemplo documentado de governança de low-code, sem impor um produto ao enunciado.",
+      "justificativas": {
+        "A": "Atende: integra a autoria visual e a extensão técnica a uma definição de responsabilidades e a controles de publicação e acesso.",
+        "B": "Não atende: escrever o conector não torna a equipe técnica responsável por definir todas as regras de reembolso da área.",
+        "C": "Não atende: a ampliação do público e os dados restritos exigem coordenação; criar telas não concede autoridade exclusiva de publicação.",
+        "D": "Não atende: permissões e exposição de dados também dependem do aplicativo e dos fluxos, além do conector.",
+        "E": "Não atende: uma extensão em código não elimina o caráter low-code nem torna dispensável a contribuição dos usuários de negócio."
+      },
+      "fontes": [
+        {
+          "titulo": "Microsoft — Define roles and responsibilities, Power Platform adoption guidance",
+          "url": "https://learn.microsoft.com/en-us/power-platform/guidance/adoption/roles",
+          "localizador": "Introdução; Goal clarity; Role clarity e tabela de funções: responsabilidades, governança e colaboração com citizen makers. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Cenário de TI com comando único e cinco afirmações no mesmo nível de análise. Aplicação autoral: comparar atribuições de responsabilidade numa solução visual com extensão técnica. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário de TI com comando único e cinco afirmações no mesmo nível de análise. Aplicação autoral: comparar atribuições de responsabilidade numa solução visual com extensão técnica.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "desenvolvimento low-code e no-code;",
+      "objetivo": "Low-code e no-code: limites e responsabilidades"
+    },
+    {
+      "id": "BAN-DS-01-0012",
+      "numero": 4,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Dicionário de dados e documentação de atributos",
+      "versao": "v01",
+      "enunciado": "Duas equipes recebem a mesma coluna prazo em um arquivo de integração. Uma interpreta o valor 15 como quinze dias corridos; a outra, como quinze dias úteis. O arquivo contém números inteiros e o problema não decorre de falha de transmissão.\n\nPara documentar o atributo e evitar essa divergência de interpretação, o registro mais adequado no dicionário de dados é",
+      "alternativas": {
+        "A": "nome: prazo; tipo: inteiro; tamanho: quatro dígitos; exemplo: 15; responsável técnico: equipe de integração.",
+        "B": "nome: prazo; origem: sistema de contratos; destino: portal de consulta; horário de envio: 22 horas; exemplo: 15.",
+        "C": "nome: prazo; tipo: inteiro; intervalo observado: de 1 a 90; média histórica: 18; total de registros: 2.000.",
+        "D": "nome: prazo; tipo: inteiro; valor padrão: 15; forma de exibição: alinhamento à direita; separador de campos: ponto e vírgula.",
+        "E": "nome: prazo; significado: quantidade de dias corridos após a emissão; unidade: dia corrido; domínio: inteiros não negativos; nulo: não permitido."
+      },
+      "gabarito": "E",
+      "resolucao": "A divergência é semântica, não de representação numérica ou transporte. O registro E identifica o evento de referência, a unidade e o significado do atributo, além de explicitar domínio e nulidade. Os demais registros trazem metadados úteis para outras finalidades, mas não esclarecem a contagem de dias corridos ou úteis. O exemplo não pretende impor uma estrutura única de dicionário; seleciona o registro que resolve a ambiguidade informada.",
+      "justificativas": {
+        "A": "Não atende: tipo, tamanho e exemplo não estabelecem se a contagem usa dias corridos ou úteis.",
+        "B": "Não atende: origem, destino e horário descrevem a integração, sem definir o significado da quantidade transmitida.",
+        "C": "Não atende: estatísticas dos valores observados não definem unidade nem regra de contagem.",
+        "D": "Não atende: valor padrão e apresentação não esclarecem a unidade temporal nem o marco da contagem.",
+        "E": "Atende: a definição inclui dias corridos e o marco de emissão, resolvendo diretamente as interpretações divergentes."
+      },
+      "fontes": [
+        {
+          "titulo": "W3C — Metadata Vocabulary for Tabular Data, Recommendation de 17/12/2015",
+          "url": "https://www.w3.org/TR/tabular-metadata/",
+          "localizador": "Introdução; seções 5.6 Columns, 5.7 Inherited Properties e 5.11 Datatypes: descrição, tipo e restrições como metadados interpretativos. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "Government Data Quality Hub — The Government Data Quality Framework: guidance",
+          "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework-guidance",
+          "localizador": "Seção Metadata: importância da informação sobre estrutura, conteúdo e processos para interpretar os dados. Consulta efetiva em 30/11/2026."
+        },
+        {
+          "titulo": "FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Contexto delimitado e alternativas que descrevem propriedades comparáveis. Aplicação autoral: contrastar cinco registros documentais de um atributo, com um único problema semântico a solucionar. Somente fundamentação editorial; consulta em 30/11/2026."
+        }
+      ],
+      "autor": "/root/elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.",
+        "Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.",
+        "Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto delimitado e alternativas que descrevem propriedades comparáveis. Aplicação autoral: contrastar cinco registros documentais de um atributo, com um único problema semântico a solucionar.",
+          "limites": "Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC."
+        }
+      ],
+      "topicoConteudo": "boas práticas de documentação técnica, dicionário de dados e rastreabilidade de requisitos;",
+      "objetivo": "Dicionário de dados e documentação de atributos"
+    }
+  ]
+}

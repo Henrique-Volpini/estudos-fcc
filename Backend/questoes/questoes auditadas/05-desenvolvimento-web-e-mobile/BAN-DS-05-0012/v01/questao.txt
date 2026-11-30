@@ -1,0 +1,23 @@
+ID: BAN-DS-05-0012
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: Bootstrap 5: quantidade de colunas por linha em breakpoints
+
+ENUNCIADO
+Uma página utiliza o CSS padrão do Bootstrap 5.3, sem personalização de breakpoints ou outras regras que alterem o grid. Uma única row possui três elementos, todos com a mesma combinação de classes:
+
+<div class="container">
+  <div class="row">
+    <div class="col-12 col-md-6 col-lg-4">Primeiro</div>
+    <div class="col-12 col-md-6 col-lg-4">Segundo</div>
+    <div class="col-12 col-md-6 col-lg-4">Terceiro</div>
+  </div>
+</div>
+
+Para larguras de viewport de 767 px, 800 px e 1000 px, a quantidade máxima desses elementos que cabe na mesma linha do grid é, respectivamente,
+
+A) 1, 1 e 2.
+B) 1, 2 e 3.
+C) 2, 2 e 3.
+D) 1, 3 e 3.
+E) 3, 2 e 1.

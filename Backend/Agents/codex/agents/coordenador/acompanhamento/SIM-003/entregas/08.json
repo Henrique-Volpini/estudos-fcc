@@ -1,0 +1,130 @@
+{
+  "elaborador": "08",
+  "responsavel": "/root/elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-08-0005",
+      "numero": 33,
+      "materia": "Sistemas Operacionais",
+      "topico": "Alocação de CPU: Round Robin em cenário completamente definido",
+      "versao": "v01",
+      "enunciado": "Um escalonador utiliza Round Robin com quantum de 2 ms, uma única CPU e custo de troca de contexto nulo. Os processos P, Q e R chegam em t = 0, entram nessa ordem na fila e precisam, respectivamente, de 5, 3 e 1 ms de CPU. Não realizam entrada/saída, não chegam outros processos e um processo não concluído volta ao final da fila ao esgotar o quantum.\n\nOs instantes de conclusão de P, Q e R, em milissegundos a partir de t = 0, são, respectivamente,",
+      "alternativas": {
+        "A": "5, 8 e 9.",
+        "B": "8, 9 e 5.",
+        "C": "9, 7 e 8.",
+        "D": "7, 8 e 9.",
+        "E": "9, 8 e 5."
+      },
+      "gabarito": "E",
+      "resolucao": "A execução ocorre em P: 0–2; Q: 2–4; R: 4–5, concluindo R; P: 5–7; Q: 7–8, concluindo Q; P: 8–9, concluindo P. Logo P, Q e R terminam em 9, 8 e 5 ms. O processo que necessita de menos que o quantum libera a CPU assim que termina.",
+      "justificativas": {
+        "A": "Não atende: corresponde à execução completa de P antes de Q e R, sem a alternância exigida pelo quantum.",
+        "B": "Não atende: após P executar de 5 a 7, Q está à frente dele na fila e conclui em 8; P termina em 9.",
+        "C": "Não atende: R recebe a CPU na primeira rodada e termina em 5. Q ainda precisa executar o intervalo 7–8.",
+        "D": "Não atende: P ainda possui 1 ms após o intervalo 5–7 e deve aguardar Q, que estava na fila.",
+        "E": "Atende: os intervalos de execução indicados na resolução respeitam a ordem da fila e o quantum, com término antecipado de R e Q."
+      },
+      "fontes": [
+        {
+          "titulo": "Remzi e Andrea Arpaci-Dusseau — Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+          "localizador": "Capítulo 7, Scheduling: Introduction, seção 7.7 Round Robin, páginas impressas 7–8 do capítulo. Conceito de quantum e alternância; dados e linha do tempo são autorais. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Comando de determinação de valor com alternativas numéricas curtas; adaptação editorial para uma tupla de três instantes. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "difícil",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Comando de determinação de valor com alternativas numéricas curtas; adaptação editorial para uma tupla de três instantes.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    },
+    {
+      "id": "BAN-DS-08-0006",
+      "numero": 34,
+      "materia": "Sistemas Operacionais",
+      "topico": "Virtualização de servidores e containers: compartilhamento de kernel",
+      "versao": "v01",
+      "enunciado": "Em um servidor Linux, uma equipe compara duas alternativas: executar dois containers Linux convencionais diretamente no mesmo host, sem isolamento baseado em hipervisor, ou executar duas máquinas virtuais completas, cada qual com seu sistema operacional convidado.\n\nQuanto ao kernel utilizado pelos ambientes, é correto afirmar que",
+      "alternativas": {
+        "A": "os containers possuem kernels próprios, enquanto as máquinas virtuais utilizam obrigatoriamente o kernel do host.",
+        "B": "os containers e as máquinas virtuais utilizam o kernel do host, diferindo apenas no formato de suas imagens de disco.",
+        "C": "os containers compartilham o kernel do host, enquanto cada máquina virtual executa o kernel de seu sistema convidado.",
+        "D": "os containers compartilham entre si um kernel incluído na imagem, enquanto cada máquina virtual utiliza o kernel do host.",
+        "E": "os containers executam um kernel por aplicação, enquanto as máquinas virtuais compartilham o kernel de um único convidado."
+      },
+      "gabarito": "C",
+      "resolucao": "No cenário descrito, o container é um conjunto de processos isolados por mecanismos do kernel Linux do host; sua imagem não inicializa outro kernel. Uma máquina virtual completa dispõe de um sistema convidado com kernel próprio sobre a virtualização. A exclusão de mecanismos baseados em hipervisor no caso dos containers evita confusão com modos de isolamento que acrescentam VMs.",
+      "justificativas": {
+        "A": "Não atende: inverte a diferença entre isolamento de processos por containers e virtualização de um sistema operacional completo.",
+        "B": "Não atende: uma máquina virtual completa inicializa seu sistema convidado, incluindo o kernel, e não apenas outro disco.",
+        "C": "Atende: expressa o compartilhamento no caso convencional de containers e a presença do kernel convidado em cada VM.",
+        "D": "Não atende: os containers usam o kernel do host, não um kernel de suas imagens; VMs completas inicializam seus kernels convidados.",
+        "E": "Não atende: containers convencionais não inicializam um kernel por aplicação, e duas VMs completas não precisam compartilhar um convidado."
+      },
+      "fontes": [
+        {
+          "titulo": "Docker — What is a container?",
+          "url": "https://docs.docker.com/learn/content/what-is-a-container/",
+          "localizador": "Containers versus virtual machines. Distingue processo isolado com kernel compartilhado e VM com kernel convidado. O cenário restringe-se a containers Linux convencionais. Consulta efetiva via web em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário — Tecnologia da Informação, 2022, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado. Leitura local em 2026-11-30; referência exclusivamente editorial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é certificação técnica."
+        }
+      ],
+      "autor": "/root/elab_c",
+      "dificuldadeEstimada": "média",
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.",
+          "limites": "Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.",
+        "Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.",
+        "Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "BAN-DS-04-0018",
+    "versao": "v02",
+    "gabarito": "A",
+    "sha256Textos": "595fe8362122d95c2b2f10b0d5e572928d122cc95cf5555a3f6aeb61baf0fa5b"
+  },
+  {
+    "id": "BAN-DS-05-0011",
+    "versao": "v02",
+    "gabarito": "E",
+    "sha256Textos": "88764282239fc85415218952895e31ef8e3eaf262a8eca362f36c017328b1f49"
+  },
+  {
+    "id": "BAN-DS-11-0012",
+    "versao": "v02",
+    "gabarito": "A",
+    "sha256Textos": "034ea8a2f4baaa2bb51b7f1285e123f5a3daf46d02acbc93b22a6646b330f03e"
+  },
+  {
+    "id": "BAN-DS-12-0006",
+    "versao": "v02",
+    "gabarito": "B",
+    "sha256Textos": "ab18dac28f73fd8288a578d781935e37c69c2f8c2fdf7c2f4a21acede19cd914"
+  }
+]

@@ -1,0 +1,34 @@
+ID: BAN-DS-02-0007
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+A operação acumulada é 4 × 9 = 36. Somando as despesas independentes: 72 + 36 + 11 + 6 + 2 = 127, em milhares de reais. Os 8 de capacitação já integram os 72 do contrato e não são adicionados outra vez. Os custos finais pertencem ao horizonte e ao escopo expressos. Trata-se de soma bruta de custos, sem aplicação de ROI ou desconto financeiro.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 116 resulta de omitir a atualização extraordinária de 11.
+B) Não atende: 119 resulta de excluir os 8 de encerramento, formados por migração e descarte.
+C) Atende: 72 + (4 × 9) + 11 + 6 + 2 = 127 mil, sem duplicar a capacitação.
+D) Não atende: 135 adiciona novamente os 8 de capacitação que já estavam no contrato inicial.
+E) Não atende: 118 corresponde à operação por três anos, omitindo uma das quatro parcelas anuais de 9.
+
+FONTES TÉCNICAS CONSULTADAS
+- Defense Security Cooperation Agency — Life Cycle Cost, DSCA Manual 5105.38-M. https://samm.dsca.mil/glossary/life-cycle-cost Definition: custos de aquisição e propriedade durante a vida útil, incluindo suporte e descarte quando aplicável. Fundamentação conceitual do ciclo de custos; valores e escopo bruto são definidos no próprio exercício. Consulta efetiva em 30/11/2026.
+- U.S. Department of State — 5 FAM 910, IT Acquisition Policies. https://fam.state.gov/FAM/05FAM/05FAM0910.html Seções 912.1 e 914.1: ciclo de vida de TI, custos totais de operação e consideração do custo de propriedade e de mudança de fornecedor. Não é regra jurídica aplicável ao concurso. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 57, página 13. Contexto técnico seguido de comando para identificar valor e cinco alternativas numéricas. Aplicação autoral: dados financeiros fictícios completamente explicitados e seleção de total único. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 57; 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico seguido de comando para identificar valor e cinco alternativas numéricas. Aplicação autoral: dados financeiros fictícios completamente explicitados e seleção de total único.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

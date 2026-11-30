@@ -1,0 +1,28 @@
+ID: BAN-DS-12-0006
+Versão de origem: v01
+Nova versão: v02
+Responsável pela revisão: /root/elab_c
+Pareceres recebidos:
+- Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-estilo-fcc.txt; responsável /root/aud_estilo
+- Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-pistas-de-resposta.txt; responsável /root/aud_pistas
+- Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0006/v01/parecer-redacao-e-conformidade.txt; responsável /root/aud_redacao
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/pedido-revisao-cobertura.txt; responsável /root.
+
+APONTAMENTO 1
+Referência no parecer: pedido-revisao-cobertura.txt do acompanhamento SIM-003, emitido pela coordenação /root, com observações independentes de /root/aud_estilo, /root/aud_pistas e /root/aud_redacao.
+Problema apontado: BAN-DS-12-0006 v01 repetia o objetivo de BAN-DS-06-0010 ao cobrar reentrega após persistência/antes de ACK e idempotência atômica.
+Resposta do elaborador: concordo com o ajuste de cobertura. O bloco permite outros recortes em serviços gerenciados de mensageria.
+Alteração realizada: substituí o cenário e todas as alternativas, resolução e comentários por um problema de falhas persistentes de interpretação de esquema, limite de tentativas, isolamento em DLQ e triagem antes de redrive. A nova questão não cobra deduplicação, falha entre commit e ACK ou registro atômico. Mantive o ID, a matéria, a vaga e o número 45, conforme o plano; a dificuldade foi reestimada como média.
+Evidência: fontes primárias AWS Using dead-letter queues e Configure a dead-letter queue redrive, efetivamente consultadas em 2026-11-30, com seções e URLs no gabarito v02. O recorte é documentado no campo tópico e no controle.
+Situação do apontamento: respondido para reavaliação e reconferência de cobertura; v02 ainda depende das três auditorias.
+
+APONTAMENTO 2
+Referência no parecer: parecer-estilo-fcc.txt, parecer-pistas-de-resposta.txt e parecer-redacao-e-conformidade.txt de v01, /root/aud_estilo, /root/aud_pistas e /root/aud_redacao.
+Problema apontado: nenhum impeditivo formal na v01; os registros de estilo e redação também anotaram a semelhança de objetivo comunicada à coordenação.
+Resposta do elaborador: a revisão responde ao ajuste de cobertura acolhido pelo coordenador, sem reinterpretar os pareceres como reprovação técnica. As aprovações v01 permanecem históricas.
+Alteração realizada: gerada nova versão completa para avaliação integral; nenhuma aprovação antiga foi transportada para v02.
+Evidência: todos os arquivos e pareceres v01 preservados por hash; nova v02 com identidade e correspondência TXT/JSON conferidas.
+Situação do apontamento: nova versão encaminhada para reavaliação dos três perfis.
+
+PENDÊNCIAS RESTANTES
+Nenhuma de elaboração. Os apontamentos foram respondidos para reavaliação. Aguardando ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE da v02; nenhuma aprovação de v01 vale automaticamente para a nova versão.

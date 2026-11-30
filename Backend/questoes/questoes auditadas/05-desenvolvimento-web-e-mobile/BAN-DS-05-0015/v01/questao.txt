@@ -1,0 +1,19 @@
+ID: BAN-DS-05-0015
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: XML: namespace padrão de elementos e atributo sem prefixo
+
+ENUNCIADO
+Considere o documento XML, interpretado segundo Namespaces in XML 1.0:
+
+<p:registro xmlns:p="urn:cadastro" xmlns="urn:controle" codigo="7">
+  <item p:codigo="9"/>
+</p:registro>
+
+O namespace do elemento item e o namespace do atributo codigo="7" são, respectivamente,
+
+A) urn:cadastro e urn:cadastro.
+B) urn:controle e urn:controle.
+C) nenhum e urn:controle.
+D) urn:controle e nenhum.
+E) urn:cadastro e nenhum.

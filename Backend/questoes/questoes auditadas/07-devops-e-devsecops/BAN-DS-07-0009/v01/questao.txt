@@ -1,0 +1,17 @@
+ID: BAN-DS-07-0009
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Canary release: decisão gradual baseada em métricas
+
+ENUNCIADO
+Uma implantação canário encaminha 5% das requisições para uma versão candidata. A política exige, para ampliar o tráfego, taxa de erros de no máximo 0,5% e latência p95 de no máximo 300 ms na candidata. Se qualquer limite for ultrapassado, a candidata deve ser retirada do tráfego. A janela de observação já foi considerada suficiente e representativa.
+
+Na janela, a versão de controle recebeu 10.000 requisições, com 10 erros e p95 de 240 ms; a candidata recebeu 500 requisições, com 10 erros e p95 de 270 ms.
+
+Aplicando exclusivamente essa política, a decisão correta é
+
+A) retirar a candidata do tráfego, pois sua taxa de erros é 2%, superior ao limite, embora a latência esteja dentro do permitido.
+B) ampliar a candidata, pois a quantidade absoluta de erros é igual à do controle e a latência está dentro do permitido.
+C) ampliar a candidata, pois sua taxa de erros é 0,2% e ambas as métricas atendem aos limites de promoção.
+D) retirar a candidata do tráfego, pois sua taxa de erros é 0,1%, mas sua latência p95 excede 300 ms.
+E) manter a candidata em 5%, pois a taxa conjunta de erros das duas versões é inferior a 0,5%.

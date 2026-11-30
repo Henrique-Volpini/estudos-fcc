@@ -1,0 +1,20 @@
+ID: BAN-DS-04-0018
+Versão: v02
+Matéria: Banco de Dados
+Tópico: Normalização: eliminar dependência transitiva sem perder associação
+
+ENUNCIADO
+Considere a relação Equipamento(idEquipamento, codModelo, nomeModelo, idSetor), já em primeira forma normal. Sua única chave candidata é idEquipamento. As dependências funcionais não triviais são geradas por:
+
+idEquipamento → codModelo, idSetor
+codModelo → nomeModelo
+
+Cada equipamento pertence a um único modelo e a um único setor; modelos diferentes podem ter o mesmo nome. Deseja-se eliminar a repetição do nome de um modelo entre seus equipamentos, mantendo o vínculo de cada equipamento com seu modelo e seu setor.
+
+A decomposição que atende a esse objetivo e coloca as relações resultantes em terceira forma normal, sem introduzir novos atributos, é
+
+A) Equipamento(idEquipamento, codModelo, idSetor) e Modelo(codModelo, nomeModelo).
+B) Equipamento(idEquipamento, nomeModelo, idSetor) e Modelo(codModelo, nomeModelo).
+C) Equipamento(idEquipamento, codModelo, nomeModelo) e Lotacao(idEquipamento, idSetor).
+D) Equipamento(idEquipamento, idSetor) e Modelo(codModelo, nomeModelo).
+E) Equipamento(idEquipamento, codModelo) e Descricao(idEquipamento, nomeModelo, idSetor).

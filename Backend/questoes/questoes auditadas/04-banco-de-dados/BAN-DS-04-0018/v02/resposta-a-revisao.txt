@@ -1,0 +1,18 @@
+ID: BAN-DS-04-0018
+Versão de origem: v01
+Nova versão: v02
+Responsável pela revisão: /root/elab_b
+Pareceres recebidos:
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/parecer-redacao-e-conformidade.txt | responsável: /root/aud_redacao
+
+APONTAMENTO 1
+Referência no parecer: ACHADO 01 de Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0018/v01/parecer-redacao-e-conformidade.txt
+Problema apontado: O comentário B usa a expressão ambígua remove o código do equipamento, embora a opção B conserve idEquipamento e omita codModelo da relação Equipamento.
+Resposta do elaborador: Concordância com o defeito de redação apontado. A alteração preserva o objetivo e a fundamentação técnica da questão.
+Alteração realizada: O comentário B agora identifica codModelo como o atributo omitido da relação Equipamento e explica a perda do vínculo unívoco quando modelos diferentes têm o mesmo nome.
+Evidência: A própria alternativa B, as dependências e a hipótese de nomes coincidentes declaradas no enunciado; fonte IBM já consultada na elaboração, seções sobre dependências e terceira forma normal.
+Situação do apontamento: respondido para reavaliação.
+
+PENDÊNCIAS RESTANTES
+Nenhuma de elaboração. v02 completa em PENDENTE_REAUDITORIA; aguarda nova avaliação nos três perfis. Aprovações de v01 não aprovam v02.
+Conferência técnica do elaborador: cinco alternativas, resolução e comentários novamente examinados; gabarito preservado em A. Fontes técnicas anteriores efetivamente consultadas continuam pertinentes; a mudança é de redação.

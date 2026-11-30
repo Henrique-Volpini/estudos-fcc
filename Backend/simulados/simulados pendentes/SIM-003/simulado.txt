@@ -1,0 +1,770 @@
+Banestes - Desenvolvimento de Sistemas - Simulado 03
+Conhecimentos específicos — 50 questões
+Instruções: selecione uma única alternativa, de A a E, em cada questão. O gabarito comentado está em arquivo separado.
+
+QUESTÃO 01
+Uma equipe que adota XP precisa reduzir a duplicação em duas rotinas de cálculo de tarifas. As regras vigentes e os resultados públicos das rotinas devem ser preservados. Antes da alteração, a suíte automatizada de regressão passa integralmente.
+
+A conduta compatível com a refatoração nesse contexto é
+
+A) incluir a nova política de tarifas na extração do método e comparar os resultados apenas após a entrega da nova funcionalidade.
+B) reescrever as duas rotinas em um único passo e usar a redução de linhas como critério suficiente para aceitar a alteração.
+C) alterar os resultados esperados dos testes a cada mudança do código, mantendo a aprovação da suíte como objetivo principal.
+D) extrair o comportamento comum em passos pequenos e executar a suíte entre as alterações, investigando mudanças de resultado.
+E) preservar o código de produção e remover os casos de teste duplicados, considerando a limpeza da suíte equivalente à das rotinas.
+
+QUESTÃO 02
+Em um modelo UML 2.5, Dossie é o todo em uma composição com objetos do tipo Anexo. Um objeto Anexo pode ser destacado do seu Dossie antes da exclusão deste, e as demais restrições do modelo permitem que o objeto destacado permaneça existente.
+
+Considere a sequência: o objeto a1 é destacado de d1; a2 continua como parte de d1; d1 é excluído. Não ocorrem outras operações de exclusão. De acordo com a semântica da composição,
+
+A) a1 e a2 são excluídos com d1, pois qualquer vínculo de composição anterior torna permanente a dependência de existência.
+B) a2 é excluído com d1, enquanto a1 não é excluído por essa operação, pois já havia sido removido da composição.
+C) a1 é excluído com d1, enquanto a2 permanece existente, pois somente partes destacadas participam da exclusão em cascata.
+D) a1 e a2 permanecem existentes, pois a composição restringe apenas a navegação entre as classes relacionadas.
+E) a2 só é excluído com d1 se também pertencer, nesse instante, a outro Dossie por uma segunda composição.
+
+QUESTÃO 03
+Uma área de negócio criou, em plataforma low-code, um aplicativo de aprovação de reembolsos. As telas e os fluxos foram construídos visualmente; a integração com o cadastro corporativo utiliza um conector desenvolvido em código por uma equipe técnica. A aplicação será disponibilizada a outros departamentos e tratará dados com acesso restrito.
+
+Quanto às responsabilidades nesse desenvolvimento, é adequado
+
+A) definir responsáveis pelas regras e pela manutenção da solução, incluindo revisão de permissões, integrações e critérios de publicação.
+B) transferir à equipe do conector a responsabilidade por todas as regras de negócio, pois ela escreveu o único código textual da solução.
+C) considerar a publicação uma atribuição exclusiva dos criadores das telas, dispensando a participação dos responsáveis pelos dados.
+D) tratar a revisão de acessos como uma característica do conector, pois componentes visuais não precisam integrar o processo de avaliação.
+E) classificar a solução como desenvolvimento convencional após a criação do conector, encerrando a participação dos usuários de negócio.
+
+QUESTÃO 04
+Duas equipes recebem a mesma coluna prazo em um arquivo de integração. Uma interpreta o valor 15 como quinze dias corridos; a outra, como quinze dias úteis. O arquivo contém números inteiros e o problema não decorre de falha de transmissão.
+
+Para documentar o atributo e evitar essa divergência de interpretação, o registro mais adequado no dicionário de dados é
+
+A) nome: prazo; tipo: inteiro; tamanho: quatro dígitos; exemplo: 15; responsável técnico: equipe de integração.
+B) nome: prazo; origem: sistema de contratos; destino: portal de consulta; horário de envio: 22 horas; exemplo: 15.
+C) nome: prazo; tipo: inteiro; intervalo observado: de 1 a 90; média histórica: 18; total de registros: 2.000.
+D) nome: prazo; tipo: inteiro; valor padrão: 15; forma de exibição: alinhamento à direita; separador de campos: ponto e vírgula.
+E) nome: prazo; significado: quantidade de dias corridos após a emissão; unidade: dia corrido; domínio: inteiros não negativos; nulo: não permitido.
+
+QUESTÃO 05
+Uma entidade calcula o custo total de propriedade (TCO) bruto de uma solução de TI por quatro anos. Para esse exercício, incluem-se aquisição, operação e encerramento, sem desconto a valor presente, tributos adicionais ou receitas de alienação. Os valores, em milhares de reais, são:
+
+• contrato inicial de licença e implantação: 72, já incluindo 8 de capacitação;
+• operação e suporte: 9 por ano, durante os quatro anos;
+• atualização extraordinária no terceiro ano: 11, não incluída no suporte;
+• migração de saída: 6, ao final do quarto ano;
+• descarte seguro: 2, ao final do quarto ano.
+
+Sem contar uma mesma despesa duas vezes, o TCO informado é de
+
+A) R$ 116 mil.
+B) R$ 119 mil.
+C) R$ 127 mil.
+D) R$ 135 mil.
+E) R$ 118 mil.
+
+QUESTÃO 06
+Um comitê selecionará iniciativas de um portfólio digital usando exclusivamente a regra de decisão aprovada a seguir: maximizar a soma dos pontos de contribuição estratégica, respeitando orçamento total de 5 unidades. As iniciativas são indivisíveis, não têm dependências entre si e seus pontos são aditivos. Não há outros custos ou restrições.
+
+Iniciativa | Custo | Pontos
+Alfa | 4 | 8
+Beta | 3 | 5
+Gama | 2 | 4
+
+A seleção que atende à regra definida é
+
+A) Alfa, isoladamente.
+B) Alfa e Beta.
+C) Alfa e Gama.
+D) Beta e Gama.
+E) Gama, isoladamente.
+
+QUESTÃO 07
+Na implantação de um portal corporativo, a diretoria precisa acompanhar benefícios e decidir sobre riscos que excedem a alçada do projeto. Os atendentes precisam aprender o novo fluxo antes da entrada em produção. Já a equipe de suporte precisa conhecer procedimentos de diagnóstico e escalonamento. A comunicação atual limita-se ao envio, para todos, de uma lista semanal de tarefas concluídas.
+
+Para atender às necessidades apresentadas, a gestão da comunicação deve
+
+A) manter a lista única e acrescentar os detalhes de diagnóstico, considerando a ampliação do volume suficiente para atender aos três públicos.
+B) mapear as necessidades de cada público e definir conteúdo, canal, momento e responsável, incluindo meios de obter retorno sobre a compreensão.
+C) substituir a lista semanal por uma reunião na entrada em produção, concentrando decisões, capacitação e diagnóstico no mesmo encontro.
+D) priorizar os relatórios de benefícios à diretoria e deixar o treinamento e o diagnóstico para serem comunicados após os primeiros chamados.
+E) atribuir a cada público a seleção de informações nos registros técnicos do projeto, mantendo a equipe sem um planejamento comum de comunicação.
+
+QUESTÃO 08
+Em Python 3.12, considere o código, sem entrada externa:
+
+dados = [4, 7, 10, 13, 16, 19, 22]
+recorte = dados[6:0:-2]
+print(recorte[1:])
+
+O valor exibido é
+
+A) [19, 13, 7]
+B) [22, 16, 10]
+C) [16, 10]
+D) [22, 16, 10, 4]
+E) [16, 10, 4]
+
+QUESTÃO 09
+Considere o programa Java 21, sem outras threads ou interrupção externa:
+
+public class Fluxo {
+    static int calcular() {
+        int n = 4;
+        try {
+            throw new IllegalArgumentException();
+        } catch (IllegalArgumentException e) {
+            return n++;
+        } finally {
+            n += 3;
+            System.out.print(n + ":");
+        }
+    }
+    public static void main(String[] args) {
+        System.out.print(calcular());
+    }
+}
+
+A saída produzida é
+
+A) 7:4
+B) 8:8
+C) 4:8
+D) 4:4
+E) 8:4
+
+QUESTÃO 10
+Em C# 12 com .NET 8, considere o programa:
+
+using System;
+
+interface ILeitura {
+    int Ler();
+}
+class Caixa : ILeitura {
+    public int Ler() => 7;
+    int ILeitura.Ler() => 3;
+}
+class Programa {
+    static void Main() {
+        Caixa c = new Caixa();
+        ILeitura i = c;
+        Console.Write($"{c.Ler()}:{i.Ler()}");
+    }
+}
+
+A saída produzida é
+
+A) 7:3
+B) 3:7
+C) 7:7
+D) 3:3
+E) O programa não compila por declarar as duas implementações de Ler.
+
+QUESTÃO 11
+Considere o programa C11, sem entrada externa:
+
+#include <stdio.h>
+
+int main(void) {
+    int soma = 0;
+    int i;
+    for (i = 1; i <= 7; i++) {
+        if (i % 3 == 0) {
+            continue;
+        }
+        soma += i / 2;
+    }
+    printf("%d:%d", soma, i);
+    return 0;
+}
+
+A saída produzida é
+
+A) 11:8
+B) 8:7
+C) 9:8
+D) 8:8
+E) 1:3
+
+QUESTÃO 12
+Em PHP 8.2, considere o código:
+
+<?php
+$cfg = ["limite" => 0, "modo" => null];
+echo ($cfg["limite"] ?? 9) . ":";
+echo ($cfg["modo"] ?? "P") . ":";
+echo ($cfg["ausente"] ?? "X");
+?>
+
+O texto exibido pelas instruções echo é
+
+A) 9:P:X
+B) 0:P:X
+C) 0::X
+D) 9::X
+E) 0:P:
+
+QUESTÃO 13
+A classe de domínio EmissorDeAvisos referencia diretamente a biblioteca ClienteSmtpAcme. Uma troca do provedor de e-mail exige recompilar o módulo de domínio. A equipe pretende aplicar o princípio da inversão de dependência para que esse módulo permaneça independente da biblioteca do provedor.
+
+A reorganização compatível com esse objetivo é
+
+A) mover ClienteSmtpAcme para um subdiretório do módulo de domínio e manter EmissorDeAvisos chamando diretamente seus métodos.
+B) substituir as chamadas a ClienteSmtpAcme por métodos estáticos de uma classe UtilSmtp que continua pertencendo à biblioteca do provedor.
+C) definir no módulo de domínio uma abstração de envio e implementá-la em um adaptador de infraestrutura que referencia a biblioteca do provedor.
+D) definir uma interface na biblioteca ClienteSmtpAcme e fazer o módulo de domínio referenciar essa mesma biblioteca para utilizá-la.
+E) fazer ClienteSmtpAcme herdar de EmissorDeAvisos e manter o módulo de domínio responsável por construir a classe concreta do provedor.
+
+QUESTÃO 14
+Um método calcula se uma parcela está vencida comparando sua data de vencimento com a data atual obtida do relógio do sistema. A equipe quer testar a regra para datas anteriores, iguais e posteriores ao vencimento, com resultados repetíveis e sem alterar a data do computador.
+
+Para isolar essa dependência nos testes unitários, a equipe deve
+
+A) executar o método em três dias consecutivos e usar a diferença entre os resultados como substituta das datas de teste.
+B) incluir uma espera de 24 horas entre os testes e manter o acesso direto do método ao relógio real.
+C) repetir cada teste até obter a data necessária e considerar válida a primeira execução que produzir o resultado esperado.
+D) usar a data real como resultado esperado de todos os testes, removendo os cenários cuja execução dependa de outra data.
+E) fornecer ao método uma abstração de relógio e, nos testes, usar uma implementação controlada com a data de cada cenário.
+
+QUESTÃO 15
+No PostgreSQL 15, a tabela movimento(agencia text, valor integer, situacao text) contém somente as linhas abaixo, sem valores nulos:
+
+agencia | valor | situacao
+A       | 60    | confirmado
+A       | 40    | confirmado
+A       | 100   | cancelado
+B       | 120   | confirmado
+B       | 1     | cancelado
+C       | 40    | confirmado
+C       | 50    | confirmado
+D       | 100   | confirmado
+D       | 20    | confirmado
+
+Um Analista executa:
+
+SELECT agencia, SUM(valor) AS total
+FROM movimento
+WHERE situacao = 'confirmado'
+GROUP BY agencia
+HAVING SUM(valor) >= 100 AND COUNT(*) >= 2
+ORDER BY agencia;
+
+As linhas retornadas, na ordem apresentada pela consulta, são
+
+A) (A, 200) e (D, 120).
+B) (A, 100), (B, 120) e (D, 120).
+C) (A, 100), (C, 90) e (D, 120).
+D) (A, 100) e (D, 120).
+E) (B, 120) e (D, 120).
+
+QUESTÃO 16
+No PostgreSQL 15, as tabelas cliente(id integer PRIMARY KEY) e pagamento(id integer PRIMARY KEY, cliente_id integer, quitado boolean) contêm somente:
+
+cliente: 1, 2, 3 e 4.
+
+pagamento:
+id | cliente_id | quitado
+10 | 1          | true
+11 | 1          | true
+12 | 2          | false
+13 | 4          | true
+
+Considere a consulta:
+
+SELECT c.id
+FROM cliente AS c
+WHERE EXISTS (
+  SELECT 1
+  FROM pagamento AS p
+  WHERE p.cliente_id = c.id AND p.quitado = true
+)
+ORDER BY c.id;
+
+Os valores retornados na coluna id são
+
+A) 1 e 4, uma vez cada.
+B) 1, 1 e 4, nessa ordem.
+C) 1, 2 e 4, uma vez cada.
+D) 1, 2, 3 e 4, uma vez cada.
+E) 4, uma única vez.
+
+QUESTÃO 17
+No PostgreSQL 15, a tabela setor(id integer PRIMARY KEY, pai integer) contém apenas as linhas (1, NULL), (2, 1), (3, 1), (4, 2), (5, 4) e (6, NULL). Não há ciclos na hierarquia.
+
+Um Analista executa:
+
+WITH RECURSIVE arvore(id, nivel) AS (
+  SELECT id, 0
+  FROM setor
+  WHERE id = 2
+  UNION ALL
+  SELECT s.id, a.nivel + 1
+  FROM setor AS s
+  JOIN arvore AS a ON s.pai = a.id
+)
+SELECT COUNT(*) AS quantidade, MAX(nivel) AS maior_nivel
+FROM arvore;
+
+Os valores de quantidade e maior_nivel são, respectivamente,
+
+A) 2 e 1.
+B) 3 e 3.
+C) 4 e 2.
+D) 2 e 2.
+E) 3 e 2.
+
+QUESTÃO 18
+No Oracle Database 19c, a tabela parametro(codigo NUMBER PRIMARY KEY, valor NUMBER) está vazia. Um Analista executa o bloco PL/SQL abaixo, com a exibição de DBMS_OUTPUT habilitada e sem outros erros:
+
+DECLARE
+  v_total NUMBER := 10;
+  v_lido  NUMBER;
+BEGIN
+  BEGIN
+    SELECT valor INTO v_lido
+    FROM parametro
+    WHERE codigo = 1;
+    v_total := 20;
+  EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+      v_total := v_total + 3;
+  END;
+  v_total := v_total * 2;
+  DBMS_OUTPUT.PUT_LINE(v_total);
+END;
+
+O valor numérico exibido é
+
+A) 13.
+B) 20.
+C) 26.
+D) 40.
+E) 46.
+
+QUESTÃO 19
+Em uma base H2 Database 2.x, com a integridade referencial habilitada, são criadas as tabelas:
+
+CREATE TABLE equipe (
+  id INTEGER PRIMARY KEY
+);
+CREATE TABLE tarefa (
+  id INTEGER PRIMARY KEY,
+  equipe_id INTEGER NOT NULL,
+  FOREIGN KEY (equipe_id) REFERENCES equipe(id)
+    ON DELETE CASCADE
+);
+
+São inseridas as equipes 1 e 2 e as tarefas (10, 1), (11, 1) e (12, 2), nessa ordem, sem outras linhas. Não existem gatilhos nem outras restrições. Executa-se então, com sucesso:
+
+DELETE FROM equipe WHERE id = 1;
+
+As quantidades de linhas que permanecem em equipe e tarefa são, respectivamente,
+
+A) 1 e 3.
+B) 1 e 1.
+C) 2 e 1.
+D) 0 e 0.
+E) 1 e 2.
+
+QUESTÃO 20
+Considere a relação Equipamento(idEquipamento, codModelo, nomeModelo, idSetor), já em primeira forma normal. Sua única chave candidata é idEquipamento. As dependências funcionais não triviais são geradas por:
+
+idEquipamento → codModelo, idSetor
+codModelo → nomeModelo
+
+Cada equipamento pertence a um único modelo e a um único setor; modelos diferentes podem ter o mesmo nome. Deseja-se eliminar a repetição do nome de um modelo entre seus equipamentos, mantendo o vínculo de cada equipamento com seu modelo e seu setor.
+
+A decomposição que atende a esse objetivo e coloca as relações resultantes em terceira forma normal, sem introduzir novos atributos, é
+
+A) Equipamento(idEquipamento, codModelo, idSetor) e Modelo(codModelo, nomeModelo).
+B) Equipamento(idEquipamento, nomeModelo, idSetor) e Modelo(codModelo, nomeModelo).
+C) Equipamento(idEquipamento, codModelo, nomeModelo) e Lotacao(idEquipamento, idSetor).
+D) Equipamento(idEquipamento, idSetor) e Modelo(codModelo, nomeModelo).
+E) Equipamento(idEquipamento, codModelo) e Descricao(idEquipamento, nomeModelo, idSetor).
+
+QUESTÃO 21
+Uma página HTML contém o formulário abaixo:
+
+<form action="/cadastro" method="post">
+  <input type="text" name="conta" value="17" readonly>
+  <input type="text" name="perfil" value="interno" disabled>
+  <input type="text" value="observacao">
+  <button type="submit">Enviar</button>
+</form>
+
+O usuário aciona Enviar. Não há JavaScript, outros controles nem alterações nos valores. Assinale a alternativa que apresenta o conteúdo completo da lista de pares nome/valor construída nessa submissão segundo as regras HTML.
+
+A) conta=17 e perfil=interno, apenas.
+B) perfil=interno, apenas.
+C) conta=17 e text=observacao, apenas.
+D) conta=17, perfil=interno e text=observacao.
+E) conta=17, apenas.
+
+QUESTÃO 22
+Uma página utiliza o CSS padrão do Bootstrap 5.3, sem personalização de breakpoints ou outras regras que alterem o grid. Uma única row possui três elementos, todos com a mesma combinação de classes:
+
+<div class="container">
+  <div class="row">
+    <div class="col-12 col-md-6 col-lg-4">Primeiro</div>
+    <div class="col-12 col-md-6 col-lg-4">Segundo</div>
+    <div class="col-12 col-md-6 col-lg-4">Terceiro</div>
+  </div>
+</div>
+
+Para larguras de viewport de 767 px, 800 px e 1000 px, a quantidade máxima desses elementos que cabe na mesma linha do grid é, respectivamente,
+
+A) 1, 1 e 2.
+B) 1, 2 e 3.
+C) 2, 2 e 3.
+D) 1, 3 e 3.
+E) 3, 2 e 1.
+
+QUESTÃO 23
+Um programa executado como módulo ECMAScript no Node.js 22 contém:
+
+import { readFile } from 'node:fs/promises';
+
+async function carregar() {
+  try {
+    const texto = await readFile('config-inexistente.txt', 'utf8');
+    return texto.trim();
+  } catch (erro) {
+    if (erro.code === 'ENOENT') return 'padrao';
+    throw erro;
+  }
+}
+
+console.log(await carregar());
+
+Na execução considerada, readFile rejeita sua Promise com um erro cujo code é ENOENT, e não ocorre outro erro. Nessas condições, o programa
+
+A) exibe undefined, porque o catch impede que carregar produza um valor.
+B) exibe um objeto Promise, porque funções async não permitem obter o valor com await.
+C) exibe padrao, porque a rejeição é tratada e carregar retorna esse texto.
+D) encerra com rejeição não tratada, porque erros de leitura não alcançam catch.
+E) exibe uma linha vazia, porque a rejeição faz readFile retornar uma string vazia.
+
+QUESTÃO 24
+Ao revisar um formulário segundo as WCAG 2.2, uma Analista deve fornecer o rótulo visível Agência e associá-lo explicitamente a um único campo de texto por meio do elemento label e de seu atributo for. Os IDs são únicos na página e não há JavaScript ou atributos ARIA adicionais.
+
+O fragmento que estabelece corretamente essa associação é
+
+A) <label for="agencia">Agência</label><input type="text" id="agencia" name="agencia">
+B) <label for="numero">Agência</label><input type="text" id="agencia" name="numero">
+C) <label id="agencia">Agência</label><input type="text" id="numero" name="agencia">
+D) <label name="agencia">Agência</label><input type="text" id="agencia" name="agencia">
+E) <label for="agencia">Agência</label><input type="text" name="agencia" title="Agência">
+
+QUESTÃO 25
+Considere o documento XML, interpretado segundo Namespaces in XML 1.0:
+
+<p:registro xmlns:p="urn:cadastro" xmlns="urn:controle" codigo="7">
+  <item p:codigo="9"/>
+</p:registro>
+
+O namespace do elemento item e o namespace do atributo codigo="7" são, respectivamente,
+
+A) urn:cadastro e urn:cadastro.
+B) urn:controle e urn:controle.
+C) nenhum e urn:controle.
+D) urn:controle e nenhum.
+E) urn:cadastro e nenhum.
+
+QUESTÃO 26
+Em um modelo DDD, Pedido é a raiz de um agregado que contém seus Itens. A soma das quantidades dos itens não pode exceder o limite definido no Pedido, e essa regra deve permanecer satisfeita após toda alteração concluída. Os itens não são compartilhados com outros agregados. A equipe deseja impedir que qualquer cliente do modelo contorne a verificação, inclusive ao alterar um item existente.
+
+A organização coerente com essa responsabilidade do agregado é
+
+A) Manter a coleção mutável pública e validar o limite apenas na tela que envia cada alteração ao servidor.
+B) Encapsular os itens e alterar suas quantidades por operações do Pedido que preservem o limite do agregado.
+C) Permitir alteração direta de qualquer Item e conferir o limite ao carregar novamente o Pedido do banco.
+D) Delegar a regra ao relatório de conferência, que sinaliza pedidos excedidos depois do fechamento diário.
+E) Gravar cada Item independentemente e ajustar o total em um consumidor de eventos executado posteriormente.
+
+QUESTÃO 27
+Três instâncias de um serviço consomem uma mesma fila de comandos de lançamento. A fila utiliza entrega pelo menos uma vez: um comando pode reaparecer se não houver confirmação de consumo. Cada comando possui identificador estável e deve causar um único lançamento no banco compartilhado. O lançamento e o registro dos identificadores processados podem participar da mesma transação nesse banco.
+
+Uma instância confirma a transação do lançamento e falha antes de confirmar o consumo. O mesmo comando é entregue a outra instância.
+
+Para impedir um segundo lançamento nesse cenário, preservando a possibilidade de reentrega, a aplicação deve
+
+A) confirmar o consumo antes de iniciar a transação e repetir o lançamento quando o identificador reaparecer.
+B) guardar os identificadores somente na memória de cada instância e consultar a memória do consumidor atual.
+C) reduzir o conjunto a um consumidor e executar de novo cada comando que a fila entregar a essa instância.
+D) registrar o identificador em uma transação e efetuar o lançamento em outra, sem vínculo atômico entre elas.
+E) registrar o identificador com unicidade e efetuar o lançamento na mesma transação, tratando repetições sem novo efeito.
+
+QUESTÃO 28
+Uma aplicação adota explicitamente três camadas lógicas fechadas, nesta ordem de cima para baixo: Apresentação, Negócio e Acesso a Dados. Nesse projeto, uma camada só pode chamar diretamente a camada imediatamente inferior. A camada de Negócio aplica as regras antes de solicitar a persistência. Não há exceções a essa política de dependências.
+
+Ao implementar a inclusão de um cadastro solicitada pela interface, o fluxo de chamadas diretas que respeita a organização estabelecida é
+
+A) Apresentação → Acesso a Dados → Negócio.
+B) Negócio → Apresentação → Acesso a Dados.
+C) Apresentação → Acesso a Dados, com a regra de negócio na interface.
+D) Apresentação → Negócio → Acesso a Dados.
+E) Acesso a Dados → Negócio → Apresentação.
+
+QUESTÃO 29
+Um processo distribuído possui duas etapas, coordenadas por uma saga:
+
+1. Reservas confirma em seu banco uma reserva de limite.
+2. Ordens tenta registrar a solicitação em seu próprio banco, mas essa etapa falha definitivamente sem registrar a ordem.
+
+Cada serviço controla apenas a própria transação local; não há transação global, e a reserva confirmada não pode ser desfeita por ROLLBACK remoto. O negócio determina que uma solicitação sem ordem não pode manter o limite reservado.
+
+Nesse caso, a atuação compatível com a saga é
+
+A) enviar ROLLBACK ao banco de Ordens para cancelar também o commit já realizado no banco de Reservas.
+B) considerar a saga concluída com sucesso, pois a confirmação da primeira etapa torna dispensável a segunda.
+C) solicitar a Reservas uma operação compensatória que libere o limite e acompanhar sua conclusão.
+D) apagar o registro de falha do coordenador para que a reserva existente seja convertida em uma ordem.
+E) transferir a reserva para o banco de Ordens, convertendo as duas transações locais em uma única transação retroativa.
+
+QUESTÃO 30
+Uma equipe mantém uma infraestrutura por arquivos declarativos versionados. A configuração aprovada estabelece três réplicas de um serviço. Durante uma intervenção, um administrador altera diretamente o ambiente para quatro réplicas, sem atualizar os arquivos. A equipe decide que a configuração aprovada continuará sendo a referência desejada e que mudanças deverão passar por revisão.
+
+Nesse contexto, o tratamento compatível com infraestrutura como código é
+
+A) registrar quatro réplicas apenas no estado observado e considerar encerrada a divergência em relação à configuração aprovada.
+B) identificar a divergência, revisar o plano que compara configuração e ambiente e aplicar a reconciliação aprovada para três réplicas.
+C) alterar automaticamente os arquivos para quatro réplicas, incorporando a intervenção sem passar pelo processo de revisão.
+D) eliminar o registro de estado para que a próxima aplicação trate o serviço existente como recurso ainda não gerenciado.
+E) manter os arquivos com três réplicas e executar as próximas ampliações diretamente no ambiente, sem registrar as intervenções.
+
+QUESTÃO 31
+Uma imagem é construída com Docker a partir do Dockerfile abaixo, em um único estágio.
+
+FROM node:22-alpine
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY src/ ./src/
+RUN npm run build
+
+Entre duas construções, somente o conteúdo de um arquivo em src/ é alterado. A imagem base permanece exatamente a mesma, os dois arquivos de dependências não mudam, o cache anterior está disponível e nenhuma opção de desativação de cache é usada. Não há outras entradas de construção.
+
+Nessas condições,
+
+A) o cache de RUN npm ci é invalidado, mas o de COPY src/ pode ser reutilizado porque o caminho de origem permanece igual.
+B) o cache de todas as instruções é invalidado, pois uma mudança no contexto afeta também as instruções anteriores a ela.
+C) o cache de COPY src/ permanece válido, mas o de RUN npm run build é invalidado porque comandos RUN não admitem cache.
+D) o cache de RUN npm ci pode ser reutilizado, enquanto COPY src/ e a instrução RUN posterior precisam produzir novas camadas.
+E) o cache das duas instruções RUN pode ser reutilizado, pois seus textos não mudaram, apesar da alteração na camada intermediária.
+
+QUESTÃO 32
+Uma implantação canário encaminha 5% das requisições para uma versão candidata. A política exige, para ampliar o tráfego, taxa de erros de no máximo 0,5% e latência p95 de no máximo 300 ms na candidata. Se qualquer limite for ultrapassado, a candidata deve ser retirada do tráfego. A janela de observação já foi considerada suficiente e representativa.
+
+Na janela, a versão de controle recebeu 10.000 requisições, com 10 erros e p95 de 240 ms; a candidata recebeu 500 requisições, com 10 erros e p95 de 270 ms.
+
+Aplicando exclusivamente essa política, a decisão correta é
+
+A) retirar a candidata do tráfego, pois sua taxa de erros é 2%, superior ao limite, embora a latência esteja dentro do permitido.
+B) ampliar a candidata, pois a quantidade absoluta de erros é igual à do controle e a latência está dentro do permitido.
+C) ampliar a candidata, pois sua taxa de erros é 0,2% e ambas as métricas atendem aos limites de promoção.
+D) retirar a candidata do tráfego, pois sua taxa de erros é 0,1%, mas sua latência p95 excede 300 ms.
+E) manter a candidata em 5%, pois a taxa conjunta de erros das duas versões é inferior a 0,5%.
+
+QUESTÃO 33
+Um escalonador utiliza Round Robin com quantum de 2 ms, uma única CPU e custo de troca de contexto nulo. Os processos P, Q e R chegam em t = 0, entram nessa ordem na fila e precisam, respectivamente, de 5, 3 e 1 ms de CPU. Não realizam entrada/saída, não chegam outros processos e um processo não concluído volta ao final da fila ao esgotar o quantum.
+
+Os instantes de conclusão de P, Q e R, em milissegundos a partir de t = 0, são, respectivamente,
+
+A) 5, 8 e 9.
+B) 8, 9 e 5.
+C) 9, 7 e 8.
+D) 7, 8 e 9.
+E) 9, 8 e 5.
+
+QUESTÃO 34
+Em um servidor Linux, uma equipe compara duas alternativas: executar dois containers Linux convencionais diretamente no mesmo host, sem isolamento baseado em hipervisor, ou executar duas máquinas virtuais completas, cada qual com seu sistema operacional convidado.
+
+Quanto ao kernel utilizado pelos ambientes, é correto afirmar que
+
+A) os containers possuem kernels próprios, enquanto as máquinas virtuais utilizam obrigatoriamente o kernel do host.
+B) os containers e as máquinas virtuais utilizam o kernel do host, diferindo apenas no formato de suas imagens de disco.
+C) os containers compartilham o kernel do host, enquanto cada máquina virtual executa o kernel de seu sistema convidado.
+D) os containers compartilham entre si um kernel incluído na imagem, enquanto cada máquina virtual utiliza o kernel do host.
+E) os containers executam um kernel por aplicação, enquanto as máquinas virtuais compartilham o kernel de um único convidado.
+
+QUESTÃO 35
+Um host H tem IPv4 192.0.2.10/24 e gateway padrão 192.0.2.1 em uma LAN Ethernet. Ele deve enviar um datagrama IPv4 ao servidor 198.51.100.20, situado em outra rede. A tabela de rotas seleciona o gateway informado; não há outra rota, NAT, proxy ARP ou túnel. A entrada ARP do gateway está ausente e H já conhece o endereço IP do servidor.
+
+Para a transmissão do primeiro quadro de dados nessa LAN, H deve
+
+A) resolver por ARP o MAC de 198.51.100.20 e usar esse MAC como destino do quadro, preservando o IP final do servidor.
+B) resolver por ARP o MAC de 192.0.2.1 e substituir o IP de destino do datagrama por 192.0.2.1.
+C) consultar o DNS para obter o MAC de 192.0.2.1 e preservar 198.51.100.20 como IP de destino do datagrama.
+D) resolver por ARP o MAC de 192.0.2.1 e usar esse MAC no quadro, preservando 198.51.100.20 como IP de destino.
+E) usar o MAC de broadcast no quadro de dados e manter esse endereço de enlace como destino até a rede remota.
+
+QUESTÃO 36
+Em uma conexão TCP já estabelecida, o receptor espera o byte de número de sequência 4000. Ele recebe integralmente, sem lacunas ou duplicações, dois segmentos de dados: o primeiro começa em 4000 e transporta 600 bytes; o segundo começa em 4600 e transporta 300 bytes. Não há SYN nem FIN nesses segmentos.
+
+Ao reconhecer cumulativamente todos esses dados, o valor do campo Acknowledgment Number enviado pelo receptor é
+
+A) 4900.
+B) 4899.
+C) 4600.
+D) 900.
+E) 4002.
+
+QUESTÃO 37
+Uma aplicação envia dois registros, cada um em um datagrama UDP distinto. O receptor dispõe de buffers suficientes para receber cada datagrama integralmente. Não há, na aplicação, confirmação, retransmissão, numeração ou reordenação dos registros.
+
+Quanto ao serviço oferecido pelo UDP, é correto afirmar que
+
+A) os dois registros são convertidos em fluxo de bytes, e o receptor deve reconstruir os limites usando separadores da aplicação.
+B) os limites dos datagramas são preservados, mas a aplicação pode precisar tratar perda, duplicação ou chegada fora de ordem.
+C) os limites dos datagramas são preservados, e o protocolo retransmite os registros cujo recebimento não foi confirmado.
+D) os registros são entregues na ordem de envio, mas o protocolo pode reuni-los em um único datagrama na recepção.
+E) os registros são entregues uma única vez, mas a aplicação deve confirmar cada um para liberar a conexão UDP.
+
+QUESTÃO 38
+Um enlace deve adequar rajadas de tráfego a um perfil de taxa contratado. Foram avaliadas duas configurações: I mantém temporariamente pacotes excedentes em um buffer, liberando-os depois na taxa permitida; II descarta imediatamente os pacotes classificados como excedentes, sem aguardar sua conformação. Considere que o buffer de I tem capacidade suficiente durante a rajada analisada.
+
+As configurações I e II correspondem, respectivamente, a
+
+A) policing e shaping, sendo I responsável por descartar e II por retardar o tráfego excedente.
+B) classificação e marcação, sendo I responsável por escolher a fila e II por modificar o campo DSCP.
+C) shaping e marcação, sendo I responsável por retardar e II por alterar a prioridade do tráfego.
+D) policing e classificação, sendo I responsável por limitar a taxa e II por escolher a classe de serviço.
+E) shaping e policing, sendo I responsável por retardar e II por descartar o tráfego excedente.
+
+QUESTÃO 39
+Uma instituição precisa de dois serviços de e-mail. O primeiro deve transferir mensagens entre servidores de correio. O segundo deve permitir que o cliente de um usuário consulte e manipule pastas e sinalizadores de mensagens mantidas no servidor, preservando a possibilidade de sincronização entre dispositivos.
+
+Os protocolos adequados para o primeiro e o segundo serviço são, respectivamente,
+
+A) IMAP e SMTP.
+B) SMTP e DNS.
+C) SMTP e IMAP.
+D) POP3 e SMTP.
+E) IMAP e POP3.
+
+QUESTÃO 40
+Uma aplicação HTTPS é publicada atrás de um firewall que, no cenário, decide permitir ou bloquear conexões apenas por endereços IP, portas e protocolo de transporte. Uma conexão permitida pode conter um parâmetro HTTP com padrão de ataque à aplicação. A equipe deseja inspecionar o conteúdo das requisições web antes de encaminhá-las ao backend, com acesso autorizado ao HTTP decifrado.
+
+A medida que acrescenta esse controle ao cenário é
+
+A) restringir no firewall a porta de destino a 443, passando a considerar o parâmetro HTTP na mesma regra de transporte.
+B) posicionar e configurar um WAF para examinar as requisições HTTP e aplicar regras sobre seus parâmetros, mantendo os controles de rede.
+C) substituir o firewall por um resolvedor DNS filtrante, usando o nome da aplicação para decidir sobre o conteúdo de cada parâmetro.
+D) ampliar o prazo de validade do certificado TLS, permitindo que o firewall infira o conteúdo dos parâmetros pela identidade do servidor.
+E) registrar no servidor a porta TCP de origem do cliente, usando esse número como representação do conteúdo dos parâmetros recebidos.
+
+QUESTÃO 41
+Uma instituição adota Zero Trust. Um notebook corporativo, conectado à LAN interna, possui uma sessão autenticada válida. Antes de conceder acesso a um novo recurso sensível, o mecanismo de política recebe informação de que esse dispositivo deixou de atender à postura de segurança exigida. A política estabelece que o recurso só pode ser acessado por dispositivos conformes.
+
+Nessas condições, o mecanismo deve
+
+A) conceder o acesso porque a localização na LAN interna fornece a confiança necessária até o encerramento da sessão.
+B) conceder o acesso porque o vínculo de propriedade do notebook prevalece sobre a política de postura do dispositivo.
+C) conceder o acesso e registrar o desvio, pois a autenticação válida substitui a autorização para novos recursos.
+D) conceder o acesso após repetir a senha do usuário, mantendo a postura do dispositivo fora da decisão de autorização.
+E) negar o acesso ao recurso conforme a política, considerando o estado do dispositivo além da identidade autenticada.
+
+QUESTÃO 42
+Uma equipe testa dois sensores de segurança de rede. O sensor X recebe somente cópias de pacotes de uma porta espelhada; sua configuração permite registrar eventos e emitir alertas, sem enviar comandos a outros equipamentos. O sensor Y fica no caminho dos pacotes e pode descartá-los segundo sua política.
+
+Considerando apenas essas instalações e configurações, é correto afirmar que
+
+A) X e Y podem bloquear diretamente o mesmo pacote original antes de sua entrega, pois ambos recebem conteúdo de rede.
+B) X bloqueia diretamente o pacote original, enquanto Y se limita a observar cópias por estar instalado em linha.
+C) X descarta o pacote original quando elimina sua cópia, enquanto Y precisa de uma porta espelhada para realizar prevenção.
+D) X pode detectar e alertar sem bloquear diretamente o pacote original; Y pode exercer prevenção em linha, sujeita à política configurada.
+E) X pode prevenir apenas tráfego UDP e Y apenas tráfego TCP, pois a posição do sensor determina o protocolo que ele analisa.
+
+QUESTÃO 43
+Uma revisão encontra, em produção, aplicações de exemplo acessíveis, uma conta administrativa necessária que ainda utiliza a credencial padrão e respostas de erro que divulgam a pilha de execução a usuários comuns. A instituição prepara uma configuração de segurança repetível para homologação e produção, conforme as recomendações de prevenção da categoria A05:2021 do OWASP Top 10.
+
+O conjunto de medidas que atende a essas recomendações é
+
+A) excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+B) excluir os exemplos do pacote de produção, adotar uma credencial administrativa comum aos dois ambientes e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+C) desativar a listagem dos diretórios de exemplos, adotar credenciais administrativas exclusivas por ambiente e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+D) excluir os exemplos do pacote de produção, alterar o nome de login da conta administrativa e enviar erros genéricos ao cliente, com diagnóstico em logs internos protegidos.
+E) excluir os exemplos do pacote de produção, adotar credenciais administrativas exclusivas por ambiente e enviar os detalhes da pilha de execução aos clientes que já estejam autenticados.
+
+QUESTÃO 44
+Uma instituição define duas iniciativas de migração. Na iniciativa I, transferirá a aplicação e sua pilha atual para máquinas virtuais em nuvem, preservando a arquitetura e sem modificar o código. Na iniciativa II, redesenhará a aplicação para explorar serviços de nuvem, alterando a arquitetura e o código para separar processamento em componentes independentes.
+
+As estratégias I e II são classificadas, respectivamente, como
+
+A) refactor e rehost.
+B) retain e replatform.
+C) rehost e refactor.
+D) repurchase e retain.
+E) replatform e retire.
+
+QUESTÃO 45
+Uma aplicação utiliza uma fila gerenciada e observa mensagens com um esquema de dados que os consumidores não conseguem interpretar. Essas mensagens continuam falhando mesmo quando os consumidores estão saudáveis; as demais são processadas normalmente. Não há dependência de ordem entre as mensagens. O serviço permite configurar um limite de tentativas e uma fila de mensagens mortas (dead-letter queue — DLQ).
+
+A equipe quer limitar o esforço gasto nas falhas persistentes, dar continuidade às demais mensagens e preservar informações para investigar a causa e, quando viável, reprocessar as rejeitadas. A política adequada é
+
+A) configurar retenção curta na fila principal e alerta de expiração, usando o vencimento das mensagens como condição para iniciar a investigação do conteúdo rejeitado.
+B) configurar limite de tentativas e DLQ com retenção e alerta, analisar as mensagens isoladas e seus logs e autorizar o reprocessamento depois de tratar a causa da rejeição.
+C) configurar DLQ e uma rotina de retorno contínuo à fila principal, usando cada retorno como nova oportunidade de os mesmos consumidores interpretarem o esquema recebido.
+D) configurar DLQ com retenção e alerta, interpretar a transferência como sucesso da operação de negócio e liberar as mensagens para descarte assim que o alerta for emitido.
+E) configurar mais consumidores na fila principal e ampliar as tentativas, usando a distribuição da carga como medida para eliminar as falhas de compatibilidade do esquema.
+
+QUESTÃO 46
+Em um repositório com Git 2.43.0, a branch main possui o histórico linear A—B—C, com HEAD em C. O commit B introduziu uma mudança que deve ser desfeita; C contém uma alteração independente que deve ser preservada. B e C já foram compartilhados. A árvore de trabalho está limpa e não haverá conflito ao aplicar a alteração inversa de B. A equipe exige preservar os commits publicados e registrar o desfazimento em um novo commit.
+
+O comando que atende diretamente a esses requisitos é
+
+A) git reset --hard A
+B) git checkout B
+C) git cherry-pick B
+D) git revert B
+E) git restore --source=A .
+
+QUESTÃO 47
+O serviço de Pedidos envia ao serviço de Cobranças um JSON com o campo valorCentavos, inteiro. O contrato documentado estabelece que 1250 representa R$ 12,50. Após uma mudança de serialização, há suspeita de que a comunicação entre as versões implantáveis dos dois serviços esteja convertendo esse valor de forma inadequada. A equipe quer evidência de integração, sem executar uma cobrança real.
+
+O teste que melhor atende a esse objetivo é
+
+A) executar as versões reais dos dois serviços em ambiente controlado, enviar um pedido de 1250 centavos e verificar o valor recebido e registrado na cobrança de teste.
+B) substituir o cliente de Cobranças por um mock que retorna sucesso e verificar somente se o método de Pedidos foi chamado uma vez.
+C) comparar o texto dos dois manuais de interface e considerar a equivalência das descrições como execução da comunicação entre os serviços.
+D) executar um teste unitário de soma de inteiros em Pedidos, sem utilizar o serializador nem o componente de comunicação HTTP.
+E) gerar carga sintética contra um endpoint de saúde de Cobranças e inferir a interpretação monetária a partir do tempo de resposta.
+
+QUESTÃO 48
+Em um sistema, três mecanismos atuam durante uma tentativa de exportação de dados. I verifica a prova apresentada para confirmar a identidade do usuário. II consulta a política e decide se esse usuário pode exportar aquele conjunto de dados. III registra usuário, operação, conjunto de dados, instante e resultado da decisão para posterior apuração.
+
+Os mecanismos I, II e III correspondem, respectivamente, a
+
+A) autorização, autenticação e auditoria.
+B) auditoria, autorização e autenticação.
+C) autenticação, auditoria e autorização.
+D) autorização, auditoria e autenticação.
+E) autenticação, autorização e auditoria.
+
+QUESTÃO 49
+Considere o texto autoral abaixo.
+
+The dashboard keeps a local copy of the latest report. Unless the operator selects Refresh, the dashboard will continue to show that copy, even if a newer report is available on the server. Selecting Refresh requests the newer report; it does not change the report stored on the server.
+
+De acordo com o texto, se o operador não selecionar Refresh, o painel
+
+A) continuará exibindo a cópia local, mesmo que exista um relatório mais recente no servidor.
+B) solicitará o relatório mais recente assim que o servidor o disponibilizar.
+C) deixará de mostrar a cópia local quando o servidor receber um relatório novo.
+D) substituirá o relatório do servidor pela cópia que estiver armazenada localmente.
+E) exibirá a cópia local apenas depois de solicitar o relatório mais recente.
+
+QUESTÃO 50
+Considere o texto autoral abaixo.
+
+When the monitoring tool reaches its storage limit, it removes the oldest routine messages. However, it retains messages marked as critical until a reviewer closes the incident. These retained messages remain available for investigation even when newer routine messages have already been removed.
+
+No contexto, o verbo retains significa
+
+A) classifica como rotineiras.
+B) transfere para o revisor.
+C) elimina por antiguidade.
+D) mantém armazenadas.
+E) reescreve com dados novos.
+

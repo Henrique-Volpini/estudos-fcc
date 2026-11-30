@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0009
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: XP: refatoração e testes de regressão
+
+ENUNCIADO
+Uma equipe que adota XP precisa reduzir a duplicação em duas rotinas de cálculo de tarifas. As regras vigentes e os resultados públicos das rotinas devem ser preservados. Antes da alteração, a suíte automatizada de regressão passa integralmente.
+
+A conduta compatível com a refatoração nesse contexto é
+
+A) incluir a nova política de tarifas na extração do método e comparar os resultados apenas após a entrega da nova funcionalidade.
+B) reescrever as duas rotinas em um único passo e usar a redução de linhas como critério suficiente para aceitar a alteração.
+C) alterar os resultados esperados dos testes a cada mudança do código, mantendo a aprovação da suíte como objetivo principal.
+D) extrair o comportamento comum em passos pequenos e executar a suíte entre as alterações, investigando mudanças de resultado.
+E) preservar o código de produção e remover os casos de teste duplicados, considerando a limpeza da suíte equivalente à das rotinas.

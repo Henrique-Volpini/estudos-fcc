@@ -1,0 +1,29 @@
+ID: BAN-DS-04-0015
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: profundidade em CTE recursiva sobre hierarquia
+
+ENUNCIADO
+No PostgreSQL 15, a tabela setor(id integer PRIMARY KEY, pai integer) contém apenas as linhas (1, NULL), (2, 1), (3, 1), (4, 2), (5, 4) e (6, NULL). Não há ciclos na hierarquia.
+
+Um Analista executa:
+
+WITH RECURSIVE arvore(id, nivel) AS (
+  SELECT id, 0
+  FROM setor
+  WHERE id = 2
+  UNION ALL
+  SELECT s.id, a.nivel + 1
+  FROM setor AS s
+  JOIN arvore AS a ON s.pai = a.id
+)
+SELECT COUNT(*) AS quantidade, MAX(nivel) AS maior_nivel
+FROM arvore;
+
+Os valores de quantidade e maior_nivel são, respectivamente,
+
+A) 2 e 1.
+B) 3 e 3.
+C) 4 e 2.
+D) 2 e 2.
+E) 3 e 2.

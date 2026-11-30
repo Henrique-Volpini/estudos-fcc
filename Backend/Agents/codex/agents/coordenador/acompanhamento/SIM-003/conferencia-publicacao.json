@@ -1,0 +1,12 @@
+{
+  "simulado": "SIM-003",
+  "estado": "SIMULADO_PRONTO_NAO_RESOLVIDO",
+  "arquivos": {
+    "controle.txt": "3fe61f4e52086978c78ec34e5f250a239cd5145709df504407e112b01902e80c",
+    "gabarito-comentado.txt": "06a3233d77f212fc574da39a65d42159415ba23d8f30001c0e1e8496e7c4ec92",
+    "simulado.json": "698f3fcde5199c4f729b1dac1441cb21766ddc2d704ea2e47dc25e968bb419d5",
+    "simulado.txt": "0772d28844b62d324f4f0de034adb7a2fe1f6b78d160847703ccb227a6b49754"
+  },
+  "quantidade": 50,
+  "pareceresFavoraveis": 150
+}

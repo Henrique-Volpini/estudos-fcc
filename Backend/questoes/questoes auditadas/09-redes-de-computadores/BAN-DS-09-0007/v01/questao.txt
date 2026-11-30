@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0007
+Versão: v01
+Matéria: Redes de computadores
+Tópico: ARP: encaminhamento para outra rede em Ethernet IPv4
+
+ENUNCIADO
+Um host H tem IPv4 192.0.2.10/24 e gateway padrão 192.0.2.1 em uma LAN Ethernet. Ele deve enviar um datagrama IPv4 ao servidor 198.51.100.20, situado em outra rede. A tabela de rotas seleciona o gateway informado; não há outra rota, NAT, proxy ARP ou túnel. A entrada ARP do gateway está ausente e H já conhece o endereço IP do servidor.
+
+Para a transmissão do primeiro quadro de dados nessa LAN, H deve
+
+A) resolver por ARP o MAC de 198.51.100.20 e usar esse MAC como destino do quadro, preservando o IP final do servidor.
+B) resolver por ARP o MAC de 192.0.2.1 e substituir o IP de destino do datagrama por 192.0.2.1.
+C) consultar o DNS para obter o MAC de 192.0.2.1 e preservar 198.51.100.20 como IP de destino do datagrama.
+D) resolver por ARP o MAC de 192.0.2.1 e usar esse MAC no quadro, preservando 198.51.100.20 como IP de destino.
+E) usar o MAC de broadcast no quadro de dados e manter esse endereço de enlace como destino até a rede remota.

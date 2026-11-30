@@ -1,0 +1,15 @@
+ID: BAN-DS-05-0014
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: WCAG 2.2: associação explícita entre rótulo visível e campo
+
+ENUNCIADO
+Ao revisar um formulário segundo as WCAG 2.2, uma Analista deve fornecer o rótulo visível Agência e associá-lo explicitamente a um único campo de texto por meio do elemento label e de seu atributo for. Os IDs são únicos na página e não há JavaScript ou atributos ARIA adicionais.
+
+O fragmento que estabelece corretamente essa associação é
+
+A) <label for="agencia">Agência</label><input type="text" id="agencia" name="agencia">
+B) <label for="numero">Agência</label><input type="text" id="agencia" name="numero">
+C) <label id="agencia">Agência</label><input type="text" id="numero" name="agencia">
+D) <label name="agencia">Agência</label><input type="text" id="agencia" name="agencia">
+E) <label for="agencia">Agência</label><input type="text" name="agencia" title="Agência">

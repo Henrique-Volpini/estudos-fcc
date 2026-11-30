@@ -1,0 +1,34 @@
+ID: BAN-DS-10-0006
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+SMTP fornece transporte e transferência de correio entre servidores. IMAP fornece acesso e manipulação de mensagens e pastas no servidor, incluindo sinalizadores e sincronização. O cenário não pede resolver nomes de domínio nem um protocolo apenas para obtenção de mensagens; por isso os papéis descritos determinam a dupla SMTP/IMAP.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte o transporte de correio por SMTP e o acesso às caixas por IMAP.
+B) Não atende: SMTP atende ao primeiro serviço, mas DNS não é protocolo de manipulação de pastas de uma caixa postal.
+C) Atende: associa SMTP à transferência e IMAP à consulta/manipulação das caixas e sincronização dos clientes.
+D) Não atende: POP3 não é protocolo de transferência entre servidores, e SMTP não fornece a manipulação de pastas solicitada.
+E) Não atende: IMAP não exerce o primeiro papel; POP3 não oferece o conjunto de manipulação de pastas solicitado no segundo.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 5321: Simple Mail Transfer Protocol | https://www.rfc-editor.org/rfc/rfc5321 | Abstract e seção 1.1 Transport of Electronic Mail. Transporte de mensagens entre servidores. Consulta efetiva via web em 2026-11-30.
+- IETF — RFC 9051: Internet Message Access Protocol (IMAP) — Version 4rev2 | https://www.rfc-editor.org/rfc/rfc9051 | Abstract. Acesso, pastas, flags, sincronização e distinção em relação ao envio de correio. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 33; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Dois papéis técnicos explicitados, com comando de associação correta e respectivamente; alternativas formadas por pares de tecnologias.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.
+- Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.
+- Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio.
+
+PENDÊNCIAS
+Nenhuma.

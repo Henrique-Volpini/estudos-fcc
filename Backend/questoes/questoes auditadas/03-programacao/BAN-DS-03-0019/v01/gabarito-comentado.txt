@@ -1,0 +1,33 @@
+ID: BAN-DS-03-0019
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+O operador ?? usa o operando da direita quando o valor da esquerda é nulo ou não existe. O valor inteiro 0 de limite existe e não é null, logo é preservado. modo tem null e produz P; ausente não é uma chave definida e produz X. As concatenações explícitas acrescentam os dois sinais de dois-pontos, resultando em 0:P:X.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 0 não é null; trocá-lo por 9 confundiria coalescência nula com uma seleção baseada em valor falso.
+B) Atende: preserva o zero, substitui o null por P e a chave não definida por X.
+C) Não atende: modo é null, portanto a expressão com ?? resulta em P, não em conteúdo vazio.
+D) Não atende: além de substituir indevidamente o zero, deixa de aplicar P ao valor null.
+E) Não atende: a chave ausente ativa o valor alternativo X, que deve aparecer após o segundo separador.
+
+FONTES TÉCNICAS CONSULTADAS
+- PHP Group — PHP Manual, Comparison Operators. https://www.php.net/manual/en/language.operators.comparison.php Seção Null Coalescing Operator, exemplo 7 e explicação: ?? usa o segundo operando para null e para chaves inexistentes, sem warning por essa ausência. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento técnico com cinco alternativas de estrutura uniforme. Aplicação autoral: comparar saídas de expressões de uma linguagem, com valores e chaves declarados no próprio código. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico com cinco alternativas de estrutura uniforme. Aplicação autoral: comparar saídas de expressões de uma linguagem, com valores e chaves declarados no próprio código.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

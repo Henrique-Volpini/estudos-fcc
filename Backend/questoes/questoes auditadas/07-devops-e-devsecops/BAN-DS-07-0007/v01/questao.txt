@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0007
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Infraestrutura como código: drift e estado desejado
+
+ENUNCIADO
+Uma equipe mantém uma infraestrutura por arquivos declarativos versionados. A configuração aprovada estabelece três réplicas de um serviço. Durante uma intervenção, um administrador altera diretamente o ambiente para quatro réplicas, sem atualizar os arquivos. A equipe decide que a configuração aprovada continuará sendo a referência desejada e que mudanças deverão passar por revisão.
+
+Nesse contexto, o tratamento compatível com infraestrutura como código é
+
+A) registrar quatro réplicas apenas no estado observado e considerar encerrada a divergência em relação à configuração aprovada.
+B) identificar a divergência, revisar o plano que compara configuração e ambiente e aplicar a reconciliação aprovada para três réplicas.
+C) alterar automaticamente os arquivos para quatro réplicas, incorporando a intervenção sem passar pelo processo de revisão.
+D) eliminar o registro de estado para que a próxima aplicação trate o serviço existente como recurso ainda não gerenciado.
+E) manter os arquivos com três réplicas e executar as próximas ampliações diretamente no ambiente, sem registrar as intervenções.

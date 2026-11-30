@@ -1,0 +1,34 @@
+ID: BAN-DS-06-0010
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+A reentrega não pode ser descartada apenas pela distribuição entre consumidores. A aplicação precisa reconhecer o mesmo identificador no estado compartilhado. A unicidade impede processamentos concorrentes do mesmo comando; a transação une o registro e o lançamento, evitando registrar um comando sem seu efeito ou produzir o efeito sem registrar a deduplicação. Na reentrega descrita, o identificador já está confirmado e o consumidor não realiza outro lançamento.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: confirmar antes cria risco de perda caso a transação falhe; repetir o lançamento não deduplica.
+B) Não atende: a instância seguinte não possui necessariamente o registro que estava na memória da anterior.
+C) Não atende: um único consumidor também pode falhar após o commit e receber novamente o comando.
+D) Não atende: uma falha entre as duas transações pode deixar identificador sem lançamento ou lançamento sem proteção equivalente.
+E) Atende: o estado durável compartilhado reconhece a repetição e a atomicidade vincula deduplicação ao efeito.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Competing Consumers pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers | Problems and considerations, Service resiliency requirements e Message ordering; processamento idempotente frente a repetição e consumidores concorrentes. Consulta efetiva em 2026-11-30.
+- Amazon Builders’ Library — Making retries safe with idempotent APIs | https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/ | Reducing client complexity with idempotent API design; identificador de solicitação e operação ACID que combina seu registro com as mutações do efeito. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

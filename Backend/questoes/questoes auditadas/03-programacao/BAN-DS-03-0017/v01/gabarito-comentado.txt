@@ -1,0 +1,33 @@
+ID: BAN-DS-03-0017
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+A chamada c.Ler() encontra o método público de Caixa e retorna 7. Já a chamada i.Ler(), por uma referência ILeitura, utiliza a implementação explícita ILeitura.Ler e retorna 3. A implementação explícita pode coexistir com um método público de mesmo nome; seu acesso ocorre pela interface correspondente. Logo a saída é 7:3.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: a referência de classe usa o método público (7) e a de interface usa a implementação explícita (3).
+B) Não atende: troca as implementações selecionadas pelas referências de classe e interface.
+C) Não atende: a implementação explícita fornece a execução de ILeitura.Ler; a chamada via interface não usa o método público.
+D) Não atende: o método explícito não substitui a chamada pública c.Ler(), que continua retornando 7.
+E) Não atende: o nome qualificado ILeitura.Ler identifica uma implementação explícita válida, que pode coexistir com Caixa.Ler.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Explicit Interface Implementation, C# Programming Guide. https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/explicit-interface-implementation Parágrafos sobre implementação explícita e acesso pela interface; exemplos de membros implementados de modo separado; aplicação documental ao caso de método público coexistente. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Material técnico delimitado e cinco representações alternativas. Aplicação autoral: seleção da saída de duas chamadas no código, com implementação explicitamente declarada. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Material técnico delimitado e cinco representações alternativas. Aplicação autoral: seleção da saída de duas chamadas no código, com implementação explicitamente declarada.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

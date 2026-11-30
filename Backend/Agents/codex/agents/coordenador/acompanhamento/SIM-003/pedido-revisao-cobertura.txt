@@ -1,0 +1,14 @@
+SIM-003 — PEDIDO DE AJUSTE DO COORDENADOR
+Data: 2026-11-30.
+Responsável pela revisão: /root/elab_c.
+ID: BAN-DS-12-0006.
+Versão de origem: v01.
+Nova versão solicitada: v02.
+
+Problema de cobertura: BAN-DS-12-0006 e BAN-DS-06-0010 trabalham o mesmo objetivo de reentrega após persistência e antes de ACK, com deduplicação/idempotência atômica. Os três auditores fizeram a observação independentemente, fora de suas decisões formais de conformidade. O coordenador acolheu o alerta para o rodízio de objetivos.
+
+Ajuste solicitado: produzir v02 da mesma questão e mesma vaga do bloco12, com recorte distinto em serviços gerenciados de mensageria: falhas persistentes de processamento, fila de mensagens mortas (dead-letter queue) e triagem operacional. Evitar cobrar novamente deduplicação/registro atômico. O elaborador continua responsável por definir cenário, alternativas, resposta e fundamentação técnica, com fontes primárias realmente consultadas.
+
+Preservar v01 e pareceres. Atualizar controle somente após nova versão completa e salvar resposta-a-revisao.txt identificando este pedido, além dos pareceres vigentes recebidos. Entregar TXT e JSON com textos idênticos. Nenhuma aprovação de v01 será transferida automaticamente para v02; os três auditores avaliarão a nova versão.
+
+A quantidade do bloco12 continua 2. Meta do simulado continua 50. Não há substituição de ID nem alteração de distribuição.

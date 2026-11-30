@@ -1,0 +1,384 @@
+{
+  "elaborador": "04",
+  "responsavel": "/root/elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0013",
+      "numero": 15,
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: filtros de linhas e de grupos em SQL",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, a tabela movimento(agencia text, valor integer, situacao text) contém somente as linhas abaixo, sem valores nulos:\n\nagencia | valor | situacao\nA       | 60    | confirmado\nA       | 40    | confirmado\nA       | 100   | cancelado\nB       | 120   | confirmado\nB       | 1     | cancelado\nC       | 40    | confirmado\nC       | 50    | confirmado\nD       | 100   | confirmado\nD       | 20    | confirmado\n\nUm Analista executa:\n\nSELECT agencia, SUM(valor) AS total\nFROM movimento\nWHERE situacao = 'confirmado'\nGROUP BY agencia\nHAVING SUM(valor) >= 100 AND COUNT(*) >= 2\nORDER BY agencia;\n\nAs linhas retornadas, na ordem apresentada pela consulta, são",
+      "alternativas": {
+        "A": "(A, 200) e (D, 120).",
+        "B": "(A, 100), (B, 120) e (D, 120).",
+        "C": "(A, 100), (C, 90) e (D, 120).",
+        "D": "(A, 100) e (D, 120).",
+        "E": "(B, 120) e (D, 120)."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: o total 200 de A inclui a linha cancelada, eliminada por WHERE.",
+        "B": "Não atende: B tem somente uma linha após WHERE e falha em COUNT(*) >= 2.",
+        "C": "Não atende: o total 90 de C falha em SUM(valor) >= 100.",
+        "D": "Atende: A e D são os únicos grupos que satisfazem as duas condições de HAVING.",
+        "E": "Não atende: exclui A indevidamente e inclui B sem cumprir a quantidade mínima."
+      },
+      "resolucao": "WHERE retira as duas linhas canceladas antes do agrupamento. Os grupos restantes são A: duas linhas, total 100; B: uma linha, total 120; C: duas linhas, total 90; D: duas linhas, total 120. HAVING exige simultaneamente total de pelo menos 100 e duas linhas. A e D atendem às duas condições, nessa ordem por ORDER BY agencia.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Table Expressions",
+          "url": "https://www.postgresql.org/docs/15/queries-table-expressions.html",
+          "localizador": "Seções 7.2.2 The WHERE Clause e 7.2.3 The GROUP BY and HAVING Clauses; filtragem das linhas antes da agregação e dos grupos após a agregação. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Referência de construção editorial consultada em 2026-11-30; Fragmento técnico completo, comando para identificar a representação resultante e cinco alternativas com dados comparáveis; aplicação autoral a linhas de uma consulta SQL."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: comandos SQL: DML, DDL e DCL;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 43, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico completo, comando para identificar a representação resultante e cinco alternativas com dados comparáveis; aplicação autoral a linhas de uma consulta SQL.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0014",
+      "numero": 16,
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: EXISTS correlacionado e multiplicidade de resultados",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, as tabelas cliente(id integer PRIMARY KEY) e pagamento(id integer PRIMARY KEY, cliente_id integer, quitado boolean) contêm somente:\n\ncliente: 1, 2, 3 e 4.\n\npagamento:\nid | cliente_id | quitado\n10 | 1          | true\n11 | 1          | true\n12 | 2          | false\n13 | 4          | true\n\nConsidere a consulta:\n\nSELECT c.id\nFROM cliente AS c\nWHERE EXISTS (\n  SELECT 1\n  FROM pagamento AS p\n  WHERE p.cliente_id = c.id AND p.quitado = true\n)\nORDER BY c.id;\n\nOs valores retornados na coluna id são",
+      "alternativas": {
+        "A": "1 e 4, uma vez cada.",
+        "B": "1, 1 e 4, nessa ordem.",
+        "C": "1, 2 e 4, uma vez cada.",
+        "D": "1, 2, 3 e 4, uma vez cada.",
+        "E": "4, uma única vez."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: somente 1 e 4 possuem correspondência quitada e cada linha externa é mantida uma vez.",
+        "B": "Não atende: duas correspondências internas tornam EXISTS verdadeiro, mas não duplicam o cliente 1.",
+        "C": "Não atende: o pagamento de 2 é false e não satisfaz a condição interna.",
+        "D": "Não atende: o cliente 3 não tem pagamento e o de 2 não está quitado.",
+        "E": "Não atende: ter dois pagamentos quitados não exclui o cliente 1; EXISTS exige ao menos um."
+      },
+      "resolucao": "Para cada linha de cliente, EXISTS verifica se existe ao menos um pagamento quitado com o mesmo cliente_id. Para 1 há dois, para 2 não há quitado, para 3 não há pagamento e para 4 há um quitado. O teste booleano não multiplica a linha externa: a saída contém 1 e 4, cada um uma vez.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Subquery Expressions",
+          "url": "https://www.postgresql.org/docs/15/functions-subquery.html",
+          "localizador": "Seção 9.23.1 EXISTS; referências à consulta externa e produção de no máximo uma linha externa por teste verdadeiro. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Referência de construção editorial consultada em 2026-11-30; Dados e fragmento técnico seguidos de cinco representações alternativas do resultado; o conteúdo autoral verifica uma subconsulta correlacionada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions);. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 43, página 10, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dados e fragmento técnico seguidos de cinco representações alternativas do resultado; o conteúdo autoral verifica uma subconsulta correlacionada.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0015",
+      "numero": 17,
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: profundidade em CTE recursiva sobre hierarquia",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, a tabela setor(id integer PRIMARY KEY, pai integer) contém apenas as linhas (1, NULL), (2, 1), (3, 1), (4, 2), (5, 4) e (6, NULL). Não há ciclos na hierarquia.\n\nUm Analista executa:\n\nWITH RECURSIVE arvore(id, nivel) AS (\n  SELECT id, 0\n  FROM setor\n  WHERE id = 2\n  UNION ALL\n  SELECT s.id, a.nivel + 1\n  FROM setor AS s\n  JOIN arvore AS a ON s.pai = a.id\n)\nSELECT COUNT(*) AS quantidade, MAX(nivel) AS maior_nivel\nFROM arvore;\n\nOs valores de quantidade e maior_nivel são, respectivamente,",
+      "alternativas": {
+        "A": "2 e 1.",
+        "B": "3 e 3.",
+        "C": "4 e 2.",
+        "D": "2 e 2.",
+        "E": "3 e 2."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: considera apenas os setores 2 e 4 e deixa de percorrer o descendente 5.",
+        "B": "Não atende: há três linhas, mas o nível começa em zero, de modo que o máximo é 2.",
+        "C": "Não atende: nenhum quarto setor é alcançado pelo vínculo s.pai = a.id a partir de 2.",
+        "D": "Não atende: alcançar o nível 2 exige incluir também o setor 5, totalizando três linhas.",
+        "E": "Atende: os pares produzidos são (2, 0), (4, 1) e (5, 2)."
+      },
+      "resolucao": "O termo inicial gera (2, 0). A primeira iteração encontra o setor 4, filho de 2, gerando (4, 1). A seguinte encontra 5, filho de 4, gerando (5, 2). Como 5 não tem filhos, a recursão termina. O conjunto possui três linhas e o maior nível é 2. O setor 1 é ancestral, e 3 e 6 não são descendentes de 2.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — WITH Queries",
+          "url": "https://www.postgresql.org/docs/15/queries-with.html",
+          "localizador": "Seção 7.8.2 Recursive Queries, Recursive Query Evaluation; termo inicial, tabela de trabalho e recorrência até não haver linhas novas. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Referência de construção editorial consultada em 2026-11-30; Cenário técnico seguido de pergunta por dois componentes na ordem indicada e cinco pares de resposta; aplicação a quantidade e profundidade."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions);. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico seguido de pergunta por dois componentes na ordem indicada e cinco pares de resposta; aplicação a quantidade e profundidade.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0016",
+      "numero": 18,
+      "materia": "Banco de Dados",
+      "topico": "Oracle 19c: retomada de fluxo após tratamento de exceção em bloco interno",
+      "versao": "v01",
+      "enunciado": "No Oracle Database 19c, a tabela parametro(codigo NUMBER PRIMARY KEY, valor NUMBER) está vazia. Um Analista executa o bloco PL/SQL abaixo, com a exibição de DBMS_OUTPUT habilitada e sem outros erros:\n\nDECLARE\n  v_total NUMBER := 10;\n  v_lido  NUMBER;\nBEGIN\n  BEGIN\n    SELECT valor INTO v_lido\n    FROM parametro\n    WHERE codigo = 1;\n    v_total := 20;\n  EXCEPTION\n    WHEN NO_DATA_FOUND THEN\n      v_total := v_total + 3;\n  END;\n  v_total := v_total * 2;\n  DBMS_OUTPUT.PUT_LINE(v_total);\nEND;\n\nO valor numérico exibido é",
+      "alternativas": {
+        "A": "13.",
+        "B": "20.",
+        "C": "26.",
+        "D": "40.",
+        "E": "46."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: 13 é o valor após o tratador, antes da multiplicação no bloco externo.",
+        "B": "Não atende: corresponde a multiplicar o valor inicial por 2, ignorando o acréscimo de 3 feito no tratador.",
+        "C": "Atende: o bloco interno resulta em 13 e o bloco externo calcula 13 × 2 = 26.",
+        "D": "Não atende: v_total := 20 é pulada quando SELECT INTO levanta a exceção.",
+        "E": "Não atende: soma 3 a 20 e multiplica por 2, mas a atribuição de 20 não é executada."
+      },
+      "resolucao": "SELECT INTO não encontra linha e levanta NO_DATA_FOUND. A instrução v_total := 20 não é alcançada. O tratador do bloco interno soma 3 ao valor inicial 10, produzindo 13. Depois de END desse bloco, a execução continua no bloco externo, multiplicando por 2 e exibindo 26. O objetivo é o ponto de retomada após o tratamento, e não a simples identificação de uma exceção por cardinalidade.",
+      "fontes": [
+        {
+          "titulo": "Oracle Database 19c — SELECT INTO Statement",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/SELECT-INTO-statement.html",
+          "localizador": "Semantics, select_list: NO_DATA_FOUND quando SELECT INTO não retorna linhas. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Oracle Database 19c — Continuing Execution After Handling Exceptions",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/continuing-execution-handling-exceptions.html",
+          "localizador": "Seção 11.11 e exemplo 11-25; tratamento em bloco interno permite continuar na próxima instrução do bloco externo. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Referência de construção editorial consultada em 2026-11-30; Comando objetivo ao fim de contexto técnico e cinco valores numéricos comparáveis; a referência é de identificação numérica, enquanto a questão autoral exige rastrear um bloco."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 57, página 13, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Comando objetivo ao fim de contexto técnico e cinco valores numéricos comparáveis; a referência é de identificação numérica, enquanto a questão autoral exige rastrear um bloco.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0017",
+      "numero": 19,
+      "materia": "Banco de Dados",
+      "topico": "H2 Database: efeito de ON DELETE CASCADE",
+      "versao": "v01",
+      "enunciado": "Em uma base H2 Database 2.x, com a integridade referencial habilitada, são criadas as tabelas:\n\nCREATE TABLE equipe (\n  id INTEGER PRIMARY KEY\n);\nCREATE TABLE tarefa (\n  id INTEGER PRIMARY KEY,\n  equipe_id INTEGER NOT NULL,\n  FOREIGN KEY (equipe_id) REFERENCES equipe(id)\n    ON DELETE CASCADE\n);\n\nSão inseridas as equipes 1 e 2 e as tarefas (10, 1), (11, 1) e (12, 2), nessa ordem, sem outras linhas. Não existem gatilhos nem outras restrições. Executa-se então, com sucesso:\n\nDELETE FROM equipe WHERE id = 1;\n\nAs quantidades de linhas que permanecem em equipe e tarefa são, respectivamente,",
+      "alternativas": {
+        "A": "1 e 3.",
+        "B": "1 e 1.",
+        "C": "2 e 1.",
+        "D": "0 e 0.",
+        "E": "1 e 2."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: manter três tarefas ignoraria a cascata nas duas referências à equipe 1.",
+        "B": "Atende: permanecem a equipe 2 e a tarefa 12, uma linha em cada tabela.",
+        "C": "Não atende: a equipe 1 é excluída pelo DELETE; não permanecem duas equipes.",
+        "D": "Não atende: a equipe 2 e a tarefa 12 não se relacionam à linha removida.",
+        "E": "Não atende: ambas as tarefas 10 e 11 referenciam a equipe excluída e são removidas."
+      },
+      "resolucao": "DELETE remove a equipe 1. A ação ON DELETE CASCADE remove as linhas da tabela filha que a referenciam: tarefas 10 e 11. A equipe 2 e sua tarefa 12 permanecem. Portanto, sobra uma linha em cada tabela. A cascata não remove pais não selecionados nem apenas uma das filhas do pai excluído.",
+      "fontes": [
+        {
+          "titulo": "H2 Database — SQL Grammar",
+          "url": "https://h2database.com/html/grammar.html#referential_constraint",
+          "localizador": "Referential Constraint, References Specification e Referential Action: CASCADE apaga as linhas filhas que conflitam com a exclusão da linha referenciada. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 33. Referência de construção editorial consultada em 2026-11-30; Cenário técnico com condições suficientes e cinco pares na ordem expressamente solicitada; aplicação autoral à contagem de linhas após uma ação referencial."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: H2 Database;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico com condições suficientes e cinco pares na ordem expressamente solicitada; aplicação autoral à contagem de linhas após uma ação referencial.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0018",
+      "numero": 20,
+      "materia": "Banco de Dados",
+      "topico": "Normalização: eliminar dependência transitiva sem perder associação",
+      "versao": "v02",
+      "enunciado": "Considere a relação Equipamento(idEquipamento, codModelo, nomeModelo, idSetor), já em primeira forma normal. Sua única chave candidata é idEquipamento. As dependências funcionais não triviais são geradas por:\n\nidEquipamento → codModelo, idSetor\ncodModelo → nomeModelo\n\nCada equipamento pertence a um único modelo e a um único setor; modelos diferentes podem ter o mesmo nome. Deseja-se eliminar a repetição do nome de um modelo entre seus equipamentos, mantendo o vínculo de cada equipamento com seu modelo e seu setor.\n\nA decomposição que atende a esse objetivo e coloca as relações resultantes em terceira forma normal, sem introduzir novos atributos, é",
+      "alternativas": {
+        "A": "Equipamento(idEquipamento, codModelo, idSetor) e Modelo(codModelo, nomeModelo).",
+        "B": "Equipamento(idEquipamento, nomeModelo, idSetor) e Modelo(codModelo, nomeModelo).",
+        "C": "Equipamento(idEquipamento, codModelo, nomeModelo) e Lotacao(idEquipamento, idSetor).",
+        "D": "Equipamento(idEquipamento, idSetor) e Modelo(codModelo, nomeModelo).",
+        "E": "Equipamento(idEquipamento, codModelo) e Descricao(idEquipamento, nomeModelo, idSetor)."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: separa codModelo → nomeModelo e preserva codModelo e idSetor em cada equipamento.",
+        "B": "Não atende: a relação Equipamento omite codModelo e conserva apenas nomeModelo para indicar o modelo. Como modelos distintos podem ter o mesmo nome, não é possível recuperar univocamente o vínculo de cada equipamento com o respectivo código de modelo.",
+        "C": "Não atende: codModelo → nomeModelo continua em Equipamento, repetindo o nome por equipamento.",
+        "D": "Não atende: não guarda qual código de modelo pertence a cada equipamento.",
+        "E": "Não atende: continua armazenando nomeModelo por idEquipamento em Descricao; não elimina a repetição do nome entre equipamentos do mesmo modelo."
+      },
+      "resolucao": "O nome é determinado por codModelo, que não é chave da relação original; há dependência transitiva idEquipamento → codModelo → nomeModelo. Separar Modelo(codModelo, nomeModelo) guarda o nome uma vez por código. Equipamento conserva a chave, o código do modelo e o setor. A junção por codModelo recompõe os dados; em cada relação resultante, os determinantes relevantes são suas chaves.",
+      "fontes": [
+        {
+          "titulo": "IBM — What is database normalization?",
+          "url": "https://www.ibm.com/think/topics/database-normalization",
+          "localizador": "Seções The significance of dependencies in database normalization e Third normal form and Boyce-Codd Normal Form; dependência transitiva de atributo não chave e separação dos dados dependentes. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Referência de construção editorial consultada em 2026-11-30; Requisito técnico explícito e cinco propostas comparáveis de organização; aplicação autoral à decomposição de relações."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: normalização;. Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/elab_b",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.",
+        "Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.",
+        "Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.",
+        "Revisão v02 em 2026-11-30: O comentário B agora identifica codModelo como o atributo omitido da relação Equipamento e explica a perda do vínculo unívoco quando modelos diferentes têm o mesmo nome. Conferidos novamente solução e comentários A–E; não houve execução de código/SGBD nem necessidade de nova fonte técnica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Requisito técnico explícito e cinco propostas comparáveis de organização; aplicação autoral à decomposição de relações.",
+          "limites": "Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+ID: BAN-DS-04-0016
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+SELECT INTO não encontra linha e levanta NO_DATA_FOUND. A instrução v_total := 20 não é alcançada. O tratador do bloco interno soma 3 ao valor inicial 10, produzindo 13. Depois de END desse bloco, a execução continua no bloco externo, multiplicando por 2 e exibindo 26. O objetivo é o ponto de retomada após o tratamento, e não a simples identificação de uma exceção por cardinalidade.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 13 é o valor após o tratador, antes da multiplicação no bloco externo.
+B) Não atende: corresponde a multiplicar o valor inicial por 2, ignorando o acréscimo de 3 feito no tratador.
+C) Atende: o bloco interno resulta em 13 e o bloco externo calcula 13 × 2 = 26.
+D) Não atende: v_total := 20 é pulada quando SELECT INTO levanta a exceção.
+E) Não atende: soma 3 a 20 e multiplica por 2, mas a atribuição de 20 não é executada.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle Database 19c — SELECT INTO Statement | https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/SELECT-INTO-statement.html | Semantics, select_list: NO_DATA_FOUND quando SELECT INTO não retorna linhas. Consulta efetiva em 2026-11-30.
+- Oracle Database 19c — Continuing Execution After Handling Exceptions | https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/continuing-execution-handling-exceptions.html | Seção 11.11 e exemplo 11-25; tratamento em bloco interno permite continuar na próxima instrução do bloco externo. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Comando objetivo ao fim de contexto técnico e cinco valores numéricos comparáveis; a referência é de identificação numérica, enquanto a questão autoral exige rastrear um bloco.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 57, página 13, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

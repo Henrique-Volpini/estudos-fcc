@@ -1,0 +1,33 @@
+ID: BAN-DS-16-0005
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+Unless introduz a condição de exceção: o painel continua mostrando a cópia local se não ocorrer a seleção de Refresh. A expressão even if acrescenta que a disponibilidade de relatório novo no servidor não altera essa consequência. A última frase distingue solicitar uma versão nova de modificar o relatório no servidor. A leitura decorre inteiramente do texto, sem exigir conhecimento prévio de implementação de cache.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: expressa a consequência da ausência de Refresh e preserva a concessão indicada por even if.
+B) Não atende: atribui atualização automática ao painel; o texto vincula a solicitação à seleção de Refresh.
+C) Não atende: contradiz will continue to show that copy, inclusive quando houver versão mais recente.
+D) Não atende: o texto afirma que a solicitação não altera o relatório armazenado no servidor.
+E) Não atende: transforma a solicitação de relatório novo em condição da exibição local, relação que não aparece no texto.
+
+FONTES TÉCNICAS CONSULTADAS
+- Merriam-Webster — unless. https://www.merriam-webster.com/dictionary/unless Conjunction, sentido except on the condition that e except under the circumstances that. Aplicação ao período autoral; texto técnico fictício redigido pelo elaborador. Consulta efetiva em 30/11/2026.
+- FCC — TRT7/2009, Analista Judiciário — TI, acervo Qconcursos. https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16 Questão do acervo Q128173; caderno e página originais indisponíveis. Comando de compreensão em português a partir de texto inglês, com cinco consequências possíveis. Aplicação: identificar a consequência de uma condição negativa explícita; texto de cache integralmente autoral. Consulta efetiva em 30/11/2026. Nota: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 7ª Região; Analista Judiciário — Tecnologia da Informação; 2009.
+- Caderno, questão e página: não disponível no acervo consultado; Q128173; não disponível no acervo consultado.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota local: Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt
+- Característica observada e aplicação nesta questão autoral: Comando de compreensão em português a partir de texto inglês, com cinco consequências possíveis. Aplicação: identificar a consequência de uma condição negativa explícita; texto de cache integralmente autoral.
+- Limites da referência: Identificador do acervo Qconcursos; não se confunde com numeração original. Exemplos reais de comando e alternativas consultados em 30/11/2026; nenhum texto ou alternativa foi reproduzido.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

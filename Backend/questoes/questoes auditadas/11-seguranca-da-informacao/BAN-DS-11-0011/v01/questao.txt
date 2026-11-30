@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0011
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: IDS e IPS: detecção e prevenção em linha
+
+ENUNCIADO
+Uma equipe testa dois sensores de segurança de rede. O sensor X recebe somente cópias de pacotes de uma porta espelhada; sua configuração permite registrar eventos e emitir alertas, sem enviar comandos a outros equipamentos. O sensor Y fica no caminho dos pacotes e pode descartá-los segundo sua política.
+
+Considerando apenas essas instalações e configurações, é correto afirmar que
+
+A) X e Y podem bloquear diretamente o mesmo pacote original antes de sua entrega, pois ambos recebem conteúdo de rede.
+B) X bloqueia diretamente o pacote original, enquanto Y se limita a observar cópias por estar instalado em linha.
+C) X descarta o pacote original quando elimina sua cópia, enquanto Y precisa de uma porta espelhada para realizar prevenção.
+D) X pode detectar e alertar sem bloquear diretamente o pacote original; Y pode exercer prevenção em linha, sujeita à política configurada.
+E) X pode prevenir apenas tráfego UDP e Y apenas tráfego TCP, pois a posição do sensor determina o protocolo que ele analisa.

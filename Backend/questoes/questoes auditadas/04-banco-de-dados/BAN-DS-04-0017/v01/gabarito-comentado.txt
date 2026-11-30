@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0017
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+DELETE remove a equipe 1. A ação ON DELETE CASCADE remove as linhas da tabela filha que a referenciam: tarefas 10 e 11. A equipe 2 e sua tarefa 12 permanecem. Portanto, sobra uma linha em cada tabela. A cascata não remove pais não selecionados nem apenas uma das filhas do pai excluído.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: manter três tarefas ignoraria a cascata nas duas referências à equipe 1.
+B) Atende: permanecem a equipe 2 e a tarefa 12, uma linha em cada tabela.
+C) Não atende: a equipe 1 é excluída pelo DELETE; não permanecem duas equipes.
+D) Não atende: a equipe 2 e a tarefa 12 não se relacionam à linha removida.
+E) Não atende: ambas as tarefas 10 e 11 referenciam a equipe excluída e são removidas.
+
+FONTES TÉCNICAS CONSULTADAS
+- H2 Database — SQL Grammar | https://h2database.com/html/grammar.html#referential_constraint | Referential Constraint, References Specification e Referential Action: CASCADE apaga as linhas filhas que conflitam com a exclusão da linha referenciada. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: H2 Database;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 33; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico com condições suficientes e cinco pares na ordem expressamente solicitada; aplicação autoral à contagem de linhas após uma ação referencial.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 33, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

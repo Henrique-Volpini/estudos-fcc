@@ -1,0 +1,16 @@
+ID: BAN-DS-01-0012
+Matéria: 01 - Processo de desenvolvimento de software
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/01-processo-de-desenvolvimento-de-software.txt
+Tópico do conteúdo: boas práticas de documentação técnica, dicionário de dados e rastreabilidade de requisitos;
+Objetivo da questão: Dicionário de dados e documentação de atributos
+Tarefa de origem: SIM-003
+Responsável pela elaboração: /root/elab_a
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0012/v01/gabarito-comentado.txt
+Pendências: nenhuma na elaboração; aguardando os três auditores de conformidade.
+Histórico:
+- 2026-11-30, v01, elaboração autoral concluída por /root/elab_a; fontes consultadas, resolução e análise individual de A a E documentadas; encaminhada à auditoria sem autoaprovação.

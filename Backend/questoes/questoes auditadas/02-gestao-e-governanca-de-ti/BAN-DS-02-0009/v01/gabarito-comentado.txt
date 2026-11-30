@@ -1,0 +1,34 @@
+ID: BAN-DS-02-0009
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando do enunciado.
+
+RESOLUÇÃO
+Os públicos têm finalidades e momentos diferentes: decisão de governança, preparação operacional e suporte. Um plano de comunicação relaciona stakeholders, necessidades, atividades e fases do projeto. O planejamento deve permitir retorno para verificar compreensão e ajustar a abordagem. Apenas aumentar o conteúdo comum, concentrar tudo em um encontro tardio ou distribuir a busca por informações não atende às necessidades explicitadas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: aumentar a lista técnica não adapta a comunicação aos objetivos e momentos distintos dos públicos.
+B) Atende: relaciona necessidades, conteúdo, meios, tempo, atribuição e retorno, permitindo preparar cada grupo para sua participação.
+C) Não atende: a entrada em produção já é tardia para preparar os atendentes, e um único encontro não supre os diferentes propósitos.
+D) Não atende: posterga a preparação operacional e de suporte até ocorrerem problemas, contrariando as necessidades indicadas.
+E) Não atende: a pesquisa individual em registros técnicos não substitui a coordenação das comunicações necessárias ao projeto.
+
+FONTES TÉCNICAS CONSULTADAS
+- Governo de Victoria — Stakeholder engagement plan, HCD Playbook. https://www.vic.gov.au/stakeholder-engagement-plan Output, Outcomes, Use when e Key terminology: planejar como, quando e por que envolver e comunicar stakeholders, articulando atividades às fases e necessidades. Consulta efetiva em 30/11/2026.
+- Government Data Quality Hub — The Government Data Quality Framework. https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework Práticas 2.1 e 3.2: compreender necessidades e manter canais de comunicação com stakeholders ao longo do ciclo. Apoio à comunicação com retorno; sem atribuir exigência a versão de guia não consultada. Consulta efetiva em 30/11/2026.
+- FCC — TRT4/2022, Analista Judiciário — TI, A14 Tipo 001. https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Situação de trabalho em TI e cinco alternativas declarativas respondendo a um mesmo comando. Aplicação autoral: selecionar a resposta de planejamento que atende aos públicos e aos momentos descritos. Somente fundamentação editorial; consulta em 30/11/2026.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Situação de trabalho em TI e cinco alternativas declarativas respondendo a um mesmo comando. Aplicação autoral: selecionar a resposta de planejamento que atende aos públicos e aos momentos descritos.
+- Limites da referência: Exemplo editorial localizado, sem afirmação de frequência; a referência não fundamenta a resposta técnica e a cópia não é apresentada como download oficial da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: consulta das fontes primárias e dos exemplos FCC indicados; versões e localizadores registrados.
+- Analítica: resolução integral do cenário e análise das cinco alternativas; verificada resposta única nas condições expressas.
+- Editorial: comparação com os tópicos e enunciados de SIM-001 e SIM-002 no histórico do acompanhamento; recorte autoral distinto. Não houve execução de código.
+
+PENDÊNCIAS
+Nenhuma.

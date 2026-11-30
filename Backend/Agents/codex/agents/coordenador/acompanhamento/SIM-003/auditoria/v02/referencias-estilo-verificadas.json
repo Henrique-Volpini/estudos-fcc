@@ -1,0 +1,33 @@
+{
+  "responsavel": "/root/aud_estilo",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0018",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "referencia": "TRT4/2022, A14, Tipo 001, questão 32, página 8",
+      "comparacao": "TRT4/2022, questão 32, página 8, introduz um objetivo funcional e compara cinco proposições sobre uma organização técnica. A v02 relacional mantém dependências explícitas, comando de decomposição e cinco esquemas alternativos; a mudança no comentário não altera essa construção pública, que foi examinada novamente. A notação de relação é coerente com o objetivo e não reproduz texto ou dados da referência."
+    },
+    {
+      "id": "BAN-DS-05-0011",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "referencia": "TRT4/2022, A14, Tipo 001, questão 43, página 10",
+      "comparacao": "TRT4/2022, questão 43, página 10, apresenta um fragmento de marcação e pede uma representação entre cinco. O formulário e as cinco listas nome/valor da v02 conservam essa relação entre fragmento e representação. O novo comando autônomo solicita o conteúdo completo da lista e se relaciona igualmente com respostas de uma ou mais entradas; a avaliação de estilo não depende de certificar quais controles são submetidos."
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "referencia": "TRT4/2022, A14, Tipo 001, questão 32, página 8",
+      "comparacao": "TRT4/2022, questão 32, página 8, combina contexto técnico com cinco descrições concorrentes do mecanismo. A v02 usa esse formato para conjuntos de três providências de configuração, agora comparáveis em escopo, extensão e vocabulário. O cenário, a credencial necessária e o público das mensagens de erro dão função ao comando; não se reproduz a configuração Spring Cloud do exemplo."
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "referencia": "TRT4/2022, A14, Tipo 001, questão 32, página 8",
+      "comparacao": "TRT4/2022, questão 32, página 8, respalda o percurso de objetivo funcional, mecanismo delimitado e cinco alternativas técnicas. A nova v02 usa falhas persistentes de interpretação de esquema e compara políticas de tentativa, isolamento e investigação. As cinco opções são sequências de providências relacionadas ao mesmo cenário, e a condição de ausência de dependência de ordem delimita sua leitura. O novo formato não necessita do cenário anterior de repetição de cobrança para ser compreendido."
+    }
+  ]
+}

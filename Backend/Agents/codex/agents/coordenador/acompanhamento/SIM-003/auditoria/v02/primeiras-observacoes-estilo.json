@@ -1,0 +1,32 @@
+{
+  "simulado": "SIM-003",
+  "responsavel": "/root/aud_estilo",
+  "perfil": "ESTILO_FCC",
+  "fase": "Primeira leitura pública v02 registrada antes das novas referências ou comentários",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0018",
+      "numero": 20,
+      "versao": "v02",
+      "observacao": "Relação, chave e dependências precedem um objetivo único de decomposição; as cinco opções usam a mesma notação de esquemas. A primeira leitura pública não identifica incompatibilidade editorial de comando, cenário ou alternativas."
+    },
+    {
+      "id": "BAN-DS-05-0011",
+      "numero": 21,
+      "versao": "v02",
+      "observacao": "Formulário HTML completo e condições de submissão antecedem comando autônomo que pede a lista completa; cinco listas de pares nome/valor respondem à mesma tarefa, sem comentários de resolução no enunciado."
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "numero": 43,
+      "versao": "v02",
+      "observacao": "Três exposições de produção e a preparação de configuração repetível delimitam o cenário; as cinco alternativas são conjuntos paralelos de medidas sobre exemplos, credenciais e erros, com grau de detalhe comparável."
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "numero": 45,
+      "versao": "v02",
+      "observacao": "Cenário novo de incompatibilidade de esquema e falha persistente, com condições de ordem e recursos disponíveis; o comando pede política e as cinco opções são sequências de providências operacionais. O objetivo é distinguível do cenário anterior de duplicação de cobrança."
+    }
+  ]
+}

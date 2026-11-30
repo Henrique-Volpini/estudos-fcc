@@ -1,0 +1,15 @@
+ID: BAN-DS-15-0003
+Versão: v01
+Matéria: Governança de dados, autenticação e controle de acesso
+Tópico: Autenticação, autorização e auditoria: funções distintas no controle de acesso
+
+ENUNCIADO
+Em um sistema, três mecanismos atuam durante uma tentativa de exportação de dados. I verifica a prova apresentada para confirmar a identidade do usuário. II consulta a política e decide se esse usuário pode exportar aquele conjunto de dados. III registra usuário, operação, conjunto de dados, instante e resultado da decisão para posterior apuração.
+
+Os mecanismos I, II e III correspondem, respectivamente, a
+
+A) autorização, autenticação e auditoria.
+B) auditoria, autorização e autenticação.
+C) autenticação, auditoria e autorização.
+D) autorização, auditoria e autenticação.
+E) autenticação, autorização e auditoria.

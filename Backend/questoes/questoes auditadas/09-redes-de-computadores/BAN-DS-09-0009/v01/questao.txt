@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0009
+Versão: v01
+Matéria: Redes de computadores
+Tópico: UDP: fronteiras de datagramas e garantias de entrega
+
+ENUNCIADO
+Uma aplicação envia dois registros, cada um em um datagrama UDP distinto. O receptor dispõe de buffers suficientes para receber cada datagrama integralmente. Não há, na aplicação, confirmação, retransmissão, numeração ou reordenação dos registros.
+
+Quanto ao serviço oferecido pelo UDP, é correto afirmar que
+
+A) os dois registros são convertidos em fluxo de bytes, e o receptor deve reconstruir os limites usando separadores da aplicação.
+B) os limites dos datagramas são preservados, mas a aplicação pode precisar tratar perda, duplicação ou chegada fora de ordem.
+C) os limites dos datagramas são preservados, e o protocolo retransmite os registros cujo recebimento não foi confirmado.
+D) os registros são entregues na ordem de envio, mas o protocolo pode reuni-los em um único datagrama na recepção.
+E) os registros são entregues uma única vez, mas a aplicação deve confirmar cada um para liberar a conexão UDP.

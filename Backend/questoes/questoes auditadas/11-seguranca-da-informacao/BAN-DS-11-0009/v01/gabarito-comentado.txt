@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0009
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+O firewall foi expressamente limitado a informações de rede e transporte. Um WAF com acesso ao HTTP pode inspecionar aspectos da requisição, incluindo parâmetros, e aplicar regras específicas. Ele acrescenta uma camada de defesa; não elimina a necessidade de corrigir o código nem transforma números de porta ou certificados em análise de conteúdo.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: limitar a porta a 443 não adiciona inspeção de parâmetros ao firewall com o escopo declarado.
+B) Atende: adiciona análise no nível HTTP, nas condições de decifragem autorizada fixadas pelo enunciado.
+C) Não atende: filtrar a resolução do nome não equivale a inspecionar parâmetros de requisições que já chegam ao serviço.
+D) Não atende: o prazo de validade do certificado não permite deduzir o conteúdo das mensagens cifradas nem analisar seu significado.
+E) Não atende: a porta de origem identifica um endpoint de transporte e não representa o texto dos parâmetros HTTP.
+
+FONTES TÉCNICAS CONSULTADAS
+- AWS — What is AWS WAF? | https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html | Seção What is AWS WAF?: monitoramento de HTTP/HTTPS e condições sobre query strings. Usada para fundamentar a capacidade de WAF, sem exigir produto específico. Consulta efetiva via web em 2026-11-30.
+- OWASP — Virtual Patching Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html | Virtual Patching Tools e Implementation/Testing Phase. WAF como filtro de camada de aplicação; não substitui correção definitiva. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Cenário profissional delimitado, comando direto e cinco afirmações comparáveis sobre o mecanismo apresentado.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.
+- Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.
+- Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio.
+
+PENDÊNCIAS
+Nenhuma.

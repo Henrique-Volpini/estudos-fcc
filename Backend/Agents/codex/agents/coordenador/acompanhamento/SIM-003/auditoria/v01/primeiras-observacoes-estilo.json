@@ -1,0 +1,308 @@
+{
+  "simulado": "SIM-003",
+  "responsavel": "/root/aud_estilo",
+  "perfil": "ESTILO_FCC",
+  "fase": "Primeira leitura pública concluída antes do acesso às referências ou aos comentários do elaborador",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0009",
+      "numero": 1,
+      "versao": "v01",
+      "observacao": "Cenário de manutenção em XP, condições explícitas de preservação e comando de conduta; cinco ações em infinitivo com desenvolvimento semelhante."
+    },
+    {
+      "id": "BAN-DS-01-0010",
+      "numero": 2,
+      "versao": "v01",
+      "observacao": "Modelo UML delimitado por objetos nomeados e sequência de operações; comando de consequência e cinco descrições comparáveis do ciclo de vida."
+    },
+    {
+      "id": "BAN-DS-01-0011",
+      "numero": 3,
+      "versao": "v01",
+      "observacao": "Cenário institucional de plataforma visual com integração e publicação; comando de responsabilidade e cinco providências desenvolvidas em frases."
+    },
+    {
+      "id": "BAN-DS-01-0012",
+      "numero": 4,
+      "versao": "v01",
+      "observacao": "Divergência concreta na interpretação de atributo; comando documental e cinco registros de dicionário organizados em campos paralelos."
+    },
+    {
+      "id": "BAN-DS-02-0007",
+      "numero": 5,
+      "versao": "v01",
+      "observacao": "Tabela de custos narrada com inclusões e horizonte explícitos; comando pede valor; cinco respostas monetárias breves. Não houve recálculo."
+    },
+    {
+      "id": "BAN-DS-02-0008",
+      "numero": 6,
+      "versao": "v01",
+      "observacao": "Regra de seleção declarada, tabela de iniciativas e restrições; cinco combinações nominais; exige aplicação da regra, sem discurso introdutório excessivo."
+    },
+    {
+      "id": "BAN-DS-02-0009",
+      "numero": 7,
+      "versao": "v01",
+      "observacao": "Três públicos de projeto com necessidades próprias; comando de planejamento e alternativas de providências comunicacionais."
+    },
+    {
+      "id": "BAN-DS-03-0015",
+      "numero": 8,
+      "versao": "v01",
+      "observacao": "Versão da linguagem, código curto completo e pedido de valor exibido; alternativas são listas com notação homogênea."
+    },
+    {
+      "id": "BAN-DS-03-0016",
+      "numero": 9,
+      "versao": "v01",
+      "observacao": "Programa Java completo, ambiente e execução delimitados; comando de saída e cinco sequências curtas."
+    },
+    {
+      "id": "BAN-DS-03-0017",
+      "numero": 10,
+      "versao": "v01",
+      "observacao": "Programa C# completo com interface, classe e ponto de entrada; quatro saídas e uma hipótese de compilação, apresentação adequada ao comando de resultado."
+    },
+    {
+      "id": "BAN-DS-03-0018",
+      "numero": 11,
+      "versao": "v01",
+      "observacao": "Programa C completo, repetição e condição legíveis; comando de saída e alternativas no mesmo formato numérico com separador."
+    },
+    {
+      "id": "BAN-DS-03-0019",
+      "numero": 12,
+      "versao": "v01",
+      "observacao": "Código PHP com versão declarada e dados locais; pedido de texto exibido; cinco strings preservam o padrão de separadores."
+    },
+    {
+      "id": "BAN-DS-03-0020",
+      "numero": 13,
+      "versao": "v01",
+      "observacao": "Problema de acoplamento com objetivo de reorganização; alternativas descrevem mudanças estruturais comparáveis."
+    },
+    {
+      "id": "BAN-DS-03-0021",
+      "numero": 14,
+      "versao": "v01",
+      "observacao": "Dependência de relógio e condições de teste descritas; comando de isolamento e cinco ações do mesmo tipo, sem comentários do autor no texto público."
+    },
+    {
+      "id": "BAN-DS-04-0013",
+      "numero": 15,
+      "versao": "v01",
+      "observacao": "Tabela de dados, consulta completa e ordenação expressa; comando pede linhas e alternativas usam tuplas em apresentação uniforme."
+    },
+    {
+      "id": "BAN-DS-04-0014",
+      "numero": 16,
+      "versao": "v01",
+      "observacao": "Duas tabelas descritas com consulta e ordenação; cinco conjuntos ou sequências de identificadores, incluindo indicação de multiplicidade."
+    },
+    {
+      "id": "BAN-DS-04-0015",
+      "numero": 17,
+      "versao": "v01",
+      "observacao": "Hierarquia finita, tabela e consulta recursiva; comando numérico com dois resultados e alternativas de pares."
+    },
+    {
+      "id": "BAN-DS-04-0016",
+      "numero": 18,
+      "versao": "v01",
+      "observacao": "Bloco PL/SQL completo e condição inicial de tabela vazia; comando pede valor exibido; cinco resultados escalares."
+    },
+    {
+      "id": "BAN-DS-04-0017",
+      "numero": 19,
+      "versao": "v01",
+      "observacao": "DDL, dados e comando de exclusão fornecidos; comando pede dois totais e alternativas de pares. Relações e nomes permanecem consistentes no texto."
+    },
+    {
+      "id": "BAN-DS-04-0018",
+      "numero": 20,
+      "versao": "v01",
+      "observacao": "Relação e dependências fornecidas antes do objetivo; cinco decomposições na mesma notação de esquemas relacionais."
+    },
+    {
+      "id": "BAN-DS-05-0011",
+      "numero": 21,
+      "versao": "v01",
+      "observacao": "Fragmento HTML e ação do usuário delimitados; alternativas apresentam pares nome/valor no mesmo vocabulário da submissão."
+    },
+    {
+      "id": "BAN-DS-05-0012",
+      "numero": 22,
+      "versao": "v01",
+      "observacao": "Versão Bootstrap, premissas de CSS e fragmento do grid; pergunta por três quantidades e alternativas de triplas."
+    },
+    {
+      "id": "BAN-DS-05-0013",
+      "numero": 23,
+      "versao": "v01",
+      "observacao": "Código com importação e execução identificadas, cenário de rejeição declarado; cinco descrições de resultado acompanhadas de motivo."
+    },
+    {
+      "id": "BAN-DS-05-0014",
+      "numero": 24,
+      "versao": "v01",
+      "observacao": "Requisito de associação explícita declarado; cinco fragmentos HTML compactos e comparáveis, sem mistura com comentários de resolução."
+    },
+    {
+      "id": "BAN-DS-05-0015",
+      "numero": 25,
+      "versao": "v01",
+      "observacao": "Documento XML completo com namespaces e comando de correspondência; cinco pares em notação homogênea."
+    },
+    {
+      "id": "BAN-DS-06-0009",
+      "numero": 26,
+      "versao": "v01",
+      "observacao": "Regra de agregado e necessidade de preservação claramente delimitadas; cinco organizações de responsabilidade no mesmo plano de abstração."
+    },
+    {
+      "id": "BAN-DS-06-0010",
+      "numero": 27,
+      "versao": "v01",
+      "observacao": "Sequência de consumo, confirmação e falha com condições expressas; alternativas são ações de processamento com consequência pretendida."
+    },
+    {
+      "id": "BAN-DS-06-0011",
+      "numero": 28,
+      "versao": "v01",
+      "observacao": "Política local de camadas declarada e operação de inclusão; alternativas em setas são homogêneas e respondem ao fluxo pedido."
+    },
+    {
+      "id": "BAN-DS-06-0012",
+      "numero": 29,
+      "versao": "v01",
+      "observacao": "Duas etapas numeradas e falha definitiva; comando pede atuação e as alternativas apresentam providências relativas aos serviços."
+    },
+    {
+      "id": "BAN-DS-07-0007",
+      "numero": 30,
+      "versao": "v01",
+      "observacao": "Divergência entre configuração declarada e ambiente com regra de revisão; alternativas são tratamentos operacionais comparáveis."
+    },
+    {
+      "id": "BAN-DS-07-0008",
+      "numero": 31,
+      "versao": "v01",
+      "observacao": "Dockerfile legível com cenário entre builds cuidadosamente delimitado; alternativas descrevem possibilidade de reutilização de cache."
+    },
+    {
+      "id": "BAN-DS-07-0009",
+      "numero": 32,
+      "versao": "v01",
+      "observacao": "Política com métricas e janela descrita, dados de duas versões; cinco decisões acompanhadas de justificativa. Não houve conferência de cálculos."
+    },
+    {
+      "id": "BAN-DS-08-0005",
+      "numero": 33,
+      "versao": "v01",
+      "observacao": "Processos, ordem, quantum e custo de troca definidos; comando pede instantes e cinco triplas numéricas."
+    },
+    {
+      "id": "BAN-DS-08-0006",
+      "numero": 34,
+      "versao": "v01",
+      "observacao": "Duas formas de isolamento descritas no ambiente Linux; comando de comparação com cinco proposições paralelas sobre kernels."
+    },
+    {
+      "id": "BAN-DS-09-0007",
+      "numero": 35,
+      "versao": "v01",
+      "observacao": "Cenário de rede com rotas e ausência de mecanismos alternativos; comando de transmissão e cinco procedimentos sobre MAC e IP."
+    },
+    {
+      "id": "BAN-DS-09-0008",
+      "numero": 36,
+      "versao": "v01",
+      "observacao": "Conexão e segmentos apresentados em sequência, sem flags especiais; comando pede campo e cinco valores numéricos."
+    },
+    {
+      "id": "BAN-DS-09-0009",
+      "numero": 37,
+      "versao": "v01",
+      "observacao": "Transmissão por datagramas e limites da aplicação descritos; cinco proposições comparáveis sobre o serviço de transporte."
+    },
+    {
+      "id": "BAN-DS-10-0005",
+      "numero": 38,
+      "versao": "v01",
+      "observacao": "Duas configurações rotuladas I e II, seguidas de pedido de correspondência; alternativas mantêm ordem de conceitos e descrições."
+    },
+    {
+      "id": "BAN-DS-10-0006",
+      "numero": 39,
+      "versao": "v01",
+      "observacao": "Dois serviços requeridos em texto corrido; comando de protocolos e alternativas de pares de siglas."
+    },
+    {
+      "id": "BAN-DS-11-0009",
+      "numero": 40,
+      "versao": "v01",
+      "observacao": "Limites do controle existente e requisito adicional explicitados; cinco medidas de implementação em formato paralelo."
+    },
+    {
+      "id": "BAN-DS-11-0010",
+      "numero": 41,
+      "versao": "v01",
+      "observacao": "Estado de dispositivo e regra de acesso fornecidos; comando de atuação do mecanismo com cinco decisões fundamentadas."
+    },
+    {
+      "id": "BAN-DS-11-0011",
+      "numero": 42,
+      "versao": "v01",
+      "observacao": "Dois sensores rotulados X e Y e capacidades declaradas; cinco comparações de comportamento para os mesmos sujeitos."
+    },
+    {
+      "id": "BAN-DS-11-0012",
+      "numero": 43,
+      "versao": "v01",
+      "observacao": "Lista curta de exposições em produção e categoria de referência; comando de ação e cinco medidas comparáveis."
+    },
+    {
+      "id": "BAN-DS-12-0005",
+      "numero": 44,
+      "versao": "v01",
+      "observacao": "Duas iniciativas rotuladas I e II com suas características; comando de classificação e cinco pares de termos técnicos."
+    },
+    {
+      "id": "BAN-DS-12-0006",
+      "numero": 45,
+      "versao": "v01",
+      "observacao": "Serviço de fila, sequência de falha e restrição transacional explícitos; cinco providências para um resultado de negócio delimitado."
+    },
+    {
+      "id": "BAN-DS-13-0003",
+      "numero": 46,
+      "versao": "v01",
+      "observacao": "Histórico de commits e exigências de preservação fornecidos; comando pede comando Git e cinco linhas de comandos em notação uniforme."
+    },
+    {
+      "id": "BAN-DS-14-0003",
+      "numero": 47,
+      "versao": "v01",
+      "observacao": "Contrato monetário, problema e ambiente de teste descritos; alternativas são procedimentos de verificação de integração."
+    },
+    {
+      "id": "BAN-DS-15-0003",
+      "numero": 48,
+      "versao": "v01",
+      "observacao": "Três mecanismos numerados e pedido de correspondência; cinco triplas de conceitos com ordem comparável."
+    },
+    {
+      "id": "BAN-DS-16-0005",
+      "numero": 49,
+      "versao": "v01",
+      "observacao": "Texto técnico autoral em inglês seguido de pergunta de compreensão em português; alternativas são consequências textuais em português."
+    },
+    {
+      "id": "BAN-DS-16-0006",
+      "numero": 50,
+      "versao": "v01",
+      "observacao": "Texto técnico autoral em inglês seguido de pergunta lexical contextual; cinco expressões verbais em português, estrutura própria de vocabulário em contexto."
+    }
+  ]
+}

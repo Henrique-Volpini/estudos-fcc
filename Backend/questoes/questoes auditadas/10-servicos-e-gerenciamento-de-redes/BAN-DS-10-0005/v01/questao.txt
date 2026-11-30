@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0005
+Versão: v01
+Matéria: Serviços e gerenciamento de redes
+Tópico: QoS: modelagem e policiamento de tráfego
+
+ENUNCIADO
+Um enlace deve adequar rajadas de tráfego a um perfil de taxa contratado. Foram avaliadas duas configurações: I mantém temporariamente pacotes excedentes em um buffer, liberando-os depois na taxa permitida; II descarta imediatamente os pacotes classificados como excedentes, sem aguardar sua conformação. Considere que o buffer de I tem capacidade suficiente durante a rajada analisada.
+
+As configurações I e II correspondem, respectivamente, a
+
+A) policing e shaping, sendo I responsável por descartar e II por retardar o tráfego excedente.
+B) classificação e marcação, sendo I responsável por escolher a fila e II por modificar o campo DSCP.
+C) shaping e marcação, sendo I responsável por retardar e II por alterar a prioridade do tráfego.
+D) policing e classificação, sendo I responsável por limitar a taxa e II por escolher a classe de serviço.
+E) shaping e policing, sendo I responsável por retardar e II por descartar o tráfego excedente.

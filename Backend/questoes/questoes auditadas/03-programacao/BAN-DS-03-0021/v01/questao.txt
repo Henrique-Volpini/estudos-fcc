@@ -1,0 +1,15 @@
+ID: BAN-DS-03-0021
+Versão: v01
+Matéria: Programação
+Tópico: Testes unitários e isolamento de dependências
+
+ENUNCIADO
+Um método calcula se uma parcela está vencida comparando sua data de vencimento com a data atual obtida do relógio do sistema. A equipe quer testar a regra para datas anteriores, iguais e posteriores ao vencimento, com resultados repetíveis e sem alterar a data do computador.
+
+Para isolar essa dependência nos testes unitários, a equipe deve
+
+A) executar o método em três dias consecutivos e usar a diferença entre os resultados como substituta das datas de teste.
+B) incluir uma espera de 24 horas entre os testes e manter o acesso direto do método ao relógio real.
+C) repetir cada teste até obter a data necessária e considerar válida a primeira execução que produzir o resultado esperado.
+D) usar a data real como resultado esperado de todos os testes, removendo os cenários cuja execução dependa de outra data.
+E) fornecer ao método uma abstração de relógio e, nos testes, usar uma implementação controlada com a data de cada cenário.

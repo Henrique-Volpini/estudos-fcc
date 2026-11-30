@@ -1,0 +1,33 @@
+ID: BAN-DS-08-0005
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+A execução ocorre em P: 0–2; Q: 2–4; R: 4–5, concluindo R; P: 5–7; Q: 7–8, concluindo Q; P: 8–9, concluindo P. Logo P, Q e R terminam em 9, 8 e 5 ms. O processo que necessita de menos que o quantum libera a CPU assim que termina.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: corresponde à execução completa de P antes de Q e R, sem a alternância exigida pelo quantum.
+B) Não atende: após P executar de 5 a 7, Q está à frente dele na fila e conclui em 8; P termina em 9.
+C) Não atende: R recebe a CPU na primeira rodada e termina em 5. Q ainda precisa executar o intervalo 7–8.
+D) Não atende: P ainda possui 1 ms após o intervalo 5–7 e deve aguardar Q, que estava na fila.
+E) Atende: os intervalos de execução indicados na resolução respeitam a ordem da fila e o quantum, com término antecipado de R e Q.
+
+FONTES TÉCNICAS CONSULTADAS
+- Remzi e Andrea Arpaci-Dusseau — Operating Systems: Three Easy Pieces | https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf | Capítulo 7, Scheduling: Introduction, seção 7.7 Round Robin, páginas impressas 7–8 do capítulo. Conceito de quantum e alternância; dados e linha do tempo são autorais. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Comando de determinação de valor com alternativas numéricas curtas; adaptação editorial para uma tupla de três instantes.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.
+- Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.
+- Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio.
+
+PENDÊNCIAS
+Nenhuma.

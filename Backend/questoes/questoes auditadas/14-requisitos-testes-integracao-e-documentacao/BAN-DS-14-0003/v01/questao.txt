@@ -1,0 +1,15 @@
+ID: BAN-DS-14-0003
+Versão: v01
+Matéria: Levantamento de requisitos, testes, integração e documentação técnica
+Tópico: Testes de integração: contrato entre serviços e evidência observável
+
+ENUNCIADO
+O serviço de Pedidos envia ao serviço de Cobranças um JSON com o campo valorCentavos, inteiro. O contrato documentado estabelece que 1250 representa R$ 12,50. Após uma mudança de serialização, há suspeita de que a comunicação entre as versões implantáveis dos dois serviços esteja convertendo esse valor de forma inadequada. A equipe quer evidência de integração, sem executar uma cobrança real.
+
+O teste que melhor atende a esse objetivo é
+
+A) executar as versões reais dos dois serviços em ambiente controlado, enviar um pedido de 1250 centavos e verificar o valor recebido e registrado na cobrança de teste.
+B) substituir o cliente de Cobranças por um mock que retorna sucesso e verificar somente se o método de Pedidos foi chamado uma vez.
+C) comparar o texto dos dois manuais de interface e considerar a equivalência das descrições como execução da comunicação entre os serviços.
+D) executar um teste unitário de soma de inteiros em Pedidos, sem utilizar o serializador nem o componente de comunicação HTTP.
+E) gerar carga sintética contra um endpoint de saúde de Cobranças e inferir a interpretação monetária a partir do tempo de resposta.

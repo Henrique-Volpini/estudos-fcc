@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0009
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: identificar a alternativa que atende ao cenário e ao comando explicitados.
+
+RESOLUÇÃO
+A regra cruza o estado dos itens e do Pedido e foi exigida após cada alteração concluída. A raiz deve controlar as operações que modificam esse estado, sem expor uma via de mutação que a ignore. Validar apenas a interface ou detectar posteriormente admite estados inválidos por outros clientes do modelo. A estratégia não exige que toda regra de qualquer sistema fique em uma única entidade; aplica-se à fronteira declarada deste agregado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: clientes podem modificar a coleção pública sem passar pela validação da tela.
+B) Atende: as operações da raiz controlam a mudança e preservam a invariante envolvendo os itens.
+C) Não atende: a alteração já pode concluir em estado inválido; conferir apenas na próxima carga não impede isso.
+D) Não atende: detecção diária permite violar o limite durante o intervalo, contrariando o requisito imediato.
+E) Não atende: o ajuste posterior admite temporariamente um agregado inválido após a gravação independente.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Design validations in the domain model layer | https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-model-layer-validations | Introdução e Implement validations in the domain model layer; responsabilidade do agregado, especialmente da raiz, de preservar invariantes em mudanças de estado. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native;. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação; 2022
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário de trabalho em TI seguido de comando direto e cinco afirmações sobre a conduta ou comportamento aplicável.
+- Limites da referência: Comparação editorial com uma questão concreta; a cópia local é de origem secundária e não mede frequência de formatos nem comprova o conteúdo técnico da questão autoral.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes técnicas primárias indicadas consultadas pela web em 2026-11-30; conferidos os conceitos, versões e condições usados no gabarito.
+Analítica: solução desenvolvida e cinco alternativas examinadas individualmente; execução de código ou de SGBD não realizada.
+Editorial: questão 32, página 8, do TRT4/2022 lida na extração local; comparados comando, apresentação e alternativas. Histórico de SIM-001 e SIM-002 consultado para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma. Elaboração concluída; aguarda auditorias de conformidade.

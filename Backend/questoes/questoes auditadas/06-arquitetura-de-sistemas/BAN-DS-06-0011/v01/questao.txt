@@ -1,0 +1,15 @@
+ID: BAN-DS-06-0011
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Arquitetura multicamadas: dependências em camadas fechadas
+
+ENUNCIADO
+Uma aplicação adota explicitamente três camadas lógicas fechadas, nesta ordem de cima para baixo: Apresentação, Negócio e Acesso a Dados. Nesse projeto, uma camada só pode chamar diretamente a camada imediatamente inferior. A camada de Negócio aplica as regras antes de solicitar a persistência. Não há exceções a essa política de dependências.
+
+Ao implementar a inclusão de um cadastro solicitada pela interface, o fluxo de chamadas diretas que respeita a organização estabelecida é
+
+A) Apresentação → Acesso a Dados → Negócio.
+B) Negócio → Apresentação → Acesso a Dados.
+C) Apresentação → Acesso a Dados, com a regra de negócio na interface.
+D) Apresentação → Negócio → Acesso a Dados.
+E) Acesso a Dados → Negócio → Apresentação.

@@ -1,0 +1,33 @@
+ID: BAN-DS-15-0003
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: identificar a alternativa que atende corretamente às condições declaradas.
+
+RESOLUÇÃO
+I verifica quem é o usuário, função de autenticação. II decide o que a identidade pode fazer sobre um recurso, função de autorização. III conserva o registro do evento para exame posterior, função de auditoria. Um registro de decisão não concede permissão e uma identidade autenticada não obtém, por isso apenas, autorização para todos os dados.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: troca a verificação de identidade de I com a decisão de permissão de II.
+B) Não atende: I não é exame ou registro de eventos, e III não verifica a prova de identidade.
+C) Não atende: I está correto, mas II concede ou nega permissão e III registra o ocorrido, invertidos na alternativa.
+D) Não atende: todos os termos ficam deslocados: identidade em I, permissão em II e registro em III.
+E) Atende: distingue identidade, permissão sobre recurso e trilha de evidências na ordem explicitada.
+
+FONTES TÉCNICAS CONSULTADAS
+- OWASP — Authorization Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html | Introduction: distinção entre autenticação e autorização; Implement Appropriate Logging: registros para investigação e auditoria. Consulta efetiva via web em 2026-11-30.
+- Conteúdo programático local — Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é certificação técnica.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 52; página 12.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- Característica observada e aplicação nesta questão autoral: Associação correta e respectivamente entre três elementos explicitamente descritos, com cinco tuplas alternativas; comparação com o comando triplo da referência FCC.
+- Limites da referência: Comparação editorial com a questão indicada; a prova não fundamenta a técnica da questão autoral. Cópia secundária identificada em fontes.json; não implica frequência medida nem integridade certificada pela FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente abertas via web em 2026-11-30; cotejadas com as premissas e a solução.
+- Analítica: conferência individual de A a E e da unicidade da resposta nas condições declaradas. Não houve execução de software ou experimento de rede para esta questão.
+- Editorial: leitura da questão FCC indicada e comparação com objetivos e enunciados de SIM-001 e SIM-002; recorte novo no rodízio.
+
+PENDÊNCIAS
+Nenhuma.

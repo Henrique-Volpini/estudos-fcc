@@ -1,0 +1,16 @@
+ID: BAN-DS-10-0005
+Matéria: 10 - Serviços e gerenciamento de redes
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/10-servicos-e-gerenciamento-de-redes.txt
+Tópico do conteúdo: serviços de e-mail, DHCP e Web Proxy; QoS para voz, vídeo e dados.
+Objetivo da questão: QoS: modelagem e policiamento de tráfego
+Tarefa de origem: SIM-003; plano.json e delegação ao lote C.
+Responsável pela elaboração: /root/elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0005/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardam-se as três auditorias independentes.
+Histórico:
+- 2026-11-30, v01, elaboração autoral concluída por /root/elab_c; conferências documental, analítica e editorial registradas; sem autoaprovação.
