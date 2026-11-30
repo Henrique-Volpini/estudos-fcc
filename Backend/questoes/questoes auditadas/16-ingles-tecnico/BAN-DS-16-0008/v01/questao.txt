@@ -1,0 +1,17 @@
+ID: BAN-DS-16-0008
+Versão: v01
+Matéria: Inglês técnico
+Tópico: Inglês técnico: agente e ação em construção passiva de texto autoral
+
+ENUNCIADO
+Considere o texto autoral abaixo.
+
+The configuration report was reviewed by the operations team before the update. A revised checklist was then sent to the developers by the release manager. The developers used the checklist to prepare a trial deployment, but they did not change the report.
+
+Segundo o texto, quem revisou o relatório e quem enviou o checklist aos desenvolvedores foram, respectivamente,
+
+A) o gerente de liberação e a equipe de operações.
+B) os desenvolvedores e a equipe de operações.
+C) a equipe de operações e os desenvolvedores.
+D) os desenvolvedores e o gerente de liberação.
+E) a equipe de operações e o gerente de liberação.

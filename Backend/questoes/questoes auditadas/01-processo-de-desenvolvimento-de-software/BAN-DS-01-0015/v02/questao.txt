@@ -1,0 +1,19 @@
+ID: BAN-DS-01-0015
+Versão: v02
+Matéria: Processo de desenvolvimento de software
+Tópico: Modelagem: distinção entre dados estruturados, semiestruturados e não estruturados
+
+ENUNCIADO
+Um projeto precisa representar três conjuntos de dados:
+
+I. Registros de funcionários com os mesmos campos previamente definidos e tipados: matrícula, data de admissão e salário.
+II. Documentos JSON com chaves e estruturas aninhadas, nos quais diferentes registros podem apresentar conjuntos distintos de atributos, sem um esquema tabular comum previamente imposto.
+III. Gravações de conversas, consideradas pelo conteúdo de áudio, sem transcrição ou extração de campos de negócio.
+
+Quanto à organização lógica descrita, a classificação dos conjuntos I, II e III é, respectivamente,
+
+A) semiestruturados; estruturados; não estruturados.
+B) estruturados; não estruturados; semiestruturados.
+C) não estruturados; semiestruturados; estruturados.
+D) semiestruturados; não estruturados; estruturados.
+E) estruturados; semiestruturados; não estruturados.

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-01-0013",
+    "numero": 1,
+    "versao": "v01",
+    "enunciado": "Uma atividade de conferência é representada em dois modelos BPMN 2.0.2 independentes. Em cada modelo, há um temporizador de borda de ocorrência única, ligado a um fluxo que inicia a tarefa Enviar aviso. No modelo 1, cancelActivity é true; no modelo 2, é false.\n\nConsidere que, em cada execução, o temporizador dispara enquanto a atividade de conferência ainda está em andamento. Não há outros eventos, cancelamentos nem repetição do temporizador. Imediatamente após esse disparo,",
+    "alternativas": {
+      "A": "a conferência é interrompida nos dois modelos, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.",
+      "B": "a conferência continua ativa nos dois modelos, e o fluxo de Enviar aviso é iniciado nos dois modelos.",
+      "C": "a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.",
+      "D": "a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos.",
+      "E": "a conferência continua ativa no modelo 1 e é interrompida no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0014",
+    "numero": 2,
+    "versao": "v01",
+    "enunciado": "Em um diagrama de sequência UML 2.5, uma interação contém, nesta ordem: a mensagem abrir, um fragmento combinado identificado por loop(2), e a mensagem fechar. O fragmento contém somente a mensagem consultar. Não há expressão booleana adicional, outro fragmento, desvio ou exceção; todas as mensagens são concluídas normalmente.\n\nA sequência completa de mensagens compatível com essa interação é",
+    "alternativas": {
+      "A": "abrir → consultar → fechar.",
+      "B": "abrir → consultar → consultar → fechar.",
+      "C": "abrir → consultar → fechar → consultar.",
+      "D": "abrir → consultar → consultar → consultar → fechar.",
+      "E": "abrir → fechar."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0015",
+    "numero": 3,
+    "versao": "v01",
+    "enunciado": "Um projeto precisa representar três conjuntos de dados:\n\nI. Registros de funcionários com os mesmos campos previamente definidos e tipados: matrícula, data de admissão e salário.\nII. Documentos JSON com chaves e estruturas aninhadas, nos quais diferentes registros podem apresentar conjuntos distintos de atributos, sem um esquema tabular comum previamente imposto.\nIII. Gravações de conversas, consideradas pelo conteúdo de áudio, sem transcrição ou extração de campos de negócio.\n\nQuanto à organização lógica descrita, a classificação dos conjuntos I, II e III é, respectivamente,",
+    "alternativas": {
+      "A": "semiestruturados; estruturados; não estruturados.",
+      "B": "estruturados; não estruturados; semiestruturados.",
+      "C": "não estruturados; semiestruturados; estruturados.",
+      "D": "semiestruturados; não estruturados; estruturados.",
+      "E": "estruturados; semiestruturados; não estruturados."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0016",
+    "numero": 4,
+    "versao": "v01",
+    "enunciado": "Uma equipe registra os seguintes trabalhos sobre uma alteração de software:\n\nI. Um revisor lê o diff, compara a lógica com os requisitos e relaciona comentários a trechos do código. O autor responde aos comentários e registra as correções. Nenhuma execução do programa ocorre nesse trabalho.\nII. Um processo automatizado executa o programa com entradas previamente definidas e compara os resultados obtidos com os esperados.\n\nA caracterização adequada dos trabalhos I e II é, respectivamente,",
+    "alternativas": {
+      "A": "revisão estática de código por pares e teste dinâmico do software.",
+      "B": "teste dinâmico do software e revisão estática de código por pares.",
+      "C": "revisão estática de código por pares e revisão estática dos requisitos.",
+      "D": "teste de carga do software e teste de aceitação do usuário.",
+      "E": "revisão estática dos requisitos e teste de desempenho do software."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0010",
+    "numero": 5,
+    "versao": "v01",
+    "enunciado": "Uma organização pretende integrar a gestão de riscos de TI às decisões de suas áreas, em alinhamento às diretrizes da ISO 31000:2018. A gestão de riscos não deve ficar restrita ao preenchimento de um inventário por especialistas.\n\nO arranjo compatível com essa orientação é aquele em que",
+    "alternativas": {
+      "A": "a unidade especializada recebe autoridade exclusiva sobre todos os riscos das áreas, enquanto os gestores dos processos deixam de participar de seu gerenciamento.",
+      "B": "a auditoria assume as decisões operacionais sobre riscos, enquanto as áreas de negócio recebem apenas os resultados das verificações realizadas anualmente.",
+      "C": "a alta administração explicita seu compromisso, atribui responsabilidades nos níveis apropriados e destina recursos para integrar a gestão de riscos às atividades da organização.",
+      "D": "a elaboração do inventário inicial encerra o trabalho de gestão de riscos, enquanto novos projetos passam a usar esse registro como referência definitiva.",
+      "E": "a obtenção de um certificado de conformidade ISO 31000 constitui a etapa obrigatória que antecede a atribuição de responsabilidades pela gestão de riscos."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0011",
+    "numero": 6,
+    "versao": "v01",
+    "enunciado": "Em um trabalho de arquitetura corporativa orientado pelo TOGAF, foram separados dois conjuntos de atividades:\n\nI. Desenvolver as arquiteturas de negócio, de sistemas de informação e de tecnologia.\nII. Planejar transições, governar a implementação e apoiar a realização da arquitetura.\n\nConsiderando os agrupamentos de fases do Architecture Development Method (ADM), esses conjuntos correspondem, correta e respectivamente, aos grupos",
+    "alternativas": {
+      "A": "E, F e G; B, C e D.",
+      "B": "A, B e C; F, G e H.",
+      "C": "B, C e D; A, B e C.",
+      "D": "F, G e H; E, F e G.",
+      "E": "B, C e D; E, F e G."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0012",
+    "numero": 7,
+    "versao": "v01",
+    "enunciado": "Uma equipe de FinOps calcula o custo médio por requisição das aplicações A e B em um mês. A aplicação A tem custo direto de R$ 8.400,00. Há ainda R$ 3.600,00 de custos compartilhados apenas pelas duas aplicações, a serem distribuídos proporcionalmente ao número de requisições de cada uma.\n\nNesse mês, A processou 60.000 requisições e B, 40.000. Não há outros custos a considerar. Depois do rateio, sem arredondamentos intermediários, o custo médio por requisição de A é",
+    "alternativas": {
+      "A": "R$ 0,1400.",
+      "B": "R$ 0,1760.",
+      "C": "R$ 0,2000.",
+      "D": "R$ 0,1056.",
+      "E": "R$ 0,1700."
+    }
+  },
+  {
+    "id": "BAN-DS-03-0022",
+    "numero": 8,
+    "versao": "v01",
+    "enunciado": "Em Python 3.14, considere o programa, sem entrada externa:\n\ndados = [(\"x\", 2), (\"y\", 5), (\"x\", 7), (\"z\", 0)]\nd = {chave: valor + 1 for chave, valor in dados if valor > 0}\nprint(len(d), d[\"x\"], d[\"y\"])\n\nA saída produzida é",
+    "alternativas": {
+      "A": "2 8 6",
+      "B": "3 8 6",
+      "C": "2 3 6",
+      "D": "2 7 5",
+      "E": "4 8 6"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0023",
+    "numero": 9,
+    "versao": "v01",
+    "enunciado": "Considere o programa Java 21, sem entrada externa:\n\nimport java.util.HashSet;\n\npublic class Exemplo {\n    static final class Chave {\n        final int numero;\n        Chave(int numero) { this.numero = numero; }\n        @Override public boolean equals(Object o) {\n            return o instanceof Chave && numero == ((Chave) o).numero;\n        }\n        @Override public int hashCode() { return numero; }\n    }\n    public static void main(String[] args) {\n        HashSet<Chave> itens = new HashSet<>();\n        itens.add(new Chave(4));\n        itens.add(new Chave(4));\n        itens.add(new Chave(9));\n        System.out.print(itens.size() + \":\" + itens.contains(new Chave(4)));\n    }\n}\n\nA saída produzida é",
+    "alternativas": {
+      "A": "3:false",
+      "B": "3:true",
+      "C": "2:false",
+      "D": "2:true",
+      "E": "1:true"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0024",
+    "numero": 10,
+    "versao": "v01",
+    "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\n\nsealed class Recurso : IDisposable {\n    private readonly string nome;\n    public Recurso(string nome) { this.nome = nome; }\n    public void Dispose() { Console.Write(nome); }\n}\nclass Programa {\n    static int Calcular() {\n        using Recurso a = new Recurso(\"A\");\n        using Recurso b = new Recurso(\"B\");\n        Console.Write(\"X\");\n        return 5;\n    }\n    static void Main() {\n        Console.Write(Calcular());\n    }\n}\n\nAdmitindo que a criação e a liberação dos recursos ocorram normalmente, a saída produzida é",
+    "alternativas": {
+      "A": "XAB5",
+      "B": "X5BA",
+      "C": "XBA5",
+      "D": "5XBA",
+      "E": "X5AB"
+    }
+  }
+]

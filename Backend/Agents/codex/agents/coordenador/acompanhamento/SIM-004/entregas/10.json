@@ -1,0 +1,135 @@
+{
+  "elaborador": "10",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-10-0007",
+      "numero": 38,
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "RFC 2544: throughput medido e percentual de perda de quadros",
+      "versao": "v01",
+      "enunciado": "Em laboratório, um ensaio inspirado na metodologia da RFC 2544 usa quadros de tamanho fixo e testes de 60 segundos, nas mesmas condições. Uma varredura de todas as taxas inteiras de 1000 a 1500 quadros por segundo encontra perda zero até 1340 quadros/s e perda positiva em todas as taxas superiores. No teste de 1500 quadros/s, são enviados 90000 quadros e recebidos 86400.\n\nNa precisão dessa varredura, a maior taxa sem perda identificada e o percentual de perda no teste de 1500 quadros/s são, respectivamente,",
+      "alternativas": {
+        "A": "1340 quadros/s e 4%.",
+        "B": "1440 quadros/s e 4%.",
+        "C": "1500 quadros/s e 4%.",
+        "D": "1340 quadros/s e 96%.",
+        "E": "1340 quadros/s e 0%."
+      },
+      "gabarito": "A",
+      "resolucao": "O throughput medido pela busca de maior taxa sem perda é 1340 quadros/s, na resolução definida para a varredura. No ensaio a 1500 quadros/s, perderam-se 90000−86400=3600 quadros. A perda percentual é 3600/90000×100=4%. O recebimento de 86400/60=1440 quadros/s durante um ensaio com perdas não substitui o critério de taxa oferecida sem perda.",
+      "justificativas": {
+        "A": "Atende: identifica a maior taxa testada sem perda e calcula a perda no ensaio a 1500 quadros/s.",
+        "B": "Não atende:1440 quadros/s é a taxa de recepção no ensaio com perdas; não é a maior taxa oferecida sem perda.",
+        "C": "Não atende:1500 quadros/s teve perda positiva e não satisfaz o critério de throughput sem perda.",
+        "D": "Não atende:96% é a fração recebida, não a fração de quadros perdidos.",
+        "E": "Não atende: a perda zero vale até 1340 quadros/s; o teste a 1500 quadros/s perdeu 3600 quadros."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 2544, Benchmarking Methodology for Network Interconnect Devices",
+          "url": "https://www.rfc-editor.org/rfc/rfc2544.html",
+          "localizador": "Seções 24, 26.1 e 26.3: duração dos ensaios, throughput como maior taxa sem perda identificada e cálculo percentual da perda de quadros. Documento informativo, sem alegação de certificação de ensaio real. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico RFC 2544: throughput medido e percentual de perda de quadros.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-10-0008",
+      "numero": 39,
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "SNMPv3/USM: autenticação e privacidade de mensagens",
+      "versao": "v01",
+      "enunciado": "Uma rede utiliza SNMPv3 com o modelo de segurança USM. O gerente e o agente devem verificar a autenticidade e a integridade das mensagens e impedir que um observador de rede leia o conteúdo protegido da PDU. Exige-se proteção fornecida pelo próprio USM, sem depender de túnel ou canal externo. Os dois extremos suportam os protocolos escolhidos e poderão receber as credenciais apropriadas.\n\nA configuração de nível de segurança que atende ao conjunto desses requisitos é",
+      "alternativas": {
+        "A": "authNoPriv, com credenciais de autenticação e restrição do endereço IP de origem do gerente.",
+        "B": "noAuthNoPriv, com lista de endereços de origem permitidos e limitação das operações de escrita.",
+        "C": "authPriv, com protocolos e credenciais de autenticação e de privacidade compatíveis nos dois extremos.",
+        "D": "authNoPriv, com credenciais de autenticação e política de acesso que permita somente consultas.",
+        "E": "noAuthNoPriv, com alteração periódica da porta de escuta e do identificador do agente."
+      },
+      "gabarito": "C",
+      "resolucao": "No SNMPv3, authPriv combina autenticação e privacidade. No USM, os mecanismos apropriados atendem à autenticação/integridade e à confidencialidade da PDU protegida. authNoPriv não fornece privacidade; noAuthNoPriv não fornece nenhum desses dois serviços criptográficos. ACLs, políticas de operação ou portas não substituem essa proteção da mensagem.",
+      "justificativas": {
+        "A": "Não atende: authNoPriv autentica, mas não cifra o conteúdo protegido da PDU contra observação de rede.",
+        "B": "Não atende: controles de origem e de operação não acrescentam autenticação e privacidade criptográficas a noAuthNoPriv.",
+        "C": "Atende: authPriv fornece os dois serviços, desde que protocolos e credenciais sejam configurados adequadamente.",
+        "D": "Não atende: permitir somente consultas não torna confidenciais os valores transmitidos sem privacidade.",
+        "E": "Não atende: mudar porta ou identificador não transforma noAuthNoPriv em um nível autenticado e privado."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 3411, An Architecture for Describing SNMP Management Frameworks",
+          "url": "https://www.rfc-editor.org/rfc/rfc3411.html",
+          "localizador": "Seção 3.4.3 securityLevel e convenção SnmpSecurityLevel: noAuthNoPriv, authNoPriv e authPriv. Fundamenta necessidade conjunta de autenticação e privacidade. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "IETF — RFC 3414, User-based Security Model for SNMPv3",
+          "url": "https://datatracker.ietf.org/doc/html/rfc3414",
+          "localizador": "Seções 1.2–1.4: serviços de autenticação, integridade e privacidade no USM. Consulta realizada no Datatracker após resposta429 do RFC Editor. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico SNMPv3/USM: autenticação e privacidade de mensagens.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

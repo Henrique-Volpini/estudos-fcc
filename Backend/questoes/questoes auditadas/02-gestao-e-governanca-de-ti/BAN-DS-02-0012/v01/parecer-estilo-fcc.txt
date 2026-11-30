@@ -1,0 +1,47 @@
+Simulado: SIM-004
+Questão: BAN-DS-02-0012
+Versão examinada: v01
+Responsável: /root/s4_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação editorial de conformidade em ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0012/controle.txt — identificação e versão completa.
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0012/v01/questao.txt — texto público v01 cotejado ao lote recebido.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/publico-lote-a-estilo.json — primeira leitura sem gabarito.
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0012/v01/gabarito-comentado.txt — apenas referências reais de estilo, após a primeira leitura.
+- Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt; Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt — exemplos FCC identificados abaixo e efetivamente lidos.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json — identificação e origem das cópias.
+- Regras gerais de auditoria, modelo de parecer e perfil ESTILO_FCC em Backend/Agents/codex/agents/.
+
+PRIMEIRA LEITURA SEM GABARITO
+Cenário financeiro de TI com custos e regra de rateio explícitos, pedindo custo unitário. Cinco valores monetários na mesma precisão e unidade; construção quantitativa objetiva.
+Observação registrada antes da leitura de referências/comentários: auditoria/v01/primeiras-observacoes-estilo.json, ID BAN-DS-02-0012.
+
+CRITÉRIOS EXAMINADOS
+- Ordem de leitura: atendida; observação individual registrada antes de acessar referências do elaborador.
+- Identidade, origem e leitura dos exemplos FCC: atendidas; dados verificáveis e características abaixo, com limites da amostra reconhecidos.
+- Comando e estrutura do enunciado: atendidos. A18 doTRF4 apresenta problema quantitativo com hipóteses e cinco números; a57 doTRT4 também oferece comando de valor em contexto técnico. O novo item aplica o formato ao rateio e custo unitário de TI, sem usar as máquinas ou dados da referência.
+- Cenário e vocabulário: atendidos. Custos, volumes e regra proporcional estão explicitados; a unidade de custo pedida é delimitada no comando.
+- Construção das alternativas: atendida. Cinco valores monetários com a mesma quantidade de casas e a mesma unidade; a referência antiga sustenta somente o formato quantitativo.
+- Formato de código, dados e itens numerados quando aplicável: atendido, conforme análise individual; não se impõe a reprodução exata do formato de um exemplo.
+- Coerência da aplicação e autoria: atendidas; há dados e condições autorais, sem mera troca de nomes ou números de uma referência.
+- Limites editoriais: reconhecidos; não se infere frequência ou dificuldade estatística, não se impõe comprimento fixo nem se certifica conteúdo. Item não pertencente a inglês técnico; comparação específica de idioma não se aplica.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+- FCC, TRF da 4ª Região, Analista Judiciário — Área Apoio Especializado — Informática, 2007, caderno Cargo I, Tipo001, MODELO, questão 18, página: 4. Problema quantitativo de máquinas e produção com condições explícitas, comando de um valor e cinco alternativas numéricas. Fonte efetivamente lida: Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt e origem verificável https://www.trf4.jus.br/trf4/upload/arquivos/conc_servidores/gabaritos/Prova-I-Tipo-001.pdf.
+- FCC, TRT da 4ª Região, Analista Judiciário — Tecnologia da Informação, 2022, caderno A14, Tipo001, questão 57, página: 13. Cenário ICMP com comando de determinação de valor e cinco alternativas numéricas curtas. Fonte efetivamente lida: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt e origem verificável https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+Limites: TRT4/2022 é cópia secundária registrada; TRF4/2007, quando usada, é cópia disponibilizada pelo órgão e de época anterior. A amostra sustenta os traços editoriais descritos, não incidência, integridade de um download direto da FCC, atualização técnica nem correção da resposta autoral.
+Observação de localização: Nenhuma observação adicional de localização.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva em ESTILO_FCC. A fundamentação técnica pertence ao elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC porque todos os critérios editoriais pertinentes foram examinados e a comparação individual sustenta a construção da questão sem defeito impeditivo. Não há aprovação em nome dos outros perfis nem certificação técnica do gabarito.

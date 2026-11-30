@@ -1,0 +1,360 @@
+{
+  "simulado": "SIM-004",
+  "responsavel": "/root/s4_aud_redacao",
+  "perfil": "REDACAO_E_CONFORMIDADE",
+  "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+  "data": "2026-11-30",
+  "declaracao": "Observações registradas após ler os cinco lotes públicos, antes de consultar letra, resolução, comentários ou fontes dos elaboradores. Não constituem aprovação formal final.",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0013",
+      "numero": 1,
+      "versao": "v01",
+      "observacao": "Os dois modelos, os valores de cancelActivity e o instante solicitado estão separados; as opções descrevem os dois efeitos pedidos sem referência ambígua.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-01-0014",
+      "numero": 2,
+      "versao": "v01",
+      "observacao": "A ordem abrir/fragmento/fechar e a ausência de desvios estão expressas; todas as opções são sequências completas do mesmo tipo.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-01-0015",
+      "numero": 3,
+      "versao": "v01",
+      "observacao": "Os conjuntos I–III estão numerados, com critérios de organização próprios; as cinco classificações respondem na mesma ordem.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-01-0016",
+      "numero": 4,
+      "versao": "v01",
+      "observacao": "Os trabalhos I e II distinguem leitura de diff e execução; o comando solicita duas caracterizações, com opções paralelas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-02-0010",
+      "numero": 5,
+      "versao": "v01",
+      "observacao": "O objetivo de integração à organização está expresso, e todas as alternativas completam gramaticalmente o comando em que.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-02-0011",
+      "numero": 6,
+      "versao": "v01",
+      "observacao": "Os conjuntos I e II e os grupos de fases são identificados; respectivamente remete sem dúvida à ordem dos dois conjuntos.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-02-0012",
+      "numero": 7,
+      "versao": "v01",
+      "observacao": "Custos diretos, compartilhamento restrito a A/B, base de rateio e arredondamento estão delimitados; o comando pede uma única medida monetária.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0022",
+      "numero": 8,
+      "versao": "v01",
+      "observacao": "O programa e os literais estão legíveis, a versão é declarada e todas as opções têm três campos de saída comparáveis.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0023",
+      "numero": 9,
+      "versao": "v01",
+      "observacao": "A classe e o main estão completos para a leitura da tarefa; as cinco opções apresentam a mesma forma tamanho:booleano.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0024",
+      "numero": 10,
+      "versao": "v01",
+      "observacao": "A declaração do ambiente, a liberação normal e o ponto de observação da saída estão claros; opções são cadeias homogêneas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0025",
+      "numero": 11,
+      "versao": "v01",
+      "observacao": "O literal com escape e os formatos de saída estão preservados; o comando pede uma saída, e as cinco opções são pares do mesmo tipo.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0026",
+      "numero": 12,
+      "versao": "v01",
+      "observacao": "Os parâmetros, a chamada e a concatenação de saída estão identificados; as alternativas apresentam três valores na mesma ordem.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0027",
+      "numero": 13,
+      "versao": "v01",
+      "observacao": "Given, When e resultado de negócio estão identificados; as cinco propostas têm forma de Then e respondem ao mesmo pedido.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0028",
+      "numero": 14,
+      "versao": "v01",
+      "observacao": "O contrato ainda não confirmado e o requisito de evidência independente estão explícitos; alternativas iniciam ações comparáveis.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-04-0019",
+      "numero": 15,
+      "versao": "v01",
+      "observacao": "A tabela possui cabeçalho e linhas legíveis, e a consulta define a ordem observada; as opções são cinco sequências com o mesmo tamanho.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-04-0020",
+      "numero": 16,
+      "versao": "v01",
+      "observacao": "As duas origens e as consultas I/II estão separadas; a palavra respectivamente fixa a correspondência dos pares numéricos.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-04-0021",
+      "numero": 17,
+      "versao": "v01",
+      "observacao": "Os sete passos distinguem sessões, confirmações e nova transação; o comando indica exatamente os três passos de leitura a considerar.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-04-0022",
+      "numero": 18,
+      "versao": "v01",
+      "observacao": "A definição da tabela e a execução isolada de cada alternativa estão expressas; cinco comandos SQL completos respondem à mesma pergunta.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-04-0023",
+      "numero": 19,
+      "versao": "v01",
+      "observacao": "Dados da tabela, ambiente e bloco PL/SQL estão legíveis; o comando pede apenas o valor numérico exibido.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-04-0024",
+      "numero": 20,
+      "versao": "v01",
+      "observacao": "A hierarquia e a ordem expandir/retornar estão identificadas; as exclusões de outras operações tornam o comando conceitual claro.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-05-0016",
+      "numero": 21,
+      "versao": "v01",
+      "observacao": "O trecho TypeScript e as condições de emissão/execução estão separados; as opções são frases completas sobre compilação e comportamento.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-05-0017",
+      "numero": 22,
+      "versao": "v01",
+      "observacao": "Montagem, commits, desmontagem e conclusão prévia dos efeitos estão explicitados; as cinco opções são sequências do mesmo registro.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-05-0018",
+      "numero": 23,
+      "versao": "v01",
+      "observacao": "Dimensões, eixos e origem das coordenadas são identificados; cada opção apresenta os três topos e a esquerda comum solicitados.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-05-0019",
+      "numero": 24,
+      "versao": "v01",
+      "observacao": "O contrato do cursor e a ausência de snapshot são dados públicos; inserções e ordem temporal estão delimitadas, com opções de pares de IDs.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-05-0020",
+      "numero": 25,
+      "versao": "v01",
+      "observacao": "Leitura anterior, alteração concorrente e PUT condicionado estão separados; as opções combinam código de resposta e efeito sobre a alteração.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-06-0013",
+      "numero": 26,
+      "versao": "v01",
+      "observacao": "As instâncias e as duas noções de comparação estão nominadas; as alternativas mantêm a ordem a/b, a/c e p1/p2.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-06-0014",
+      "numero": 27,
+      "versao": "v01",
+      "observacao": "As exigências de sessão no servidor e atendimento por qualquer instância estão claras; as cinco opções propõem organizações completas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-06-0015",
+      "numero": 28,
+      "versao": "v01",
+      "observacao": "As necessidades dos três serviços e as duas instâncias de Auditoria estão distinguidas; o comportamento do intermediário delimita a tarefa.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-06-0016",
+      "numero": 29,
+      "versao": "v01",
+      "observacao": "O orçamento, reservas, espera entre tentativas e inclusão da primeira tentativa estão explicitados; o comando pede quantidade máxima.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-07-0010",
+      "numero": 30,
+      "versao": "v01",
+      "observacao": "D1, D2, tag e identidade do conteúdo homologado estão identificados; todas as opções completam o verbo deve com ações de publicação.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-07-0011",
+      "numero": 31,
+      "versao": "v01",
+      "observacao": "Os quatro jobs e a alteração restrita a needs estão identificados; cinco configurações do mesmo campo respondem à tarefa.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-07-0012",
+      "numero": 32,
+      "versao": "v01",
+      "observacao": "Capacidade ainda disponível e requisitos do novo Pod estão separados; o comando limita a análise aos dois recursos apresentados.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-08-0007",
+      "numero": 33,
+      "versao": "v01",
+      "observacao": "Os descritores iniciais, o programa e as duas execuções independentes são identificados; as opções mantêm a ordem I/II e os destinos das linhas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-08-0008",
+      "numero": 34,
+      "versao": "v01",
+      "observacao": "A tabela de tradução possui rótulos de página e quadro, unidade de byte e origem dos quadros; pede-se um endereço físico decimal.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-09-0010",
+      "numero": 35,
+      "versao": "v01",
+      "observacao": "Dados, cabeçalho, MTU, DF e condição do último fragmento estão apresentados; as opções têm quatro parcelas correspondentes ao comando.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-09-0011",
+      "numero": 36,
+      "versao": "v01",
+      "observacao": "O cenário distingue estações, canal e PPDU; as opções são descrições completas de mecanismos, sem frase truncada.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-09-0012",
+      "numero": 37,
+      "versao": "v01",
+      "observacao": "A orientação topo/fundo e a tabela de encaminhamento estão legíveis; cada opção informa pilha e interface no formato solicitado.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-10-0007",
+      "numero": 38,
+      "versao": "v01",
+      "observacao": "Duração, precisão da varredura e contagens do ensaio estão explícitas; cada opção contém taxa e percentual na ordem pedida.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-10-0008",
+      "numero": 39,
+      "versao": "v01",
+      "observacao": "Autenticidade, integridade e leitura da PDU são requisitos identificáveis; as opções descrevem configurações de nível e credenciais.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-11-0013",
+      "numero": 40,
+      "versao": "v01",
+      "observacao": "Conjunto permitido de servidores e conexões internas indevidas estão delimitados; o comando solicita controles sobre destinos, e as opções são ações completas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-11-0014",
+      "numero": 41,
+      "versao": "v01",
+      "observacao": "Aplicativo, código, método S256 e etapa de troca são distinguidos; os nomes code_verifier/code_challenge são preservados nas opções.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-11-0015",
+      "numero": 42,
+      "versao": "v01",
+      "observacao": "O destinatário e o objetivo de confidencialidade estão explícitos; as opções descrevem sequências para arquivo e chave, sem agente pronominal indefinido.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-11-0016",
+      "numero": 43,
+      "versao": "v01",
+      "observacao": "Atividades de correlação e isolamento estão separadas; SOC, SIEM e EDR aparecem como agentes/recursos nominados em todas as opções.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-12-0007",
+      "numero": 44,
+      "versao": "v01",
+      "observacao": "Horários, transações recuperadas e limites dos objetivos estão identificados; cada alternativa contém medidas e conclusão correspondentes.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-12-0008",
+      "numero": 45,
+      "versao": "v01",
+      "observacao": "As interfaces I–III estão numeradas e a exclusão de gateways delimita a leitura; as alternativas são classificações na mesma ordem.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-13-0004",
+      "numero": 46,
+      "versao": "v01",
+      "observacao": "Réplicas, limites inteiros e instante sem Pods em terminação estão explícitos; o comando delimita a condição enquanto o novo Pod não está disponível.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-14-0004",
+      "numero": 47,
+      "versao": "v01",
+      "observacao": "Domínio inteiro, partições e regra de dois valores estão expressos; o comando pede conjunto mínimo para duas fronteiras, e todos os conjuntos têm quatro valores.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-15-0004",
+      "numero": 48,
+      "versao": "v01",
+      "observacao": "Os quatro achados estão numerados e tratados como independentes; o comando pede quatro dimensões na ordem I–IV.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-16-0007",
+      "numero": 49,
+      "versao": "v01",
+      "observacao": "O texto inglês está completo e o comando delimita a relação de contraste iniciada por Although; as alternativas são pares de fatos do texto.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-16-0008",
+      "numero": 50,
+      "versao": "v01",
+      "observacao": "O texto inglês identifica relatório e checklist em frases separadas; o comando e as alternativas preservam a ordem dos dois agentes solicitados.",
+      "achadoImpeditivoInicial": null
+    }
+  ]
+}

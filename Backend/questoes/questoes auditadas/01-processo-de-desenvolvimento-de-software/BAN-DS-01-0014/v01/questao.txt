@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0014
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: UML 2.5: interação em diagrama de sequência e fragmento loop
+
+ENUNCIADO
+Em um diagrama de sequência UML 2.5, uma interação contém, nesta ordem: a mensagem abrir, um fragmento combinado identificado por loop(2), e a mensagem fechar. O fragmento contém somente a mensagem consultar. Não há expressão booleana adicional, outro fragmento, desvio ou exceção; todas as mensagens são concluídas normalmente.
+
+A sequência completa de mensagens compatível com essa interação é
+
+A) abrir → consultar → fechar.
+B) abrir → consultar → consultar → fechar.
+C) abrir → consultar → fechar → consultar.
+D) abrir → consultar → consultar → consultar → fechar.
+E) abrir → fechar.

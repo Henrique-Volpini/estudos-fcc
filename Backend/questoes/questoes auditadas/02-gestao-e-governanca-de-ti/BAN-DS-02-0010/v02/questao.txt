@@ -1,0 +1,15 @@
+ID: BAN-DS-02-0010
+Versão: v02
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: ISO 31000:2018: integração da gestão de riscos à governança, responsabilidades e recursos
+
+ENUNCIADO
+Uma organização pretende integrar a gestão de riscos de TI às decisões de suas áreas, em alinhamento às diretrizes da ISO 31000:2018. A gestão de riscos não deve ficar restrita ao preenchimento de um inventário por especialistas.
+
+O arranjo compatível com essa orientação é aquele em que
+
+A) a unidade especializada recebe autoridade exclusiva sobre todos os riscos das áreas, enquanto os gestores dos processos deixam de participar de seu gerenciamento.
+B) a auditoria assume as decisões operacionais sobre riscos, enquanto as áreas de negócio recebem apenas os resultados das verificações realizadas anualmente.
+C) a alta administração explicita seu compromisso, atribui responsabilidades nos níveis apropriados e destina recursos para integrar a gestão de riscos às atividades da organização.
+D) a elaboração do inventário inicial encerra o trabalho de gestão de riscos, enquanto novos projetos passam a usar esse registro como referência definitiva.
+E) a obtenção de um certificado de conformidade ISO 31000 constitui a etapa obrigatória que antecede a atribuição de responsabilidades pela gestão de riscos.

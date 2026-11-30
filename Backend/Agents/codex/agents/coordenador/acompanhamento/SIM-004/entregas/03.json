@@ -1,0 +1,452 @@
+{
+  "elaborador": "03",
+  "responsavel": "/root/s4_elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-03-0022",
+      "numero": 8,
+      "materia": "Programação",
+      "topico": "Python 3: compreensão de dicionários e chaves repetidas",
+      "versao": "v02",
+      "enunciado": "Em Python 3.14, considere o programa, sem entrada externa:\n\ndados = [(\"x\", 2), (\"y\", 5), (\"x\", 7), (\"z\", 0)]\nd = {chave: valor + 1 for chave, valor in dados if valor > 0}\nprint(len(d), d[\"x\"], d[\"y\"])\n\nA saída produzida é",
+      "alternativas": {
+        "A": "2 8 6",
+        "B": "3 8 6",
+        "C": "2 3 6",
+        "D": "2 7 5",
+        "E": "4 8 6"
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: há duas chaves distintas após o filtro, x tem o último valor associado,8, e y tem 6.",
+        "B": "Não atende: conta três pares positivos como três chaves distintas, mas as duas ocorrências de x ocupam uma única entrada.",
+        "C": "Não atende: conserva o primeiro valor de x,3; em uma compreensão de dicionário, o valor posterior para a mesma chave prevalece.",
+        "D": "Não atende: ignora a transformação valor+1 e apresenta os valores originais 7 e 5.",
+        "E": "Não atende: usa o número de registros de entrada como tamanho do dicionário, ignorando o filtro e a substituição da chave repetida."
+      },
+      "resolucao": "O filtro mantém os três pares com valores positivos e descarta (\"z\",0). A primeira ocorrência de x insere o valor 3, e y recebe 6. A segunda ocorrência de x substitui o valor anteriormente associado a essa chave por 8. O dicionário final tem as chaves x e y, com valores 8 e 6. Assim, len(d)=2 e a saída é 2 8 6. A ordem de iteração do dicionário não interfere, pois os acessos são feitos explicitamente pelas chaves.",
+      "fontes": [
+        {
+          "titulo": "Python Software Foundation — Python 3.14 Language Reference, Expressions",
+          "url": "https://docs.python.org/3.14/reference/expressions.html#dictionary-displays",
+          "localizador": "Seções Displays for lists, sets and dictionaries e Dictionary displays: cláusulas for/if e prevalência do último valor em chaves repetidas. A documentação consultada se identifica como Python 3.14.10. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento completo e alternativas textuais que representam resultados possíveis da transformação de dados; aqui a execução é determinada pela semântica da compreensão. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Execução real complementar: CPython 3.14.10, Windows, sem entrada externa, com exatamente as três instruções do enunciado; saída observada: 2 8 6. Conferidas documentalmente as regras e analiticamente os cinco resultados propostos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento completo e alternativas textuais que representam resultados possíveis da transformação de dados; aqui a execução é determinada pela semântica da compreensão.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0023",
+      "numero": 9,
+      "materia": "Programação",
+      "topico": "Java: contrato equals/hashCode e uso de HashSet em condições definidas",
+      "versao": "v02",
+      "enunciado": "Considere o programa Java 21, sem entrada externa:\n\nimport java.util.HashSet;\n\npublic class Exemplo {\n    static final class Chave {\n        final int numero;\n        Chave(int numero) { this.numero = numero; }\n        @Override public boolean equals(Object o) {\n            return o instanceof Chave && numero == ((Chave) o).numero;\n        }\n        @Override public int hashCode() { return numero; }\n    }\n    public static void main(String[] args) {\n        HashSet<Chave> itens = new HashSet<>();\n        itens.add(new Chave(4));\n        itens.add(new Chave(4));\n        itens.add(new Chave(9));\n        System.out.print(itens.size() + \":\" + itens.contains(new Chave(4)));\n    }\n}\n\nA saída produzida é",
+      "alternativas": {
+        "A": "3:false",
+        "B": "3:true",
+        "C": "2:false",
+        "D": "2:true",
+        "E": "1:true"
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: supõe que as três construções de objetos produzam três entradas e que contains dependa da identidade da referência, ignorando equals.",
+        "B": "Não atende: contains realmente encontra uma chave igual a 4, mas o conjunto elimina a duplicidade lógica das duas primeiras inserções e tem tamanho 2.",
+        "C": "Não atende: o tamanho 2 está adequado, mas uma nova instância pode ser encontrada quando é igual, por equals, à instância já armazenada.",
+        "D": "Atende: há duas chaves logicamente distintas e a consulta por uma instância igual à chave 4 retorna true.",
+        "E": "Não atende: numero=9 não é igual a numero=4; o conjunto conserva duas classes de igualdade, e não apenas uma."
+      },
+      "resolucao": "As duas instâncias construídas com numero=4 são iguais segundo equals e retornam o mesmo hashCode. A segunda inserção não cria outra entrada no HashSet. A instância com numero=9 é distinta e adiciona a segunda entrada. O novo objeto criado na consulta contains também é igual à chave 4 já presente. Como numero é final e não sofre alteração, a coleção permanece consistente com esses valores. O resultado é 2:true; não é necessário supor qualquer ordem de iteração do conjunto.",
+      "fontes": [
+        {
+          "titulo": "Oracle — Java SE 21 API, java.util.HashSet",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/HashSet.html",
+          "localizador": "Métodos add, contains e size: presença definida pela igualdade dos elementos; uma inserção de elemento já presente não altera o conjunto. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Oracle — Java SE 21 API, java.lang.Object",
+          "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html",
+          "localizador": "Contratos de equals e hashCode, especialmente igualdade de objetos implicando igualdade dos códigos hash. No exemplo, os dois métodos são sobrescritos de modo coerente. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; definição de classes, interfaces, métodos e atributos; sobrecarga e sobrescrita de métodos; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Enunciado com material de linguagem completo e cinco representações alternativas de um resultado; a comparação é editorial, sem equiparar a referência XML/JSON à semântica de Java. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Enunciado com material de linguagem completo e cinco representações alternativas de um resultado; a comparação é editorial, sem equiparar a referência XML/JSON à semântica de Java.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0024",
+      "numero": 10,
+      "materia": "Programação",
+      "topico": "C#/.NET: using, IDisposable e liberação de recursos",
+      "versao": "v02",
+      "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\n\nsealed class Recurso : IDisposable {\n    private readonly string nome;\n    public Recurso(string nome) { this.nome = nome; }\n    public void Dispose() { Console.Write(nome); }\n}\nclass Programa {\n    static int Calcular() {\n        using Recurso a = new Recurso(\"A\");\n        using Recurso b = new Recurso(\"B\");\n        Console.Write(\"X\");\n        return 5;\n    }\n    static void Main() {\n        Console.Write(Calcular());\n    }\n}\n\nAdmitindo que a criação e a liberação dos recursos ocorram normalmente, a saída produzida é",
+      "alternativas": {
+        "A": "XAB5",
+        "B": "X5BA",
+        "C": "XBA5",
+        "D": "5XBA",
+        "E": "X5AB"
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: usa a ordem de aquisição A/B para a liberação, mas recursos de declarações using no mesmo escopo são liberados em ordem inversa.",
+        "B": "Não atende: antecipa a impressão do retorno 5 para antes da liberação, embora Calcular só retorne ao chamador depois de executar Dispose.",
+        "C": "Atende: X vem do corpo de Calcular, B/A da liberação inversa e 5 do Console.Write do chamador após o retorno.",
+        "D": "Não atende: imprime 5 antes de executar o corpo que o calcula; os argumentos de Console.Write são avaliados antes da própria escrita.",
+        "E": "Não atende: combina a impressão antecipada do retorno com liberação em ordem de aquisição; ambas diferem do fluxo das declarações using."
+      },
+      "resolucao": "Calcular escreve X e prepara o retorno 5. As declarações using liberam os recursos ao sair do escopo, na ordem inversa à aquisição: primeiro b escreve B e depois a escreve A. Isso acontece antes de Calcular retornar efetivamente ao chamador. Somente então o Console.Write de Main recebe 5 e o escreve. A concatenação observada é XBA5. O retorno antecipado não dispensa Dispose nem faz a impressão do chamador ocorrer antes da liberação.",
+      "fontes": [
+        {
+          "titulo": "Microsoft Learn — using statement and declaration, C# language reference",
+          "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using",
+          "localizador": "Trechos sobre using declaration ao fim do escopo, ordem inversa de liberação e garantia de Dispose antes de um return efetivamente devolver o controle. O exemplo usa recursos de linguagem disponíveis em C# 12/.NET 8; a página de referência é atualizada para a linguagem corrente. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — arcabouço de desenvolvimento .NET; definição de classes, interfaces, métodos e atributos; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento de linguagem legível seguido de cinco alternativas de representação; aplicado à ordem de eventos que compõe uma saída, sem copiar código da referência. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento de linguagem legível seguido de cinco alternativas de representação; aplicado à ordem de eventos que compõe uma saída, sem copiar código da referência.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0025",
+      "numero": 11,
+      "materia": "Programação",
+      "topico": "C: strings, terminador nulo, sizeof e strlen",
+      "versao": "v02",
+      "enunciado": "Considere o programa C11, sem entrada externa:\n\n#include <stdio.h>\n#include <string.h>\n\nint main(void) {\n    char texto[] = \"AB\\0CD\";\n    printf(\"%zu:%zu\", sizeof texto, strlen(texto));\n    return 0;\n}\n\nA saída produzida é",
+      "alternativas": {
+        "A": "5:4",
+        "B": "6:5",
+        "C": "5:2",
+        "D": "6:4",
+        "E": "6:2"
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: desconsidera o terminador final na dimensão do vetor e conta os quatro caracteres visíveis como comprimento, atravessando o primeiro nulo.",
+        "B": "Não atende: a dimensão 6 está adequada, mas strlen não retorna 5; sua contagem para ao encontrar o nulo interno após B.",
+        "C": "Não atende: o comprimento 2 está adequado, mas o vetor tem seis posições por incluir tanto o nulo explícito quanto o terminador final.",
+        "D": "Não atende: sizeof produz 6, porém strlen não ignora o nulo explícito para contar C e D.",
+        "E": "Atende: distingue o armazenamento total de seis caracteres do comprimento da string até seu primeiro nulo, igual a dois."
+      },
+      "resolucao": "A inicialização forma um vetor de seis elementos char: A, B, o nulo explícito, C, D e o nulo final acrescentado ao literal. sizeof texto mede o vetor inteiro, portanto retorna 6. strlen percorre a string somente até o primeiro nulo e conta A e B, retornando 2. O nulo interno não reduz a dimensão do vetor. Os dois resultados têm tipo size_t e são impressos adequadamente com %zu.",
+      "fontes": [
+        {
+          "titulo": "ISO/IEC JTC1/SC22/WG14 — N1570, Committee Draft de 12/04/2011, base pública de C11",
+          "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+          "localizador": "Seções 6.4.5§6 (nulo final do literal),6.5.3.4§4 (sizeof de vetor/char) e 7.24.6.3 (strlen até o nulo). Documento consultado é o rascunho de comitê N1570, não uma alegação de acesso ao exemplar comercial do padrão. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; variáveis, literais e strings; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Fragmento completo e cinco resultados de interpretação como alternativas; aplicado ao contraste entre dois valores produzidos por operações da linguagem. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento completo e cinco resultados de interpretação como alternativas; aplicado ao contraste entre dois valores produzidos por operações da linguagem.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0026",
+      "numero": 12,
+      "materia": "Programação",
+      "topico": "PHP 8: passagem por valor e por referência de parâmetros escalares",
+      "versao": "v02",
+      "enunciado": "Em PHP 8.2, considere o código:\n\n<?php\nfunction alterar($a, &$b) {\n    $a += 4;\n    $b = $a + $b;\n    return $a;\n}\n$x = 3;\n$y = 2;\n$z = alterar($x, $y);\necho $x . \":\" . $y . \":\" . $z;\n?>\n\nO texto exibido é",
+      "alternativas": {
+        "A": "7:9:7",
+        "B": "3:9:7",
+        "C": "3:2:7",
+        "D": "7:5:7",
+        "E": "3:5:7"
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: modifica x como se a tivesse sido declarado por referência; a definição só aplica & a b.",
+        "B": "Atende: conserva x, altera y pela referência b e recebe em z o valor final do parâmetro local a.",
+        "C": "Não atende: conserva y como se b também fosse passado apenas por valor, ignorando o & de sua declaração.",
+        "D": "Não atende: altera indevidamente x e usa o valor antigo de a no cálculo de b, embora a já tenha recebido o acréscimo 4.",
+        "E": "Não atende: mantém x corretamente, mas soma 3+2 para y; a instrução de acréscimo já transformou a em 7 antes da soma."
+      },
+      "resolucao": "O parâmetro a recebe o valor 3 por cópia, e o parâmetro b referencia y, inicialmente 2. Dentro da função, a passa a 7. A atribuição seguinte calcula 7+2=9 e grava esse valor em b, portanto em y. A função retorna 7 para z. A variável x não é alterada, pois a não é um parâmetro por referência. Ao final, x=3, y=9 e z=7.",
+      "fontes": [
+        {
+          "titulo": "PHP Manual — Function parameters and arguments",
+          "url": "https://www.php.net/manual/en/functions.arguments.php",
+          "localizador": "Seção Passing arguments by reference: passagem por valor como padrão e & na definição de parâmetro para modificar a variável do chamador. O exemplo não envolve objetos nem aliases entre os argumentos. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; definição de classes, interfaces, métodos e atributos; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 43, página 10. Trecho de linguagem fornecido integralmente e cinco representações alternativas de resultado; aplicação autoral à passagem de argumentos e à ordem das atribuições. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Trecho de linguagem fornecido integralmente e cinco representações alternativas de resultado; aplicação autoral à passagem de argumentos e à ordem das atribuições.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0027",
+      "numero": 13,
+      "materia": "Programação",
+      "topico": "BDD: cenário Given/When/Then orientado a comportamento",
+      "versao": "v02",
+      "enunciado": "Uma equipe descreve, em um cenário BDD com Gherkin, a aplicação de um cupom de 10% a um pedido elegível de R$ 80,00. O Given estabelece o pedido e o cupom; o When descreve a solicitação de cálculo do total pelo cliente.\n\nPara o Then expressar o resultado de negócio esperado desse cenário, a formulação mais adequada é",
+      "alternativas": {
+        "A": "Then existe uma linha com valor 72 na tabela interna desconto_execucao.",
+        "B": "Then o método privado calcularCupom foi chamado uma vez pela classe Pedido.",
+        "C": "Then a variável temporária total recebeu 72 dentro da implementação do serviço.",
+        "D": "Then o sistema informa ao cliente que o total do pedido é R$ 72,00.",
+        "E": "Then a instrução UPDATE foi executada na tabela de totais intermediários."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: verifica um detalhe de armazenamento interno e não a saída observável do cálculo para o cliente.",
+        "B": "Não atende: estabelece uma interação entre componentes internos; essa chamada pode ocorrer mesmo que o resultado externo apresentado esteja incorreto.",
+        "C": "Não atende: vincula a expectativa ao nome e ao valor de uma variável temporária, em lugar do comportamento observável do serviço.",
+        "D": "Atende: descreve o resultado de negócio que o cliente pode observar, com o valor obtido a partir do pedido e do cupom declarados.",
+        "E": "Não atende: afirma a execução de uma operação interna de banco, sem estabelecer o total efetivamente informado ao cliente."
+      },
+      "resolucao": "Em Gherkin, Given descreve o contexto inicial, When representa o evento e Then expressa o resultado esperado e observável para o usuário ou sistema externo. O desconto é 80×10%=8 reais e o total é 72 reais. Informar esse total ao cliente expressa o comportamento de negócio. Linhas internas, variáveis, chamadas privadas e instruções SQL acoplam a expectativa à implementação e, por si, não demonstram que o resultado foi disponibilizado ao cliente.",
+      "fontes": [
+        {
+          "titulo": "Cucumber — Gherkin Reference",
+          "url": "https://cucumber.io/docs/gherkin/reference/",
+          "localizador": "Seções Example, Given, When e Then: contexto, evento e resultado esperado; Then deve verificar saída observável para usuário ou sistema externo, sem expor detalhes internos nas etapas de negócio. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — TDD e BDD; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Situação técnica e cinco alternativas que completam o comando com ações comparáveis; cada opção é apresentada como uma cláusula Then completa. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Situação técnica e cinco alternativas que completam o comando com ações comparáveis; cada opção é apresentada como uma cláusula Then completa.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0028",
+      "numero": 14,
+      "materia": "Programação",
+      "topico": "Uso responsável de assistentes de código: revisão de sugestão e evidências de validação",
+      "versao": "v02",
+      "enunciado": "Um assistente de código propôs uma alteração para uma biblioteca usada pela equipe. O trecho tem boa aparência e o assistente também forneceu uma explicação de seu funcionamento. A equipe conhece os requisitos de negócio e a versão da biblioteca efetivamente instalada, mas ainda não confirmou se a sugestão atende a esse contrato.\n\nAntes da integração, a proposta que fornece evidência independente da sugestão é",
+      "alternativas": {
+        "A": "conferir o contrato na documentação da versão utilizada e testar o trecho com resultados esperados derivados dos requisitos da aplicação.",
+        "B": "executar testes cujos resultados esperados tenham sido copiados das próprias saídas do trecho sugerido, usando a coincidência como confirmação das regras de negócio.",
+        "C": "verificar formatação e compilação do trecho, usando a aprovação dessas duas checagens como prova de atendimento dos requisitos de negócio.",
+        "D": "confirmar a existência das chamadas na documentação de outra versão da biblioteca e tratar a semelhança dos nomes como confirmação da versão instalada.",
+        "E": "obter do mesmo assistente uma segunda explicação da sugestão e tratar a concordância entre as duas explicações como confirmação independente do contrato."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: utiliza duas referências externas à sugestão — o contrato da versão utilizada e os requisitos que determinam os resultados esperados.",
+        "B": "Não atende: adota a própria saída como referência de correção; um defeito reproduzido no valor esperado produziria um teste circular.",
+        "C": "Não atende: sintaxe e estilo podem estar adequados mesmo quando a implementação calcula ou produz resultados incompatíveis com as regras de negócio.",
+        "D": "Não atende: uma API pode mudar entre versões; existência em outra edição da biblioteca não confirma o contrato da versão instalada.",
+        "E": "Não atende: repetir uma explicação pelo mesmo gerador não cria uma referência independente para confirmar o contrato ou o comportamento."
+      },
+      "resolucao": "A sugestão e sua explicação não constituem, isoladamente, confirmação do contrato da biblioteca nem dos requisitos da aplicação. Uma revisão responsável compara as chamadas com documentação pertinente à versão em uso e verifica o comportamento com expectativas obtidas dos requisitos, e não do próprio código a validar. Compilar e formatar são verificações úteis, mas não demonstram atendimento semântico. O modelo pode repetir uma mesma suposição incorreta em várias respostas.",
+      "fontes": [
+        {
+          "titulo": "GitHub Docs — Responsible use: Application card for Copilot inline suggestions",
+          "url": "https://docs.github.com/en/copilot/responsible-use/inline-suggestions",
+          "localizador": "Seções Human oversight e Best practices: revisar, testar e validar sugestões, conferir expectativas e requisitos e evitar confiança excessiva. O produto é referência de prática de uso responsável, não exigência do edital nem sistema de certificação da resposta. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — uso responsável de assistentes de código baseados em inteligência artificial. Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, questão 32, página 8. Cenário profissional e cinco propostas de conduta completa vinculadas à mesma necessidade; os distratores diferem pela evidência de validação adotada, não por formatação. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Cenário profissional e cinco propostas de conduta completa vinculadas à mesma necessidade; os distratores diferem pela evidência de validação adotada, não por formatação.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    }
+  ]
+}

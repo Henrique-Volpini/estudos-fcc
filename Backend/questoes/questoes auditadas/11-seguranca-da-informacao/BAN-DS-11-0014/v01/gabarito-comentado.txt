@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0014
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+O aplicativo mantém o code_verifier e envia seu code_challenge S256 na autorização. Na troca, apresenta o verifier. O servidor calcula BASE64URL-ENCODE(SHA256(ASCII(code_verifier))) e compara com o challenge associado ao código. A posse do código, isoladamente, não fornece o verifier necessário. Essa é a verificação adicional de PKCE, sem dispensar as demais validações OAuth aplicáveis.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: reproduz a apresentação do verifier na troca e a comparação da transformação S256 ao challenge vinculado ao código.
+B) Não atende: challenge não é a prova secreta mantida pelo aplicativo; reapresentá-lo não comprova posse do verifier.
+C) Não atende: um segredo comum embutido em cliente público não é o mecanismo PKCE nem substitui o verifier por autorização.
+D) Não atende: a comparação direta é a regra de plain; o cenário selecionou S256, que exige a transformação.
+E) Não atende: o verifier não deve ser apresentado como prova na autorização nem é dispensado na troca; o challenge é enviado inicialmente.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 7636, Proof Key for Code Exchange by OAuth Public Clients | https://www.rfc-editor.org/rfc/rfc7636.html | Seções 4.1–4.6, principalmente4.3, 4.5 e 4.6: envio de code_challenge na autorização, code_verifier na troca e comparação S256 antes de emitir tokens. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico OAuth 2.0: vínculo PKCE entre autorização e troca do código.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

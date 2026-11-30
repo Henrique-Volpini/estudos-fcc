@@ -1,0 +1,18 @@
+ID: BAN-DS-03-0023
+Versão de origem: v01
+Nova versão: v02
+Pareceres recebidos:
+- Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/parecer-estilo-fcc.txt | /root/s4_aud_estilo | resultado registrado: APROVADA
+- Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/parecer-pistas-de-resposta.txt | /root/s4_aud_pistas | resultado registrado: APROVADA
+- Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/parecer-redacao-e-conformidade.txt | /root/s4_aud_redacao | resultado registrado: APROVADA
+
+APONTAMENTO 1
+Referência no parecer: M01 — pedido da coordenação em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/pedido-revisao-localizadores.txt; observações de localização nos pareceres de estilo e de redação/conformidade de v01.
+Problema apontado: espaço indevido em trt4-2022-ti-a 14-001.txt, produzindo caminho local inexistente.
+Resposta do elaborador: concordo com a correção editorial. A fonte efetivamente consultada foi o arquivo sem esse espaço; a normalização de espaços do gerador inseriu o erro depois da consulta.
+Alteração realizada: removido somente o espaço indevido em fontes[última].arquivo, fontes[última].localizador e referenciasEstilo[0].origem do JSON e na linha Origem verificável do gabarito. Identificação da versão e caminhos atuais passaram para v02; nenhum texto público, letra, resolução ou comentário individual foi alterado.
+Evidência: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt existe como arquivo regular; SHA256 338c44e86dc5ab851c1601ebf6d53a1a0874924b900564f63e2f781bc5bb563d. O PDF e o inventário Backend/Agents/conteudo/referencias-fcc/fontes.json permanecem identificando a mesma referência. Comparação literal demonstrou diferença pública vazia e apenas versão/localizador alterados.
+Situação do apontamento: respondido para reavaliação dos três perfis; nenhum parecer de v01 foi transferido para v02.
+
+PENDÊNCIAS RESTANTES
+Nenhuma de elaboração. Aguardando reauditoria independente de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

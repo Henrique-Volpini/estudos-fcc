@@ -1,0 +1,17 @@
+ID: BAN-DS-05-0019
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: APIs: continuidade de paginação por cursor com inserções entre requisições
+
+ENUNCIADO
+Uma API lista registros por id inteiro único e imutável, em ordem crescente, com páginas de no máximo dois registros. Seu contrato define que o cursor guarda o último id devolvido e que a próxima página lê os dados atuais, selecionando apenas IDs estritamente maiores que o cursor. Não há snapshot que congele o conjunto entre requisições.
+
+Inicialmente, os IDs são 10, 20, 30 e 40. A primeira página devolve 10 e 20, com cursor 20. Antes da próxima requisição, são inseridos os IDs 15 e 25. Não há outras alterações.
+
+Usando o cursor recebido, os IDs da segunda página são
+
+A) 25 e 30.
+B) 20 e 25.
+C) 30 e 40.
+D) 15 e 25.
+E) 20 e 30.

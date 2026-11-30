@@ -1,0 +1,23 @@
+ID: BAN-DS-04-0021
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: momento de formação do snapshot em Repeatable Read
+
+ENUNCIADO
+No PostgreSQL 15, a tabela saldo(id integer PRIMARY KEY, valor integer) possui a linha (1, 100). Duas sessões executam a sequência abaixo, exatamente na ordem indicada. Não há outras operações, gatilhos ou erros; os SELECTs são simples, sem cláusulas de bloqueio.
+
+1. T1: BEGIN ISOLATION LEVEL REPEATABLE READ;
+2. T2: atualiza valor para 150 na linha id = 1 e confirma com COMMIT.
+3. T1: SELECT valor FROM saldo WHERE id = 1;
+4. T2: atualiza valor para 200 na linha id = 1 e confirma com COMMIT.
+5. T1: SELECT valor FROM saldo WHERE id = 1;
+6. T1: COMMIT;
+7. T1: em nova transação READ COMMITTED, executa SELECT valor FROM saldo WHERE id = 1;
+
+Os valores lidos por T1 nos passos 3, 5 e 7 são, respectivamente,
+
+A) 100, 100 e 200.
+B) 150, 200 e 200.
+C) 100, 150 e 200.
+D) 150, 150 e 150.
+E) 150, 150 e 200.

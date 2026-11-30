@@ -1,0 +1,130 @@
+{
+  "elaborador": "16",
+  "responsavel": "/root/s4_elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-16-0007",
+      "numero": 49,
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: relação de contraste em texto autoral sobre recuperação de dados",
+      "versao": "v01",
+      "enunciado": "Considere o texto autoral abaixo.\n\nThe recovery exercise restored all account files from the previous night's backup. Although no files were missing, the support team could not reopen the service immediately: several files had been restored under outdated names. Staff had to match those names to the current catalogue before users could locate their records. The team therefore added a naming check to the next exercise.\n\nNo texto, a construção iniciada por Although estabelece contraste entre",
+      "alternativas": {
+        "A": "a existência de nomes antigos e a decisão de conferir os nomes no próximo exercício.",
+        "B": "a necessidade de consultar o catálogo e a possibilidade de localizar os registros depois dessa consulta.",
+        "C": "a recuperação de todos os arquivos e a impossibilidade de reabrir imediatamente o serviço.",
+        "D": "a realização de um exercício e a decisão de realizar outro exercício posteriormente.",
+        "E": "o uso do backup da noite anterior e a recuperação dos arquivos armazenados nesse backup."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: relaciona o problema encontrado à medida adotada depois, uma relação de motivação e resposta, não os dois fatos ligados por Although.",
+        "B": "Não atende: relaciona uma tarefa necessária ao acesso posterior aos registros; não corresponde à contraposição entre completude da restauração e reabertura do serviço.",
+        "C": "Atende: identifica o fato concedido — nenhum arquivo faltava — e o resultado contrário à expectativa — o serviço não podia ser reaberto imediatamente.",
+        "D": "Não atende: a sucessão de exercícios não é o contraste expresso pela oração concessiva; o segundo exercício apenas recebe uma nova verificação.",
+        "E": "Não atende: relaciona a origem do material restaurado ao resultado da restauração, sem a contraposição expressa na oração iniciada por Although."
+      },
+      "resolucao": "Although introduz uma concessão: apesar de nenhum arquivo estar faltando, a equipe ainda não podia reabrir o serviço imediatamente. A recuperação completa dos arquivos poderia criar a expectativa de disponibilidade imediata, mas o problema de nomes impede esse resultado. A explicação posterior sobre catálogo e nomes detalha o obstáculo; a verificação adicionada ao próximo exercício é uma consequência da experiência, não o segundo termo da concessão.",
+      "fontes": [
+        {
+          "titulo": "Merriam-Webster Dictionary — although",
+          "url": "https://www.merriam-webster.com/dictionary/although",
+          "localizador": "Entrada although, conjunção: significado concessivo equivalente a apesar de o fato de. O texto de avaliação é integralmente autoral e a solução depende da relação expressa nessa passagem. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT7/2009 — Analista Judiciário, Tecnologia da Informação — Inglês",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado também conferido visualmente em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg. Q128173/Q128174 e texto associado lidos. Texto em inglês seguido de comando e cinco alternativas em português sobre informações e relações da passagem; comparação com Q128174, sem exigir conhecimento externo de TI. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2009,
+          "caderno": "tipo não obtido na consulta",
+          "questao": "Q128174, identificador do acervo; número original não obtido",
+          "pagina": "paginação original não obtida",
+          "origem": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado também conferido visualmente em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.",
+          "caracteristicaAplicada": "Texto em inglês seguido de comando e cinco alternativas em português sobre informações e relações da passagem; comparação com Q128174, sem exigir conhecimento externo de TI.",
+          "limites": "Acervo secundário consultado diretamente, com identificação da FCC/órgão/cargo/ano; não foi obtido o caderno original. A comparação é de compreensão de inglês em contexto, sem reproduzir a passagem de imprensa nem suas alternativas."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-16-0008",
+      "numero": 50,
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: agente e ação em construção passiva de texto autoral",
+      "versao": "v01",
+      "enunciado": "Considere o texto autoral abaixo.\n\nThe configuration report was reviewed by the operations team before the update. A revised checklist was then sent to the developers by the release manager. The developers used the checklist to prepare a trial deployment, but they did not change the report.\n\nSegundo o texto, quem revisou o relatório e quem enviou o checklist aos desenvolvedores foram, respectivamente,",
+      "alternativas": {
+        "A": "o gerente de liberação e a equipe de operações.",
+        "B": "os desenvolvedores e a equipe de operações.",
+        "C": "a equipe de operações e os desenvolvedores.",
+        "D": "os desenvolvedores e o gerente de liberação.",
+        "E": "a equipe de operações e o gerente de liberação."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: troca os agentes das duas ações; o gerente envia o checklist e a equipe de operações revisa o relatório.",
+        "B": "Não atende: os desenvolvedores usam o checklist e não são os revisores do relatório; a equipe de operações não é identificada como remetente do checklist.",
+        "C": "Não atende: identifica adequadamente o primeiro agente, mas transforma os destinatários do checklist em seus remetentes.",
+        "D": "Não atende: o gerente de liberação é o remetente, mas a revisão do relatório pertence à equipe de operações, não aos desenvolvedores.",
+        "E": "Atende: preserva os dois agentes introduzidos por by nas construções passivas e os apresenta na ordem solicitada."
+      },
+      "resolucao": "Na primeira frase, was reviewed by the operations team atribui a revisão do relatório à equipe de operações. Na segunda, was then sent ... by the release manager atribui o envio do checklist ao gerente de liberação; os desenvolvedores são os destinatários, indicados por to the developers. A última frase informa a ação posterior dos desenvolvedores, que usam o checklist e não alteram o relatório. A ordem pedida é equipe de operações e gerente de liberação.",
+      "fontes": [
+        {
+          "titulo": "British Council LearnEnglish — Passives",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+          "localizador": "Seções Grammar explanation e How we make the passive: foco no objeto da ação, construção com be+particípio e agente introduzido por by. Somente a explicação institucional foi usada; comentários de leitores não fundamentam a questão. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT7/2009 — Analista Judiciário, Tecnologia da Informação — Inglês",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado também conferido visualmente em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg. Q128173/Q128174 e texto associado lidos. Compreensão de informação expressa em texto técnico em inglês e cinco alternativas em português; aplicado à atribuição dos agentes de ações relatadas em voz passiva, sem copiar a passagem de imprensa. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2009,
+          "caderno": "tipo não obtido na consulta",
+          "questao": "Q128174, identificador do acervo; número original não obtido",
+          "pagina": "paginação original não obtida",
+          "origem": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado também conferido visualmente em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.",
+          "caracteristicaAplicada": "Compreensão de informação expressa em texto técnico em inglês e cinco alternativas em português; aplicado à atribuição dos agentes de ações relatadas em voz passiva, sem copiar a passagem de imprensa.",
+          "limites": "Acervo secundário consultado diretamente, com identificação da FCC/órgão/cargo/ano; não foi obtido o caderno original. A comparação é de compreensão de inglês em contexto, sem reproduzir a passagem de imprensa nem suas alternativas."
+        }
+      ]
+    }
+  ]
+}

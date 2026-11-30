@@ -1,0 +1,48 @@
+Simulado: SIM-004
+Questão: BAN-DS-05-0018
+Versão examinada: v01
+Responsável: /root/s4_aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/v01/questao.txt — v01.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/v01/gabarito-comentado.txt — v01.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/controle.txt — identificação e situação observadas na leitura formal registrada em conferencia-formal-redacao.json, antes da atualização dos controles para versões editoriais posteriores.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/manifesto.json.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/primeiras-observacoes-redacao.json — registro individual sem gabarito.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/conferencia-formal-redacao.json — snapshot da conferência de componentes.
+- Regras gerais dos auditores, perfil03 e modelo de parecer indicados na tarefa.
+
+PRIMEIRA LEITURA SEM GABARITO
+Dimensões, eixos e origem das coordenadas são identificados; cada opção apresenta os três topos e a esquerda comum solicitados.
+Essa observação foi registrada antes de consultar letra, resolução, comentários ou fontes do elaborador. Nenhum defeito impeditivo de redação foi identificado nessa primeira leitura.
+
+CRITÉRIOS EXAMINADOS
+- Ortografia, pontuação, concordância e termos: leitura humana do texto público e dos comentários concluída; nenhum problema que impeça compreender a tarefa ou a explicação. A grafia de código e termos técnicos foi preservada.
+- Comando e referências: atendidos. Dimensões, eixos e origem das coordenadas são identificados; cada opção apresenta os três topos e a esquerda comum solicitados.
+- Negações e exceções: não há comando de seleção de INCORRETA ou EXCEÇÃO nesta questão; as negações presentes nos dados ou nas alternativas não mudam essa constatação.
+- Identificação formal de cenário, tabelas ou código: atendida no recorte textual apresentado. A suficiência e a verdade técnicas das premissas não foram recertificadas pelo auditor.
+- Alternativas paralelas, completas e relativas ao comando: atendido; cinco rótulos A–E, sem rótulo duplicado, opção ausente ou duplicação textual impeditiva observada.
+- Texto público: sem resposta declarada, comentários internos, restos de template ou caracteres de substituição Unicode. As expressões técnicas e os dados necessários foram lidos como parte da avaliação.
+- ID e versão: controle na leitura formal, enunciado, gabarito e pasta identificam BAN-DS-05-0018, v01. O hash dos textos permanece igual ao do manifesto: 2417e34166b57e629e59f4dd42b78ffa493f61a659af842898f9c6c622e9aa2d.
+- Resposta separada: uma única letra C foi declarada no gabarito, fora do enunciado.
+- Resolução e cinco comentários: presentes, legíveis e vinculados às respectivas opções. Não foi refeita a solução para conferir sua verdade técnica.
+- Coerência textual: o campo declara C, e o comentário de C é o único iniciado por Atende; os comentários das outras quatro opções se identificam como Não atende. A comparação é textual, sem escolher ou certificar resposta técnica.
+- Fontes, localizadores, campos e pendências: fontes técnicas e referências editoriais possuem identificação e localizadores; controle preenchido e pendências informadas. A eventual observação não impeditiva de rota alternativa está registrada abaixo.
+- Resposta a revisão: não aplicável à versão inicial v01; não foi exigido arquivo próprio de uma revisão ainda não produzida no momento dessa leitura.
+
+ACHADOS
+Nenhum achado impeditivo no escopo avaliado.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável à comparação editorial neste perfil. Foram conferidas a presença e a identificação da seção de referências; a avaliação de aderência FCC e a leitura dos exemplos pertencem ao auditor ESTILO_FCC.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva no escopo REDACAO_E_CONFORMIDADE da v01. Uma versão posterior será objeto de nova avaliação, sem transferência automática desta decisão.
+
+JUSTIFICATIVA DA DECISÃO
+A primeira leitura, a conferência dos componentes e a leitura da resolução e dos cinco comentários não revelaram impedimento de clareza, identificação, completude ou coerência textual para BAN-DS-05-0018 v01. A indicação da resposta C e o comentário correspondente estão alinhados formalmente. A decisão APROVADA limita-se a este perfil e não representa certificação do conteúdo técnico nem aprovação em nome dos demais auditores.

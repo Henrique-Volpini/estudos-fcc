@@ -1,0 +1,101 @@
+{
+  "simulado": "SIM-004",
+  "responsavel": "/root/s4_aud_redacao",
+  "perfil": "REDACAO_E_CONFORMIDADE",
+  "fase": "PRIMEIRA_LEITURA_V02_SEM_NOVOS_GABARITOS",
+  "data": "2026-11-30",
+  "limite": "O auditor já conhece a análise anterior das v01; esta é uma nova leitura do texto público v02 antes de consultar os respectivos novos gabaritos, referências e respostas à revisão.",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0013",
+      "numero": 1,
+      "versao": "v02",
+      "observacao": "Nova leitura: os dois modelos, o disparo e os dois efeitos solicitados continuam identificados; as cinco opções completam o comando sem ambiguidade gramatical.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-01-0014",
+      "numero": 2,
+      "versao": "v02",
+      "observacao": "Nova leitura: a sequência e o fragmento estão apresentados em ordem, e cada alternativa fornece uma sequência completa comparável.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-01-0015",
+      "numero": 3,
+      "versao": "v02",
+      "observacao": "Nova leitura: I–III mantêm descrições separadas e ordem clara para a classificação; não há trecho truncado nem rótulo ausente.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-01-0016",
+      "numero": 4,
+      "versao": "v02",
+      "observacao": "Nova leitura: a descrição dos dois trabalhos e o comando respectivamente mantêm correspondência inequívoca com os pares de opções.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-02-0010",
+      "numero": 5,
+      "versao": "v02",
+      "observacao": "Nova leitura: a integração da gestão de riscos é o objetivo declarado e todas as frases completam de forma gramatical o arranjo solicitado.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-02-0011",
+      "numero": 6,
+      "versao": "v02",
+      "observacao": "Nova leitura: os conjuntos I/II e a ordem de agrupamentos solicitada continuam legíveis e identificados.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0022",
+      "numero": 8,
+      "versao": "v02",
+      "observacao": "Nova leitura: programa, versão e chamada print estão legíveis; as cinco alternativas conservam o mesmo formato de três valores.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0023",
+      "numero": 9,
+      "versao": "v02",
+      "observacao": "Nova leitura: a classe, seus métodos e o main estão apresentados; cada opção tem a estrutura tamanho:booleano solicitada.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0024",
+      "numero": 10,
+      "versao": "v02",
+      "observacao": "Nova leitura: os recursos e a ordem de chamadas estão nomeados, com premissa de liberação normal e opções de cadeias completas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0025",
+      "numero": 11,
+      "versao": "v02",
+      "observacao": "Nova leitura: escapes e formatos de saída C foram preservados; o comando solicita um par de valores em todas as opções.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0026",
+      "numero": 12,
+      "versao": "v02",
+      "observacao": "Nova leitura: parâmetros, chamada e concatenação PHP estão identificados; as alternativas apresentam triplas completas.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0027",
+      "numero": 13,
+      "versao": "v02",
+      "observacao": "Nova leitura: contexto e evento BDD estão separados, e todas as opções têm formato de uma expectativa Then.",
+      "achadoImpeditivoInicial": null
+    },
+    {
+      "id": "BAN-DS-03-0028",
+      "numero": 14,
+      "versao": "v02",
+      "observacao": "Nova leitura: o estado ainda não validado da sugestão e o pedido de evidência independente estão explícitos; as opções são ações completas e paralelas.",
+      "achadoImpeditivoInicial": null
+    }
+  ]
+}

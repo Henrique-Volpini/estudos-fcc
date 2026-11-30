@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0015
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: Criptografia híbrida: chave de conteúdo e chave do destinatário
+
+ENUNCIADO
+Uma aplicação precisa enviar um arquivo extenso a um destinatário cuja chave pública foi obtida por meio autenticado. O destinatário mantém a chave privada correspondente em segredo. O projeto prevê um mecanismo híbrido adequado, que combina cifragem simétrica autenticada do conteúdo e encapsulamento de uma chave de conteúdo. O objetivo analisado é a confidencialidade para o destinatário, sem exigir aqui autenticação da identidade do remetente.
+
+A sequência compatível com esse projeto é
+
+A) cifrar o arquivo com uma chave simétrica nova e enviar essa chave em claro ao lado do arquivo cifrado.
+B) cifrar o arquivo com uma chave simétrica nova, encapsular essa chave para a chave pública do destinatário e recuperá-la com a privada correspondente.
+C) cifrar o arquivo com a chave pública do destinatário e usar essa mesma chave pública para a recuperação do conteúdo.
+D) cifrar o arquivo com uma chave simétrica obtida apenas pelo hash da chave pública, usando esse dado público como segredo.
+E) cifrar o arquivo com uma chave simétrica nova e proteger essa chave somente com a chave privada do remetente, para recuperação pública.

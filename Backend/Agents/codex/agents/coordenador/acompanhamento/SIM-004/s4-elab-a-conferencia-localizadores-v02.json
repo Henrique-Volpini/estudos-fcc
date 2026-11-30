@@ -1,0 +1,197 @@
+{
+  "simulado": "SIM-004",
+  "responsavel": "/root/s4_elab_a",
+  "pedido": "Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/pedido-revisao-localizadores.txt",
+  "total": 13,
+  "fonteReal": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+  "fonteSha256": "338c44e86dc5ab851c1601ebf6d53a1a0874924b900564f63e2f781bc5bb563d",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0013",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v01/gabarito-comentado.txt": "b748f7cd87f528b7c578d63b67dc50925e24fffec94b4bd5aaeb1659c126f0d2",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v01/parecer-estilo-fcc.txt": "2d352d839a77a392fb9af2da23adb278ce36b7622466331abbb6642104276a0c",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v01/parecer-pistas-de-resposta.txt": "33fb383e567e4f49ffd500fa2b43c5c82b538f3d5deb9b0ed5758bd6f5a5238d",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v01/parecer-redacao-e-conformidade.txt": "8d7f632070ab037650d84cfe2f17efeb279073d391c9eb07f0d7618e1acf3fc1",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v01/questao.txt": "96f33cae23b593a725b724ccf6ff6c179a58d8e209230d56b33f0972710f1053"
+      }
+    },
+    {
+      "id": "BAN-DS-01-0014",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v01/gabarito-comentado.txt": "1fea44d7964a58b0966d93e35eb554bae61eec9633612ea98f2910dafadd289d",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v01/parecer-estilo-fcc.txt": "60e7fed8cfcd11e69948592e1c6a890576677189a8447a7e8d31718e2a2a9da2",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v01/parecer-pistas-de-resposta.txt": "77735dbc9b14f8a229965c530a7101034b1ea8d522584bf8d1de2c5e00db9a47",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v01/parecer-redacao-e-conformidade.txt": "4d41c797b484fff0d4adc7d97bc395f8d446e174df0bee9e336d917ae29186b9",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v01/questao.txt": "f2bcfc6abba7a189e7522451ef66986bc78d6370552c737ba696fa9ee6dbcb0f"
+      }
+    },
+    {
+      "id": "BAN-DS-01-0015",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v01/gabarito-comentado.txt": "d8e9a87870482541c8304c490eb24a0f640d75933572d4df466371d59e87c911",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v01/parecer-estilo-fcc.txt": "6498bb5e5eeb0e395cc31cc253b3b9d069e7f9fd3b99a6f3cb0115fca9e23368",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v01/parecer-pistas-de-resposta.txt": "ce84be1b37ea133f5dffa2e996b3f8ab218b720f7043facfd226e622f936f44f",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v01/parecer-redacao-e-conformidade.txt": "af952f301274ea3a2305244bee7ba6fedebc8ead94a0e83e22a26dd03ff826f3",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v01/questao.txt": "a459fa61b1dd9d949fff151d89a71e463298d74e277d990c58cf75a3ad757fb3"
+      }
+    },
+    {
+      "id": "BAN-DS-01-0016",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/gabarito-comentado.txt": "7ecf19a662dbdf390aa10f724f80b42289fae275b3917e7ebc483882b64cda4f",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/parecer-estilo-fcc.txt": "717f071997e1a5a36f2138749f38ece02f8a7f51ed7b8bffccb13aacf097a643",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/parecer-pistas-de-resposta.txt": "586eb8fb9889692216bbcb07befdcaf47f3fb7d0eaa2bcabab09f79a579e3bfc",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/parecer-redacao-e-conformidade.txt": "d1c7bfbdcdd04fd83d11889f845802b751897dfd784bdf8193c84cba0acd0d75",
+        "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/questao.txt": "b16a022ef99c069a8fd523381f4108c1a271a55d5cf530f3f50076754f728508"
+      }
+    },
+    {
+      "id": "BAN-DS-02-0010",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v01/gabarito-comentado.txt": "248fdc8557040d224e177a46e521edf14a0301523d8491adff963a7231e1aec8",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v01/parecer-estilo-fcc.txt": "6d3140d1dd3a5341ad101c4ab6755702a847a4f383b813d70940a6bb7d354e2f",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v01/parecer-pistas-de-resposta.txt": "06e5d0d521f35aad6fca11399fb43902afda87fdf6d95c339c80a804e38ff9cc",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v01/parecer-redacao-e-conformidade.txt": "d279d8ebe2e4e7a9b0c4a1284410e73bd815b4b703050bf4b5bc3071c89b8f4f",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v01/questao.txt": "e7a9c0771ed9659ddd0fb6ba4328d5e4bda14fdcf3ff2e9dfdb11e45e3ad70d7"
+      }
+    },
+    {
+      "id": "BAN-DS-02-0011",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/gabarito-comentado.txt": "7ed9f5cf3cd5da5e453848594854c231907eac2b07d1149ce8f916e115d84140",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/parecer-estilo-fcc.txt": "e067f7a08e9e9f1921c0332b28252717699fe7d0912b777b17d84e9ac40937be",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/parecer-pistas-de-resposta.txt": "7ddb43fa1748cff0c2e772f7ff80497a958eea94513e7cfe5bde0e324fd7bb5d",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/parecer-redacao-e-conformidade.txt": "27b8066e8844037fd22cbdd4bf61746cf5ac4fa0a428ac46151ad08b729c9aeb",
+        "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/questao.txt": "cf69bdfabbbcf0aecf8c8438ca9e58a633abb236fe51831468c83c327a80e71e"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0022",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v01/gabarito-comentado.txt": "3d09548eac8eeed4c14a45e1e4ce1ea5d2c23a7b829f5ba70df9463c9e349007",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v01/parecer-estilo-fcc.txt": "e69c70421dabc57d376b8927c071d2ee398fc8bf53a3e98b108abed54c8ff1df",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v01/parecer-pistas-de-resposta.txt": "86660baa40278aa0f6e3434a87ccadab632c44004358a21efaae814516a1f796",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v01/parecer-redacao-e-conformidade.txt": "0de0376d2d3e7956bc700b1cac340db785f4e96705bdda64d6da40e39b5b30b3",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v01/questao.txt": "6e61063f3bb972d5f3cdcde71aa0ac3b3f0952f0cc973d1c67090b2e93c955b1"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0023",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/gabarito-comentado.txt": "c20fb49eb20d6c83fa237518ed290409cadc465ea7b0c7448d5be4bfe60fedee",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/parecer-estilo-fcc.txt": "53ca53308388442bfd358f3da00df7d448269248fb56508d6a0fbd5d5a404b23",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/parecer-pistas-de-resposta.txt": "ef2633e7b1ae6fd854891081ece7f1454cd43e9d0f17b662a81608828a904595",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/parecer-redacao-e-conformidade.txt": "4a4ef82c669a4ce83774d9b0f9694f226329cf8fc6899a69d2b6224aef6f6764",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/questao.txt": "60de7ff703158bb5373a14e64456c4dc34d251b40bd5b62c6dc130e98ad30156"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0024",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v01/gabarito-comentado.txt": "64f019b147e1161134160ef3fe9c6de5def9fb00dae2daf9079d01b5a2f18fb6",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v01/parecer-estilo-fcc.txt": "fd1a9f3a63aba67265af52a0c779562ae5532ac3cb01b214cbb23b2fd90869da",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v01/parecer-pistas-de-resposta.txt": "b5b2d363789b0dd54e495d64d1146d3b659ea698f4c7cd511f13692b2c6b6f2a",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v01/parecer-redacao-e-conformidade.txt": "ef1a8665e322cc38c2ec7503d724551108c79d2e8331fc0743fe0d2c8c0949fd",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v01/questao.txt": "5941236dfd81e121f2798f4d5ae37a054563ca19589952b676082511823eda0e"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0025",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v01/gabarito-comentado.txt": "7e89ee90d7508161b3bb096c018d8c1cf29a661469c456e0974b7eb10505c8c5",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v01/parecer-estilo-fcc.txt": "3eb573704882c8745d42bc18cd94d6a86d7b47637bbe0e68c861aa0bb8e05918",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v01/parecer-pistas-de-resposta.txt": "f9905bbe4bca63b5a7476406be30d19588f2f6b11f93d1eb330bc34673f0aca2",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v01/parecer-redacao-e-conformidade.txt": "eb3a1a9cc3349f9ec4669d3ecae06140bc3e44991d4c9b9332c23986359e27ec",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v01/questao.txt": "af9eb5171f80894bc36dbcc544843ea05cb36e88ba3df90647347a068af45f32"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0026",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v01/gabarito-comentado.txt": "afca77331bf18c8e7fbbe0ca0904ab37b587b9f0e485333c6fa98673b29555f4",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v01/parecer-estilo-fcc.txt": "5b90f6c2fdf6c00201d1b7500f6f8ea75ea6c3bcba9311fe573782aeb715a7cf",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v01/parecer-pistas-de-resposta.txt": "06694dc0d2f3160a5f0cee62988efea5475a2777588250dbc57e521674070c09",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v01/parecer-redacao-e-conformidade.txt": "466468b13cbe6a2b3283ff8c8dcd90cafdceba79bc2e363af1d3bd2ba2a739af",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v01/questao.txt": "6d748c6fabf5dba73247521f496de5f4ec42e150df7581f1316fd2281688d349"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0027",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v01/gabarito-comentado.txt": "ffc4cf00664b353c2bfde94d7ae1eeec4ce0255907ec5ac7dfedb1e450bb4bbf",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v01/parecer-estilo-fcc.txt": "0d4c906603afff9be199dd7bba82d15aef59014b63159f6643586e1ce904c5c3",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v01/parecer-pistas-de-resposta.txt": "a045410e81e446cc15593506c06a51975c2c889f8a5cddfbaa5278222ea15deb",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v01/parecer-redacao-e-conformidade.txt": "5e56c4f15d34ccb5d84f7cc60c454abaddf0073a139afae860e9cf5ed07fb53b",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v01/questao.txt": "3ffbb60004534dde434d6a63c7e470c80a4035eb65946b715ff2efd00fd0201e"
+      }
+    },
+    {
+      "id": "BAN-DS-03-0028",
+      "versao": "v02",
+      "diferencaPublicaVazia": true,
+      "respostasResolucoesComentariosIdenticos": true,
+      "localizadoresExistentes": true,
+      "arquivosV01Preservados": {
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/gabarito-comentado.txt": "9d72be9c43b2ad88f96881fbe6e967ec183f1aa7ebb19a028788229751e15b52",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/parecer-estilo-fcc.txt": "03f4d640c33f38a90ab75972d2f0022ad60d9aa00aa155bc40c944c0022566ae",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/parecer-pistas-de-resposta.txt": "3e645a8b19475cbd4cbf8cfd5627f840ce99ce174bca821627b92dc6d6d79641",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/parecer-redacao-e-conformidade.txt": "f5dfe3c7af9a5bf6f510193fb509fb11fe6a05e53bfdb36904a385f733bce0c7",
+        "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/questao.txt": "e544c224ff8649bda86a6a1cb20bc36911686a5b37787c1b4d817bb4152c1061"
+      }
+    }
+  ],
+  "retornoAtual": "retornos-elab-a.json",
+  "versoesCorrentes": {
+    "v01": 3,
+    "v02": 13
+  }
+}

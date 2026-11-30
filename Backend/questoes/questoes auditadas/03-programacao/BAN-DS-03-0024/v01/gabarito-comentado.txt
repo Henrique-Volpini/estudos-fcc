@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0024
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: Determinar a ordem de liberação por using declaration e a posição da impressão do valor retornado.
+
+RESOLUÇÃO
+Calcular escreve X e prepara o retorno 5. As declarações using liberam os recursos ao sair do escopo, na ordem inversa à aquisição: primeiro b escreve B e depois a escreve A. Isso acontece antes de Calcular retornar efetivamente ao chamador. Somente então o Console.Write de Main recebe 5 e o escreve. A concatenação observada é XBA5. O retorno antecipado não dispensa Dispose nem faz a impressão do chamador ocorrer antes da liberação.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: usa a ordem de aquisição A/B para a liberação, mas recursos de declarações using no mesmo escopo são liberados em ordem inversa.
+B) Não atende: antecipa a impressão do retorno 5 para antes da liberação, embora Calcular só retorne ao chamador depois de executar Dispose.
+C) Atende: X vem do corpo de Calcular, B/A da liberação inversa e 5 do Console.Write do chamador após o retorno.
+D) Não atende: imprime 5 antes de executar o corpo que o calcula; os argumentos de Console.Write são avaliados antes da própria escrita.
+E) Não atende: combina a impressão antecipada do retorno com liberação em ordem de aquisição; ambas diferem do fluxo das declarações using.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft Learn — using statement and declaration, C# language reference | https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/using | Trechos sobre using declaration ao fim do escopo, ordem inversa de liberação e garantia de Dispose antes de um return efetivamente devolver o controle. O exemplo usa recursos de linguagem disponíveis em C# 12/.NET 8; a página de referência é atualizada para a linguagem corrente. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — arcabouço de desenvolvimento .NET; definição de classes, interfaces, métodos e atributos; Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento de linguagem legível seguido de cinco alternativas de representação; aplicado à ordem de eventos que compõe uma saída, sem copiar código da referência.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

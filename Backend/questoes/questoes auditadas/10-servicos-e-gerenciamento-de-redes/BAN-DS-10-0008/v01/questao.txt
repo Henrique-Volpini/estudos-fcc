@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0008
+Versão: v01
+Matéria: Serviços e gerenciamento de redes
+Tópico: SNMPv3/USM: autenticação e privacidade de mensagens
+
+ENUNCIADO
+Uma rede utiliza SNMPv3 com o modelo de segurança USM. O gerente e o agente devem verificar a autenticidade e a integridade das mensagens e impedir que um observador de rede leia o conteúdo protegido da PDU. Exige-se proteção fornecida pelo próprio USM, sem depender de túnel ou canal externo. Os dois extremos suportam os protocolos escolhidos e poderão receber as credenciais apropriadas.
+
+A configuração de nível de segurança que atende ao conjunto desses requisitos é
+
+A) authNoPriv, com credenciais de autenticação e restrição do endereço IP de origem do gerente.
+B) noAuthNoPriv, com lista de endereços de origem permitidos e limitação das operações de escrita.
+C) authPriv, com protocolos e credenciais de autenticação e de privacidade compatíveis nos dois extremos.
+D) authNoPriv, com credenciais de autenticação e política de acesso que permita somente consultas.
+E) noAuthNoPriv, com alteração periódica da porta de escuta e do identificador do agente.

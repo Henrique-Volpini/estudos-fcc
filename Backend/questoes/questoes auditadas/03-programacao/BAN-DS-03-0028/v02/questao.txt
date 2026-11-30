@@ -1,0 +1,15 @@
+ID: BAN-DS-03-0028
+Versão: v02
+Matéria: Programação
+Tópico: Uso responsável de assistentes de código: revisão de sugestão e evidências de validação
+
+ENUNCIADO
+Um assistente de código propôs uma alteração para uma biblioteca usada pela equipe. O trecho tem boa aparência e o assistente também forneceu uma explicação de seu funcionamento. A equipe conhece os requisitos de negócio e a versão da biblioteca efetivamente instalada, mas ainda não confirmou se a sugestão atende a esse contrato.
+
+Antes da integração, a proposta que fornece evidência independente da sugestão é
+
+A) conferir o contrato na documentação da versão utilizada e testar o trecho com resultados esperados derivados dos requisitos da aplicação.
+B) executar testes cujos resultados esperados tenham sido copiados das próprias saídas do trecho sugerido, usando a coincidência como confirmação das regras de negócio.
+C) verificar formatação e compilação do trecho, usando a aprovação dessas duas checagens como prova de atendimento dos requisitos de negócio.
+D) confirmar a existência das chamadas na documentação de outra versão da biblioteca e tratar a semelhança dos nomes como confirmação da versão instalada.
+E) obter do mesmo assistente uma segunda explicação da sugestão e tratar a concordância entre as duas explicações como confirmação independente do contrato.

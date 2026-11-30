@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0018
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+Com flex-direction: column, o eixo principal é vertical. Os filhos ocupam 3 × 20 = 60 pixels de altura; o espaço livre é 200 - 60 = 140. space-between coloca o primeiro no início, o último no fim e divide os 140 pixels pelos dois intervalos: 70 em cada. Assim, os topos são 0, 20 + 70 = 90 e 90 + 20 + 70 = 180. No eixo transversal horizontal, align-items: center produz a coordenada esquerda (300 - 40)/2 = 130 para os três itens.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: esses topos correspondem a itens juntos no início do eixo principal, sem distribuir o espaço livre entre eles.
+B) Não atende: esses topos centralizam o conjunto de 60 pixels no eixo principal; space-between distribui o espaço entre os itens.
+C) Atende: sobram 140 pixels no eixo vertical, divididos em dois intervalos de 70; os topos são 0, 90 e 180, e a centralização horizontal resulta em 130.
+D) Não atende: 70 é o intervalo livre, não a distância entre topos; deve-se acrescentar também a altura de 20 de cada item anterior.
+E) Não atende: a distribuição vertical está correta, mas align-items: center centraliza os itens de 40 na largura de 300.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — CSS Flexible Box Layout Module Level 1, Candidate Recommendation Draft de 14/10/2025 | https://www.w3.org/TR/2025/CRD-css-flexbox-1-20251014/ | Seções 2, 5.1, 7.1, 8.2 e 8.3: eixos, column, flex: none, space-between e align-items: center. Regras do mecanismo Flexbox; documento identificado como rascunho de recomendação, não como recomendação final. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

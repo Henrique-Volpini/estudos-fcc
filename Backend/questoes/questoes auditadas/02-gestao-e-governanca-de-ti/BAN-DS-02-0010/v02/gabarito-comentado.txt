@@ -1,0 +1,34 @@
+ID: BAN-DS-02-0010
+Versão: v02
+Gabarito proposto: C
+O que o comando pede: Reconhecer a integração da gestão de riscos à governança, às responsabilidades apropriadas e aos recursos; recorte refinado com autorização da coordenação.
+
+RESOLUÇÃO
+A orientação de 2018 enfatiza o envolvimento da alta administração e a integração da gestão de riscos à estrutura, aos processos, à estratégia e às atividades. Isso envolve compromisso, responsabilidades em níveis apropriados e recursos. A brochura oficial da ISO também esclarece que a ISO 31000 fornece diretrizes e não foi destinada à certificação. A questão usa esses fundamentos públicos da edição de 2018, sem atribuir requisitos ou procedimentos não consultados ao texto integral da ABNT NBR ISO 31000:2018.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a exclusão dos gestores dos processos contraria a integração descrita; o conhecimento especializado não substitui a participação dos níveis apropriados da organização.
+B) Não atende: restringe a atuação das áreas a receber resultados anuais e desloca decisões operacionais para a auditoria, em vez de integrar o gerenciamento às atividades dos responsáveis pelos processos.
+C) Atende: reúne os três elementos explicitados na orientação oficial de 2018: compromisso da alta administração, atribuição apropriada de responsabilidades e alocação de recursos para integração.
+D) Não atende: transforma o inventário inicial em encerramento definitivo, incompatível com gestão de riscos integrada a atividades e melhoria contínua.
+E) Não atende: a ISO 31000 é apresentada pela própria ISO como diretriz não destinada a certificação; não existe a condição obrigatória indicada para atribuir responsabilidades.
+
+FONTES TÉCNICAS CONSULTADAS
+- ISO — ISO 31000 Risk management, brochura oficial ©2018, ISBN 978-92-67-10784-4 | https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100426.pdf | Páginas 2–4 do PDF: integração à governança e atividades; diferenças da edição 2018, compromisso, responsabilidades e recursos; esclarecimento sobre certificação. Foi consultada a brochura oficial, não o texto integral da tradução ABNT NBR; não houve substituição pela edição 2009. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de riscos de TI baseada na ABNT NBR ISO 31000:2018; Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Contexto de adoção de uma referência e cinco afirmações completas sobre seu uso; alternativas de organização do trabalho relacionadas ao mesmo comando.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

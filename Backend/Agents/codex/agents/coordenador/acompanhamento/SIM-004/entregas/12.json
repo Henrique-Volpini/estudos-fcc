@@ -1,0 +1,130 @@
+{
+  "elaborador": "12",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-12-0007",
+      "numero": 44,
+      "materia": "Computação em nuvem",
+      "topico": "Recuperação em nuvem: janelas de perda e restauração diante de RPO/RTO",
+      "versao": "v01",
+      "enunciado": "Para um serviço em nuvem, a organização definiu RPO de no máximo 15 minutos e RTO de no máximo 40 minutos. Uma interrupção começou às 10h00. A única recuperação possível preservou todas as transações confirmadas até 9h50; as posteriores a 9h50 e anteriores à interrupção não foram recuperadas. O serviço voltou integralmente às 10h45. Os relógios estão sincronizados e não há outras parcelas de indisponibilidade ou de perda a considerar.\n\nComparando as medidas observadas com os objetivos, a conclusão é",
+      "alternativas": {
+        "A": "janela de perda de 15 minutos e restauração em 40 minutos; os dois objetivos foram atingidos.",
+        "B": "janela de perda de 45 minutos e restauração em 10 minutos; somente o RTO foi atingido.",
+        "C": "janela de perda de 10 minutos e restauração em 45 minutos; somente o RPO foi atingido.",
+        "D": "janela de perda de 55 minutos e restauração em 45 minutos; nenhum dos dois objetivos foi atingido.",
+        "E": "janela de perda de 10 minutos e restauração em 55 minutos; os dois objetivos foram atingidos."
+      },
+      "gabarito": "C",
+      "resolucao": "O ponto recuperável precede a interrupção em 10 minutos, de 9h50 a 10h00; essa janela fica dentro do RPO máximo de 15 minutos. A indisponibilidade vai de 10h00 a 10h45, totalizando 45 minutos, acima do RTO máximo de 40 minutos. RPO e RTO são objetivos, e os valores observados devem ser comparados a eles, sem substituí-los pelos limites pretendidos ou somar os intervalos indevidamente.",
+      "justificativas": {
+        "A": "Não atende: repete os valores dos objetivos como se fossem medições, desconsiderando os horários do evento.",
+        "B": "Não atende: troca as janelas de perda e restauração; 45 minutos são posteriores à interrupção, não anteriores ao ponto recuperável.",
+        "C": "Atende: compara 10≤15 para a perda e 45>40 para a restauração, atendendo somente ao RPO.",
+        "D": "Não atende:55 minutos somam o intervalo anterior à falha à indisponibilidade; a janela de perda recuperável é 10 minutos.",
+        "E": "Não atende: o tempo de restauração é 45 minutos e já excede 40; mesmo 55 minutos não atenderiam ao RTO."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "AWS Well-Architected — Disaster Recovery objectives",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/disaster-recovery-dr-objectives.html",
+          "localizador": "Definições de RTO e RPO: atraso máximo aceitável até restauração e janela máxima aceitável desde o ponto recuperável até a interrupção. Aplicação conceitual, sem exigir serviço específico AWS. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico Recuperação em nuvem: janelas de perda e restauração diante de RPO/RTO.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-12-0008",
+      "numero": 45,
+      "materia": "Computação em nuvem",
+      "topico": "Serviços gerenciados: modelos de acesso de objetos, arquivos e blocos",
+      "versao": "v01",
+      "enunciado": "Uma equipe avalia três interfaces nativas de armazenamento gerenciado:\n\nI. Armazena documentos por identificador, com metadados, usando operações de API sobre objetos; não oferece nesse serviço uma montagem de sistema de arquivos.\nII. Compartilha uma hierarquia de diretórios e arquivos entre servidores por NFS.\nIII. Apresenta um volume ao sistema operacional de uma máquina virtual, que pode criar nele seu próprio sistema de arquivos.\n\nNão são usados gateways nem camadas que convertam uma interface em outra. Os modelos de I, II e III correspondem, respectivamente, a",
+      "alternativas": {
+        "A": "arquivos, objetos e blocos.",
+        "B": "objetos, blocos e arquivos.",
+        "C": "blocos, arquivos e objetos.",
+        "D": "objetos, arquivos e blocos.",
+        "E": "arquivos, blocos e objetos."
+      },
+      "gabarito": "D",
+      "resolucao": "I apresenta acesso nativo por objetos identificados e metadados. II apresenta um sistema de arquivos compartilhado por NFS. III apresenta blocos de um volume, sobre os quais o sistema operacional pode criar seu sistema de arquivos. O tipo do conteúdo, como documento, não determina sozinho a categoria; a interface de armazenamento descrita é o critério. A exclusão de gateways evita confundir modelos com interfaces adaptadas.",
+      "justificativas": {
+        "A": "Não atende: inverte I e II; operações por objeto não são a hierarquia NFS descrita em II.",
+        "B": "Não atende: troca II e III; o compartilhamento NFS é de arquivos e o volume apresentado ao sistema operacional é de blocos.",
+        "C": "Não atende: classifica como blocos o acesso por identificador de objeto e como objetos o volume de III.",
+        "D": "Atende: associa corretamente a API de objetos, o compartilhamento de arquivos e o volume em blocos.",
+        "E": "Não atende: I não oferece a montagem de arquivos e II não apresenta um disco bruto ao sistema operacional."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "AWS Decision Guides — Choosing an AWS storage service",
+          "url": "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html",
+          "localizador": "Seções How storage categories overlap e Definitions: modelos de acesso de objetos, arquivos e blocos. O cenário exclui gateways/camadas de adaptação; não se afirma exclusividade absoluta de uma interface em todos os produtos. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Serviços gerenciados: modelos de acesso de objetos, arquivos e blocos.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

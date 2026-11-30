@@ -1,0 +1,46 @@
+Simulado: SIM-004
+Questão: BAN-DS-05-0018
+Versão examinada: v01
+Responsável: /root/s4_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade editorial no perfil ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/controle.txt — identificação e versão atual.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/v01/questao.txt — texto público v01, cotejado ao lote parcial.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/parcial-b/publico.json — primeira leitura sem resposta.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/v01/gabarito-comentado.txt — somente seção REFERÊNCIAS REAIS DE ESTILO FCC, após registrar a primeira leitura.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt — identificação do caderno e questões 43, 57 efetivamente lidas.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json — origem do material e hash do PDF correspondente, conferido.
+- Regras gerais dos auditores, perfil ESTILO_FCC e modelo de parecer em Backend/Agents/codex/agents/.
+
+PRIMEIRA LEITURA SEM GABARITO
+Regras CSS completas e hipóteses geométricas explícitas, pedindo posições. Cinco opções seguem formato coordenadas/topos; separação de código e condições favorece leitura.
+Registro anterior à consulta às referências: auditoria/v01/primeiras-observacoes-estilo.json, entrada BAN-DS-05-0018.
+
+CRITÉRIOS EXAMINADOS
+- Ordem de leitura: atendida; observação registrada antes da seção de referências do autor.
+- Referências verificáveis e efetivamente lidas: atendido; exemplos identificados abaixo, com página, origem e características concretas. Material secundário identificado como tal.
+- Tipo de comando e construção do enunciado: atendidos. A apresentação de fragmento técnico na43 e o pedido de valor da57 sustentam o CSS seguido de escolha de coordenadas. O item faz a própria construção geométrica e não modifica dados da referência como se fosse uma cópia.
+- Cenário e vocabulário: atendidos. Há separação entre estilos, hipóteses de dimensões e definição do referencial de coordenadas. O vocabulário é próprio de CSS e o comando explica os dois tipos de número solicitados.
+- Organização das alternativas: atendida. As cinco alternativas informam três topos e uma coordenada esquerda, com unidades coerentes e estrutura repetida que facilita a comparação.
+- Formato de fragmentos, valores e proposições quando aplicável: atendido conforme a primeira leitura e a comparação individual; não se impõe um único formato para todos os assuntos.
+- Coerência da aplicação e autoria editorial: atendidas; os dados, mecanismos e condições são próprios do novo item, sem simples substituição de nomes ou números do exemplo FCC consultado.
+- Limites da amostra e da decisão: reconhecidos; não se infere frequência, dificuldade estatística nem formato universal da FCC. O item não é de inglês técnico; referência específica de idioma não se aplica.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+- FCC, Tribunal Regional do Trabalho da 4ª Região, Analista Judiciário — Tecnologia da Informação, 2022, caderno A14 Tipo001, questão43, página10. Fragmento XML fornecido, comando para representação JSON e cinco alternativas em código. Origem: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+- FCC, Tribunal Regional do Trabalho da 4ª Região, Analista Judiciário — Tecnologia da Informação, 2022, caderno A14 Tipo001, questão57, página13. Cenário ICMP e pedido de um valor com cinco alternativas numéricas curtas. Origem: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+Limites: cópia secundária da prova, com identidade do caderno e origem registradas; o hash confere a cópia local com o inventário, não certifica proveniência de download direto da FCC. A comparação é editorial e não comprova a resposta técnica da questão autoral.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva no perfil ESTILO_FCC. A fundamentação técnica permanece com o elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC porque a comparação individual sustenta a construção editorial do comando, cenário e cinco alternativas, sem reprodução do item de referência nem defeito impeditivo identificado. A decisão não se estende aos outros perfis e não certifica o gabarito.

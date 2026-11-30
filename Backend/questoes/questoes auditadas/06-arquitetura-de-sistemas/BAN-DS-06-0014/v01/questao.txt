@@ -1,0 +1,17 @@
+ID: BAN-DS-06-0014
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Cliente-servidor: sessão entre instâncias sem afinidade
+
+ENUNCIADO
+Uma aplicação web possui três instâncias atrás de um balanceador. O cliente envia apenas um identificador opaco de sessão; o conteúdo da sessão deve permanecer no servidor. Atualmente, cada instância guarda esse conteúdo somente na própria memória, e uma requisição encaminhada a outra instância não encontra o estado anterior.
+
+O projeto exige que qualquer instância saudável possa atender a próxima requisição da mesma sessão, sem afinidade no balanceador. Há disponível um repositório externo de sessão, acessível às três instâncias, cujas disponibilidade e expiração atendem ao período considerado. Não se permite transferir o conteúdo da sessão para o cliente.
+
+A organização que atende a esses requisitos é
+
+A) Armazenar o conteúdo no repositório externo e usar o identificador recebido para recuperá-lo em qualquer instância.
+B) Conservar o conteúdo na memória de cada instância e usar o mesmo identificador opaco em todas as requisições.
+C) Vincular o identificador à instância inicial e configurar o balanceador para encaminhar a ela todas as requisições da sessão.
+D) Emitir um novo identificador quando a requisição chegar a outra instância e iniciar nela uma sessão independente.
+E) Gravar o conteúdo em arquivos no disco local de cada instância, utilizando o identificador como nome de arquivo.

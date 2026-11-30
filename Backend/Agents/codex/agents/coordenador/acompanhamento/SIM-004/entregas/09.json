@@ -1,0 +1,192 @@
+{
+  "elaborador": "09",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-09-0010",
+      "numero": 35,
+      "materia": "Redes de computadores",
+      "topico": "IPv4: fragmentação, tamanho total e offset",
+      "versao": "v01",
+      "enunciado": "Um datagrama IPv4 não fragmentado contém 3200 bytes de dados e um cabeçalho de 20 bytes, sem opções. Ele deve sair por uma interface com MTU de 1500 bytes. O bit DF vale 0. O roteador usa o maior bloco de dados possível em cada fragmento não final, respeitando as regras do IPv4; cada fragmento terá cabeçalho de 20 bytes. Não há outra fragmentação no trecho analisado.\n\nA quantidade de fragmentos e os valores de Fragment Offset, Total Length e MF do último fragmento são, respectivamente,",
+      "alternativas": {
+        "A": "3; 2960; 260; 0.",
+        "B": "3; 370; 260; 0.",
+        "C": "3; 370; 240; 0.",
+        "D": "2; 185; 1740; 0.",
+        "E": "3; 375; 240; 1."
+      },
+      "gabarito": "B",
+      "resolucao": "Cada fragmento não final comporta 1500−20=1480 bytes de dados, que é múltiplo de 8. Os dados são repartidos em 1480, 1480 e 240 bytes. O último começa após 2960 bytes de dados originais, portanto seu offset é 2960/8=370. Total Length inclui o cabeçalho:240+20=260. Por ser o último fragmento do datagrama original, MF=0.",
+      "justificativas": {
+        "A": "Não atende:2960 é a posição em bytes; o campo Fragment Offset expressa essa posição em unidades de 8 bytes.",
+        "B": "Atende: apresenta 3 fragmentos, offset 370, tamanho total 260 bytes e MF 0 para o último.",
+        "C": "Não atende:240 é somente a carga útil final; Total Length deve incluir os 20 bytes de cabeçalho.",
+        "D": "Não atende: o fragmento final de 1740 bytes excederia a MTU; são necessários 3 fragmentos.",
+        "E": "Não atende: usa 1500 bytes como carga por fragmento, omite o cabeçalho final e mantém MF 1 indevidamente no último."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "difícil",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 791, Internet Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc791.html",
+          "localizador": "Seções 3.1 e 3.2, campos Total Length, Flags e Fragment Offset; páginas 23–25: offset em unidades de 8 octetos e fragmentação em fronteiras de 8 octetos. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico IPv4: fragmentação, tamanho total e offset.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-09-0011",
+      "numero": 36,
+      "materia": "Redes de computadores",
+      "topico": "IEEE 802.11ax: OFDMA e unidades de recurso",
+      "versao": "v01",
+      "enunciado": "Um ponto de acesso e suas estações são compatíveis com IEEE 802.11ax. A equipe pretende transmitir dados para várias estações em uma mesma oportunidade de transmissão, atribuindo grupos diferentes de subportadoras a elas dentro do mesmo canal e do mesmo PPDU.\n\nO mecanismo OFDMA realiza essa distribuição por meio de",
+      "alternativas": {
+        "A": "atribuição de um canal completo diferente a cada estação, aumentando a largura total pela agregação dos canais.",
+        "B": "atribuição do mesmo conjunto de subportadoras a fluxos espaciais distintos, usando exclusivamente separação por antenas.",
+        "C": "alternância obrigatória entre estações em PPDUs exclusivos, sem divisão de frequências dentro de cada PPDU.",
+        "D": "atribuição de unidades de recurso, com conjuntos de subportadoras, a estações distintas no mesmo PPDU.",
+        "E": "atribuição de rótulos de prioridade aos quadros, alterando somente os intervalos de contenção de cada classe."
+      },
+      "gabarito": "D",
+      "resolucao": "OFDMA permite repartir subportadoras do canal em unidades de recurso, ou RUs, alocadas a estações no mesmo PPDU. Essa divisão de frequência distingue o mecanismo da simples alternância temporal e da separação espacial de MU-MIMO. O recurso não significa eliminar toda a contenção de acesso ao meio nem garantir uma vazão fixa para cada estação.",
+      "justificativas": {
+        "A": "Não atende: descreve a utilização de canais completos diferentes ou agregação de canais, em vez de RUs no mesmo canal.",
+        "B": "Não atende: separação apenas espacial corresponde à ideia de MU-MIMO, não à divisão em grupos de subportadoras de OFDMA.",
+        "C": "Não atende: exigir um PPDU exclusivo por estação elimina justamente a alocação multiusuário de RUs descrita.",
+        "D": "Atende: identifica a unidade de alocação por subportadoras e a coexistência de estações no mesmo PPDU.",
+        "E": "Não atende: prioridade e parâmetros de contenção não representam a divisão de frequências em unidades de recurso."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Cisco — IEEE 802.11ax: The Sixth Generation of Wi-Fi White Paper",
+          "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/white-paper-c11-740788.html",
+          "localizador": "Seções 3.3.1 e 3.5.1, OFDMA and resource unit allocation; documento atualizado em 03/04/2020. Fundamenta divisão de subportadoras em RUs atribuídas a estações no mesmo PPDU; não extrapola afirmações comerciais de desempenho. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico IEEE 802.11ax: OFDMA e unidades de recurso.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-09-0012",
+      "numero": 37,
+      "materia": "Redes de computadores",
+      "topico": "MPLS: operação de swap sobre o topo da pilha",
+      "versao": "v01",
+      "enunciado": "Um roteador MPLS recebe um pacote com a pilha de labels representada, do topo para o fundo, por (100, 77). Na entrada correspondente à interface de recepção, sua tabela de encaminhamento contém:\n\nLabel de entrada | Interface de saída | Operação\n100              | P2                 | substituir o label do topo por 200\n77               | P3                 | substituir o label do topo por 88\n\nAs entradas são válidas, não há outra operação sobre a pilha e o pacote pode ser encaminhado normalmente. A pilha resultante, na mesma ordem de representação, e a interface de saída são",
+      "alternativas": {
+        "A": "(100, 88) e P3.",
+        "B": "(200) e P2.",
+        "C": "(200, 100, 77) e P2.",
+        "D": "(77, 200) e P2.",
+        "E": "(200, 77) e P2."
+      },
+      "gabarito": "E",
+      "resolucao": "O encaminhamento rotulado consulta o label do topo, 100, nas condições da entrada informada. Essa entrada seleciona P2 e manda substituir apenas o label superior por 200. O label 77 permanece abaixo dele: a pilha resulta em(200, 77). A operação não é push nem pop e não consulta o label inferior 77 para essa decisão.",
+      "justificativas": {
+        "A": "Não atende: consulta indevidamente o label do fundo e aplica a entrada 77, escolhendo P3.",
+        "B": "Não atende: além do swap do topo, remove o label 77, operação que não foi especificada.",
+        "C": "Não atende: empilha 200 sobre a pilha original, em vez de substituir o topo 100.",
+        "D": "Não atende: altera a ordem dos elementos; o label 200 deve ocupar o topo e 77 deve permanecer no fundo.",
+        "E": "Atende: aplica o swap 100→200 e seleciona a interface P2, preservando o restante da pilha."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 3031, Multiprotocol Label Switching Architecture",
+          "url": "https://www.rfc-editor.org/rfc/rfc3031.html",
+          "localizador": "Seções 3.9–3.13: pilha de labels, NHLFE, Incoming Label Map e label swapping. O encaminhamento de pacote rotulado usa o label do topo e a operação definida na NHLFE. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Apresentação de estrutura técnica delimitada e cinco representações/configurações candidatas, com diferenças formais ou semânticas pertinentes ao comando. A aplicação utiliza dados, contexto e alternativas autorais do tópico MPLS: operação de swap sobre o topo da pilha.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

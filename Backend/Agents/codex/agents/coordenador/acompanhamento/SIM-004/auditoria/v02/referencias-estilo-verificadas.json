@@ -1,0 +1,154 @@
+{
+  "simulado": "SIM-004",
+  "responsavel": "/root/s4_aud_estilo",
+  "perfil": "ESTILO_FCC",
+  "comparacoes": [
+    {
+      "id": "BAN-DS-01-0013",
+      "versao": "v02",
+      "referencias": [
+        32
+      ],
+      "comparacao": "Os dois modelos e o instante do evento continuam delimitados; as cinco opções descrevem os dois efeitos na mesma construção. A32 sustenta cenário de mecanismo e escolha entre comportamentos; a aplicação é coerente com essa construção na releitura atual.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-01-0014",
+      "versao": "v02",
+      "referencias": [
+        43
+      ],
+      "comparacao": "A interação completa descrita em texto segue acompanhada de cinco sequências homogêneas. A43 sustenta material técnico fornecido e representação candidata da interpretação; não há figura editorialmente ausente nem novo desvio de formato.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-01-0015",
+      "versao": "v02",
+      "referencias": [
+        33
+      ],
+      "comparacao": "ItensI–III e cinco trios preservam a correspondência ordenada. A33 fornece exemplo efetivamente relido de identificação respectiva com pares; a ampliação para três componentes permanece coerente e não impõe cardinalidade fixa.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-01-0016",
+      "versao": "v02",
+      "referencias": [
+        33
+      ],
+      "comparacao": "As duas descrições e os cinco pares de caracterização continuam claros e paralelos. A33 sustenta o comando de identificação na ordem, sem exigir igualdade de tema ou de número de palavras.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-02-0010",
+      "versao": "v02",
+      "referencias": [
+        32
+      ],
+      "comparacao": "Cenário institucional, orientação e cinco arranjos de gestão são apresentados em registro formal. A32 sustenta contextualização de uma necessidade técnica com cinco afirmações; a releitura mantém comando e alternativas relacionados ao mesmo objeto.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-02-0011",
+      "versao": "v02",
+      "referencias": [
+        33
+      ],
+      "comparacao": "Dois conjuntos de atividades e cinco pares de grupos têm associação expressa por respectivamente. A33 sustenta a estrutura de identificação ordenada; o vocabulário de ADM é estável e os elementos de cada alternativa são comparáveis.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0022",
+      "versao": "v02",
+      "referencias": [
+        43,
+        57
+      ],
+      "comparacao": "Programa Python delimitado e cinco saídas com três componentes continuam legíveis. A43 sustenta fragmento e representação da interpretação, ampliada pela57 para o comando curto de valor; essa comparação não atesta a semântica de Python.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0023",
+      "versao": "v02",
+      "referencias": [
+        43
+      ],
+      "comparacao": "Programa Java completo e cinco saídas em número:booleano mantêm a construção de fragmento seguido de representação candidata, observada na43. O tamanho do código é funcional ao cenário e não constitui defeito por preferência editorial.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0024",
+      "versao": "v02",
+      "referencias": [
+        43
+      ],
+      "comparacao": "Código C#, ambiente e condição normal de operação permanecem explicitados; as cinco sequências de saída mantêm o mesmo formato. A43 sustenta apresentação integral de material técnico e opções de interpretação.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0025",
+      "versao": "v02",
+      "referencias": [
+        43,
+        57
+      ],
+      "comparacao": "O literal com escape e os dois componentes da saída permanecem intactos e legíveis. A43 e a57 sustentam fragmento de entrada e resposta de valores, com cinco pares uniformes, sem recertificação do programa C.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0026",
+      "versao": "v02",
+      "referencias": [
+        43
+      ],
+      "comparacao": "Função, chamada e valores iniciais do PHP estão em bloco completo; cinco triplas usam o mesmo separador. A43 sustenta material de linguagem e cinco representações de resultado, sem identidade temática imposta.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0027",
+      "versao": "v02",
+      "referencias": [
+        32
+      ],
+      "comparacao": "Contexto BDD, pedido de formulação do Then e cinco sentenças completas permanecem comparáveis. A32 sustenta cenário técnico com escolha de proposta relacionada ao mecanismo; não se afirma que o exemplo real também seja Gherkin.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    },
+    {
+      "id": "BAN-DS-03-0028",
+      "versao": "v02",
+      "referencias": [
+        32
+      ],
+      "comparacao": "A necessidade profissional e as cinco propostas de validação mantêm registro objetivo e estrutura verbal paralela. A32 sustenta cenário contextualizado e afirmações de comportamento, sem regra inventada de extensão ou dificuldade.",
+      "localizadorCorrigidoExiste": true,
+      "textoPublicoPreservado": true,
+      "resultado": "APROVADA"
+    }
+  ],
+  "fonteLocal": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+  "sha256FonteLocal": "338c44e86dc5ab851c1601ebf6d53a1a0874924b900564f63e2f781bc5bb563d"
+}

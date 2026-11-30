@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0028
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: Identificar validação independente de uma sugestão, evitando testes circulares e confiança em explicação ou documentação de versão diferente.
+
+RESOLUÇÃO
+A sugestão e sua explicação não constituem, isoladamente, confirmação do contrato da biblioteca nem dos requisitos da aplicação. Uma revisão responsável compara as chamadas com documentação pertinente à versão em uso e verifica o comportamento com expectativas obtidas dos requisitos, e não do próprio código a validar. Compilar e formatar são verificações úteis, mas não demonstram atendimento semântico. O modelo pode repetir uma mesma suposição incorreta em várias respostas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: utiliza duas referências externas à sugestão — o contrato da versão utilizada e os requisitos que determinam os resultados esperados.
+B) Não atende: adota a própria saída como referência de correção; um defeito reproduzido no valor esperado produziria um teste circular.
+C) Não atende: sintaxe e estilo podem estar adequados mesmo quando a implementação calcula ou produz resultados incompatíveis com as regras de negócio.
+D) Não atende: uma API pode mudar entre versões; existência em outra edição da biblioteca não confirma o contrato da versão instalada.
+E) Não atende: repetir uma explicação pelo mesmo gerador não cria uma referência independente para confirmar o contrato ou o comportamento.
+
+FONTES TÉCNICAS CONSULTADAS
+- GitHub Docs — Responsible use: Application card for Copilot inline suggestions | https://docs.github.com/en/copilot/responsible-use/inline-suggestions | Seções Human oversight e Best practices: revisar, testar e validar sugestões, conferir expectativas e requisitos e evitar confiança excessiva. O produto é referência de prática de uso responsável, não exigência do edital nem sistema de certificação da resposta. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — uso responsável de assistentes de código baseados em inteligência artificial. Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cenário profissional e cinco propostas de conduta completa vinculadas à mesma necessidade; os distratores diferem pela evidência de validação adotada, não por formatação.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

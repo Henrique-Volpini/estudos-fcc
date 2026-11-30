@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-05-0016",
+    "numero": 21,
+    "versao": "v01",
+    "enunciado": "Considere o código TypeScript 5.x, com a biblioteca padrão disponível:\n\ninterface Cadastro {\n  readonly id: number;\n  dados: { nome: string };\n}\n\nconst base = { id: 7, dados: { nome: 'Ana' } };\nconst visao: Readonly<Cadastro> = base;\nbase.id = 9;\nvisao.dados.nome = 'Bia';\nconsole.log(visao.id, base.dados.nome);\n\nO código é verificado normalmente e, se não houver erro de tipos, seu JavaScript emitido é executado sem alterações adicionais, Object.freeze ou bibliotecas de imutabilidade. Nessas condições,",
+    "alternativas": {
+      "A": "compila e exibe 7 e Bia, porque Readonly copia as propriedades externas para outro objeto.",
+      "B": "compila e exibe 9 e Bia, porque há compartilhamento do objeto e readonly não congela sua estrutura em execução.",
+      "C": "compila e exibe 9 e Ana, porque a alteração de nome é silenciosamente descartada pelo JavaScript emitido.",
+      "D": "não compila, porque Readonly torna também nome uma propriedade somente para leitura do objeto interno.",
+      "E": "compila, mas lança TypeError em base.id = 9, porque Readonly impede alterações feitas por qualquer referência."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0017",
+    "numero": 22,
+    "versao": "v01",
+    "enunciado": "Um componente React utiliza:\n\nimport { useEffect } from 'react';\n\nconst eventos = [];\nfunction registrar(texto) { eventos.push(texto); }\n\nfunction Painel({ canal }) {\n  useEffect(() => {\n    registrar('abrir ' + canal);\n    return () => registrar('fechar ' + canal);\n  }, [canal]);\n  return null;\n}\n\nConsidere execução em produção, sem StrictMode, remontagens ou outras chamadas a registrar. O componente é montado com canal = 'A', sofre um novo commit ainda com 'A', depois um commit com 'B' e, por fim, é desmontado. Cada etapa só ocorre após a conclusão dos efeitos da anterior.\n\nA sequência completa armazenada em eventos é",
+    "alternativas": {
+      "A": "abrir A → abrir A → abrir B → fechar B.",
+      "B": "abrir A → fechar B → abrir B → fechar B.",
+      "C": "abrir A → abrir B → fechar A → fechar B.",
+      "D": "abrir A → fechar A → abrir A → fechar A → abrir B → fechar B.",
+      "E": "abrir A → fechar A → abrir B → fechar B."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0018",
+    "numero": 23,
+    "versao": "v01",
+    "enunciado": "Um contêiner e seus três filhos utilizam estas regras CSS, sem outras regras que alterem suas dimensões ou alinhamento:\n\n.painel {\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  align-items: center;\n  width: 300px;\n  height: 200px;\n}\n.item {\n  flex: none;\n  width: 40px;\n  height: 20px;\n}\n\nHá exatamente três filhos .item. Contêiner e filhos não possuem bordas, margens ou padding, e não há gap. Considere writing-mode: horizontal-tb, direction: ltr e as coordenadas em pixels a partir do canto superior esquerdo da área de conteúdo do contêiner.\n\nOs topos dos três itens, na ordem, e a coordenada esquerda comum a eles são",
+    "alternativas": {
+      "A": "topos 0, 20 e 40; esquerda 130.",
+      "B": "topos 70, 90 e 110; esquerda 130.",
+      "C": "topos 0, 90 e 180; esquerda 130.",
+      "D": "topos 0, 70 e 140; esquerda 130.",
+      "E": "topos 0, 90 e 180; esquerda 0."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0019",
+    "numero": 24,
+    "versao": "v01",
+    "enunciado": "Uma API lista registros por id inteiro único e imutável, em ordem crescente, com páginas de no máximo dois registros. Seu contrato define que o cursor guarda o último id devolvido e que a próxima página lê os dados atuais, selecionando apenas IDs estritamente maiores que o cursor. Não há snapshot que congele o conjunto entre requisições.\n\nInicialmente, os IDs são 10, 20, 30 e 40. A primeira página devolve 10 e 20, com cursor 20. Antes da próxima requisição, são inseridos os IDs 15 e 25. Não há outras alterações.\n\nUsando o cursor recebido, os IDs da segunda página são",
+    "alternativas": {
+      "A": "25 e 30.",
+      "B": "20 e 25.",
+      "C": "30 e 40.",
+      "D": "15 e 25.",
+      "E": "20 e 30."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0020",
+    "numero": 25,
+    "versao": "v01",
+    "enunciado": "Um cliente leu /documentos/7 e recebeu ETag forte \"r4\". Outro cliente alterou o recurso, cuja representação atual passou a ter ETag forte \"r5\". O primeiro cliente envia PUT /documentos/7 com If-Match: \"r4\" e uma nova alteração que ainda não foi aplicada.\n\nO recurso existe, autenticação e autorização foram bem-sucedidas, a mensagem é válida e não há outro motivo de erro. O servidor de origem avalia as precondições segundo a RFC 9110 antes de aplicar a alteração.\n\nA resposta compatível com essa situação é",
+    "alternativas": {
+      "A": "200 (OK), aplicando o PUT à representação atual.",
+      "B": "304 (Not Modified), sem aplicar o PUT à representação atual.",
+      "C": "409 (Conflict), sem aplicar o PUT à representação atual.",
+      "D": "412 (Precondition Failed), sem aplicar o PUT à representação atual.",
+      "E": "428 (Precondition Required), sem aplicar o PUT à representação atual."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0013",
+    "numero": 26,
+    "versao": "v01",
+    "enunciado": "Em um domínio DDD, Dinheiro é um objeto de valor imutável composto por quantia e moeda, sem identidade própria. Pagamento é uma entidade cuja identidade é o atributo id. Considere instâncias distintas em memória:\n\na = Dinheiro(50, BRL)\nb = Dinheiro(50, BRL)\nc = Dinheiro(50, USD)\np1 = Pagamento(id = 101, quantia = 50, moeda = BRL)\np2 = Pagamento(id = 202, quantia = 50, moeda = BRL)\n\nConsiderando a igualdade de domínio dos objetos de valor e a identidade das entidades, a classificação é",
+    "alternativas": {
+      "A": "a e b diferentes; a e c diferentes; p1 e p2 representam a mesma entidade.",
+      "B": "a e b iguais; a e c iguais; p1 e p2 representam entidades diferentes.",
+      "C": "a e b iguais; a e c diferentes; p1 e p2 representam entidades diferentes.",
+      "D": "a e b diferentes; a e c diferentes; p1 e p2 representam entidades diferentes.",
+      "E": "a e b iguais; a e c diferentes; p1 e p2 representam a mesma entidade."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0014",
+    "numero": 27,
+    "versao": "v01",
+    "enunciado": "Uma aplicação web possui três instâncias atrás de um balanceador. O cliente envia apenas um identificador opaco de sessão; o conteúdo da sessão deve permanecer no servidor. Atualmente, cada instância guarda esse conteúdo somente na própria memória, e uma requisição encaminhada a outra instância não encontra o estado anterior.\n\nO projeto exige que qualquer instância saudável possa atender a próxima requisição da mesma sessão, sem afinidade no balanceador. Há disponível um repositório externo de sessão, acessível às três instâncias, cujas disponibilidade e expiração atendem ao período considerado. Não se permite transferir o conteúdo da sessão para o cliente.\n\nA organização que atende a esses requisitos é",
+    "alternativas": {
+      "A": "Armazenar o conteúdo no repositório externo e usar o identificador recebido para recuperá-lo em qualquer instância.",
+      "B": "Conservar o conteúdo na memória de cada instância e usar o mesmo identificador opaco em todas as requisições.",
+      "C": "Vincular o identificador à instância inicial e configurar o balanceador para encaminhar a ela todas as requisições da sessão.",
+      "D": "Emitir um novo identificador quando a requisição chegar a outra instância e iniciar nela uma sessão independente.",
+      "E": "Gravar o conteúdo em arquivos no disco local de cada instância, utilizando o identificador como nome de arquivo."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0015",
+    "numero": 28,
+    "versao": "v01",
+    "enunciado": "Os serviços Auditoria, Notificação e Estatística precisam receber cada publicação do evento CadastroAtualizado. Auditoria possui duas instâncias para dividir seu trabalho: para uma publicação, o processamento lógico de Auditoria deve caber a apenas uma delas. O publicador deve enviar o evento a um único canal, sem conhecer endereços dos serviços.\n\nConsidere um intermediário que oferece tópicos com assinaturas independentes, copiando cada publicação para cada assinatura interessada. Dentro de uma assinatura, os consumidores concorrem pelos itens de sua fila. Para esta questão, considere uma publicação entregue com sucesso, sem falhas nem reentregas.\n\nA configuração que atende ao cenário é",
+    "alternativas": {
+      "A": "Uma única fila compartilhada pelas duas instâncias de Auditoria e pelos consumidores de Notificação e Estatística.",
+      "B": "Um tópico com três assinaturas, uma por serviço; as duas instâncias de Auditoria consomem a mesma assinatura de Auditoria.",
+      "C": "Um tópico com quatro assinaturas, uma por instância consumidora, incluindo duas assinaturas independentes para Auditoria.",
+      "D": "Um tópico com três assinaturas, encaminhando cada publicação a somente uma delas, escolhida pelo hash do identificador do cadastro.",
+      "E": "Três chamadas HTTP feitas pelo publicador aos endereços de Auditoria, Notificação e Estatística a cada evento produzido."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0016",
+    "numero": 29,
+    "versao": "v01",
+    "enunciado": "Um endpoint possui orçamento total de 1200 ms. Sua política de planejamento reserva 400 ms para uma chamada posterior ao serviço Y e 50 ms para processamento local. O tempo restante pode ser usado nas tentativas sequenciais de chamada ao serviço X e nos intervalos entre elas.\n\nPara conferir o orçamento no pior caso, a política contabiliza 250 ms para cada tentativa de X e 100 ms de espera entre tentativas consecutivas. Não há espera antes da primeira nem depois da última. As chamadas não ocorrem em paralelo e não existem outros custos de tempo. A configuração precisa respeitar o orçamento mesmo contabilizando integralmente cada parcela prevista.\n\nO maior número total de tentativas de X, incluindo a primeira, que pode ser configurado é",
+    "alternativas": {
+      "A": "1.",
+      "B": "3.",
+      "C": "4.",
+      "D": "5.",
+      "E": "2."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0010",
+    "numero": 30,
+    "versao": "v01",
+    "enunciado": "Uma pipeline construiu a imagem de uma aplicação, identificada pelo digest D1, e os testes de homologação aprovaram essa imagem. Antes da publicação, a tag release passou a apontar para outra imagem, de digest D2. D1 e D2 são distintos e ambas as imagens continuam disponíveis no registro. A política exige implantar em produção exatamente o conteúdo homologado; a configuração específica do ambiente será fornecida em tempo de execução.\n\nPara atender à política quanto à identidade do artefato, a etapa de publicação deve",
+    "alternativas": {
+      "A": "reconstruir a imagem a partir do mesmo commit, considerando essa origem suficiente para substituir a imagem homologada.",
+      "B": "referenciar a tag release no momento do deploy, considerando que a aprovação acompanha o nome da tag.",
+      "C": "promover D2 após conferir que sua tag tem o mesmo nome usado durante a homologação de D1.",
+      "D": "referenciar explicitamente o digest D1 no deploy, preservando o conteúdo que recebeu a aprovação.",
+      "E": "aplicar o mesmo número de versão a D2, usando esse rótulo para equivaler os dois conteúdos."
+    }
+  }
+]

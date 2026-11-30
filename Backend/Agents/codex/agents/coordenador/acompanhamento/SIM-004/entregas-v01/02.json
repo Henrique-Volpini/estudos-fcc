@@ -1,0 +1,200 @@
+{
+  "elaborador": "02",
+  "responsavel": "/root/s4_elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-02-0010",
+      "numero": 5,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "ISO 31000:2018: integração da gestão de riscos à governança, responsabilidades e recursos",
+      "versao": "v01",
+      "enunciado": "Uma organização pretende integrar a gestão de riscos de TI às decisões de suas áreas, em alinhamento às diretrizes da ISO 31000:2018. A gestão de riscos não deve ficar restrita ao preenchimento de um inventário por especialistas.\n\nO arranjo compatível com essa orientação é aquele em que",
+      "alternativas": {
+        "A": "a unidade especializada recebe autoridade exclusiva sobre todos os riscos das áreas, enquanto os gestores dos processos deixam de participar de seu gerenciamento.",
+        "B": "a auditoria assume as decisões operacionais sobre riscos, enquanto as áreas de negócio recebem apenas os resultados das verificações realizadas anualmente.",
+        "C": "a alta administração explicita seu compromisso, atribui responsabilidades nos níveis apropriados e destina recursos para integrar a gestão de riscos às atividades da organização.",
+        "D": "a elaboração do inventário inicial encerra o trabalho de gestão de riscos, enquanto novos projetos passam a usar esse registro como referência definitiva.",
+        "E": "a obtenção de um certificado de conformidade ISO 31000 constitui a etapa obrigatória que antecede a atribuição de responsabilidades pela gestão de riscos."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: a exclusão dos gestores dos processos contraria a integração descrita; o conhecimento especializado não substitui a participação dos níveis apropriados da organização.",
+        "B": "Não atende: restringe a atuação das áreas a receber resultados anuais e desloca decisões operacionais para a auditoria, em vez de integrar o gerenciamento às atividades dos responsáveis pelos processos.",
+        "C": "Atende: reúne os três elementos explicitados na orientação oficial de 2018: compromisso da alta administração, atribuição apropriada de responsabilidades e alocação de recursos para integração.",
+        "D": "Não atende: transforma o inventário inicial em encerramento definitivo, incompatível com gestão de riscos integrada a atividades e melhoria contínua.",
+        "E": "Não atende: a ISO 31000 é apresentada pela própria ISO como diretriz não destinada a certificação; não existe a condição obrigatória indicada para atribuir responsabilidades."
+      },
+      "resolucao": "A orientação de 2018 enfatiza o envolvimento da alta administração e a integração da gestão de riscos à estrutura, aos processos, à estratégia e às atividades. Isso envolve compromisso, responsabilidades em níveis apropriados e recursos. A brochura oficial da ISO também esclarece que a ISO 31000 fornece diretrizes e não foi destinada à certificação. A questão usa esses fundamentos públicos da edição de 2018, sem atribuir requisitos ou procedimentos não consultados ao texto integral da ABNT NBR ISO 31000:2018.",
+      "fontes": [
+        {
+          "titulo": "ISO — ISO 31000 Risk management, brochura oficial ©2018, ISBN 978-92-67-10784-4",
+          "url": "https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100426.pdf",
+          "localizador": "Páginas 2–4 do PDF: integração à governança e atividades; diferenças da edição 2018, compromisso, responsabilidades e recursos; esclarecimento sobre certificação. Foi consultada a brochura oficial, não o texto integral da tradução ABNT NBR; não houve substituição pela edição 2009. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de riscos de TI baseada na ABNT NBR ISO 31000:2018; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, questão 32, página 8. Contexto de adoção de uma referência e cinco afirmações completas sobre seu uso; alternativas de organização do trabalho relacionadas ao mesmo comando. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Contexto de adoção de uma referência e cinco afirmações completas sobre seu uso; alternativas de organização do trabalho relacionadas ao mesmo comando.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-02-0011",
+      "numero": 6,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "TOGAF: objetivos dos grupos de fases B/C/D e E/F/G do ADM",
+      "versao": "v01",
+      "enunciado": "Em um trabalho de arquitetura corporativa orientado pelo TOGAF, foram separados dois conjuntos de atividades:\n\nI. Desenvolver as arquiteturas de negócio, de sistemas de informação e de tecnologia.\nII. Planejar transições, governar a implementação e apoiar a realização da arquitetura.\n\nConsiderando os agrupamentos de fases do Architecture Development Method (ADM), esses conjuntos correspondem, correta e respectivamente, aos grupos",
+      "alternativas": {
+        "A": "E, F e G; B, C e D.",
+        "B": "A, B e C; F, G e H.",
+        "C": "B, C e D; A, B e C.",
+        "D": "F, G e H; E, F e G.",
+        "E": "B, C e D; E, F e G."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: inverte os dois agrupamentos; E/F/G trata do conjunto de implementação indicado, enquanto B/C/D desenvolve as arquiteturas.",
+        "B": "Não atende: A está associada à visão da arquitetura e H à gestão de mudanças; esses grupos não correspondem aos dois conjuntos apresentados.",
+        "C": "Não atende: B/C/D corresponde a I, mas A/B/C não é o grupo de planejamento de transições e governança da implementação de II.",
+        "D": "Não atende: E/F/G corresponde a II, mas F/G/H não é o grupo de desenvolvimento das três arquiteturas descritas em I.",
+        "E": "Atende: mantém a correspondência dos dois conjuntos aos agrupamentos B/C/D e E/F/G publicados pelo The Open Group."
+      },
+      "resolucao": "O material público do próprio The Open Group associa as fases B, C e D ao desenvolvimento das arquiteturas de negócio, sistemas de informação e tecnologia. Associa E, F e G ao planejamento de transições, à governança da implementação e à realização da arquitetura. Assim, o conjunto I corresponde a B/C/D e o conjunto II a E/F/G. O recorte não pressupõe leitura dos capítulos fechados nem cobra os passos detalhados de cada fase.",
+      "fontes": [
+        {
+          "titulo": "The Open Group — Competency-to-Role Mapping: TOGAF Enterprise Architecture Practitioner",
+          "url": "https://help.opengroup.org/hc/en-us/articles/32127544219026-Competency-to-Role-Mapping-TOGAF-Enterprise-Architecture-Practitioner",
+          "localizador": "Tabela pública, linhas Implementing ADM Phases B, C, and D (Developing Architectures), Implementing ADM Phases E, F, and G (Implementing Architectures), Architecture Vision e Architecture Change Management. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "The Open Group — Understanding the TOGAF Standard",
+          "url": "https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard",
+          "localizador": "Seções What is the TOGAF Standard? e What Documents Comprise...: método, conceitos e Architecture Development Method. A tentativa de acesso ao capítulo completo redirecionou a login; esse capítulo não é apresentado como lido. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — fundamentos conceituais de arquitetura corporativa com base no TOGAF. Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, questão 33, página 8. Enunciado com duas descrições a relacionar corretamente e respectivamente; cinco pares de respostas com a mesma estrutura. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Enunciado com duas descrições a relacionar corretamente e respectivamente; cinco pares de respostas com a mesma estrutura.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-02-0012",
+      "numero": 7,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "FinOps: economia unitária com custos compartilhados e regra de alocação explícita",
+      "versao": "v01",
+      "enunciado": "Uma equipe de FinOps calcula o custo médio por requisição das aplicações A e B em um mês. A aplicação A tem custo direto de R$ 8.400,00. Há ainda R$ 3.600,00 de custos compartilhados apenas pelas duas aplicações, a serem distribuídos proporcionalmente ao número de requisições de cada uma.\n\nNesse mês, A processou 60.000 requisições e B, 40.000. Não há outros custos a considerar. Depois do rateio, sem arredondamentos intermediários, o custo médio por requisição de A é",
+      "alternativas": {
+        "A": "R$ 0,1400.",
+        "B": "R$ 0,1760.",
+        "C": "R$ 0,2000.",
+        "D": "R$ 0,1056.",
+        "E": "R$ 0,1700."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: 8.400/60.000=0,1400 considera somente o custo direto e omite o rateio dos custos compartilhados.",
+        "B": "Atende: inclui 60% dos custos compartilhados e divide o custo atribuído a A pelas suas 60.000 requisições, obtendo 0,1760.",
+        "C": "Não atende: (8.400+3.600)/60.000=0,2000 atribui todo o custo compartilhado a A, embora B também deva participar do rateio.",
+        "D": "Não atende: 10.560/100.000=0,1056 usa o total de requisições das duas aplicações para dividir um custo atribuído somente a A.",
+        "E": "Não atende: (8.400+1.800)/60.000=0,1700 divide o custo compartilhado em metades, contrariando o rateio proporcional ao consumo declarado."
+      },
+      "resolucao": "A participação de A no total de requisições é 60.000/(60.000+40.000)=0,60. Sua parcela dos custos compartilhados é 3.600×0,60=2.160 reais. Somando o custo direto, o custo atribuído a A é 8.400+2.160=10.560 reais. O custo médio por requisição de A é 10.560/60.000=0,1760 real. O denominador é o volume de A, depois de receber apenas sua parcela do custo compartilhado.",
+      "fontes": [
+        {
+          "titulo": "FinOps Foundation — FinOps Terminology",
+          "url": "https://www.finops.org/assets/terminology/",
+          "localizador": "Entradas Cost-weighted allocation, Unit Economics, Unit Cost e Shared Costs: rateio por métrica ponderada e custo atribuído a uma unidade mensurável. A regra e os valores do exercício são autorais e estão expressos no enunciado. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão financeira de TI (TCO, ROI, CAPEX, OPEX e FinOps); Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRF4/2007 — Analista Judiciário, Informática, Cargo I, Tipo 001",
+          "url": "https://www.trf4.jus.br/trf4/upload/arquivos/conc_servidores/gabaritos/Prova-I-Tipo-001.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt, questão 18, página 4. Problema quantitativo com dados e condições explícitos, pedido de um valor determinado e cinco alternativas numéricas; aplicado a rateio e custo unitário de um serviço de TI. Consulta em 2026-11-30; apenas formato quantitativo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional Federal da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Informática",
+          "ano": 2007,
+          "caderno": "Cargo I, Tipo 001",
+          "questao": 18,
+          "pagina": 4,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt, seção === PAGINA 4 ===; PDF em https://www.trf4.jus.br/trf4/upload/arquivos/conc_servidores/gabaritos/Prova-I-Tipo-001.pdf; origem e hash em fontes.json.",
+          "caracteristicaAplicada": "Problema quantitativo com dados e condições explícitos, pedido de um valor determinado e cinco alternativas numéricas; aplicado a rateio e custo unitário de um serviço de TI.",
+          "limites": "A questão 18 é de raciocínio quantitativo em prova de Informática de 2007; sustenta o formato de cálculo, não conceitos FinOps nem frequência atual da FCC."
+        }
+      ]
+    }
+  ]
+}

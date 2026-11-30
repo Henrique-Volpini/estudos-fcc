@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0019
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: soma acumulada por partição com quadro ROWS
+
+ENUNCIADO
+No PostgreSQL 15, a tabela lancamento(id integer PRIMARY KEY, grupo text, valor integer) contém somente estas linhas, sem valores nulos:
+
+id | grupo | valor
+1  | X     | 10
+2  | Y     | 50
+3  | X     | 20
+4  | X     | -5
+5  | Y     | 7
+
+Executa-se:
+
+SELECT id,
+       SUM(valor) OVER (
+         PARTITION BY grupo
+         ORDER BY id
+         ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+       ) AS acumulado
+FROM lancamento
+ORDER BY id;
+
+A sequência de valores da coluna acumulado, na ordem do resultado, é
+
+A) 10, 60, 80, 75 e 82.
+B) 25, 57, 25, 25 e 57.
+C) 10, 50, 20, -5 e 7.
+D) 10, 50, 30, 25 e 57.
+E) 10, 50, 30, 35 e 57.

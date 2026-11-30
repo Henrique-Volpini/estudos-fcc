@@ -1,0 +1,19 @@
+ID: BAN-DS-03-0022
+Versão: v02
+Matéria: Programação
+Tópico: Python 3: compreensão de dicionários e chaves repetidas
+
+ENUNCIADO
+Em Python 3.14, considere o programa, sem entrada externa:
+
+dados = [("x", 2), ("y", 5), ("x", 7), ("z", 0)]
+d = {chave: valor + 1 for chave, valor in dados if valor > 0}
+print(len(d), d["x"], d["y"])
+
+A saída produzida é
+
+A) 2 8 6
+B) 3 8 6
+C) 2 3 6
+D) 2 7 5
+E) 4 8 6

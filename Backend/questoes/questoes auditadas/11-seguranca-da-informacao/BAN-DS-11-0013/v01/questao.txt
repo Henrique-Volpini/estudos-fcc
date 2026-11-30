@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0013
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: OWASP Top 10:2021/A10: prevenção de SSRF em serviço de importação
+
+ENUNCIADO
+Uma API importa imagens de um conjunto fechado de servidores externos aprovados. Atualmente, recebe do usuário uma URL e faz a requisição no backend; um teste mostrou acesso a um serviço interno por esse caminho. A política não permite destinos internos, e a importação não precisa aceitar outros servidores. A equipe avalia controles para o risco de SSRF, no contexto da categoria A10 do OWASP Top 10:2021.
+
+O conjunto de controles que trata diretamente o destino das conexões é
+
+A) validar o host da URL na lista aprovada e deixar que o cliente HTTP siga automaticamente a cadeia de redirecionamentos para obter a imagem.
+B) validar a sintaxe dos nomes de domínio e bloquear IPs privados escritos literalmente na URL, usando essas verificações para aprovar a conexão.
+C) exigir HTTPS e certificado válido para cada host de um redirecionamento, usando a cadeia TLS como critério de aprovação dos destinos.
+D) restringir destinos aprovados, validar os endereços efetivamente usados na conexão, controlar redirecionamentos e limitar a saída de rede.
+E) aprovar o nome do host no cadastro da URL e conservar essa aprovação para as conexões futuras, mesmo que o endereço de destino seja alterado.

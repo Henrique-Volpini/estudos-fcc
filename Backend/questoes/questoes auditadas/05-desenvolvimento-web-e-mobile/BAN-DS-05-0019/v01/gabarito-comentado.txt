@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0019
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+Depois das inserções, a ordenação é 10, 15, 20, 25, 30, 40. O cursor não é a quantidade de posições a pular: representa o último valor da chave já devolvido. Aplicar id > 20 e limitar a dois resultados produz 25 e 30. O registro 15 não será recuperado por essa continuação, pois foi inserido antes do cursor. Essa conclusão não transforma paginação por cursor em garantia de snapshot ou de inclusão de todas as inserções concorrentes.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: entre os dados atuais, os dois primeiros IDs maiores que 20 são 25 e 30.
+B) Não atende: 20 não é estritamente maior que o cursor; ele reapareceria ao deslocar duas posições no conjunto atualizado, não ao aplicar o contrato de cursor.
+C) Não atende: essa resposta pressupõe ignorar a inserção de 25 ou congelar o conjunto inicial; a API lê os dados atuais.
+D) Não atende: 15 foi inserido antes da posição lógica já ultrapassada pelo cursor e não satisfaz id > 20.
+E) Não atende: inclui novamente 20 e pula 25, contrariando tanto a comparação estrita quanto a ordenação dos dados atuais.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Pagination, EF Core | https://learn.microsoft.com/en-us/ef/core/querying/pagination | Seções Keyset pagination e Warning sobre ordenação completamente única: continuar pelos valores da última chave em vez de aplicar offset. O contrato concreto da API e a visibilidade de inserções são explicitados no enunciado. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: princípios de design de APIs (idempotência, paginação, autenticação e autorização); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas. A questão autoral mantém um comando de valor determinado e alternativas numéricas; acrescenta cálculo autoral explicitamente delimitado.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 57, página 13, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

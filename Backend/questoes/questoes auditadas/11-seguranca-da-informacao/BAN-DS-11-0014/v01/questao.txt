@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0014
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: OAuth 2.0: vínculo PKCE entre autorização e troca do código
+
+ENUNCIADO
+Um aplicativo nativo é um cliente público OAuth 2.0 e utiliza Authorization Code com PKCE e o método S256. O servidor já associa o code_challenge ao código de autorização emitido. Um atacante obtém somente esse código, sem conhecer o segredo aleatório criado pelo aplicativo para essa autorização. O servidor implementa corretamente a RFC 7636.
+
+Para verificar o vínculo PKCE antes de emitir tokens na troca do código, o servidor deve
+
+A) receber code_verifier no token endpoint, aplicar a transformação S256 e comparar o resultado ao code_challenge associado ao código.
+B) receber novamente code_challenge no token endpoint e comparar esse valor público diretamente ao code_challenge associado ao código.
+C) receber um client_secret comum a todas as instalações do aplicativo e usar somente essa igualdade como verificação do vínculo PKCE.
+D) receber code_verifier no token endpoint e compará-lo diretamente, sem transformação, ao code_challenge produzido com S256.
+E) receber code_verifier na requisição de autorização e recuperá-lo do próprio código, dispensando sua apresentação no token endpoint.

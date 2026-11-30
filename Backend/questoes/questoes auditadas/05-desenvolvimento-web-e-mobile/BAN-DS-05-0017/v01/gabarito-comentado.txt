@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0017
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+Na montagem, o setup registra abrir A. O segundo commit conserva canal = 'A'; portanto, a comparação da dependência não exige nova execução. Ao mudar para B, React chama primeiro o cleanup guardado do efeito anterior, que registra fechar A, e então o novo setup, que registra abrir B. A desmontagem chama o cleanup mais recente e registra fechar B. A premissa de produção sem StrictMode exclui a execução adicional de verificação observada em certos cenários de desenvolvimento.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: um commit com a mesma dependência não repete o setup; além disso, a mudança para B exige o cleanup do efeito anterior.
+B) Não atende: o cleanup do efeito criado com A usa os valores daquele efeito e registra fechar A, não fechar B.
+C) Não atende: quando a dependência muda, o cleanup anterior ocorre antes do novo setup.
+D) Não atende: a alternativa inclui um novo par cleanup/setup no commit que conserva a dependência A.
+E) Atende: a montagem abre A; o commit com A não muda o efeito; a mudança fecha A e abre B; a desmontagem fecha B.
+
+FONTES TÉCNICAS CONSULTADAS
+- React — useEffect | https://react.dev/reference/react/useEffect | Reference, Parameters e Usage/Connecting to an external system: comparação de dependências, cleanup com valores antigos, novo setup e desmontagem; caveat de StrictMode em desenvolvimento. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

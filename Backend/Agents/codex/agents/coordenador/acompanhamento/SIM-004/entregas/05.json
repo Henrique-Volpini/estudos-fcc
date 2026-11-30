@@ -1,0 +1,326 @@
+{
+  "elaborador": "05",
+  "responsavel": "/root/s4_elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-05-0016",
+      "numero": 21,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "TypeScript: readonly, aliasing e mutabilidade de objeto interno",
+      "versao": "v01",
+      "enunciado": "Considere o código TypeScript 5.x, com a biblioteca padrão disponível:\n\ninterface Cadastro {\n  readonly id: number;\n  dados: { nome: string };\n}\n\nconst base = { id: 7, dados: { nome: 'Ana' } };\nconst visao: Readonly<Cadastro> = base;\nbase.id = 9;\nvisao.dados.nome = 'Bia';\nconsole.log(visao.id, base.dados.nome);\n\nO código é verificado normalmente e, se não houver erro de tipos, seu JavaScript emitido é executado sem alterações adicionais, Object.freeze ou bibliotecas de imutabilidade. Nessas condições,",
+      "alternativas": {
+        "A": "compila e exibe 7 e Bia, porque Readonly copia as propriedades externas para outro objeto.",
+        "B": "compila e exibe 9 e Bia, porque há compartilhamento do objeto e readonly não congela sua estrutura em execução.",
+        "C": "compila e exibe 9 e Ana, porque a alteração de nome é silenciosamente descartada pelo JavaScript emitido.",
+        "D": "não compila, porque Readonly torna também nome uma propriedade somente para leitura do objeto interno.",
+        "E": "compila, mas lança TypeError em base.id = 9, porque Readonly impede alterações feitas por qualquer referência."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: a anotação não cria uma cópia; base e visao referem-se ao mesmo objeto.",
+        "B": "Atende: base.id continua gravável pelo tipo de base; dados.nome também é gravável. As leituras observam 9 e Bia.",
+        "C": "Não atende: nome é uma propriedade mutável do objeto interno; sua atribuição é efetivada.",
+        "D": "Não atende: Readonly aplica a restrição às propriedades do nível descrito, não a todas as propriedades internas recursivamente.",
+        "E": "Não atende: a restrição de tipos não instala congelamento em execução; a escrita por base é válida e não gera esse TypeError."
+      },
+      "resolucao": "Readonly<Cadastro> impede reatribuir as propriedades externas por visao, mas não transforma a atribuição visao = base em clonagem e não aplica congelamento em JavaScript. O objeto inferido para base possui id mutável, logo base.id = 9 é aceito. A propriedade externa dados é somente para leitura por visao, mas o tipo do objeto referenciado continua contendo nome mutável. Assim, visao.dados.nome = 'Bia' também é aceito e altera o objeto compartilhado. As leituras finais retornam 9 e Bia.",
+      "fontes": [
+        {
+          "titulo": "TypeScript Handbook — Object Types",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/objects.html",
+          "localizador": "Seção readonly Properties: efeito apenas na checagem, mutação interna e alterações por aliasing. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "TypeScript Handbook — Utility Types",
+          "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#readonlytype",
+          "localizador": "Readonly<Type>: construção de tipo com propriedades somente para leitura; distinção em relação a Object.freeze. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-11-30. Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0017",
+      "numero": 22,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "React: ordem de setup e cleanup de useEffect com dependência",
+      "versao": "v01",
+      "enunciado": "Um componente React utiliza:\n\nimport { useEffect } from 'react';\n\nconst eventos = [];\nfunction registrar(texto) { eventos.push(texto); }\n\nfunction Painel({ canal }) {\n  useEffect(() => {\n    registrar('abrir ' + canal);\n    return () => registrar('fechar ' + canal);\n  }, [canal]);\n  return null;\n}\n\nConsidere execução em produção, sem StrictMode, remontagens ou outras chamadas a registrar. O componente é montado com canal = 'A', sofre um novo commit ainda com 'A', depois um commit com 'B' e, por fim, é desmontado. Cada etapa só ocorre após a conclusão dos efeitos da anterior.\n\nA sequência completa armazenada em eventos é",
+      "alternativas": {
+        "A": "abrir A → abrir A → abrir B → fechar B.",
+        "B": "abrir A → fechar B → abrir B → fechar B.",
+        "C": "abrir A → abrir B → fechar A → fechar B.",
+        "D": "abrir A → fechar A → abrir A → fechar A → abrir B → fechar B.",
+        "E": "abrir A → fechar A → abrir B → fechar B."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: um commit com a mesma dependência não repete o setup; além disso, a mudança para B exige o cleanup do efeito anterior.",
+        "B": "Não atende: o cleanup do efeito criado com A usa os valores daquele efeito e registra fechar A, não fechar B.",
+        "C": "Não atende: quando a dependência muda, o cleanup anterior ocorre antes do novo setup.",
+        "D": "Não atende: a alternativa inclui um novo par cleanup/setup no commit que conserva a dependência A.",
+        "E": "Atende: a montagem abre A; o commit com A não muda o efeito; a mudança fecha A e abre B; a desmontagem fecha B."
+      },
+      "resolucao": "Na montagem, o setup registra abrir A. O segundo commit conserva canal = 'A'; portanto, a comparação da dependência não exige nova execução. Ao mudar para B, React chama primeiro o cleanup guardado do efeito anterior, que registra fechar A, e então o novo setup, que registra abrir B. A desmontagem chama o cleanup mais recente e registra fechar B. A premissa de produção sem StrictMode exclui a execução adicional de verificação observada em certos cenários de desenvolvimento.",
+      "fontes": [
+        {
+          "titulo": "React — useEffect",
+          "url": "https://react.dev/reference/react/useEffect",
+          "localizador": "Reference, Parameters e Usage/Connecting to an external system: comparação de dependências, cleanup com valores antigos, novo setup e desmontagem; caveat de StrictMode em desenvolvimento. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-11-30. Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0018",
+      "numero": 23,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "CSS Flexbox: distribuição no eixo principal vertical",
+      "versao": "v01",
+      "enunciado": "Um contêiner e seus três filhos utilizam estas regras CSS, sem outras regras que alterem suas dimensões ou alinhamento:\n\n.painel {\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  align-items: center;\n  width: 300px;\n  height: 200px;\n}\n.item {\n  flex: none;\n  width: 40px;\n  height: 20px;\n}\n\nHá exatamente três filhos .item. Contêiner e filhos não possuem bordas, margens ou padding, e não há gap. Considere writing-mode: horizontal-tb, direction: ltr e as coordenadas em pixels a partir do canto superior esquerdo da área de conteúdo do contêiner.\n\nOs topos dos três itens, na ordem, e a coordenada esquerda comum a eles são",
+      "alternativas": {
+        "A": "topos 0, 20 e 40; esquerda 130.",
+        "B": "topos 70, 90 e 110; esquerda 130.",
+        "C": "topos 0, 90 e 180; esquerda 130.",
+        "D": "topos 0, 70 e 140; esquerda 130.",
+        "E": "topos 0, 90 e 180; esquerda 0."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: esses topos correspondem a itens juntos no início do eixo principal, sem distribuir o espaço livre entre eles.",
+        "B": "Não atende: esses topos centralizam o conjunto de 60 pixels no eixo principal; space-between distribui o espaço entre os itens.",
+        "C": "Atende: sobram 140 pixels no eixo vertical, divididos em dois intervalos de 70; os topos são 0, 90 e 180, e a centralização horizontal resulta em 130.",
+        "D": "Não atende: 70 é o intervalo livre, não a distância entre topos; deve-se acrescentar também a altura de 20 de cada item anterior.",
+        "E": "Não atende: a distribuição vertical está correta, mas align-items: center centraliza os itens de 40 na largura de 300."
+      },
+      "resolucao": "Com flex-direction: column, o eixo principal é vertical. Os filhos ocupam 3 × 20 = 60 pixels de altura; o espaço livre é 200 - 60 = 140. space-between coloca o primeiro no início, o último no fim e divide os 140 pixels pelos dois intervalos: 70 em cada. Assim, os topos são 0, 20 + 70 = 90 e 90 + 20 + 70 = 180. No eixo transversal horizontal, align-items: center produz a coordenada esquerda (300 - 40)/2 = 130 para os três itens.",
+      "fontes": [
+        {
+          "titulo": "W3C — CSS Flexible Box Layout Module Level 1, Candidate Recommendation Draft de 14/10/2025",
+          "url": "https://www.w3.org/TR/2025/CRD-css-flexbox-1-20251014/",
+          "localizador": "Seções 2, 5.1, 7.1, 8.2 e 8.3: eixos, column, flex: none, space-between e align-items: center. Regras do mecanismo Flexbox; documento identificado como rascunho de recomendação, não como recomendação final. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-11-30. Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0019",
+      "numero": 24,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "APIs: continuidade de paginação por cursor com inserções entre requisições",
+      "versao": "v01",
+      "enunciado": "Uma API lista registros por id inteiro único e imutável, em ordem crescente, com páginas de no máximo dois registros. Seu contrato define que o cursor guarda o último id devolvido e que a próxima página lê os dados atuais, selecionando apenas IDs estritamente maiores que o cursor. Não há snapshot que congele o conjunto entre requisições.\n\nInicialmente, os IDs são 10, 20, 30 e 40. A primeira página devolve 10 e 20, com cursor 20. Antes da próxima requisição, são inseridos os IDs 15 e 25. Não há outras alterações.\n\nUsando o cursor recebido, os IDs da segunda página são",
+      "alternativas": {
+        "A": "25 e 30.",
+        "B": "20 e 25.",
+        "C": "30 e 40.",
+        "D": "15 e 25.",
+        "E": "20 e 30."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: entre os dados atuais, os dois primeiros IDs maiores que 20 são 25 e 30.",
+        "B": "Não atende: 20 não é estritamente maior que o cursor; ele reapareceria ao deslocar duas posições no conjunto atualizado, não ao aplicar o contrato de cursor.",
+        "C": "Não atende: essa resposta pressupõe ignorar a inserção de 25 ou congelar o conjunto inicial; a API lê os dados atuais.",
+        "D": "Não atende: 15 foi inserido antes da posição lógica já ultrapassada pelo cursor e não satisfaz id > 20.",
+        "E": "Não atende: inclui novamente 20 e pula 25, contrariando tanto a comparação estrita quanto a ordenação dos dados atuais."
+      },
+      "resolucao": "Depois das inserções, a ordenação é 10, 15, 20, 25, 30, 40. O cursor não é a quantidade de posições a pular: representa o último valor da chave já devolvido. Aplicar id > 20 e limitar a dois resultados produz 25 e 30. O registro 15 não será recuperado por essa continuação, pois foi inserido antes do cursor. Essa conclusão não transforma paginação por cursor em garantia de snapshot ou de inclusão de todas as inserções concorrentes.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Pagination, EF Core",
+          "url": "https://learn.microsoft.com/en-us/ef/core/querying/pagination",
+          "localizador": "Seções Keyset pagination e Warning sobre ordenação completamente única: continuar pelos valores da última chave em vez de aplicar offset. O contrato concreto da API e a visibilidade de inserções são explicitados no enunciado. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Leitura editorial em 2026-11-30. Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: princípios de design de APIs (idempotência, paginação, autenticação e autorização); Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 57, página 13, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas. A questão autoral mantém um comando de valor determinado e alternativas numéricas; acrescenta cálculo autoral explicitamente delimitado.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0020",
+      "numero": 25,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "APIs REST: atualização condicionada por If-Match e ETag forte",
+      "versao": "v01",
+      "enunciado": "Um cliente leu /documentos/7 e recebeu ETag forte \"r4\". Outro cliente alterou o recurso, cuja representação atual passou a ter ETag forte \"r5\". O primeiro cliente envia PUT /documentos/7 com If-Match: \"r4\" e uma nova alteração que ainda não foi aplicada.\n\nO recurso existe, autenticação e autorização foram bem-sucedidas, a mensagem é válida e não há outro motivo de erro. O servidor de origem avalia as precondições segundo a RFC 9110 antes de aplicar a alteração.\n\nA resposta compatível com essa situação é",
+      "alternativas": {
+        "A": "200 (OK), aplicando o PUT à representação atual.",
+        "B": "304 (Not Modified), sem aplicar o PUT à representação atual.",
+        "C": "409 (Conflict), sem aplicar o PUT à representação atual.",
+        "D": "412 (Precondition Failed), sem aplicar o PUT à representação atual.",
+        "E": "428 (Precondition Required), sem aplicar o PUT à representação atual."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: a comparação forte entre r4 e r5 falha, e a alteração não foi aplicada anteriormente; não há sucesso a reconhecer.",
+        "B": "Não atende: 304 não é a resposta para falha de If-Match em PUT; é associado a certas requisições condicionais de leitura.",
+        "C": "Não atende: embora conflito seja um conceito geral, a precondição If-Match falsa tem a resposta específica 412 nas condições fornecidas.",
+        "D": "Atende: nenhuma tag da lista If-Match corresponde à tag forte atual, e a operação nova não pode ser aplicada.",
+        "E": "Não atende: a requisição já traz a precondição; o problema é que ela não é satisfeita, e não que esteja ausente."
+      },
+      "resolucao": "If-Match usa comparação forte e condiciona a alteração à correspondência da representação atual com uma das tags enviadas. A tag atual r5 não corresponde a r4. A RFC 9110 impede executar o método quando essa precondição é falsa e prevê 412, ressalvada a hipótese de reconhecer que a mesma alteração já foi aplicada. O enunciado exclui essa hipótese e outros erros anteriores à avaliação. Portanto, o servidor responde 412 sem efetuar o PUT solicitado.",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 9110, HTTP Semantics, junho de 2022",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "localizador": "Seções 13.1.1 (If-Match), 13.2.2 (ordem de avaliação) e 15.5.13 (412). Comparação forte, não execução de método com precondição falsa e exceção de alteração já aplicada. A referência a 304 é contrastada com a seção 13.1.2. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "IETF — RFC 6585, Additional HTTP Status Codes, abril de 2012",
+          "url": "https://www.rfc-editor.org/rfc/rfc6585.html",
+          "localizador": "Seção 3: 428 Precondition Required, usado quando o servidor exige uma requisição condicional. Contraste com a precondição já fornecida, mas falsa, no cenário. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-11-30. Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: desenvolvimento de APIs RESTful; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 32, página 8, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis. A questão autoral delimita requisitos do cenário e solicita a conduta, configuração ou interpretação que os satisfaz, sem reproduzir o assunto do exemplo.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    }
+  ]
+}

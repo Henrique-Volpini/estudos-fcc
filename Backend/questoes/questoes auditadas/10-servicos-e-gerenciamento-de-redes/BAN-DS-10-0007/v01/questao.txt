@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0007
+Versão: v01
+Matéria: Serviços e gerenciamento de redes
+Tópico: RFC 2544: throughput medido e percentual de perda de quadros
+
+ENUNCIADO
+Em laboratório, um ensaio inspirado na metodologia da RFC 2544 usa quadros de tamanho fixo e testes de 60 segundos, nas mesmas condições. Uma varredura de todas as taxas inteiras de 1000 a 1500 quadros por segundo encontra perda zero até 1340 quadros/s e perda positiva em todas as taxas superiores. No teste de 1500 quadros/s, são enviados 90000 quadros e recebidos 86400.
+
+Na precisão dessa varredura, a maior taxa sem perda identificada e o percentual de perda no teste de 1500 quadros/s são, respectivamente,
+
+A) 1340 quadros/s e 4%.
+B) 1440 quadros/s e 4%.
+C) 1500 quadros/s e 4%.
+D) 1340 quadros/s e 96%.
+E) 1340 quadros/s e 0%.

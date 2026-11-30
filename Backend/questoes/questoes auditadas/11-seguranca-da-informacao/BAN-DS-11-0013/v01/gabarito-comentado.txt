@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0013
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+SSRF permite que uma entrada determine requisições feitas pelo servidor a destinos indevidos. Como os servidores legítimos formam um conjunto fechado, a política pode ser aplicada na validação de destinos e no controle de saída. A verificação deve alcançar os endereços realmente conectados e os redirecionamentos, evitando validar um nome e depois conectar a outro destino não aprovado. Formato, login, TLS e limites de resposta têm outros papéis e não substituem essa autorização de destino.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: aprovar a URL inicial não autoriza automaticamente o destino de um redirecionamento, que também precisa atender à política.
+B) Não atende: um nome sintaticamente válido pode resolver para endereço interno; bloquear somente literais de IP privado não verifica o endereço conectado.
+C) Não atende: um host com HTTPS e certificado válido pode continuar fora do conjunto aprovado; a cadeia TLS não substitui a autorização de destino.
+D) Atende: combina verificação de destino na aplicação e restrição de egress, considerando os endereços usados e mudanças por redirecionamento.
+E) Não atende: a aprovação anterior de um nome não autoriza mudanças para endereços proibidos; a política precisa alcançar a conexão efetivamente realizada.
+
+FONTES TÉCNICAS CONSULTADAS
+- OWASP — Server Side Request Forgery Prevention Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html | Case1, Application layer e Network layer: allowlist de destinos conhecidos, validação dos endereços de conexão e restrições de egress; tratamento de redirecionamentos e DNS. Fonte técnica complementar de prevenção; o recorte A10:2021 é o do conteúdo programático, sem substituí-lo por edição posterior do Top10. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico OWASP Top 10:2021/A10: prevenção de SSRF em serviço de importação.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

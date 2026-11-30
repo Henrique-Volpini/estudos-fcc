@@ -1,0 +1,15 @@
+ID: BAN-DS-14-0004
+Versão: v01
+Matéria: Levantamento de requisitos, testes, integração e documentação técnica
+Tópico: Projeto de testes: fronteiras entre partições válidas e inválidas
+
+ENUNCIADO
+Um campo de cadastro aceita apenas idades inteiras de 18 a 65, inclusive. Neste exercício, consideram-se três partições ordenadas: valores menores que 18, valores de 18 a 65 e valores maiores que 65. O foco são somente as duas fronteiras entre a partição válida e as inválidas; validações de tipo ou limites físicos de armazenamento estão fora do recorte.
+
+Pela análise de valor de fronteira de dois valores, deve-se testar cada limite da partição válida e o inteiro imediatamente vizinho na partição inválida correspondente. O conjunto mínimo que cobre essas duas fronteiras é
+
+A) {17, 18, 65, 66}.
+B) {18, 19, 64, 65}.
+C) {17, 19, 64, 66}.
+D) {0, 18, 65, 120}.
+E) {16, 17, 66, 67}.

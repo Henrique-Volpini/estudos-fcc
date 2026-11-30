@@ -1,0 +1,35 @@
+ID: BAN-DS-02-0011
+Versão: v02
+Gabarito proposto: E
+O que o comando pede: Relacionar objetivos de trabalho aos grupos de fases do ADM; recorte refinado com autorização da coordenação.
+
+RESOLUÇÃO
+O material público do próprio The Open Group associa as fases B, C e D ao desenvolvimento das arquiteturas de negócio, sistemas de informação e tecnologia. Associa E, F e G ao planejamento de transições, à governança da implementação e à realização da arquitetura. Assim, o conjunto I corresponde a B/C/D e o conjunto II a E/F/G. O recorte não pressupõe leitura dos capítulos fechados nem cobra os passos detalhados de cada fase.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte os dois agrupamentos; E/F/G trata do conjunto de implementação indicado, enquanto B/C/D desenvolve as arquiteturas.
+B) Não atende: A está associada à visão da arquitetura e H à gestão de mudanças; esses grupos não correspondem aos dois conjuntos apresentados.
+C) Não atende: B/C/D corresponde a I, mas A/B/C não é o grupo de planejamento de transições e governança da implementação de II.
+D) Não atende: E/F/G corresponde a II, mas F/G/H não é o grupo de desenvolvimento das três arquiteturas descritas em I.
+E) Atende: mantém a correspondência dos dois conjuntos aos agrupamentos B/C/D e E/F/G publicados pelo The Open Group.
+
+FONTES TÉCNICAS CONSULTADAS
+- The Open Group — Competency-to-Role Mapping: TOGAF Enterprise Architecture Practitioner | https://help.opengroup.org/hc/en-us/articles/32127544219026-Competency-to-Role-Mapping-TOGAF-Enterprise-Architecture-Practitioner | Tabela pública, linhas Implementing ADM Phases B, C, and D (Developing Architectures), Implementing ADM Phases E, F, and G (Implementing Architectures), Architecture Vision e Architecture Change Management. Consulta efetiva em 2026-11-30.
+- The Open Group — Understanding the TOGAF Standard | https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard | Seções What is the TOGAF Standard? e What Documents Comprise...: método, conceitos e Architecture Development Method. A tentativa de acesso ao capítulo completo redirecionou a login; esse capítulo não é apresentado como lido. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — fundamentos conceituais de arquitetura corporativa com base no TOGAF. Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 33; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Enunciado com duas descrições a relacionar corretamente e respectivamente; cinco pares de respostas com a mesma estrutura.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

@@ -1,0 +1,30 @@
+PLANO E ACOMPANHAMENTO - SIM-004
+Data de produção: 2026-11-30
+Estado: SIMULADO_PRONTO_NAO_RESOLVIDO
+Meta: 50 questões específicas.
+Distribuição de treino; não representa incidência oficial da FCC.
+Situação por questão: {"APROVADA": 50}
+01 | Processo de desenvolvimento de software | /root/s4_elab_a | {'planejadas': 4, 'elaboradas': 4, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 4}
+02 | Gestão e Governança de Tecnologia da Informação | /root/s4_elab_a | {'planejadas': 3, 'elaboradas': 3, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 3}
+03 | Programação | /root/s4_elab_a | {'planejadas': 7, 'elaboradas': 7, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 7}
+04 | Banco de Dados | /root/s4_elab_b | {'planejadas': 6, 'elaboradas': 6, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 6}
+05 | Desenvolvimento de aplicações web e mobile | /root/s4_elab_b | {'planejadas': 5, 'elaboradas': 5, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 5}
+06 | Arquitetura de sistemas | /root/s4_elab_b | {'planejadas': 4, 'elaboradas': 4, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 4}
+07 | DevOps e DevSecOps | /root/s4_elab_c | {'planejadas': 3, 'elaboradas': 3, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 3}
+08 | Sistemas Operacionais | /root/s4_elab_c | {'planejadas': 2, 'elaboradas': 2, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 2}
+09 | Redes de computadores | /root/s4_elab_c | {'planejadas': 3, 'elaboradas': 3, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 3}
+10 | Serviços e gerenciamento de redes | /root/s4_elab_c | {'planejadas': 2, 'elaboradas': 2, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 2}
+11 | Segurança da Informação | /root/s4_elab_c | {'planejadas': 4, 'elaboradas': 4, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 4}
+12 | Computação em nuvem | /root/s4_elab_c | {'planejadas': 2, 'elaboradas': 2, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 2}
+13 | Git, Kubernetes, Rancher, deploy e CI/CD | /root/s4_elab_c | {'planejadas': 1, 'elaboradas': 1, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 1}
+14 | Levantamento de requisitos, testes, integração e documentação técnica | /root/s4_elab_c | {'planejadas': 1, 'elaboradas': 1, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 1}
+15 | Governança de dados, autenticação e controle de acesso | /root/s4_elab_c | {'planejadas': 1, 'elaboradas': 1, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 1}
+16 | Inglês técnico | /root/s4_elab_a | {'planejadas': 2, 'elaboradas': 2, 'aguardandoAuditoria': 0, 'emRevisao': 0, 'bloqueadas': 0, 'aprovadas': 2}
+Dados por ID, versão, retorno, caminhos e histórico: plano.json.
+Três perfis de conformidade: ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE. Fundamentação técnica sob responsabilidade dos elaboradores.
+Entrega: Backend/simulados/simulados pendentes/SIM-004
+Arquivos: simulado.json, simulado.txt, gabarito-comentado.txt e controle.txt.
+Situação: SIMULADO_PRONTO - NAO_RESOLVIDO.
+
+Validação final: 50 questões (37 v01 e 13 v02), 150 pareceres atuais favoráveis e 0 respostas registradas. JSON e API aprovados.
+Os 13 arquivos dos simulados anteriores e os textos v01 permanecem preservados. Relatórios: conferencia-final.json e verificacao-aplicacao.json.

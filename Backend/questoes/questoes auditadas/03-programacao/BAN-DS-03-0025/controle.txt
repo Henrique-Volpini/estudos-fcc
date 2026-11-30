@@ -1,0 +1,18 @@
+ID: BAN-DS-03-0025
+Matéria: 03 - Programação
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/03-programacao.txt
+Tópico do conteúdo: PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; variáveis, literais e strings;
+Objetivo da questão: Distinguir a dimensão do vetor de caracteres do comprimento da string que contém um nulo interno.
+Tarefa de origem: SIM-004; IDs, quantidades e tópicos reservados pelo coordenador.
+Responsável pela elaboração: /root/s4_elab_a
+Dificuldade estimada: média
+Estado: PENDENTE_REAUDITORIA
+Versão atual completa: v02
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v02/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v02/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando reauditoria dos três perfis.
+Histórico:
+- 2026-11-30 | v01 | Elaboração autoral completa com fontes primárias e referência editorial FCC; /root/s4_elab_a.
+- 2026-11-30 | v02 em elaboração | Correção editorial M01 de localizador FCC solicitada pela coordenação; /root/s4_elab_a.
+- 2026-11-30 | v02 | M01 respondido; localizador corrigido, conteúdo público e fundamentos preservados; /root/s4_elab_a.

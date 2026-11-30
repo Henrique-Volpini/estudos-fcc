@@ -1,0 +1,47 @@
+Simulado: SIM-004
+Questão: BAN-DS-01-0016
+Versão examinada: v02
+Responsável: /root/s4_aud_pistas
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum nesta versão; parecer de v01 preservado em Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/parecer-pistas-de-resposta.txt, sem transferência automática da aprovação.
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- BAN-DS-01-0016 no texto público de auditoria/v02/publico-revisadas.json — primeira leitura da nova versão.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v02/questao.txt — v02, identificação e hash conferidos.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v02/gabarito-comentado.txt — v02, letra proposta consultada na segunda fase, sem avaliação da resolução técnica.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v02/resposta-a-revisao.txt — resposta M01 ao pedido de localização da referência.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/parecer-pistas-de-resposta.txt — histórico do mesmo perfil em v01.
+- Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/questao.txt — comparação do corpo público com a versão anterior.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v02/manifesto.json e Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v02/primeiras-observacoes-pistas.json.
+
+PRIMEIRA LEITURA SEM O NOVO GABARITO
+As opções continuam pares de tipos de atividades de software. Presença ou ausência de execução são dados legítimos de classificação; não há discrepância gramatical que selecione uma alternativa.
+Nenhuma alternativa foi favorecida por pista involuntária nessa releitura. As observações foram salvas antes das letras v02. O auditor conhece o histórico e as letras de v01; não se alega desconhecimento dessas versões anteriores.
+
+CRITÉRIOS EXAMINADOS NA NOVA VERSÃO
+- Explicação, comentário ou exemplo resolvido no texto público: atendido. O enunciado e as cinco alternativas foram relidos; os dados e as regras do cenário não apresentam marca de solução ou comentário editorial revelador.
+- Correspondência exclusiva de palavras, siglas ou construções: atendido. Os termos foram novamente avaliados em sua função no exercício, conforme a observação individual acima; não se identificou correspondência acidental que dispensasse a competência pretendida.
+- Concordância e encaixe das alternativas: atendido. As cinco opções completam ou respondem ao mesmo comando sem vantagem seletiva de gênero ou número. Comando relido: A caracterização adequada dos trabalhos I e II é, respectivamente,
+- Tratamento editorial singular, precisão ou detalhamento: atendido. As diferenças de extensão ou quantidade de elementos têm função nas alternativas concorrentes; não se identificou precisão ou destaque de redação que elegesse uma opção apenas pela forma.
+- Distratores descartáveis por defeito de linguagem, desconexão ou dependência reveladora: atendido. As cinco opções permanecem relacionadas ao objeto pedido e não dependem de outra letra para fazer sentido. Diferenças de valor, classificação ou proposta foram separadas de defeitos de construção textual.
+- Marcas de correção, rótulos, formatação, variáveis ou metadados expostos: atendido. Não há indicação editorial de resposta no corpo público. A alteração de localizador foi descrita em material de fundamentação separado, sem inserir metadado corretivo no texto do estudante.
+- Comando negativo com pista por destaque ou concordância: não aplicável. O comando continua positivo. Negativas presentes no cenário ou nas opções são condições ou afirmações a avaliar, sem seleção de alternativa INCORRETA.
+
+SEGUNDA FASE E RESPOSTA À REVISÃO
+A letra proposta de v02 consultada foi A. Sua comparação com as observações não revelou pista antes ausente; nenhuma alternativa havia sido apontada como favorecida pela redação. A resposta M01 descreve a correção do localizador FCC e a atualização de identificação para v02. Essa correção não substitui o exame acima dos sete critérios e não constitui certificação, por este perfil, da referência de estilo ou do gabarito.
+Foi também conferida a igualdade literal do corpo público com v01 e a manutenção da letra anunciada; essas comparações são evidências de histórico, não o fundamento exclusivo desta aprovação. A decisão é da análise integral da nova versão.
+
+ACHADOS
+Nenhum achado impeditivo em PISTAS_DE_RESPOSTA.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável: a conferência do exemplo FCC pertence ao perfil de estilo, sem aprovação em nome dele.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma neste perfil.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em PISTAS_DE_RESPOSTA para v02 após releitura pública individual, comparação posterior com a letra e reexame completo dos sete critérios. O parecer de v01 permanece preservado e não foi usado como aprovação automática de v02. A decisão não certifica a correção técnica da resposta.

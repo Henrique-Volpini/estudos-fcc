@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-07-0011",
+    "numero": 31,
+    "versao": "v01",
+    "enunciado": "Em uma pipeline com as regras de dependência de jobs do GitHub Actions, build produz o pacote. Os jobs unitarios e regressao dependem de build e executam em paralelo depois dele. O job publicar depende apenas de build. A política determina que publicar seja executado somente depois do sucesso dos dois jobs de teste.\n\nNão há continue-on-error, condições if personalizadas, cancelamentos nem outros jobs. Deseja-se alterar somente o campo needs de publicar, sem mudar a execução paralela dos testes. A configuração que implementa essa política é",
+    "alternativas": {
+      "A": "needs: [build, regressao]",
+      "B": "needs: [unitarios, regressao]",
+      "C": "needs: [build]",
+      "D": "needs: [unitarios]",
+      "E": "needs: []"
+    }
+  },
+  {
+    "id": "BAN-DS-07-0012",
+    "numero": 32,
+    "versao": "v01",
+    "enunciado": "Um nó Kubernetes dispõe, para novos Pods, de 1500m de CPU e 1Gi de memória, calculados pela capacidade allocatable menos os requests já comprometidos. Um novo Pod possui um único container, com requests de 1000m de CPU e 512Mi de memória e limits de 2000m e 2Gi, respectivamente.\n\nNão há init containers, sidecars, overhead de Pod, alteração por admission controller ou outras restrições de agendamento. O nó está saudável. Considerando exclusivamente CPU e memória, a decisão de agendamento é",
+    "alternativas": {
+      "A": "viável, pois os requests cabem na capacidade ainda não comprometida, embora os limits sejam maiores que essa capacidade.",
+      "B": "inviável, pois o scheduler precisa reservar os 2000m do limit de CPU antes de escolher o nó.",
+      "C": "inviável, pois o scheduler precisa reservar os 2Gi do limit de memória antes de escolher o nó.",
+      "D": "inviável, pois os requests de CPU e memória são somados aos limits para determinar a reserva necessária.",
+      "E": "indeterminada até executar o container e medir seu consumo, pois o scheduler reserva a utilização observada."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0007",
+    "numero": 33,
+    "versao": "v01",
+    "enunciado": "Em uma sessão Bash 5 em Linux, os descritores 1 e 2 apontam inicialmente para o mesmo terminal. O programa relatorio escreve a linha OK na saída padrão e a linha AVISO na saída de erro padrão, sem alterar descritores. O arquivo saida.log pode ser aberto para escrita, não há outras saídas, e noclobber está desabilitado.\n\nSão analisadas, em execuções independentes, as seguintes linhas:\n\nI.  relatorio >saida.log 2>&1\nII. relatorio 2>&1 >saida.log\n\nQuanto ao destino dessas linhas de saída, ocorre que",
+    "alternativas": {
+      "A": "em I, OK vai para o arquivo e AVISO para o terminal; em II, ambas vão para o arquivo.",
+      "B": "em I e em II, ambas vão para o arquivo, pois 2>&1 mantém permanentemente unidos os dois descritores.",
+      "C": "em I, ambas vão para o terminal; em II, OK vai para o arquivo e AVISO para o terminal.",
+      "D": "em I e em II, OK vai para o terminal e AVISO para o arquivo, pois 2>&1 troca os descritores.",
+      "E": "em I, ambas vão para o arquivo; em II, OK vai para o arquivo e AVISO para o terminal."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0008",
+    "numero": 34,
+    "versao": "v01",
+    "enunciado": "Um sistema usa paginação simples, endereçamento por byte e páginas de 1024 bytes. A tabela do processo contém as associações abaixo, todas presentes e com acesso de leitura permitido:\n\nPágina virtual | Quadro físico\n0              | 4\n1              | 1\n2              | 8\n3              | 0\n4              | 2\n5              | 9\n\nOs quadros físicos começam em múltiplos de 1024 bytes. Desconsiderando outros níveis de tradução, o endereço físico correspondente ao endereço virtual decimal 5210 é",
+    "alternativas": {
+      "A": "5210.",
+      "B": "9216.",
+      "C": "9306.",
+      "D": "5129.",
+      "E": "90."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0010",
+    "numero": 35,
+    "versao": "v01",
+    "enunciado": "Um datagrama IPv4 não fragmentado contém 3200 bytes de dados e um cabeçalho de 20 bytes, sem opções. Ele deve sair por uma interface com MTU de 1500 bytes. O bit DF vale 0. O roteador usa o maior bloco de dados possível em cada fragmento não final, respeitando as regras do IPv4; cada fragmento terá cabeçalho de 20 bytes. Não há outra fragmentação no trecho analisado.\n\nA quantidade de fragmentos e os valores de Fragment Offset, Total Length e MF do último fragmento são, respectivamente,",
+    "alternativas": {
+      "A": "3; 2960; 260; 0.",
+      "B": "3; 370; 260; 0.",
+      "C": "3; 370; 240; 0.",
+      "D": "2; 185; 1740; 0.",
+      "E": "3; 375; 240; 1."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0011",
+    "numero": 36,
+    "versao": "v01",
+    "enunciado": "Um ponto de acesso e suas estações são compatíveis com IEEE 802.11ax. A equipe pretende transmitir dados para várias estações em uma mesma oportunidade de transmissão, atribuindo grupos diferentes de subportadoras a elas dentro do mesmo canal e do mesmo PPDU.\n\nO mecanismo OFDMA realiza essa distribuição por meio de",
+    "alternativas": {
+      "A": "atribuição de um canal completo diferente a cada estação, aumentando a largura total pela agregação dos canais.",
+      "B": "atribuição do mesmo conjunto de subportadoras a fluxos espaciais distintos, usando exclusivamente separação por antenas.",
+      "C": "alternância obrigatória entre estações em PPDUs exclusivos, sem divisão de frequências dentro de cada PPDU.",
+      "D": "atribuição de unidades de recurso, com conjuntos de subportadoras, a estações distintas no mesmo PPDU.",
+      "E": "atribuição de rótulos de prioridade aos quadros, alterando somente os intervalos de contenção de cada classe."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0012",
+    "numero": 37,
+    "versao": "v01",
+    "enunciado": "Um roteador MPLS recebe um pacote com a pilha de labels representada, do topo para o fundo, por (100, 77). Na entrada correspondente à interface de recepção, sua tabela de encaminhamento contém:\n\nLabel de entrada | Interface de saída | Operação\n100              | P2                 | substituir o label do topo por 200\n77               | P3                 | substituir o label do topo por 88\n\nAs entradas são válidas, não há outra operação sobre a pilha e o pacote pode ser encaminhado normalmente. A pilha resultante, na mesma ordem de representação, e a interface de saída são",
+    "alternativas": {
+      "A": "(100, 88) e P3.",
+      "B": "(200) e P2.",
+      "C": "(200, 100, 77) e P2.",
+      "D": "(77, 200) e P2.",
+      "E": "(200, 77) e P2."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0007",
+    "numero": 38,
+    "versao": "v01",
+    "enunciado": "Em laboratório, um ensaio inspirado na metodologia da RFC 2544 usa quadros de tamanho fixo e testes de 60 segundos, nas mesmas condições. Uma varredura de todas as taxas inteiras de 1000 a 1500 quadros por segundo encontra perda zero até 1340 quadros/s e perda positiva em todas as taxas superiores. No teste de 1500 quadros/s, são enviados 90000 quadros e recebidos 86400.\n\nNa precisão dessa varredura, a maior taxa sem perda identificada e o percentual de perda no teste de 1500 quadros/s são, respectivamente,",
+    "alternativas": {
+      "A": "1340 quadros/s e 4%.",
+      "B": "1440 quadros/s e 4%.",
+      "C": "1500 quadros/s e 4%.",
+      "D": "1340 quadros/s e 96%.",
+      "E": "1340 quadros/s e 0%."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0008",
+    "numero": 39,
+    "versao": "v01",
+    "enunciado": "Uma rede utiliza SNMPv3 com o modelo de segurança USM. O gerente e o agente devem verificar a autenticidade e a integridade das mensagens e impedir que um observador de rede leia o conteúdo protegido da PDU. Exige-se proteção fornecida pelo próprio USM, sem depender de túnel ou canal externo. Os dois extremos suportam os protocolos escolhidos e poderão receber as credenciais apropriadas.\n\nA configuração de nível de segurança que atende ao conjunto desses requisitos é",
+    "alternativas": {
+      "A": "authNoPriv, com credenciais de autenticação e restrição do endereço IP de origem do gerente.",
+      "B": "noAuthNoPriv, com lista de endereços de origem permitidos e limitação das operações de escrita.",
+      "C": "authPriv, com protocolos e credenciais de autenticação e de privacidade compatíveis nos dois extremos.",
+      "D": "authNoPriv, com credenciais de autenticação e política de acesso que permita somente consultas.",
+      "E": "noAuthNoPriv, com alteração periódica da porta de escuta e do identificador do agente."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0013",
+    "numero": 40,
+    "versao": "v01",
+    "enunciado": "Uma API importa imagens de um conjunto fechado de servidores externos aprovados. Atualmente, recebe do usuário uma URL e faz a requisição no backend; um teste mostrou acesso a um serviço interno por esse caminho. A política não permite destinos internos, e a importação não precisa aceitar outros servidores. A equipe avalia controles para o risco de SSRF, no contexto da categoria A10 do OWASP Top 10:2021.\n\nO conjunto de controles que trata diretamente o destino das conexões é",
+    "alternativas": {
+      "A": "validar o host da URL na lista aprovada e deixar que o cliente HTTP siga automaticamente a cadeia de redirecionamentos para obter a imagem.",
+      "B": "validar a sintaxe dos nomes de domínio e bloquear IPs privados escritos literalmente na URL, usando essas verificações para aprovar a conexão.",
+      "C": "exigir HTTPS e certificado válido para cada host de um redirecionamento, usando a cadeia TLS como critério de aprovação dos destinos.",
+      "D": "restringir destinos aprovados, validar os endereços efetivamente usados na conexão, controlar redirecionamentos e limitar a saída de rede.",
+      "E": "aprovar o nome do host no cadastro da URL e conservar essa aprovação para as conexões futuras, mesmo que o endereço de destino seja alterado."
+    }
+  }
+]

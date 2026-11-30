@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0016
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: SOC, SIEM e EDR: correlação e ação em endpoint
+
+ENUNCIADO
+Um SOC investiga acesso suspeito a uma estação e precisa relacionar eventos de autenticação, firewall e endpoint. A organização dispõe de SIEM com conectores para essas fontes e de EDR gerenciado instalado na estação. As soluções oferecem as funcionalidades pertinentes de suas classes, com suporte e permissões adequados para a investigação e a resposta. A política autoriza isolar a estação da rede após a decisão da equipe.
+
+Para correlacionar as três fontes e efetuar o isolamento pelo mecanismo de resposta do endpoint, a associação adequada entre atividades e recursos é
+
+A) correlacionar as três fontes somente no agente EDR e usar o armazenamento de logs do SIEM como mecanismo local de isolamento.
+B) correlacionar as três fontes no SIEM e usar o índice de pesquisa do SIEM como mecanismo local de isolamento, sem acionar o EDR.
+C) correlacionar as três fontes somente no firewall e usar o SIEM como substituto do agente de resposta instalado na estação.
+D) correlacionar as três fontes no EDR e usar a classificação do incidente no SOC como operação técnica de isolamento da interface.
+E) correlacionar as três fontes no SIEM e acionar a capacidade de isolamento do EDR conforme a decisão e as permissões do SOC.

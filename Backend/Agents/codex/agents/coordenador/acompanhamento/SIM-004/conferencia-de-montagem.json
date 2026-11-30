@@ -1,0 +1,15 @@
+{
+  "simulado": "SIM-004",
+  "total": 50,
+  "numeracao": "1 a 50 sem lacunas",
+  "idsDistintos": 50,
+  "auditoriasFavoraveis": 150,
+  "textosComparadosComTxt": true,
+  "igualdadeTextualComAnteriores": false,
+  "arquivos": {
+    "controle.txt": "7f41b47fef8dfa87b6885c85d1b68676c425e53658659ed036265d20788bb189",
+    "gabarito-comentado.txt": "2cb80419873b3b5801e7c99ce6bfb0bd8bc886830f8e4726a66cb0a690af3fd5",
+    "simulado.json": "fe90ac7e9a2f3aa4228e0cf0d5086ff73ca47017517772ee8c46fc5b48b8c79f",
+    "simulado.txt": "79f9d66475b21ee0513c52e406fd4c5735021b45c407d957456332ae1d4cc2e5"
+  }
+}

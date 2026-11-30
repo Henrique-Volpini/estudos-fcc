@@ -1,0 +1,21 @@
+ID: BAN-DS-06-0013
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: DDD: igualdade de objetos de valor e identidade de entidades
+
+ENUNCIADO
+Em um domínio DDD, Dinheiro é um objeto de valor imutável composto por quantia e moeda, sem identidade própria. Pagamento é uma entidade cuja identidade é o atributo id. Considere instâncias distintas em memória:
+
+a = Dinheiro(50, BRL)
+b = Dinheiro(50, BRL)
+c = Dinheiro(50, USD)
+p1 = Pagamento(id = 101, quantia = 50, moeda = BRL)
+p2 = Pagamento(id = 202, quantia = 50, moeda = BRL)
+
+Considerando a igualdade de domínio dos objetos de valor e a identidade das entidades, a classificação é
+
+A) a e b diferentes; a e c diferentes; p1 e p2 representam a mesma entidade.
+B) a e b iguais; a e c iguais; p1 e p2 representam entidades diferentes.
+C) a e b iguais; a e c diferentes; p1 e p2 representam entidades diferentes.
+D) a e b diferentes; a e c diferentes; p1 e p2 representam entidades diferentes.
+E) a e b iguais; a e c diferentes; p1 e p2 representam a mesma entidade.

@@ -1,0 +1,34 @@
+ID: BAN-DS-09-0011
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+OFDMA permite repartir subportadoras do canal em unidades de recurso, ou RUs, alocadas a estações no mesmo PPDU. Essa divisão de frequência distingue o mecanismo da simples alternância temporal e da separação espacial de MU-MIMO. O recurso não significa eliminar toda a contenção de acesso ao meio nem garantir uma vazão fixa para cada estação.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: descreve a utilização de canais completos diferentes ou agregação de canais, em vez de RUs no mesmo canal.
+B) Não atende: separação apenas espacial corresponde à ideia de MU-MIMO, não à divisão em grupos de subportadoras de OFDMA.
+C) Não atende: exigir um PPDU exclusivo por estação elimina justamente a alocação multiusuário de RUs descrita.
+D) Atende: identifica a unidade de alocação por subportadoras e a coexistência de estações no mesmo PPDU.
+E) Não atende: prioridade e parâmetros de contenção não representam a divisão de frequências em unidades de recurso.
+
+FONTES TÉCNICAS CONSULTADAS
+- Cisco — IEEE 802.11ax: The Sixth Generation of Wi-Fi White Paper | https://www.cisco.com/c/en/us/products/collateral/wireless/white-paper-c11-740788.html | Seções 3.3.1 e 3.5.1, OFDMA and resource unit allocation; documento atualizado em 03/04/2020. Fundamenta divisão de subportadoras em RUs atribuídas a estações no mesmo PPDU; não extrapola afirmações comerciais de desempenho. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico IEEE 802.11ax: OFDMA e unidades de recurso.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

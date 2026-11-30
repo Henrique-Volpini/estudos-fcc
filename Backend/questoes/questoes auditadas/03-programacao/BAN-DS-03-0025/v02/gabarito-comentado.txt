@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0025
+Versão: v02
+Gabarito proposto: E
+O que o comando pede: Distinguir a dimensão do vetor de caracteres do comprimento da string que contém um nulo interno.
+
+RESOLUÇÃO
+A inicialização forma um vetor de seis elementos char: A, B, o nulo explícito, C, D e o nulo final acrescentado ao literal. sizeof texto mede o vetor inteiro, portanto retorna 6. strlen percorre a string somente até o primeiro nulo e conta A e B, retornando 2. O nulo interno não reduz a dimensão do vetor. Os dois resultados têm tipo size_t e são impressos adequadamente com %zu.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: desconsidera o terminador final na dimensão do vetor e conta os quatro caracteres visíveis como comprimento, atravessando o primeiro nulo.
+B) Não atende: a dimensão 6 está adequada, mas strlen não retorna 5; sua contagem para ao encontrar o nulo interno após B.
+C) Não atende: o comprimento 2 está adequado, mas o vetor tem seis posições por incluir tanto o nulo explícito quanto o terminador final.
+D) Não atende: sizeof produz 6, porém strlen não ignora o nulo explícito para contar C e D.
+E) Atende: distingue o armazenamento total de seis caracteres do comprimento da string até seu primeiro nulo, igual a dois.
+
+FONTES TÉCNICAS CONSULTADAS
+- ISO/IEC JTC1/SC22/WG14 — N1570, Committee Draft de 12/04/2011, base pública de C11 | https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf | Seções 6.4.5§6 (nulo final do literal),6.5.3.4§4 (sizeof de vetor/char) e 7.24.6.3 (strlen até o nulo). Documento consultado é o rascunho de comitê N1570, não uma alegação de acesso ao exemplar comercial do padrão. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; variáveis, literais e strings; Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento completo e cinco resultados de interpretação como alternativas; aplicado ao contraste entre dois valores produzidos por operações da linguagem.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

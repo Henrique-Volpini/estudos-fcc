@@ -1,0 +1,102 @@
+{
+  "simulado": "SIM-004",
+  "responsavel": "/root/s4_aud_estilo",
+  "referenciasEfetivamenteLidas": {
+    "trt4-32": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+      "orgao": "TRT da 4ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2022,
+      "caderno": "A14, Tipo001",
+      "pagina": 8,
+      "traco": "Contexto técnico de configuração do Spring Cloud seguido de cinco afirmações comparáveis sobre comportamento."
+    },
+    "trt4-33": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+      "orgao": "TRT da 4ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2022,
+      "caderno": "A14, Tipo001",
+      "pagina": 8,
+      "traco": "Contexto Swagger com elementos A/B e pedido de identificação respectiva, respondido por cinco pares de anotações."
+    },
+    "trt4-41": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+      "orgao": "TRT da 4ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2022,
+      "caderno": "A14, Tipo001",
+      "pagina": 10,
+      "traco": "Cenário PostgreSQL com comando direto para escolher uma instrução entre cinco comandos."
+    },
+    "trt4-42": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+      "orgao": "TRT da 4ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2022,
+      "caderno": "A14, Tipo001",
+      "pagina": 10,
+      "traco": "Cinco fragmentos TypeScript como candidatos a uma declaração pedida no comando."
+    },
+    "trt4-43": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+      "orgao": "TRT da 4ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2022,
+      "caderno": "A14, Tipo001",
+      "pagina": 10,
+      "traco": "Fragmento XML de entrada e pedido de representação JSON entre cinco fragmentos técnicos."
+    },
+    "trt4-57": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+      "orgao": "TRT da 4ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2022,
+      "caderno": "A14, Tipo001",
+      "pagina": 13,
+      "traco": "Cenário ICMP com comando de determinação de valor e cinco alternativas numéricas curtas."
+    },
+    "trf4-50": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt",
+      "orgao": "TRF da 4ª Região",
+      "cargo": "Analista Judiciário — Área Apoio Especializado — Informática",
+      "ano": 2007,
+      "caderno": "Cargo I, Tipo001, MODELO",
+      "pagina": 8,
+      "traco": "Enumeração de itens I/II/III e cinco alternativas de combinação vinculadas a um comando conceitual sobre SQL."
+    },
+    "trf4-18": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt",
+      "orgao": "TRF da 4ª Região",
+      "cargo": "Analista Judiciário — Área Apoio Especializado — Informática",
+      "ano": 2007,
+      "caderno": "Cargo I, Tipo001, MODELO",
+      "pagina": 4,
+      "traco": "Problema quantitativo de máquinas e produção com condições explícitas, comando de um valor e cinco alternativas numéricas."
+    },
+    "trt7-128172": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt",
+      "orgao": "TRT da 7ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2009,
+      "caderno": "tipo e número original não obtidos; identificação por Q128172 no acervo",
+      "pagina": "paginação original não obtida",
+      "traco": "Texto associado em inglês e comando em português de interpretação contextual de uma expressão, com cinco alternativas em português."
+    },
+    "trt7-128174": {
+      "arquivo": "Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt",
+      "orgao": "TRT da 7ª Região",
+      "cargo": "Analista Judiciário — Tecnologia da Informação",
+      "ano": 2009,
+      "caderno": "tipo e número original não obtidos; identificação por Q128174 no acervo",
+      "pagina": "paginação original não obtida",
+      "traco": "Texto em inglês e comando em português para identificar informação compatível com a passagem, com cinco alternativas em português."
+    }
+  },
+  "origens": {
+    "trt4": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+    "trf4": "https://www.trf4.jus.br/trf4/upload/arquivos/conc_servidores/gabaritos/Prova-I-Tipo-001.pdf",
+    "trt7": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16"
+  },
+  "nota": "A imagem inglesa foi inspecionada e os exemplos Q128172/Q128174 foram lidos no acervo; não se inventa numeração original."
+}

@@ -1,0 +1,259 @@
+{
+  "elaborador": "06",
+  "responsavel": "/root/s4_elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-06-0013",
+      "numero": 26,
+      "materia": "Arquitetura de sistemas",
+      "topico": "DDD: igualdade de objetos de valor e identidade de entidades",
+      "versao": "v01",
+      "enunciado": "Em um domínio DDD, Dinheiro é um objeto de valor imutável composto por quantia e moeda, sem identidade própria. Pagamento é uma entidade cuja identidade é o atributo id. Considere instâncias distintas em memória:\n\na = Dinheiro(50, BRL)\nb = Dinheiro(50, BRL)\nc = Dinheiro(50, USD)\np1 = Pagamento(id = 101, quantia = 50, moeda = BRL)\np2 = Pagamento(id = 202, quantia = 50, moeda = BRL)\n\nConsiderando a igualdade de domínio dos objetos de valor e a identidade das entidades, a classificação é",
+      "alternativas": {
+        "A": "a e b diferentes; a e c diferentes; p1 e p2 representam a mesma entidade.",
+        "B": "a e b iguais; a e c iguais; p1 e p2 representam entidades diferentes.",
+        "C": "a e b iguais; a e c diferentes; p1 e p2 representam entidades diferentes.",
+        "D": "a e b diferentes; a e c diferentes; p1 e p2 representam entidades diferentes.",
+        "E": "a e b iguais; a e c diferentes; p1 e p2 representam a mesma entidade."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: troca as bases de comparação, distinguindo valores iguais pela instância e igualando entidades de IDs diferentes pelos demais atributos.",
+        "B": "Não atende: a moeda integra o valor; 50 BRL e 50 USD não são o mesmo Dinheiro no domínio definido.",
+        "C": "Atende: a e b compartilham quantia e moeda; c difere na moeda; os IDs 101 e 202 identificam entidades distintas.",
+        "D": "Não atende: a e b não possuem identidade própria e não se distinguem no domínio apenas por serem instâncias separadas em memória.",
+        "E": "Não atende: a igualdade dos atributos de valor dos pagamentos não substitui a identidade definida por id."
+      },
+      "resolucao": "Objetos de valor são comparados pelos atributos que compõem seu valor, e não por uma identidade individual. Como quantia e moeda integram Dinheiro, a equivale a b, enquanto c não equivale a a. Entidades são acompanhadas por sua identidade: p1 e p2 têm IDs distintos e representam pagamentos distintos, ainda que os outros atributos coincidam. Não se está discutindo a implementação padrão de um operador de uma linguagem, mas os critérios de igualdade explicitamente definidos no modelo de domínio.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Implement value objects",
+          "url": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/implement-value-objects",
+          "localizador": "Introdução e Important characteristics of value objects: identidade de entidades, ausência de identidade em objetos de valor, imutabilidade e igualdade de valores. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-11-30. Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 32, página 8, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis. A questão autoral delimita requisitos do cenário e solicita a conduta, configuração ou interpretação que os satisfaz, sem reproduzir o assunto do exemplo.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0014",
+      "numero": 27,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Cliente-servidor: sessão entre instâncias sem afinidade",
+      "versao": "v01",
+      "enunciado": "Uma aplicação web possui três instâncias atrás de um balanceador. O cliente envia apenas um identificador opaco de sessão; o conteúdo da sessão deve permanecer no servidor. Atualmente, cada instância guarda esse conteúdo somente na própria memória, e uma requisição encaminhada a outra instância não encontra o estado anterior.\n\nO projeto exige que qualquer instância saudável possa atender a próxima requisição da mesma sessão, sem afinidade no balanceador. Há disponível um repositório externo de sessão, acessível às três instâncias, cujas disponibilidade e expiração atendem ao período considerado. Não se permite transferir o conteúdo da sessão para o cliente.\n\nA organização que atende a esses requisitos é",
+      "alternativas": {
+        "A": "Armazenar o conteúdo no repositório externo e usar o identificador recebido para recuperá-lo em qualquer instância.",
+        "B": "Conservar o conteúdo na memória de cada instância e usar o mesmo identificador opaco em todas as requisições.",
+        "C": "Vincular o identificador à instância inicial e configurar o balanceador para encaminhar a ela todas as requisições da sessão.",
+        "D": "Emitir um novo identificador quando a requisição chegar a outra instância e iniciar nela uma sessão independente.",
+        "E": "Gravar o conteúdo em arquivos no disco local de cada instância, utilizando o identificador como nome de arquivo."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: o identificador aponta para o mesmo conteúdo do lado servidor, independentemente da instância que recebeu a requisição.",
+        "B": "Não atende: o identificador comum não replica nem disponibiliza o conteúdo que só existe na memória de outra instância.",
+        "C": "Não atende: afinidade pode sustentar sessões locais em outros projetos, mas contradiz a exigência expressa de atendimento sem afinidade.",
+        "D": "Não atende: cria outro estado em vez de recuperar a sessão que deve continuar entre requisições.",
+        "E": "Não atende: substituir memória por discos locais separados não torna os arquivos acessíveis às outras instâncias."
+      },
+      "resolucao": "É necessário separar o conteúdo da sessão da instância web que o criou. Um repositório de sessão compartilhado permite que todas as instâncias consultem o mesmo estado por meio do identificador opaco recebido. A aplicação continua possuindo estado de sessão no lado servidor; as instâncias deixam de depender de seu armazenamento local para essa continuidade. Afinidade é uma alternativa existente, mas foi excluída pelo requisito. O cenário não exige que o estado seja armazenado no cliente nem estabelece, por isso, todas as restrições de uma arquitetura REST estritamente sem sessão.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Session in ASP.NET Core, documentação ASP.NET Core 8.0",
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/app-state?view=aspnetcore-8.0",
+          "localizador": "Seção Session state: diferença entre cache na memória de um servidor, sticky sessions e cache distribuído; separação entre cookie identificador e dados de sessão no servidor. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-11-30. Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas multicamadas, cliente-servidor e objetos distribuídos; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 32, página 8, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis. A questão autoral delimita requisitos do cenário e solicita a conduta, configuração ou interpretação que os satisfaz, sem reproduzir o assunto do exemplo.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0015",
+      "numero": 28,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Eventos: assinaturas independentes e concorrência dentro de uma assinatura",
+      "versao": "v01",
+      "enunciado": "Os serviços Auditoria, Notificação e Estatística precisam receber cada publicação do evento CadastroAtualizado. Auditoria possui duas instâncias para dividir seu trabalho: para uma publicação, o processamento lógico de Auditoria deve caber a apenas uma delas. O publicador deve enviar o evento a um único canal, sem conhecer endereços dos serviços.\n\nConsidere um intermediário que oferece tópicos com assinaturas independentes, copiando cada publicação para cada assinatura interessada. Dentro de uma assinatura, os consumidores concorrem pelos itens de sua fila. Para esta questão, considere uma publicação entregue com sucesso, sem falhas nem reentregas.\n\nA configuração que atende ao cenário é",
+      "alternativas": {
+        "A": "Uma única fila compartilhada pelas duas instâncias de Auditoria e pelos consumidores de Notificação e Estatística.",
+        "B": "Um tópico com três assinaturas, uma por serviço; as duas instâncias de Auditoria consomem a mesma assinatura de Auditoria.",
+        "C": "Um tópico com quatro assinaturas, uma por instância consumidora, incluindo duas assinaturas independentes para Auditoria.",
+        "D": "Um tópico com três assinaturas, encaminhando cada publicação a somente uma delas, escolhida pelo hash do identificador do cadastro.",
+        "E": "Três chamadas HTTP feitas pelo publicador aos endereços de Auditoria, Notificação e Estatística a cada evento produzido."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: na fila única, os quatro consumidores concorrem pelo mesmo item; isso não fornece uma cópia a cada um dos três serviços.",
+        "B": "Atende: as três assinaturas recebem suas próprias cópias; na assinatura de Auditoria, suas duas instâncias dividem a fila.",
+        "C": "Não atende: duas assinaturas independentes de Auditoria fornecem duas cópias lógicas ao mesmo serviço, uma para cada instância.",
+        "D": "Não atende: encaminhar a publicação a apenas uma assinatura divide os eventos entre serviços, em vez de notificar todos os interessados.",
+        "E": "Não atende: o publicador precisaria conhecer os endereços dos três serviços e fazer três envios, contrariando o canal único exigido."
+      },
+      "resolucao": "A distribuição entre serviços é de publicação/assinatura: cada serviço precisa de uma assinatura independente para receber a publicação. A distribuição entre as instâncias de um mesmo serviço é de consumidores concorrentes: as duas instâncias de Auditoria compartilham a fila de sua assinatura. Isso mantém três destinos lógicos, sem transformar a segunda instância de Auditoria em um novo assinante. As premissas excluem falhas e reentregas; não se deduz uma garantia geral de entrega exatamente uma vez nem se avalia deduplicação de efeitos no banco.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Publisher-Subscriber pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber",
+          "localizador": "Solution: canal de publicação, canais de saída dos assinantes e cópia da publicação para os interessados. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Microsoft — Competing Consumers pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+          "localizador": "Context and problem e Solution: distribuição de uma mensagem entre consumidores de uma fila; contraste explícito com pub/sub. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-11-30. Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 32, página 8, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis. A questão autoral delimita requisitos do cenário e solicita a conduta, configuração ou interpretação que os satisfaz, sem reproduzir o assunto do exemplo.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0016",
+      "numero": 29,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Resiliência: quantidade de tentativas dentro do orçamento de tempo total",
+      "versao": "v01",
+      "enunciado": "Um endpoint possui orçamento total de 1200 ms. Sua política de planejamento reserva 400 ms para uma chamada posterior ao serviço Y e 50 ms para processamento local. O tempo restante pode ser usado nas tentativas sequenciais de chamada ao serviço X e nos intervalos entre elas.\n\nPara conferir o orçamento no pior caso, a política contabiliza 250 ms para cada tentativa de X e 100 ms de espera entre tentativas consecutivas. Não há espera antes da primeira nem depois da última. As chamadas não ocorrem em paralelo e não existem outros custos de tempo. A configuração precisa respeitar o orçamento mesmo contabilizando integralmente cada parcela prevista.\n\nO maior número total de tentativas de X, incluindo a primeira, que pode ser configurado é",
+      "alternativas": {
+        "A": "1.",
+        "B": "3.",
+        "C": "4.",
+        "D": "5.",
+        "E": "2."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: uma tentativa cabe, mas não é o máximo; duas consomem 1050 ms no total contabilizado.",
+        "B": "Não atende: três tentativas e seus dois intervalos, mais as reservas, totalizam 1400 ms, excedendo 1200.",
+        "C": "Não atende: quatro tentativas exigem 1000 + 300 + 450 = 1750 ms; esse valor ignora parcelas se considerado viável.",
+        "D": "Não atende: cinco tentativas exigem 1250 + 400 + 450 = 2100 ms, acima do orçamento.",
+        "E": "Atende: duas tentativas usam 500 ms, um intervalo usa 100 ms e as reservas usam 450 ms, somando 1050 ms; três já não cabem."
+      },
+      "resolucao": "Para n tentativas, existem n - 1 intervalos. O orçamento contabilizado é 250n + 100(n - 1) + 400 + 50 = 350n + 350 ms. Exigir no máximo 1200 ms resulta em n ≤ 850/350, portanto o maior inteiro permitido é 2. Com duas tentativas, o total é 1050 ms; com três, 1400 ms. Conta-se o total de tentativas, e não apenas as repetições posteriores à primeira. A política usa parcelas reservadas explícitas e não pressupõe que uma falha garanta o uso de todo o orçamento em uma execução real.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Retry pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry",
+          "localizador": "Retry strategies, Impact on performance e General guidance: limites de tentativas, intervalos de espera e aumento do atraso em políticas aninhadas. Os números e a regra de orçamento são hipóteses autorais explícitas. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Leitura editorial em 2026-11-30. Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s4_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.",
+        "Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.",
+        "Editorial: questão 57, página 13, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas. A questão autoral mantém um comando de valor determinado e alternativas numéricas; acrescenta cálculo autoral explicitamente delimitado.",
+          "limites": "Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade."
+        }
+      ]
+    }
+  ]
+}

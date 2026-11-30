@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0010
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Pipelines: identidade do artefato promovido entre ambientes
+
+ENUNCIADO
+Uma pipeline construiu a imagem de uma aplicação, identificada pelo digest D1, e os testes de homologação aprovaram essa imagem. Antes da publicação, a tag release passou a apontar para outra imagem, de digest D2. D1 e D2 são distintos e ambas as imagens continuam disponíveis no registro. A política exige implantar em produção exatamente o conteúdo homologado; a configuração específica do ambiente será fornecida em tempo de execução.
+
+Para atender à política quanto à identidade do artefato, a etapa de publicação deve
+
+A) reconstruir a imagem a partir do mesmo commit, considerando essa origem suficiente para substituir a imagem homologada.
+B) referenciar a tag release no momento do deploy, considerando que a aprovação acompanha o nome da tag.
+C) promover D2 após conferir que sua tag tem o mesmo nome usado durante a homologação de D1.
+D) referenciar explicitamente o digest D1 no deploy, preservando o conteúdo que recebeu a aprovação.
+E) aplicar o mesmo número de versão a D2, usando esse rótulo para equivaler os dois conteúdos.

@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0012
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Kubernetes: requests na decisão de agendamento
+
+ENUNCIADO
+Um nó Kubernetes dispõe, para novos Pods, de 1500m de CPU e 1Gi de memória, calculados pela capacidade allocatable menos os requests já comprometidos. Um novo Pod possui um único container, com requests de 1000m de CPU e 512Mi de memória e limits de 2000m e 2Gi, respectivamente.
+
+Não há init containers, sidecars, overhead de Pod, alteração por admission controller ou outras restrições de agendamento. O nó está saudável. Considerando exclusivamente CPU e memória, a decisão de agendamento é
+
+A) viável, pois os requests cabem na capacidade ainda não comprometida, embora os limits sejam maiores que essa capacidade.
+B) inviável, pois o scheduler precisa reservar os 2000m do limit de CPU antes de escolher o nó.
+C) inviável, pois o scheduler precisa reservar os 2Gi do limit de memória antes de escolher o nó.
+D) inviável, pois os requests de CPU e memória são somados aos limits para determinar a reserva necessária.
+E) indeterminada até executar o container e medir seu consumo, pois o scheduler reserva a utilização observada.

@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0015
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+Na combinação híbrida, a operação simétrica protege o volume de dados e o mecanismo de chave pública permite que apenas o detentor da privada correspondente recupere a chave de conteúdo. A chave simétrica não deve ser exposta junto ao arquivo. O fato de qualquer pessoa poder usar a pública do destinatário para cifrar não autentica, por si, a identidade do remetente; esse objetivo foi separado no cenário.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: divulgar a chave de conteúdo em claro permite a terceiros decifrar o arquivo, apesar da cifragem simétrica.
+B) Atende: combina cifragem simétrica do arquivo e encapsulamento dirigido ao destinatário, que recupera a chave com sua privada.
+C) Não atende: a chave pública não deve permitir recuperar o conteúdo cifrado para o destinatário; além disso, omite a combinação híbrida descrita.
+D) Não atende: um hash calculável a partir de informação pública não fornece um segredo exclusivo para cifragem confidencial.
+E) Não atende: proteção reversível publicamente com a chave do remetente não restringe a recuperação ao destinatário.
+
+FONTES TÉCNICAS CONSULTADAS
+- Google — Tink, Hybrid Encryption | https://developers.google.com/tink/hybrid | Introdução e propriedades da primitiva: uso de chave simétrica fresca para o conteúdo, encapsulamento com chave pública do destinatário e desencapsulamento com a privada; não garante por si a identidade do remetente. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Criptografia híbrida: chave de conteúdo e chave do destinatário.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

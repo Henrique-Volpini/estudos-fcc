@@ -1,0 +1,46 @@
+Simulado: SIM-004
+Questão: BAN-DS-03-0028
+Versão examinada: v01
+Responsável: /root/s4_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação editorial de conformidade em ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/controle.txt — identificação e versão completa.
+- Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/questao.txt — texto público v01 cotejado ao lote recebido.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/publico-lote-a-estilo.json — primeira leitura sem gabarito.
+- Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/gabarito-comentado.txt — apenas referências reais de estilo, após a primeira leitura.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt — exemplos FCC identificados abaixo e efetivamente lidos.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json — identificação e origem das cópias.
+- Regras gerais de auditoria, modelo de parecer e perfil ESTILO_FCC em Backend/Agents/codex/agents/.
+
+PRIMEIRA LEITURA SEM GABARITO
+Situação de revisão de sugestão de código, informações disponíveis e falta de validação explicitadas. Comando pede procedimento e cinco propostas comparáveis de evidência.
+Observação registrada antes da leitura de referências/comentários: auditoria/v01/primeiras-observacoes-estilo.json, ID BAN-DS-03-0028.
+
+CRITÉRIOS EXAMINADOS
+- Ordem de leitura: atendida; observação individual registrada antes de acessar referências do elaborador.
+- Identidade, origem e leitura dos exemplos FCC: atendidas; dados verificáveis e características abaixo, com limites da amostra reconhecidos.
+- Comando e estrutura do enunciado: atendidos. A32 contextualiza uma necessidade de TI e oferece cinco afirmações de comportamento. O item aplica a construção a uma decisão profissional de validação, com cinco propostas de procedimento relacionadas ao contrato.
+- Cenário e vocabulário: atendidos. Estado da sugestão, informações conhecidas e necessidade de evidência são descritos antes do comando; o texto permanece objetivo.
+- Construção das alternativas: atendida. Cinco procedimentos iniciados por verbo, com a evidência adotada explicitada em cada proposta; não se exige comprimento igual sem fundamento.
+- Formato de código, dados e itens numerados quando aplicável: atendido, conforme análise individual; não se impõe a reprodução exata do formato de um exemplo.
+- Coerência da aplicação e autoria: atendidas; há dados e condições autorais, sem mera troca de nomes ou números de uma referência.
+- Limites editoriais: reconhecidos; não se infere frequência ou dificuldade estatística, não se impõe comprimento fixo nem se certifica conteúdo. Item não pertencente a inglês técnico; comparação específica de idioma não se aplica.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+- FCC, TRT da 4ª Região, Analista Judiciário — Tecnologia da Informação, 2022, caderno A14, Tipo001, questão 32, página: 8. Contexto técnico de configuração do Spring Cloud seguido de cinco afirmações comparáveis sobre comportamento. Fonte efetivamente lida: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt e origem verificável https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+Limites: TRT4/2022 é cópia secundária registrada; TRF4/2007, quando usada, é cópia disponibilizada pelo órgão e de época anterior. A amostra sustenta os traços editoriais descritos, não incidência, integridade de um download direto da FCC, atualização técnica nem correção da resposta autoral.
+Observação de localização: O localizador textual do autor contém um espaço em ti-a 14-001.txt; a fonte foi localizada pelo URL do PDF e pelo inventário fontes.json, e o caminho efetivo consultado é trt4-2022-ti-a14-001.txt. A divergência tipográfica não impediu conferir o exemplo e sua identidade.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva em ESTILO_FCC. A fundamentação técnica pertence ao elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC porque todos os critérios editoriais pertinentes foram examinados e a comparação individual sustenta a construção da questão sem defeito impeditivo. Não há aprovação em nome dos outros perfis nem certificação técnica do gabarito.

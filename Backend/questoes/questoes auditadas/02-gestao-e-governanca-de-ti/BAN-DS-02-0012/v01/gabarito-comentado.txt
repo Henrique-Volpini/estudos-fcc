@@ -1,0 +1,34 @@
+ID: BAN-DS-02-0012
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Calcular o custo médio por requisição de uma aplicação após rateio proporcional dos custos compartilhados.
+
+RESOLUÇÃO
+A participação de A no total de requisições é 60.000/(60.000+40.000)=0,60. Sua parcela dos custos compartilhados é 3.600×0,60=2.160 reais. Somando o custo direto, o custo atribuído a A é 8.400+2.160=10.560 reais. O custo médio por requisição de A é 10.560/60.000=0,1760 real. O denominador é o volume de A, depois de receber apenas sua parcela do custo compartilhado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 8.400/60.000=0,1400 considera somente o custo direto e omite o rateio dos custos compartilhados.
+B) Atende: inclui 60% dos custos compartilhados e divide o custo atribuído a A pelas suas 60.000 requisições, obtendo 0,1760.
+C) Não atende: (8.400+3.600)/60.000=0,2000 atribui todo o custo compartilhado a A, embora B também deva participar do rateio.
+D) Não atende: 10.560/100.000=0,1056 usa o total de requisições das duas aplicações para dividir um custo atribuído somente a A.
+E) Não atende: (8.400+1.800)/60.000=0,1700 divide o custo compartilhado em metades, contrariando o rateio proporcional ao consumo declarado.
+
+FONTES TÉCNICAS CONSULTADAS
+- FinOps Foundation — FinOps Terminology | https://www.finops.org/assets/terminology/ | Entradas Cost-weighted allocation, Unit Economics, Unit Cost e Shared Costs: rateio por métrica ponderada e custo atribuído a uma unidade mensurável. A regra e os valores do exercício são autorais e estão expressos no enunciado. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão financeira de TI (TCO, ROI, CAPEX, OPEX e FinOps); Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional Federal da 4ª Região; Analista Judiciário — Área Apoio Especializado — Informática; 2007.
+- Caderno, questão e página: Cargo I, Tipo 001; 18; 4.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trf4-2007-informatica-i001.txt, seção === PAGINA 4 ===; PDF em https://www.trf4.jus.br/trf4/upload/arquivos/conc_servidores/gabaritos/Prova-I-Tipo-001.pdf; origem e hash em fontes.json.
+- Característica observada e aplicação nesta questão autoral: Problema quantitativo com dados e condições explícitos, pedido de um valor determinado e cinco alternativas numéricas; aplicado a rateio e custo unitário de um serviço de TI.
+- Limites da referência: A questão 18 é de raciocínio quantitativo em prova de Informática de 2007; sustenta o formato de cálculo, não conceitos FinOps nem frequência atual da FCC.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

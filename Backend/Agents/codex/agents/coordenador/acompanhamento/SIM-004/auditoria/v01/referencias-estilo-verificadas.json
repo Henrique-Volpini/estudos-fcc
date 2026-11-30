@@ -1,0 +1,644 @@
+{
+  "responsavel": "/root/s4_aud_estilo",
+  "simulado": "SIM-004",
+  "arquivoTexto": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+  "pdf": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.pdf",
+  "sha256PdfConferido": true,
+  "referenciasLidas": {
+    "32": {
+      "pagina": 8,
+      "caracteristica": "Contexto de configuração de Spring Cloud e cinco afirmações sobre suporte ou comportamento."
+    },
+    "41": {
+      "pagina": 10,
+      "caracteristica": "Contexto PostgreSQL e seleção de comando entre cinco instruções."
+    },
+    "42": {
+      "pagina": 10,
+      "caracteristica": "Seleção de declaração de tipo união em TypeScript entre cinco fragmentos."
+    },
+    "43": {
+      "pagina": 10,
+      "caracteristica": "Fragmento XML fornecido, comando para representação JSON e cinco alternativas em código."
+    },
+    "57": {
+      "pagina": 13,
+      "caracteristica": "Cenário ICMP e pedido de um valor com cinco alternativas numéricas curtas."
+    }
+  },
+  "comparacoes": {
+    "BAN-DS-04-0019": {
+      "referencias": [
+        43,
+        57
+      ],
+      "comparacao": "A questão43 fornece um fragmento e solicita sua representação em cinco opções; a57 apresenta comando de valor com cinco respostas numéricas. Aqui, tabela e consulta constituem o material de entrada e o pedido é uma sequência de valores. O formato de output é homogêneo e o cenário não imita o XML/JSON da referência.",
+      "cenarioVocabulário": "A PARTITION, a janela e a ordenação estão em bloco próprio, seguidos de comando curto; identificadores e vocabulário pertencem ao cenário de banco declarado. A extensão adicional serve para delimitar dados e consulta.",
+      "alternativas": "Cinco sequências com o mesmo número de componentes, separação e unidade; nenhuma observação de solução foi incorporada às opções.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-04-0020": {
+      "referencias": [
+        57,
+        43
+      ],
+      "comparacao": "O comando de resultado numérico da57 sustenta as alternativas de contagem; a43 sustenta a apresentação de fragmento técnico a ser interpretado. A autora usa duas consultas identificadas, não a pergunta sobre ICMP, e solicita os dois resultados na ordem.",
+      "cenarioVocabulário": "A enumeração I/II identifica consultas inteiras, sem misturar proposições e respostas. O paralelismo entre os dois blocos torna a comparação legível.",
+      "alternativas": "Os cinco pares numéricos completam o mesmo comando com respectivamente; não há troca de unidade ou tipo de resposta entre opções.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-04-0021": {
+      "referencias": [
+        43,
+        57
+      ],
+      "comparacao": "A estrutura de dados/fragmento seguida de alternativas de resultado na43 e o comando de valor da57 sustentam a escolha de três leituras em sequência. A linha do tempo é autoral e não reproduz a matéria das referências.",
+      "cenarioVocabulário": "Sessões T1/T2 e passos1 a7 são identificados uniformemente. As restrições sobre outras operações e consultas qualificam o cenário, em vez de funcionar como digressão.",
+      "alternativas": "Todas as opções são triplas de valores na mesma ordem solicitada. A conclusão editorial não atesta quais valores técnicos são corretos.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-04-0022": {
+      "referencias": [
+        43,
+        41
+      ],
+      "comparacao": "A referência43 apresenta código nas opções, mas seu comando não é idêntico ao desta questão. Por isso ampliei a comparação com a41, que situa PostgreSQL e exige selecionar um comando entre cinco instruções. O novo item aplica a forma de seleção de comando a restrições declaradas, com DDL autoral.",
+      "cenarioVocabulário": "DDL, hipótese de tabela vazia e condição de consideração isolada estão separados do pedido de seleção. Nomes de tabela, campos e instruções são consistentes na construção textual.",
+      "alternativas": "As cinco alternativas são INSERTs com a mesma estrutura sintática aparente e três posições de valores; a apresentação permite comparar instruções, sem certificação de sua aceitação pelo SGBD.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-04-0023": {
+      "referencias": [
+        57,
+        43
+      ],
+      "comparacao": "A57 oferece comando direto de valor; a43 usa fragmento técnico integral antes do pedido. A nova questão apresenta bloco PL/SQL e solicita uma saída numérica, mantendo a construção de enunciado e cinco opções curtas.",
+      "cenarioVocabulário": "Versão, tabela e ambiente de saída delimitam a leitura. O bloco conserva indentação e o comando final se refere explicitamente ao valor numérico exibido.",
+      "alternativas": "As opções são cinco números, sem comentários de implementação ou de gabarito; a apresentação não reproduz o enunciado de ICMP.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-04-0024": {
+      "referencias": [
+        32
+      ],
+      "comparacao": "Na32, um mecanismo de TI é contextualizado e seguem cinco afirmações sobre sua operação. Aqui, duas ações sobre um relatório são descritas e o comando solicita suas denominações na ordem. O uso de vocabulário técnico e opções comparáveis é coerente com esse traço, sem exigir identidade de tema.",
+      "cenarioVocabulário": "A hierarquia e a sequência primeiro/depois estão explícitas. As exclusões adicionais delimitam o tipo de transformação pedido e mantêm o registro objetivo.",
+      "alternativas": "Cinco pares de termos completam o mesmo comando; a variação está nas operações nomeadas, e não no formato da resposta.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-05-0016": {
+      "referencias": [
+        43,
+        42,
+        32
+      ],
+      "comparacao": "A43 fornece um fragmento e opções de resultado; a42 demonstra seleção entre alternativas envolvendo TypeScript; a32 sustenta afirmações técnicas paralelas. A combinação é pertinente para comparar código TypeScript seguido de afirmações sobre compilação e execução, sem atribuir à42 um teste de execução que ela não contém.",
+      "cenarioVocabulário": "O código é isolado, a hipótese de emissão/executar é declarada e os termos de tipagem e execução são usados de maneira estável. As explicações curtas nas opções permanecem ligadas ao comportamento descrito.",
+      "alternativas": "Todas as alternativas classificam a verificação e o resultado/efeito de execução. Há opções de categorias distintas porque o próprio comando delimita essas possibilidades, sem uma exigência inventada de tamanho igual.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-05-0017": {
+      "referencias": [
+        43,
+        57
+      ],
+      "comparacao": "A43 sustenta o padrão fragmento fornecido e representação de resultado; a57, o comando de resultado determinado. A sequência de eventos substitui valores numéricos por registros de abrir/fechar, preservando cinco saídas comparáveis.",
+      "cenarioVocabulário": "Código e linha temporal de montagem, commits e desmontagem estão organizados em blocos separados. As condições de produção e conclusão dos efeitos delimitam a leitura do cenário.",
+      "alternativas": "As cinco opções utilizam as mesmas expressões de registro e setas para ordenar eventos; diferenças de número de componentes representam resultados alternativos do mesmo processo.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-05-0018": {
+      "referencias": [
+        43,
+        57
+      ],
+      "comparacao": "A apresentação de fragmento técnico na43 e o pedido de valor da57 sustentam o CSS seguido de escolha de coordenadas. O item faz a própria construção geométrica e não modifica dados da referência como se fosse uma cópia.",
+      "cenarioVocabulário": "Há separação entre estilos, hipóteses de dimensões e definição do referencial de coordenadas. O vocabulário é próprio de CSS e o comando explica os dois tipos de número solicitados.",
+      "alternativas": "As cinco alternativas informam três topos e uma coordenada esquerda, com unidades coerentes e estrutura repetida que facilita a comparação.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-05-0019": {
+      "referencias": [
+        57,
+        32
+      ],
+      "comparacao": "A57 fundamenta comando de valor em alternativas curtas; a32, a contextualização técnica com condições delimitadas. Aqui o pedido é um par de IDs após eventos declarados no contrato, com dados inteiramente autorais.",
+      "cenarioVocabulário": "Contrato, conjunto inicial e inserções aparecem em sequência; o comando remete ao cursor recebido, evitando uma mudança editorial de cenário.",
+      "alternativas": "Todas as opções são pares de IDs e completam a mesma frase. A avaliação se limita à apresentação, sem resolver a paginação como certificação técnica.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-05-0020": {
+      "referencias": [
+        32
+      ],
+      "comparacao": "A32 parte de contexto de TI e segue com opções de comportamento do mecanismo. A nova questão faz o mesmo com uma requisição e cinco respostas HTTP acompanhadas do efeito sobre a alteração; cabeçalhos e condições foram construídos para este cenário.",
+      "cenarioVocabulário": "A descrição da mudança entre duas leituras é temporalmente identificada; as condições de existência, autenticação e precondições mantêm o foco do comando.",
+      "alternativas": "As opções conservam código/nome da resposta e indicação de aplicar ou não o PUT. O paralelismo permite escolha de comportamento sem exigir um formato universal que a amostra não demonstraria.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-06-0013": {
+      "referencias": [
+        32
+      ],
+      "comparacao": "A referência32 apresenta contexto de mecanismo e cinco afirmações técnicas. O item autoral delimita um modelo de domínio e pede classificação com cinco combinações de propriedades, aplicando o mesmo tipo de comando conceitual ao DDD.",
+      "cenarioVocabulário": "Instâncias e atributos relevantes são fornecidos em bloco curto. O comando distingue igualdade de domínio e identidade, mantendo vocabulário consistente na redação.",
+      "alternativas": "Cinco alternativas com os mesmos três componentes e a mesma construção verbal; não há mistura com justificativas de gabarito.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-06-0014": {
+      "referencias": [
+        32
+      ],
+      "comparacao": "A32 oferece contexto institucional de configuração e opções sobre a organização de um mecanismo. Aqui, o cenário de sessão e balanceador conduz à escolha de organização de armazenamento. A questão é mais longa que a referência, mas os requisitos desempenham função no comando e não há regra observada que imponha o mesmo comprimento.",
+      "cenarioVocabulário": "Problema atual e requisitos futuros estão separados em parágrafos. As condições sobre identificador, instâncias e repositório são usadas de maneira uniforme.",
+      "alternativas": "As cinco alternativas propõem ações/organizações para a sessão no mesmo cenário. São comparáveis por comportamento arquitetural, sem necessidade de copiar a redação do exemplo.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-06-0015": {
+      "referencias": [
+        32
+      ],
+      "comparacao": "O contexto técnico e a seleção de configuração na32 sustentam o cenário com serviços, canal e assinaturas. A construção autoral acrescenta cardinalidades e requisitos próprios para pedir uma configuração, sem reproduzir o Spring Cloud da referência.",
+      "cenarioVocabulário": "Os nomes dos serviços, quantidade de instâncias e capacidades do intermediário estão identificados. A sequência de requisitos é objetiva e o comando final é direto.",
+      "alternativas": "As cinco opções são configurações de distribuição/entrega para o mesmo evento. A diferença entre alternativas permanece no arranjo proposto, não na forma da frase.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-06-0016": {
+      "referencias": [
+        57
+      ],
+      "comparacao": "A57 é um exemplo concreto de cenário técnico com comando de valor e cinco alternativas numéricas. O item autoral aplica a forma a um orçamento de tempo e pede um máximo, com cinco quantidades; não presume que a referência comprove a técnica de cálculo.",
+      "cenarioVocabulário": "Parcelas e condições temporais são explicitadas em dois parágrafos; o comando diferencia número total de tentativas e primeira tentativa para orientar a leitura.",
+      "alternativas": "As cinco quantidades são do mesmo tipo e completam o comando. A ordem não crescente dos números não é impedimento editorial fundamentado pela referência.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-07-0010": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A32 contextualiza configuração de um mecanismo e oferece cinco afirmações de comportamento. O item aplica essa construção à promoção de artefato, trocando o contexto técnico e os dados, sem reproduzir o exemplo.",
+      "cenarioVocabulário": "A política, os digests e a disponibilidade das imagens delimitam a narrativa; o comando pede uma ação da etapa de publicação.",
+      "alternativas": "Cinco procedimentos iniciados por verbo e referidos à identidade do mesmo artefato; justificativas curtas integram cada proposta.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-07-0011": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        },
+        {
+          "origem": "trt4",
+          "questao": 41
+        }
+      ],
+      "comparacao": "A43 mostra representação técnica candidata após dados fornecidos; a41 amplia a evidência para seleção de uma configuração/comando. O item usa cinco campos needs como configurações de um grafo descrito.",
+      "cenarioVocabulário": "As dependências atuais, a política e o limite do ajuste estão separados em parágrafos; vocabulário de jobs e campos é uniforme.",
+      "alternativas": "Todas as opções têm a chave needs e uma lista, preservando o mesmo tipo de resposta e a notação de configuração.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-07-0012": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "O cenário delimitado da32 seguido de afirmações comparáveis de funcionamento sustenta a escolha entre decisões de agendamento com suas razões. A aplicação tem recursos e condições próprios.",
+      "cenarioVocabulário": "Unidades de CPU e memória e hipóteses de exclusão ficam explícitas. O enunciado é mais longo que a32, com extensão funcional ao problema.",
+      "alternativas": "Cinco decisões e respectivas justificativas sobre os mesmos dois recursos; a diferença de conclusão viável/inviável integra o comando.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-08-0007": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        },
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A43 sustenta fragmentos de entrada e representação do resultado, enquanto a32 sustenta afirmações de comportamento. O novo item transforma duas linhas Bash em alternativas sobre destinos de saída.",
+      "cenarioVocabulário": "Descritores iniciais, programa e condições de escrita estão apresentados antes das linhas I eII. Comandos são preservados como código.",
+      "alternativas": "Todas as opções associam I eII aos mesmos destinos terminal/arquivo; a comparação fica vinculada aos dois fragmentos declarados.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-08-0008": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 57
+        },
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "A57 demonstra comando de valor com cinco respostas numéricas; a43 também oferece dados técnicos antes da escolha. A tabela de páginas fornece material autoral para um pedido numérico.",
+      "cenarioVocabulário": "Tabela e unidade de endereçamento identificam o cenário, e o comando pede explicitamente um endereço decimal.",
+      "alternativas": "Cinco números completam a mesma pergunta, sem mudança de notação entre opções.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-09-0010": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 57
+        }
+      ],
+      "comparacao": "A57 usa um cenário de rede para perguntar por um valor; o novo item amplia o resultado pedido para uma tupla de quatro componentes, mantendo alternativas numéricas paralelas. A referência não é apresentada como prova da técnica de fragmentação.",
+      "cenarioVocabulário": "MTU, cabeçalho e política do roteador são definidos antes do comando, que nomeia os campos e sua ordem.",
+      "alternativas": "Cinco tuplas com quatro posições na mesma sequência de campos; a indicação respectivamente torna comparáveis os componentes.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-09-0011": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A32 pede uma afirmação sobre o comportamento de um mecanismo contextualizado. O novo item usa essa construção para o modo de distribuição em um cenário de rede sem fio.",
+      "cenarioVocabulário": "O vocabulário de estações, canal, subportadoras e PPDU é consistente entre cenário e opções.",
+      "alternativas": "Cinco descrições de mecanismos, todas articuladas como atribuição ou alternância, no mesmo registro técnico.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-09-0012": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "A43 fornece uma estrutura técnica e pede sua representação transformada. O item usa pilha e tabela próprias, com cinco representações candidatas de pilha/interface.",
+      "cenarioVocabulário": "A convenção topo/fundo e a ordem de representação são declaradas; tabela e condições de encaminhamento estão isoladas do pedido.",
+      "alternativas": "As cinco opções usam parênteses para a pilha e nome da interface, com o mesmo tipo de resultado.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-10-0007": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 57
+        }
+      ],
+      "comparacao": "A57 sustenta a forma de cenário técnico seguido de comando de determinação de valor. Aqui o resultado é um par de taxa e percentual, mantendo cinco opções numéricas curtas.",
+      "cenarioVocabulário": "Laboratório, duração, taxas e precisão da varredura ficam delimitados e o comando identifica duas medidas.",
+      "alternativas": "Cinco pares com unidades constantes e mesma ordem; não há alternância entre explicações longas e simples números.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-10-0008": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A configuração de mecanismo e as afirmações comparáveis da32 fundamentam a escolha de uma proposta SNMP. O contexto e os requisitos de proteção são autorais.",
+      "cenarioVocabulário": "Requisitos e recursos disponíveis são agrupados em um cenário institucional, seguidos de comando direto.",
+      "alternativas": "Cada opção nomeia um nível e suas condições de configuração; são propostas paralelas para o mesmo conjunto de requisitos.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-11-0013": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A32 apresenta mecanismo contextualizado e alternativas de comportamento/configuração. O item faz aplicação coerente desse traço à escolha de controles de conexão de uma API.",
+      "cenarioVocabulário": "Problema observado, política de destinos e recorte do comando estão explicitados; o texto não reproduz o cenário da referência.",
+      "alternativas": "Cinco conjuntos ou políticas de validação de destinos, em frases comparáveis; as opções permanecem ligadas à mesma ação da API.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-11-0014": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "O padrão de mecanismo e cinco afirmações da32 sustenta o cenário OAuth seguido de seleção de procedimento. A descrição do estado do servidor delimita a operação solicitada.",
+      "cenarioVocabulário": "Termos dos campos PKCE e nomes de endpoints são mantidos ao longo do texto, sem alternância editorial de objetos.",
+      "alternativas": "Cinco procedimentos iniciados por receber e com etapas subsequentes; a estrutura facilita comparação sem declarar a validade técnica das propostas.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-11-0015": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A32 sustenta comando conceitual de comportamento/configuração após contexto técnico. O item pede uma sequência para o projeto declarado, com cinco propostas de cifragem e proteção de chave.",
+      "cenarioVocabulário": "Objetivo, tipo de arquivo e papéis das chaves estão apresentados antes do pedido; a exclusão de outro objetivo pertence à delimitação.",
+      "alternativas": "Cinco sequências escritas em registro paralelo e ligadas ao mesmo envio; não há mudança para um tipo de resposta desconexo.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-11-0016": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "O cenário de TI e a seleção entre comportamentos da32 sustentam a associação de atividades e recursos em investigação. A aplicação usa ferramentas e condições próprias do novo contexto.",
+      "cenarioVocabulário": "Necessidade de correlação, recursos disponíveis e autorização de resposta estão separados semanticamente e expressos objetivamente.",
+      "alternativas": "Todas as opções associam correlacionar e isolar a recursos, mantendo a mesma construção de duas atividades.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-12-0007": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 57
+        },
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A57 sustenta o resultado numérico, e a32 a seleção de uma afirmação de comportamento. O novo item combina durações e conclusão de atendimento aos objetivos em cinco opções.",
+      "cenarioVocabulário": "Horários, metas e limites de consideração estão delimitados; o comando pede uma comparação, não muda de cenário durante a leitura.",
+      "alternativas": "Cinco opções com janela, duração de restauração e conclusão, mantendo os mesmos componentes de resposta.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-12-0008": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        },
+        {
+          "origem": "trf4",
+          "questao": 50
+        }
+      ],
+      "comparacao": "A32 sustenta interpretação conceitual de configurações; ampliei com a50 doTRF4, que usa itens numerados e opções de combinação. O item novo usa descrições I/II/III e pede seus modelos na ordem, sem atribuir ao exemplo um formato idêntico de correspondência.",
+      "cenarioVocabulário": "Descrições de interfaces estão separadas por numeração e a hipótese sobre gateways delimita o cenário.",
+      "alternativas": "Cinco trios dos mesmos modelos, na ordem declarada; o comando respectivamente liga cada posição a um item.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-13-0004": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 57
+        },
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A referência57 fornece cenário e valores, mas não basta sozinha para comparar o pedido de ação deste item. Ampliei com a32 para sustentar as cinco propostas de comportamento/configuração. Assim se compara o comando real, sem afirmar que as alternativas são apenas números.",
+      "cenarioVocabulário": "Configuração, estado inicial e instante analisado são delimitados antes do comando. O vocabulário de réplicas, disponibilidade e rollout é estável.",
+      "alternativas": "Cinco ações para o controlador no mesmo estado, com as contagens incorporadas às propostas em linguagem paralela.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-14-0004": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 57
+        },
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "A57 demonstra comando de valor com opções curtas; a43 demonstra uma representação de dados como resultado pedido. O item aplica essas formas a cinco conjuntos numéricos construídos para uma regra de exercício explicitada.",
+      "cenarioVocabulário": "Partições, recorte e regra estão declarados antes do pedido de mínimo; não se impõe dificuldade maior por preferência editorial.",
+      "alternativas": "Cinco conjuntos com quatro números e mesma notação; a simplicidade do cálculo não viola um traço observado da amostra.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-15-0004": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        },
+        {
+          "origem": "trf4",
+          "questao": 50
+        }
+      ],
+      "comparacao": "O comando conceitual e as opções comparáveis da32 são ampliados pela50 doTRF4 para a organização por itens numerados. A nova questão faz associação ordenada entre quatro achados e dimensões, com cinco sequências candidatas.",
+      "cenarioVocabulário": "I–IV descrevem achados independentes com vocabulário consistente; o comando explicita a ordem solicitada.",
+      "alternativas": "Cinco sequências de quatro dimensões com construção idêntica, sem mudança de classe de resposta entre opções.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-01-0013": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A32 oferece contexto técnico e cinco afirmações sobre comportamento de um mecanismo. O novo item compara dois modelos e pede os efeitos após um evento, com condições e dados próprios.",
+      "cenarioVocabulário": "Modelos1/2 e seu atributo são identificados; cenário temporal e exclusões sustentam a leitura do comando.",
+      "alternativas": "As opções descrevem estado da atividade e fluxo em ambos os modelos, mantendo os mesmos componentes e construções verbais.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-01-0014": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "A43 fornece uma estrutura técnica e pede uma representação candidata da interpretação. O item aplica esse traço a uma interação descrita em linguagem e uma sequência de mensagens, sem reproduzir o XML da referência.",
+      "cenarioVocabulário": "A ordem dos elementos e o conteúdo do fragmento estão definidos em texto; não há dependência editorial de uma figura ausente.",
+      "alternativas": "Cinco sequências com o mesmo conjunto de nomes e setas; as posições e repetições são o elemento variado de resposta.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-01-0015": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 33
+        }
+      ],
+      "comparacao": "A33 solicita identificação respectiva de elementos, em cinco pares. O novo item amplia essa construção de correspondência para três conjuntos e três classificações, sem transformar a referência em regra de cardinalidade fixa.",
+      "cenarioVocabulário": "I–III separam as descrições e o comando identifica a perspectiva de classificação. Vocabulário de organização lógica é uniforme.",
+      "alternativas": "Cinco trios dos mesmos rótulos com a mesma pontuação; cada posição corresponde à descrição numerada solicitada.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-01-0016": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 33
+        }
+      ],
+      "comparacao": "A33 usa um cenário e pedido de identificação de dois elementos na ordem. O novo item usa duas descrições de trabalhos e cinco pares de caracterizações, reproduzindo o traço de correspondência sem copiar matéria ou redação.",
+      "cenarioVocabulário": "Ações de revisão e execução estão expostas em itens distintos; o pedido de caracterização é direto.",
+      "alternativas": "As cinco alternativas são pares terminológicos, todos ligados aos dois trabalhos descritos.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-02-0010": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "O exemplo32 situa um mecanismo de TI e apresenta cinco afirmações completas sobre seu uso. O item autoral usa contexto institucional e cinco arranjos de gestão sob uma orientação declarada, mantendo seleção conceitual no mesmo registro formal.",
+      "cenarioVocabulário": "A finalidade da organização e o recorte de integração à gestão estão apresentados antes do comando. Não se avalia a validade da norma nesta auditoria editorial.",
+      "alternativas": "Cinco proposições institucionais completam a mesma oração, com descrição de papéis e processos em todas as opções.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-02-0011": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 33
+        }
+      ],
+      "comparacao": "O pedido de correspondência correta e respectiva da33 sustenta duas descrições e cinco pares de grupos. A organização de fases e o cenário de arquitetura foram construídos para este item.",
+      "cenarioVocabulário": "Os itensI/II separam atividades, e a sigla ADM é identificada. O comando deixa explícita a associação dos dois conjuntos.",
+      "alternativas": "As cinco opções apresentam dois grupos de três letras, com mesma estrutura e separação, permitindo comparação direta.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-02-0012": {
+      "referencias": [
+        {
+          "origem": "trf4",
+          "questao": 18
+        },
+        {
+          "origem": "trt4",
+          "questao": 57
+        }
+      ],
+      "comparacao": "A18 doTRF4 apresenta problema quantitativo com hipóteses e cinco números; a57 doTRT4 também oferece comando de valor em contexto técnico. O novo item aplica o formato ao rateio e custo unitário de TI, sem usar as máquinas ou dados da referência.",
+      "cenarioVocabulário": "Custos, volumes e regra proporcional estão explicitados; a unidade de custo pedida é delimitada no comando.",
+      "alternativas": "Cinco valores monetários com a mesma quantidade de casas e a mesma unidade; a referência antiga sustenta somente o formato quantitativo.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0022": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        },
+        {
+          "origem": "trt4",
+          "questao": 57
+        }
+      ],
+      "comparacao": "A43 fornece um fragmento completo e cinco representações candidatas; a57 sustenta comando numérico curto. O item aplica esses traços a código Python e saída textual, sem equiparar a semântica das linguagens.",
+      "cenarioVocabulário": "Versão e ausência de entrada externa delimitam o código; nomes e comando de saída mantêm registro técnico objetivo.",
+      "alternativas": "Cinco saídas com três componentes separados do mesmo modo; o texto das alternativas é uma representação do resultado solicitado.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0023": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "O padrão de fragmento de linguagem fornecido e representação candidata da43 é aplicado ao programa Java. A equivalência é editorial: a referência não é apresentada como exercício de HashSet ou contrato equals/hashCode.",
+      "cenarioVocabulário": "Programa e classe aparecem em bloco legível, com importação e método de entrada; o comando remete à saída do programa.",
+      "alternativas": "Cinco saídas no mesmo formato número:booleano, sem comentários de resolução ou alternância de tipo de resposta.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0024": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "A43 apresenta material estruturado e pede uma representação de sua interpretação. Aqui, um programa completo e hipótese de execução normal conduzem a cinco sequências de saída, com aplicação coerente do traço.",
+      "cenarioVocabulário": "Ambiente e hipótese de recursos estão identificados; indentação e organização em classes preservam a leitura do código.",
+      "alternativas": "Cinco sequências textuais comparáveis, com o mesmo vocabulário de caracteres e valor de retorno, sem justificativas técnicas acrescentadas.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0025": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        },
+        {
+          "origem": "trt4",
+          "questao": 57
+        }
+      ],
+      "comparacao": "O fragmento completo da43 e o comando de valor da57 sustentam código C seguido de pares numéricos como saídas candidatas. O contraste de dois valores é autoral, sem uso da transformação XML/JSON da referência.",
+      "cenarioVocabulário": "Programa curto com bibliotecas e ponto de entrada; o literal com escape é preservado, sem correção editorial que alteraria o dado.",
+      "alternativas": "Cinco pares com o mesmo separador e apresentação; o comando pede saída e todas as alternativas permanecem nessa classe.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0026": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 43
+        }
+      ],
+      "comparacao": "A estrutura de fragmento técnico fornecido e cinco representações candidatas da43 sustenta o código PHP seguido de possíveis textos exibidos. A questão possui dados e operações próprios.",
+      "cenarioVocabulário": "Função, valores iniciais e chamada estão no mesmo bloco; o comando de saída é curto e consistente.",
+      "alternativas": "Cinco triplas com o mesmo separador, sem mudança de notação de saída entre alternativas.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0027": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "O cenário técnico seguido de cinco propostas relacionadas ao mesmo comando da32 sustenta o pedido de uma formulação para o comportamento. O exemplo não é Gherkin e não é usado para provar exclusividade desse formato, mas a construção de cenário/comando/opções é coerente.",
+      "cenarioVocabulário": "Given, When e objetivo do Then são apresentados no contexto da equipe; o vocabulário de negócio está ligado à solicitação de resultado.",
+      "alternativas": "Cinco cláusulas Then completas, todas no mesmo formato de sentença de cenário, com diferenças no resultado descrito.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-03-0028": {
+      "referencias": [
+        {
+          "origem": "trt4",
+          "questao": 32
+        }
+      ],
+      "comparacao": "A32 contextualiza uma necessidade de TI e oferece cinco afirmações de comportamento. O item aplica a construção a uma decisão profissional de validação, com cinco propostas de procedimento relacionadas ao contrato.",
+      "cenarioVocabulário": "Estado da sugestão, informações conhecidas e necessidade de evidência são descritos antes do comando; o texto permanece objetivo.",
+      "alternativas": "Cinco procedimentos iniciados por verbo, com a evidência adotada explicitada em cada proposta; não se exige comprimento igual sem fundamento.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-16-0007": {
+      "referencias": [
+        {
+          "origem": "trt7",
+          "questao": 128172
+        },
+        {
+          "origem": "trt7",
+          "questao": 128174
+        }
+      ],
+      "comparacao": "Q128172 pede interpretação contextual de expressão e Q128174 pede informação compatível com passagem inglesa, ambos com comando e cinco opções em português. O item autoral analisa uma relação de contraste de uma frase em seu contexto, coerente com a competência de leitura.",
+      "cenarioVocabulário": "Texto próprio de recuperação de dados, comando em português e expressão inglesa identificada. O texto é mais curto que a passagem histórica, sem que a amostra imponha comprimento mínimo.",
+      "alternativas": "Cinco relações em português entre dois elementos do texto; a resposta depende da leitura da passagem, sem exigir resolver uma questão técnica de recuperação.",
+      "resultado": "APROVADA"
+    },
+    "BAN-DS-16-0008": {
+      "referencias": [
+        {
+          "origem": "trt7",
+          "questao": 128174
+        }
+      ],
+      "comparacao": "Q128174 verifica informação expressa em um texto inglês por cinco proposições em português. O item novo aplica a construção à atribuição de agentes de ações relatadas, com pedido de dois agentes na ordem. A referência sustenta compreensão contextual, sem afirmar que seu comando também era sobre voz passiva.",
+      "cenarioVocabulário": "Texto autoral de operações/configuração, com comando em português relacionado às ações descritas. O formato não reproduz a passagem de imprensa nem seus personagens.",
+      "alternativas": "Cinco pares de agentes em português respondem ao mesmo pedido respectivamente; a comparação é da competência de compreensão, e não de conhecimento externo de TI.",
+      "resultado": "APROVADA"
+    }
+  }
+}

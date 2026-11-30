@@ -1,0 +1,18 @@
+ID: BAN-DS-01-0013
+Matéria: 01 - Processo de desenvolvimento de software
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/01-processo-de-desenvolvimento-de-software.txt
+Tópico do conteúdo: PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — BPMN;
+Objetivo da questão: Identificar conjuntamente o estado da atividade e a produção do fluxo de borda nos dois modelos.
+Tarefa de origem: SIM-004; IDs, quantidades e tópicos reservados pelo coordenador.
+Responsável pela elaboração: /root/s4_elab_a
+Dificuldade estimada: média
+Estado: PENDENTE_REAUDITORIA
+Versão atual completa: v02
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v02/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v02/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando reauditoria dos três perfis.
+Histórico:
+- 2026-11-30 | v01 | Elaboração autoral completa com fontes primárias e referência editorial FCC; /root/s4_elab_a.
+- 2026-11-30 | v02 em elaboração | Correção editorial M01 de localizador FCC solicitada pela coordenação; /root/s4_elab_a.
+- 2026-11-30 | v02 | M01 respondido; localizador corrigido, conteúdo público e fundamentos preservados; /root/s4_elab_a.

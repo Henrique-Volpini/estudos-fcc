@@ -1,0 +1,17 @@
+ID: BAN-DS-16-0007
+Versão: v01
+Matéria: Inglês técnico
+Tópico: Inglês técnico: relação de contraste em texto autoral sobre recuperação de dados
+
+ENUNCIADO
+Considere o texto autoral abaixo.
+
+The recovery exercise restored all account files from the previous night's backup. Although no files were missing, the support team could not reopen the service immediately: several files had been restored under outdated names. Staff had to match those names to the current catalogue before users could locate their records. The team therefore added a naming check to the next exercise.
+
+No texto, a construção iniciada por Although estabelece contraste entre
+
+A) a existência de nomes antigos e a decisão de conferir os nomes no próximo exercício.
+B) a necessidade de consultar o catálogo e a possibilidade de localizar os registros depois dessa consulta.
+C) a recuperação de todos os arquivos e a impossibilidade de reabrir imediatamente o serviço.
+D) a realização de um exercício e a decisão de realizar outro exercício posteriormente.
+E) o uso do backup da noite anterior e a recuperação dos arquivos armazenados nesse backup.

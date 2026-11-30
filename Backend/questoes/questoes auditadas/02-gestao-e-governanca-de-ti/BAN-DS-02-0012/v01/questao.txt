@@ -1,0 +1,15 @@
+ID: BAN-DS-02-0012
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: FinOps: economia unitária com custos compartilhados e regra de alocação explícita
+
+ENUNCIADO
+Uma equipe de FinOps calcula o custo médio por requisição das aplicações A e B em um mês. A aplicação A tem custo direto de R$ 8.400,00. Há ainda R$ 3.600,00 de custos compartilhados apenas pelas duas aplicações, a serem distribuídos proporcionalmente ao número de requisições de cada uma.
+
+Nesse mês, A processou 60.000 requisições e B, 40.000. Não há outros custos a considerar. Depois do rateio, sem arredondamentos intermediários, o custo médio por requisição de A é
+
+A) R$ 0,1400.
+B) R$ 0,1760.
+C) R$ 0,2000.
+D) R$ 0,1056.
+E) R$ 0,1700.

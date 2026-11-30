@@ -1,0 +1,21 @@
+ID: BAN-DS-04-0022
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: restrições CHECK e presença de NULL
+
+ENUNCIADO
+No PostgreSQL 15, cria-se a tabela:
+
+CREATE TABLE estoque (
+  id integer PRIMARY KEY,
+  quantidade integer CHECK (quantidade > 0),
+  minimo integer NOT NULL CHECK (minimo >= 0)
+);
+
+Cada comando das alternativas é considerado isoladamente, sobre a tabela vazia. Não existem outras restrições, gatilhos ou valores padrão. Qual comando é aceito pelas restrições declaradas?
+
+A) INSERT INTO estoque VALUES (1, 0, 0);
+B) INSERT INTO estoque VALUES (1, 1, NULL);
+C) INSERT INTO estoque VALUES (1, NULL, 0);
+D) INSERT INTO estoque VALUES (1, NULL, -1);
+E) INSERT INTO estoque VALUES (1, -1, 0);

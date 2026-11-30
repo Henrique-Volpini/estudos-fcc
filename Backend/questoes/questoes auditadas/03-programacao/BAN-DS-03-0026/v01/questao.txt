@@ -1,0 +1,27 @@
+ID: BAN-DS-03-0026
+Versão: v01
+Matéria: Programação
+Tópico: PHP 8: passagem por valor e por referência de parâmetros escalares
+
+ENUNCIADO
+Em PHP 8.2, considere o código:
+
+<?php
+function alterar($a, &$b) {
+    $a += 4;
+    $b = $a + $b;
+    return $a;
+}
+$x = 3;
+$y = 2;
+$z = alterar($x, $y);
+echo $x . ":" . $y . ":" . $z;
+?>
+
+O texto exibido é
+
+A) 7:9:7
+B) 3:9:7
+C) 3:2:7
+D) 7:5:7
+E) 3:5:7

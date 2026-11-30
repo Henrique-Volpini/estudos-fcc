@@ -1,0 +1,8 @@
+{
+  "simulado": "SIM-004",
+  "questoesNovas": 50,
+  "questoesAnterioresComparadas": 150,
+  "enunciadosIdenticosNormalizadosComAnteriores": [],
+  "enunciadosRepetidosNoConjunto": [],
+  "verificacao": "Comparacao de igualdade textual normalizada; rodizio de objetivos e autoria avaliados pelos responsaveis, sem certificacao semantica automatica."
+}

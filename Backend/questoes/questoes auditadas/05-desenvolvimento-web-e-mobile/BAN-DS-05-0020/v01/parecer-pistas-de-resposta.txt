@@ -1,0 +1,45 @@
+Simulado: SIM-004
+Questão: BAN-DS-05-0020
+Versão examinada: v01
+Responsável: /root/s4_aud_pistas
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Texto público: auditoria/parcial-bc/publico.json para lotes B/C ou auditoria/v01/publico-*.json para lote A; ID e versão acima.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0020/v01/questao.txt — v01, identificação e hash dos textos conferidos.
+- Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0020/v01/gabarito-comentado.txt — v01, extração da letra da resposta proposta para a segunda fase; sem avaliação da resolução técnica.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/manifesto.json — identificação, caminhos e hash.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/primeiras-observacoes-pistas.json e registros cronológicos separados de B/C e A.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v01/letras-consultadas-pistas.json — letras consultadas somente após a primeira leitura de cada lote.
+
+PRIMEIRA LEITURA SEM GABARITO
+As cinco respostas usam status HTTP e consequência de aplicação no mesmo formato. Precondition Failed e Precondition Required são nomes técnicos concorrentes; a palavra precondições no cenário não diferencia sozinha qual condição ocorreu.
+Nenhuma alternativa foi assinalada como favorecida por pista involuntária na primeira leitura. O registro foi salvo antes de consultar a letra deste ID; a consulta anterior a letras de outro lote foi explicitada no registro cronológico do lote A.
+
+CRITÉRIOS EXAMINADOS
+- Explicação, comentário ou exemplo resolvido no texto público: atendido. O enunciado e as alternativas foram lidos integralmente; dados, regras e condições necessários ao exercício não trazem marca de resposta ou comentário editorial de solução.
+- Correspondência exclusiva de palavras, siglas ou construções: atendido. A observação individual acima distingue os termos necessários à competência avaliada de uma associação acidental capaz de indicar uma opção sem essa competência. Não foi encontrada pista impeditiva desse tipo.
+- Concordância gramatical e encaixe das alternativas: atendido. As cinco opções respondem ao mesmo comando sem uma exigência de gênero ou número que permita favorecer apenas uma delas. Comando examinado: A resposta compatível com essa situação é
+- Tratamento editorial singular, precisão ou detalhamento: atendido. As diferenças observadas de extensão, quantidade de termos ou apresentação têm função nos resultados ou nas propostas concorrentes; não houve vantagem concreta identificada apenas pela forma da opção.
+- Distratores descartáveis por defeito de linguagem, falta de relação ou dependência reveladora de outra opção: atendido. Todas as opções se relacionam ao comando. Suas divergências recaem nos valores, classificações, sequências ou propostas a avaliar; não há opção dependente da letra de outra alternativa.
+- Marcas de correção, formatação, variáveis ou metadados expostos: atendido. Não foram encontrados rótulos de resposta, destaques corretivos ou comentários reveladores no corpo público. ID, número e versão usados para rastreamento não foram tratados como pistas ao estudante.
+- Comando negativo com pista por destaque ou concordância: não aplicável. O comando deste item solicita positivamente resultado, associação, mecanismo, configuração ou interpretação; negações nas premissas ou distratores não o transformam em seleção da alternativa INCORRETA.
+
+SEGUNDA FASE — COMPARAÇÃO COM O GABARITO
+A letra proposta consultada foi D. Não havia alternativa favorecida por pista involuntária registrada antes dessa consulta e a comparação não revelou incompatibilidade com as observações editoriais. Esta etapa compara forma e resposta anunciada; não resolve a questão nem certifica a correção dessa letra.
+
+ACHADOS
+Nenhum achado impeditivo no escopo avaliado.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável a este perfil: não foi realizada comparação com prova FCC para decidir este parecer.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma no perfil PISTAS_DE_RESPOSTA.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em PISTAS_DE_RESPOSTA: os sete critérios foram examinados no texto público, com primeira leitura individual preservada e comparação posterior com a letra proposta. Não foi encontrada vantagem textual involuntária que impeça o uso desta versão. Esta decisão não substitui ESTILO_FCC, REDACAO_E_CONFORMIDADE nem a responsabilidade técnica do elaborador.

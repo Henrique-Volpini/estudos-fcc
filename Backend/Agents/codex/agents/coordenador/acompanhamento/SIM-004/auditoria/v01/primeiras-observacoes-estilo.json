@@ -1,0 +1,402 @@
+[
+  {
+    "id": "BAN-DS-01-0013",
+    "numero": 1,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Dois modelos comparados com atributo explícito, condições de disparo delimitadas e alternativas sobre dois efeitos em cada modelo. Comando de comportamento e opções com estrutura paralela."
+  },
+  {
+    "id": "BAN-DS-01-0014",
+    "numero": 2,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Descrição textual de uma interação UML e fragmento loop, com comando sobre sequência. Cinco sequências do mesmo vocabulário e notação, sem elemento gráfico indispensável à leitura editorial."
+  },
+  {
+    "id": "BAN-DS-01-0015",
+    "numero": 3,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Três conjuntos de dados enumerados I–III e pedido de classificação na ordem. Alternativas são trios dos mesmos rótulos técnicos, preservando correspondência e paralelismo."
+  },
+  {
+    "id": "BAN-DS-01-0016",
+    "numero": 4,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Duas atividades I/II descritas com suas operações, comando de caracterização e cinco pares. O texto limita execução/leitura e mantém a estrutura de classificação técnica."
+  },
+  {
+    "id": "BAN-DS-02-0010",
+    "numero": 5,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de organização e orientação de gestão, comando para escolha de arranjo. Cinco proposições institucionais relacionadas a papéis e processos; registro formal sem expressão de conversa com o estudante."
+  },
+  {
+    "id": "BAN-DS-02-0011",
+    "numero": 6,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Dois grupos de atividades I/II e comando de correspondência a grupos de fases. Opções possuem dois trios de letras com a mesma forma, sem alternância de grau de detalhe."
+  },
+  {
+    "id": "BAN-DS-02-0012",
+    "numero": 7,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário financeiro de TI com custos e regra de rateio explícitos, pedindo custo unitário. Cinco valores monetários na mesma precisão e unidade; construção quantitativa objetiva."
+  },
+  {
+    "id": "BAN-DS-03-0022",
+    "numero": 8,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código Python curto, versão identificada e comando direto de saída. Cinco sequências numéricas com mesmo número de componentes; formatação favorece leitura do fragmento."
+  },
+  {
+    "id": "BAN-DS-03-0023",
+    "numero": 9,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Programa Java completo, comando sobre saída e opções uniformes em número:booleano. Extensão funcional ao contrato das classes, sem restos de template editorial."
+  },
+  {
+    "id": "BAN-DS-03-0024",
+    "numero": 10,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código C# com versão/ambiente e hipótese de conclusão normal dos recursos; comando de saída. As cinco opções são sequências do mesmo vocabulário, com tamanho uniforme."
+  },
+  {
+    "id": "BAN-DS-03-0025",
+    "numero": 11,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Programa C completo e curto, comando de saída e cinco pares numéricos com dois-pontos. O código preserva o literal com escape, que deve permanecer intacto na montagem."
+  },
+  {
+    "id": "BAN-DS-03-0026",
+    "numero": 12,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código PHP completo com valores iniciais e chamada; comando sobre texto exibido. Opções são triplas de números no mesmo separador, mantendo o formato de resultado."
+  },
+  {
+    "id": "BAN-DS-03-0027",
+    "numero": 13,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário BDD contextualizado, com partes do comportamento identificadas e pedido de formulação do Then. Cinco sentenças de requisito/implementação em estrutura de resposta comparável."
+  },
+  {
+    "id": "BAN-DS-03-0028",
+    "numero": 14,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Situação de revisão de sugestão de código, informações disponíveis e falta de validação explicitadas. Comando pede procedimento e cinco propostas comparáveis de evidência."
+  },
+  {
+    "id": "BAN-DS-04-0019",
+    "numero": 15,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Tabela curta e SQL completos, seguidos de pedido de sequência numérica; opções homogêneas de cinco valores. A densidade do bloco é funcional ao comando e permite comparação editorial com questões de consulta e resultado."
+  },
+  {
+    "id": "BAN-DS-04-0020",
+    "numero": 16,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Duas consultas identificadas I e II, dados explicitados e comando de correspondência na ordem. Todas as alternativas fornecem dois números; apresentação de comparação delimitada."
+  },
+  {
+    "id": "BAN-DS-04-0021",
+    "numero": 17,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Linha do tempo com sessões e passos numerados, hipóteses delimitadas e pedido de três valores respectivamente. Alternativas com estrutura idêntica; leitura editorial sem necessidade de certificar o isolamento."
+  },
+  {
+    "id": "BAN-DS-04-0022",
+    "numero": 18,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "DDL seguido de comando direto de seleção de instrução. Cinco comandos INSERT comparáveis e completos; condições de consideração isolada evitam confusão de leitura."
+  },
+  {
+    "id": "BAN-DS-04-0023",
+    "numero": 19,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de banco e bloco PL/SQL integral, comando direto sobre valor exibido e cinco alternativas numéricas. Formatação e nomes mantêm o foco no código."
+  },
+  {
+    "id": "BAN-DS-04-0024",
+    "numero": 20,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de relatório com duas transformações sequenciais, comando de identificação de operações na ordem e cinco pares terminológicos. Enunciado técnico em registro objetivo."
+  },
+  {
+    "id": "BAN-DS-05-0016",
+    "numero": 21,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código TypeScript delimitado e alternativas que descrevem compilação e execução com justificativas curtas. Condições adicionais fazem parte da delimitação do comportamento avaliado; não identifico formato editorial estranho pela primeira leitura."
+  },
+  {
+    "id": "BAN-DS-05-0017",
+    "numero": 22,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Código React acompanhado de sequência temporal de commits e desmontagem, com pedido de ordem de eventos. Opções são sequências do mesmo vocabulário; extensão justificada pelo cenário."
+  },
+  {
+    "id": "BAN-DS-05-0018",
+    "numero": 23,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Regras CSS completas e hipóteses geométricas explícitas, pedindo posições. Cinco opções seguem formato coordenadas/topos; separação de código e condições favorece leitura."
+  },
+  {
+    "id": "BAN-DS-05-0019",
+    "numero": 24,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Contrato de paginação e inserções descritos em cenário fechado; comando pede dois IDs. Todas as opções são pares de IDs, sem comentário de resolução no texto público."
+  },
+  {
+    "id": "BAN-DS-05-0020",
+    "numero": 25,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Troca de versões de recurso com cabeçalhos e condições do pedido, seguida de escolha de resposta HTTP. Cinco alternativas padronizadas por código, nome e efeito no PUT."
+  },
+  {
+    "id": "BAN-DS-06-0013",
+    "numero": 26,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Objeto de valor e entidade contextualizados com pequenas instâncias, comando sobre classificação em três componentes. Opções mantêm a mesma estrutura lógica e o mesmo registro técnico."
+  },
+  {
+    "id": "BAN-DS-06-0014",
+    "numero": 27,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Situação institucional de sessão distribuída com requisitos operacionais e comando para escolher organização. Alternativas são ações de arquitetura comparáveis; cenário mais longo exige referência que também aceite contextualização técnica."
+  },
+  {
+    "id": "BAN-DS-06-0015",
+    "numero": 28,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário com três serviços e multiplicidade de consumidores, capacidade do intermediário explicitada e cinco configurações propostas. Relação de componentes e comando são compreensíveis; verificar depois comparação com exemplos FCC de configuração."
+  },
+  {
+    "id": "BAN-DS-06-0016",
+    "numero": 29,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Orçamento de tempo com parcelas declaradas e comando de máximo de tentativas. Cinco quantidades; ordem não crescente das alternativas não configura por si defeito editorial nem regra FCC violada."
+  },
+  {
+    "id": "BAN-DS-07-0010",
+    "numero": 30,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de pipeline com artefatos nomeados e política explícita; comando pede ação de publicação. As cinco opções são procedimentos de promoção ou identificação, com linguagem técnica comparável."
+  },
+  {
+    "id": "BAN-DS-07-0011",
+    "numero": 31,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Grafo de dependências de jobs descrito verbalmente, condição de alteração limitada e cinco valores de needs. Apresentação de configuração técnica com comando direto; não há fragmento truncado na primeira leitura."
+  },
+  {
+    "id": "BAN-DS-07-0012",
+    "numero": 32,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Recursos do nó e do Pod explicitados com unidades, excluídas outras condições de agendamento. Cinco decisões com justificativas, todas referidas ao mesmo cenário; extensão das premissas tem função delimitadora."
+  },
+  {
+    "id": "BAN-DS-08-0007",
+    "numero": 33,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Duas linhas Bash numeradas I/II, estado inicial e escrita do programa definidos. Cinco alternativas com destinos de saída comparáveis; identificadores em código estão separados da narrativa."
+  },
+  {
+    "id": "BAN-DS-08-0008",
+    "numero": 34,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Tabela curta de tradução, tamanho de página e unidade de endereço definidos; pedido de um valor decimal com cinco alternativas numéricas. Construção objetiva de dados e comando."
+  },
+  {
+    "id": "BAN-DS-09-0010",
+    "numero": 35,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Datagrama, MTU e política de fragmentação descritos antes de comando de quatro componentes. Cinco alternativas na mesma ordem dos campos, com unidade de comprimento contextualizada."
+  },
+  {
+    "id": "BAN-DS-09-0011",
+    "numero": 36,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Situação de rede sem fio e mecanismo nomeado, com pedido de descrição de distribuição. Cinco afirmações longas mas paralelas por modo de atribuição/alternância, sem formato editorial singular."
+  },
+  {
+    "id": "BAN-DS-09-0012",
+    "numero": 37,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Pilha de labels e tabela fornecidas; comando solicita configuração resultante e interface. Alternativas preservam notação da pilha e estrutura de par, evitando alternância de convenção de representação."
+  },
+  {
+    "id": "BAN-DS-10-0007",
+    "numero": 38,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Ensaio de laboratório com números e precisão definidos; pergunta por taxa e percentual, com cinco pares comparáveis. O recorte explicita que se trata de metodologia inspirada na RFC."
+  },
+  {
+    "id": "BAN-DS-10-0008",
+    "numero": 39,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Requisitos de proteção do gerenciamento são descritos e seguidos por escolha de configuração. Cinco propostas com nível e condições de uso, no mesmo registro técnico; não se julga a segurança nesta fase editorial."
+  },
+  {
+    "id": "BAN-DS-11-0013",
+    "numero": 40,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de importação de imagens e políticas de destino delimitados, pedindo conjunto de controles. As alternativas propõem políticas concretas em vez de slogans; construção comparável de ações."
+  },
+  {
+    "id": "BAN-DS-11-0014",
+    "numero": 41,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Fluxo OAuth/PKCE com estado do servidor e conhecimento do atacante identificados; comando pede procedimento de verificação. Cinco operações com campos/protocolo mantêm paralelismo."
+  },
+  {
+    "id": "BAN-DS-11-0015",
+    "numero": 42,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Projeto de mecanismo híbrido e objetivo de confidencialidade explicitados; comando solicita sequência compatível. Cinco descrições seguem a mesma estrutura de cifragem/proteção de chave."
+  },
+  {
+    "id": "BAN-DS-11-0016",
+    "numero": 43,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Cenário de investigação, recursos e permissão de isolamento descritos. Comando solicita associação de duas atividades com recursos, e todas as alternativas fazem essa associação em uma frase."
+  },
+  {
+    "id": "BAN-DS-12-0007",
+    "numero": 44,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Objetivos e horários apresentados em cenário fechado, pedindo comparação entre medidas e objetivos. Cinco alternativas apresentam duas durações e uma conclusão; não há alteração do formato entre opções."
+  },
+  {
+    "id": "BAN-DS-12-0008",
+    "numero": 45,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Três descrições numeradas de interfaces e pedido de correspondência na ordem. Cinco trios de termos técnicos, formato de associação diretamente compreensível."
+  },
+  {
+    "id": "BAN-DS-13-0004",
+    "numero": 46,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Configuração de Deployment e instante de rollout delimitados, comando pede comportamento do controlador. Cinco ações propostas em registro paralelo; as exclusões têm função de circunscrever o cenário."
+  },
+  {
+    "id": "BAN-DS-14-0004",
+    "numero": 47,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Regra de exercício de fronteiras é expressamente fornecida, seguida de pedido de conjunto mínimo. Alternativas são conjuntos do mesmo tamanho; a simplicidade por regra declarada não constitui defeito editorial isolado."
+  },
+  {
+    "id": "BAN-DS-15-0004",
+    "numero": 48,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Quatro achados independentes enumerados I–IV, comando de associação e cinco sequências de dimensões. Estrutura típica de correspondência ordenada, com componentes de resposta comparáveis."
+  },
+  {
+    "id": "BAN-DS-16-0007",
+    "numero": 49,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Texto autoral em inglês seguido de comando em português sobre relação de contraste. Cinco alternativas em português com a mesma relação entre dois elementos; exigirá referência real FCC de compreensão em inglês."
+  },
+  {
+    "id": "BAN-DS-16-0008",
+    "numero": 50,
+    "versao": "v01",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+    "observacao": "Texto autoral em inglês com ações e agentes, comando em português de correspondência na ordem e cinco pares de agentes. Exigirá comparação com questões FCC de leitura em inglês, não apenas TI."
+  }
+]

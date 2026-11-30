@@ -1,0 +1,18 @@
+ID: BAN-DS-01-0016
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: Revisão de código: análise estática por pares e registro de correções
+
+ENUNCIADO
+Uma equipe registra os seguintes trabalhos sobre uma alteração de software:
+
+I. Um revisor lê o diff, compara a lógica com os requisitos e relaciona comentários a trechos do código. O autor responde aos comentários e registra as correções. Nenhuma execução do programa ocorre nesse trabalho.
+II. Um processo automatizado executa o programa com entradas previamente definidas e compara os resultados obtidos com os esperados.
+
+A caracterização adequada dos trabalhos I e II é, respectivamente,
+
+A) revisão estática de código por pares e teste dinâmico do software.
+B) teste dinâmico do software e revisão estática de código por pares.
+C) revisão estática de código por pares e revisão estática dos requisitos.
+D) teste de carga do software e teste de aceitação do usuário.
+E) revisão estática dos requisitos e teste de desempenho do software.

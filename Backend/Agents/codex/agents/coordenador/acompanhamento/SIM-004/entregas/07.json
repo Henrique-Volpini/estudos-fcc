@@ -1,0 +1,192 @@
+{
+  "elaborador": "07",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-07-0010",
+      "numero": 30,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Pipelines: identidade do artefato promovido entre ambientes",
+      "versao": "v01",
+      "enunciado": "Uma pipeline construiu a imagem de uma aplicação, identificada pelo digest D1, e os testes de homologação aprovaram essa imagem. Antes da publicação, a tag release passou a apontar para outra imagem, de digest D2. D1 e D2 são distintos e ambas as imagens continuam disponíveis no registro. A política exige implantar em produção exatamente o conteúdo homologado; a configuração específica do ambiente será fornecida em tempo de execução.\n\nPara atender à política quanto à identidade do artefato, a etapa de publicação deve",
+      "alternativas": {
+        "A": "reconstruir a imagem a partir do mesmo commit, considerando essa origem suficiente para substituir a imagem homologada.",
+        "B": "referenciar a tag release no momento do deploy, considerando que a aprovação acompanha o nome da tag.",
+        "C": "promover D2 após conferir que sua tag tem o mesmo nome usado durante a homologação de D1.",
+        "D": "referenciar explicitamente o digest D1 no deploy, preservando o conteúdo que recebeu a aprovação.",
+        "E": "aplicar o mesmo número de versão a D2, usando esse rótulo para equivaler os dois conteúdos."
+      },
+      "gabarito": "D",
+      "resolucao": "A aprovação pertence ao conteúdo de digest D1. Tags podem ser reassociadas e não preservam, sozinhas, a identidade do conteúdo testado. O deploy por D1 seleciona a imagem homologada sem reconstrução; a configuração externa prevista não exige uma nova imagem. Isso resolve identidade do artefato, sem significar certificação geral da segurança de D1.",
+      "justificativas": {
+        "A": "Não atende: reconstruir pode introduzir diferenças de dependências ou do ambiente de build; o mesmo commit não comprova identidade binária.",
+        "B": "Não atende: a tag release foi reassociada a D2 e, nessa publicação, selecionaria conteúdo diferente do homologado.",
+        "C": "Não atende: o nome da tag não converte a aprovação de D1 em aprovação de D2, cujos bytes são distintos.",
+        "D": "Atende: fixar D1 seleciona o conteúdo aprovado e evita que a mudança de associação da tag escolha D2.",
+        "E": "Não atende: um rótulo de versão é metadado; atribuí-lo a D2 não torna seu conteúdo igual ao de D1."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Docker Docs — Image digests",
+          "url": "https://docs.docker.com/dhi/explore/security-concepts/digests/",
+          "localizador": "Seções What are Docker image digests? e Why are image digests important?: identidade imutável por conteúdo e tags mutáveis; fundamenta promoção por digest. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Pipelines: identidade do artefato promovido entre ambientes.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-07-0011",
+      "numero": 31,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Regressão automatizada: dependências de jobs e bloqueio da publicação",
+      "versao": "v01",
+      "enunciado": "Em uma pipeline com as regras de dependência de jobs do GitHub Actions, build produz o pacote. Os jobs unitarios e regressao dependem de build e executam em paralelo depois dele. O job publicar depende apenas de build. A política determina que publicar seja executado somente depois do sucesso dos dois jobs de teste.\n\nNão há continue-on-error, condições if personalizadas, cancelamentos nem outros jobs. Deseja-se alterar somente o campo needs de publicar, sem mudar a execução paralela dos testes. A configuração que implementa essa política é",
+      "alternativas": {
+        "A": "needs: [build, regressao]",
+        "B": "needs: [unitarios, regressao]",
+        "C": "needs: [build]",
+        "D": "needs: [unitarios]",
+        "E": "needs: []"
+      },
+      "gabarito": "B",
+      "resolucao": "Um job com needs aguarda o sucesso das dependências especificadas, nas condições declaradas. Publicar deve depender de unitarios e regressao. Ambos já dependem de build, que fica coberto transitivamente. Exigir somente um dos testes permite a publicação independentemente do resultado do outro; não há condição que neutralize o bloqueio por falha.",
+      "justificativas": {
+        "A": "Não atende: aguarda regressao, mas não exige sucesso de unitarios, que pode falhar independentemente.",
+        "B": "Atende: exige sucesso dos dois testes, mantendo-os paralelos e incluindo a dependência transitiva de build.",
+        "C": "Não atende: reproduz a situação inicial e permite publicação antes da conclusão dos testes.",
+        "D": "Não atende: exige unitarios, mas uma falha em regressao não integra as dependências de publicar.",
+        "E": "Não atende: retira as dependências e não impõe sequer aguardar build ou os testes."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "GitHub Docs — Workflow syntax, jobs.<job_id>.needs",
+          "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idneeds",
+          "localizador": "Seção jobs.<job_id>.needs: dependências devem concluir com sucesso; falha ou salto impede dependentes, salvo condição que sobreponha a regra. Complemento: control-jobs-with-conditions, consultado pela web. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Apresentação de estrutura técnica delimitada e cinco representações/configurações candidatas, com diferenças formais ou semânticas pertinentes ao comando. A aplicação utiliza dados, contexto e alternativas autorais do tópico Regressão automatizada: dependências de jobs e bloqueio da publicação.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-07-0012",
+      "numero": 32,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Kubernetes: requests na decisão de agendamento",
+      "versao": "v01",
+      "enunciado": "Um nó Kubernetes dispõe, para novos Pods, de 1500m de CPU e 1Gi de memória, calculados pela capacidade allocatable menos os requests já comprometidos. Um novo Pod possui um único container, com requests de 1000m de CPU e 512Mi de memória e limits de 2000m e 2Gi, respectivamente.\n\nNão há init containers, sidecars, overhead de Pod, alteração por admission controller ou outras restrições de agendamento. O nó está saudável. Considerando exclusivamente CPU e memória, a decisão de agendamento é",
+      "alternativas": {
+        "A": "viável, pois os requests cabem na capacidade ainda não comprometida, embora os limits sejam maiores que essa capacidade.",
+        "B": "inviável, pois o scheduler precisa reservar os 2000m do limit de CPU antes de escolher o nó.",
+        "C": "inviável, pois o scheduler precisa reservar os 2Gi do limit de memória antes de escolher o nó.",
+        "D": "inviável, pois os requests de CPU e memória são somados aos limits para determinar a reserva necessária.",
+        "E": "indeterminada até executar o container e medir seu consumo, pois o scheduler reserva a utilização observada."
+      },
+      "gabarito": "A",
+      "resolucao": "A seleção do nó usa os requests: 1000m ≤ 1500m e 512Mi ≤ 1Gi. O Pod cabe nesses dois recursos. Os limits não são somados aos requests nem precisam caber integralmente na parcela não comprometida para essa decisão. Eles serão relevantes na execução; a conclusão de agendamento não garante que o container consiga consumir simultaneamente todos os seus limits.",
+      "justificativas": {
+        "A": "Atende: ambos os requests cabem; limits maiores não invalidam, por si, essa decisão do scheduler.",
+        "B": "Não atende: confunde o teto de execução de CPU com o valor solicitado para agendamento, de 1000m.",
+        "C": "Não atende: usa o limit de memória como reserva de agendamento, apesar de o request ser 512Mi.",
+        "D": "Não atende: requests e limits não formam uma reserva aditiva; essa soma contaria limites como pedidos adicionais.",
+        "E": "Não atende: o scheduler decide a partir das especificações e compromissos de requests, sem executar primeiro o novo container."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Kubernetes Documentation — Resource Management for Pods and Containers",
+          "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+          "localizador": "Seções Requests and limits e How Pods with resource requests are scheduled: o scheduler considera requests e a capacidade do nó; limits disciplinam execução. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Kubernetes: requests na decisão de agendamento.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

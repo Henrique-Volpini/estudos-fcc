@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0024
+Versão: v02
+Matéria: Programação
+Tópico: C#/.NET: using, IDisposable e liberação de recursos
+
+ENUNCIADO
+Em C# 12 com .NET 8, considere o programa:
+
+using System;
+
+sealed class Recurso : IDisposable {
+    private readonly string nome;
+    public Recurso(string nome) { this.nome = nome; }
+    public void Dispose() { Console.Write(nome); }
+}
+class Programa {
+    static int Calcular() {
+        using Recurso a = new Recurso("A");
+        using Recurso b = new Recurso("B");
+        Console.Write("X");
+        return 5;
+    }
+    static void Main() {
+        Console.Write(Calcular());
+    }
+}
+
+Admitindo que a criação e a liberação dos recursos ocorram normalmente, a saída produzida é
+
+A) XAB5
+B) X5BA
+C) XBA5
+D) 5XBA
+E) X5AB

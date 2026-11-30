@@ -1,0 +1,34 @@
+ID: BAN-DS-04-0023
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+O cursor FOR LOOP declara implicitamente o registro r e gerencia a abertura, a busca das linhas e o fechamento do cursor. Na primeira linha, r.id é 1 e v_total passa de 0 para 8. Na segunda, r.id é 2 e a soma é pulada. Na terceira, r.id é 3 e v_total passa de 8 para 13. Depois do laço, DBMS_OUTPUT recebe 13. Não há SELECT INTO de linha única nem tratamento de exceção envolvido nesse exemplo.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 5 é apenas o valor da última linha; a atribuição soma ao acumulador e não substitui seu conteúdo.
+B) Atende: o cursor percorre as três linhas, mas a condição inclui apenas os valores 8 e 5, cuja soma é 13.
+C) Não atende: 20 soma os valores dos IDs 1 e 2; a condição exclui o ID 2 e não exclui o ID 3.
+D) Não atende: 25 soma todas as parcelas, ignorando a condição r.id <> 2.
+E) Não atende: o cursor FOR LOOP abre e percorre o cursor; a ausência de OPEN e FETCH explícitos não impede as iterações.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle Database 19c — Cursor FOR LOOP Statement | https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/cursor-FOR-LOOP-statement.html | Semantics: registro de índice implicitamente declarado e utilização de cursor explícito. Consulta efetiva em 2026-11-30.
+- Oracle Database 19c — Processing Query Result Sets | https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/processing-query-result-sets.html | Processing Query Result Sets With Cursor FOR LOOP Statements: abertura, fetch de cada linha e fechamento automáticos. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas. A questão autoral mantém um comando de valor determinado e alternativas numéricas; acrescenta cálculo autoral explicitamente delimitado.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 57, página 13, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

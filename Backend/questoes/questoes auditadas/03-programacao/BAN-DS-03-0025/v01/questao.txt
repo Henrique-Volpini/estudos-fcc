@@ -1,0 +1,24 @@
+ID: BAN-DS-03-0025
+Versão: v01
+Matéria: Programação
+Tópico: C: strings, terminador nulo, sizeof e strlen
+
+ENUNCIADO
+Considere o programa C11, sem entrada externa:
+
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char texto[] = "AB\0CD";
+    printf("%zu:%zu", sizeof texto, strlen(texto));
+    return 0;
+}
+
+A saída produzida é
+
+A) 5:4
+B) 6:5
+C) 5:2
+D) 6:4
+E) 6:2

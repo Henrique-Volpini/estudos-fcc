@@ -1,0 +1,774 @@
+Banestes - Desenvolvimento de Sistemas - Simulado 04
+Conhecimentos específicos — 50 questões
+Instruções: selecione uma única alternativa, de A a E, em cada questão. O gabarito comentado está em arquivo separado.
+
+QUESTÃO 01
+Uma atividade de conferência é representada em dois modelos BPMN 2.0.2 independentes. Em cada modelo, há um temporizador de borda de ocorrência única, ligado a um fluxo que inicia a tarefa Enviar aviso. No modelo 1, cancelActivity é true; no modelo 2, é false.
+
+Considere que, em cada execução, o temporizador dispara enquanto a atividade de conferência ainda está em andamento. Não há outros eventos, cancelamentos nem repetição do temporizador. Imediatamente após esse disparo,
+
+A) a conferência é interrompida nos dois modelos, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.
+B) a conferência continua ativa nos dois modelos, e o fluxo de Enviar aviso é iniciado nos dois modelos.
+C) a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.
+D) a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos.
+E) a conferência continua ativa no modelo 1 e é interrompida no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos.
+
+QUESTÃO 02
+Em um diagrama de sequência UML 2.5, uma interação contém, nesta ordem: a mensagem abrir, um fragmento combinado identificado por loop(2), e a mensagem fechar. O fragmento contém somente a mensagem consultar. Não há expressão booleana adicional, outro fragmento, desvio ou exceção; todas as mensagens são concluídas normalmente.
+
+A sequência completa de mensagens compatível com essa interação é
+
+A) abrir → consultar → fechar.
+B) abrir → consultar → consultar → fechar.
+C) abrir → consultar → fechar → consultar.
+D) abrir → consultar → consultar → consultar → fechar.
+E) abrir → fechar.
+
+QUESTÃO 03
+Um projeto precisa representar três conjuntos de dados:
+
+I. Registros de funcionários com os mesmos campos previamente definidos e tipados: matrícula, data de admissão e salário.
+II. Documentos JSON com chaves e estruturas aninhadas, nos quais diferentes registros podem apresentar conjuntos distintos de atributos, sem um esquema tabular comum previamente imposto.
+III. Gravações de conversas, consideradas pelo conteúdo de áudio, sem transcrição ou extração de campos de negócio.
+
+Quanto à organização lógica descrita, a classificação dos conjuntos I, II e III é, respectivamente,
+
+A) semiestruturados; estruturados; não estruturados.
+B) estruturados; não estruturados; semiestruturados.
+C) não estruturados; semiestruturados; estruturados.
+D) semiestruturados; não estruturados; estruturados.
+E) estruturados; semiestruturados; não estruturados.
+
+QUESTÃO 04
+Uma equipe registra os seguintes trabalhos sobre uma alteração de software:
+
+I. Um revisor lê o diff, compara a lógica com os requisitos e relaciona comentários a trechos do código. O autor responde aos comentários e registra as correções. Nenhuma execução do programa ocorre nesse trabalho.
+II. Um processo automatizado executa o programa com entradas previamente definidas e compara os resultados obtidos com os esperados.
+
+A caracterização adequada dos trabalhos I e II é, respectivamente,
+
+A) revisão estática de código por pares e teste dinâmico do software.
+B) teste dinâmico do software e revisão estática de código por pares.
+C) revisão estática de código por pares e revisão estática dos requisitos.
+D) teste de carga do software e teste de aceitação do usuário.
+E) revisão estática dos requisitos e teste de desempenho do software.
+
+QUESTÃO 05
+Uma organização pretende integrar a gestão de riscos de TI às decisões de suas áreas, em alinhamento às diretrizes da ISO 31000:2018. A gestão de riscos não deve ficar restrita ao preenchimento de um inventário por especialistas.
+
+O arranjo compatível com essa orientação é aquele em que
+
+A) a unidade especializada recebe autoridade exclusiva sobre todos os riscos das áreas, enquanto os gestores dos processos deixam de participar de seu gerenciamento.
+B) a auditoria assume as decisões operacionais sobre riscos, enquanto as áreas de negócio recebem apenas os resultados das verificações realizadas anualmente.
+C) a alta administração explicita seu compromisso, atribui responsabilidades nos níveis apropriados e destina recursos para integrar a gestão de riscos às atividades da organização.
+D) a elaboração do inventário inicial encerra o trabalho de gestão de riscos, enquanto novos projetos passam a usar esse registro como referência definitiva.
+E) a obtenção de um certificado de conformidade ISO 31000 constitui a etapa obrigatória que antecede a atribuição de responsabilidades pela gestão de riscos.
+
+QUESTÃO 06
+Em um trabalho de arquitetura corporativa orientado pelo TOGAF, foram separados dois conjuntos de atividades:
+
+I. Desenvolver as arquiteturas de negócio, de sistemas de informação e de tecnologia.
+II. Planejar transições, governar a implementação e apoiar a realização da arquitetura.
+
+Considerando os agrupamentos de fases do Architecture Development Method (ADM), esses conjuntos correspondem, correta e respectivamente, aos grupos
+
+A) E, F e G; B, C e D.
+B) A, B e C; F, G e H.
+C) B, C e D; A, B e C.
+D) F, G e H; E, F e G.
+E) B, C e D; E, F e G.
+
+QUESTÃO 07
+Uma equipe de FinOps calcula o custo médio por requisição das aplicações A e B em um mês. A aplicação A tem custo direto de R$ 8.400,00. Há ainda R$ 3.600,00 de custos compartilhados apenas pelas duas aplicações, a serem distribuídos proporcionalmente ao número de requisições de cada uma.
+
+Nesse mês, A processou 60.000 requisições e B, 40.000. Não há outros custos a considerar. Depois do rateio, sem arredondamentos intermediários, o custo médio por requisição de A é
+
+A) R$ 0,1400.
+B) R$ 0,1760.
+C) R$ 0,2000.
+D) R$ 0,1056.
+E) R$ 0,1700.
+
+QUESTÃO 08
+Em Python 3.14, considere o programa, sem entrada externa:
+
+dados = [("x", 2), ("y", 5), ("x", 7), ("z", 0)]
+d = {chave: valor + 1 for chave, valor in dados if valor > 0}
+print(len(d), d["x"], d["y"])
+
+A saída produzida é
+
+A) 2 8 6
+B) 3 8 6
+C) 2 3 6
+D) 2 7 5
+E) 4 8 6
+
+QUESTÃO 09
+Considere o programa Java 21, sem entrada externa:
+
+import java.util.HashSet;
+
+public class Exemplo {
+    static final class Chave {
+        final int numero;
+        Chave(int numero) { this.numero = numero; }
+        @Override public boolean equals(Object o) {
+            return o instanceof Chave && numero == ((Chave) o).numero;
+        }
+        @Override public int hashCode() { return numero; }
+    }
+    public static void main(String[] args) {
+        HashSet<Chave> itens = new HashSet<>();
+        itens.add(new Chave(4));
+        itens.add(new Chave(4));
+        itens.add(new Chave(9));
+        System.out.print(itens.size() + ":" + itens.contains(new Chave(4)));
+    }
+}
+
+A saída produzida é
+
+A) 3:false
+B) 3:true
+C) 2:false
+D) 2:true
+E) 1:true
+
+QUESTÃO 10
+Em C# 12 com .NET 8, considere o programa:
+
+using System;
+
+sealed class Recurso : IDisposable {
+    private readonly string nome;
+    public Recurso(string nome) { this.nome = nome; }
+    public void Dispose() { Console.Write(nome); }
+}
+class Programa {
+    static int Calcular() {
+        using Recurso a = new Recurso("A");
+        using Recurso b = new Recurso("B");
+        Console.Write("X");
+        return 5;
+    }
+    static void Main() {
+        Console.Write(Calcular());
+    }
+}
+
+Admitindo que a criação e a liberação dos recursos ocorram normalmente, a saída produzida é
+
+A) XAB5
+B) X5BA
+C) XBA5
+D) 5XBA
+E) X5AB
+
+QUESTÃO 11
+Considere o programa C11, sem entrada externa:
+
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char texto[] = "AB\0CD";
+    printf("%zu:%zu", sizeof texto, strlen(texto));
+    return 0;
+}
+
+A saída produzida é
+
+A) 5:4
+B) 6:5
+C) 5:2
+D) 6:4
+E) 6:2
+
+QUESTÃO 12
+Em PHP 8.2, considere o código:
+
+<?php
+function alterar($a, &$b) {
+    $a += 4;
+    $b = $a + $b;
+    return $a;
+}
+$x = 3;
+$y = 2;
+$z = alterar($x, $y);
+echo $x . ":" . $y . ":" . $z;
+?>
+
+O texto exibido é
+
+A) 7:9:7
+B) 3:9:7
+C) 3:2:7
+D) 7:5:7
+E) 3:5:7
+
+QUESTÃO 13
+Uma equipe descreve, em um cenário BDD com Gherkin, a aplicação de um cupom de 10% a um pedido elegível de R$ 80,00. O Given estabelece o pedido e o cupom; o When descreve a solicitação de cálculo do total pelo cliente.
+
+Para o Then expressar o resultado de negócio esperado desse cenário, a formulação mais adequada é
+
+A) Then existe uma linha com valor 72 na tabela interna desconto_execucao.
+B) Then o método privado calcularCupom foi chamado uma vez pela classe Pedido.
+C) Then a variável temporária total recebeu 72 dentro da implementação do serviço.
+D) Then o sistema informa ao cliente que o total do pedido é R$ 72,00.
+E) Then a instrução UPDATE foi executada na tabela de totais intermediários.
+
+QUESTÃO 14
+Um assistente de código propôs uma alteração para uma biblioteca usada pela equipe. O trecho tem boa aparência e o assistente também forneceu uma explicação de seu funcionamento. A equipe conhece os requisitos de negócio e a versão da biblioteca efetivamente instalada, mas ainda não confirmou se a sugestão atende a esse contrato.
+
+Antes da integração, a proposta que fornece evidência independente da sugestão é
+
+A) conferir o contrato na documentação da versão utilizada e testar o trecho com resultados esperados derivados dos requisitos da aplicação.
+B) executar testes cujos resultados esperados tenham sido copiados das próprias saídas do trecho sugerido, usando a coincidência como confirmação das regras de negócio.
+C) verificar formatação e compilação do trecho, usando a aprovação dessas duas checagens como prova de atendimento dos requisitos de negócio.
+D) confirmar a existência das chamadas na documentação de outra versão da biblioteca e tratar a semelhança dos nomes como confirmação da versão instalada.
+E) obter do mesmo assistente uma segunda explicação da sugestão e tratar a concordância entre as duas explicações como confirmação independente do contrato.
+
+QUESTÃO 15
+No PostgreSQL 15, a tabela lancamento(id integer PRIMARY KEY, grupo text, valor integer) contém somente estas linhas, sem valores nulos:
+
+id | grupo | valor
+1  | X     | 10
+2  | Y     | 50
+3  | X     | 20
+4  | X     | -5
+5  | Y     | 7
+
+Executa-se:
+
+SELECT id,
+       SUM(valor) OVER (
+         PARTITION BY grupo
+         ORDER BY id
+         ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+       ) AS acumulado
+FROM lancamento
+ORDER BY id;
+
+A sequência de valores da coluna acumulado, na ordem do resultado, é
+
+A) 10, 60, 80, 75 e 82.
+B) 25, 57, 25, 25 e 57.
+C) 10, 50, 20, -5 e 7.
+D) 10, 50, 30, 25 e 57.
+E) 10, 50, 30, 35 e 57.
+
+QUESTÃO 16
+No PostgreSQL 15, as tabelas origem_a(codigo integer) e origem_b(codigo integer) contêm, respectivamente, os valores 1, 1, 3 e os valores 1, 2, 2, 3, sem outras linhas nem valores nulos. Duas consultas são executadas separadamente:
+
+-- Consulta I
+SELECT COUNT(*) FROM (
+  SELECT codigo FROM origem_a
+  UNION
+  SELECT codigo FROM origem_b
+) AS u;
+
+-- Consulta II
+SELECT COUNT(*) FROM (
+  SELECT codigo FROM origem_a
+  UNION ALL
+  SELECT codigo FROM origem_b
+) AS u;
+
+Os resultados das consultas I e II são, respectivamente,
+
+A) 3 e 7.
+B) 5 e 7.
+C) 3 e 3.
+D) 7 e 7.
+E) 7 e 3.
+
+QUESTÃO 17
+No PostgreSQL 15, a tabela saldo(id integer PRIMARY KEY, valor integer) possui a linha (1, 100). Duas sessões executam a sequência abaixo, exatamente na ordem indicada. Não há outras operações, gatilhos ou erros; os SELECTs são simples, sem cláusulas de bloqueio.
+
+1. T1: BEGIN ISOLATION LEVEL REPEATABLE READ;
+2. T2: atualiza valor para 150 na linha id = 1 e confirma com COMMIT.
+3. T1: SELECT valor FROM saldo WHERE id = 1;
+4. T2: atualiza valor para 200 na linha id = 1 e confirma com COMMIT.
+5. T1: SELECT valor FROM saldo WHERE id = 1;
+6. T1: COMMIT;
+7. T1: em nova transação READ COMMITTED, executa SELECT valor FROM saldo WHERE id = 1;
+
+Os valores lidos por T1 nos passos 3, 5 e 7 são, respectivamente,
+
+A) 100, 100 e 200.
+B) 150, 200 e 200.
+C) 100, 150 e 200.
+D) 150, 150 e 150.
+E) 150, 150 e 200.
+
+QUESTÃO 18
+No PostgreSQL 15, cria-se a tabela:
+
+CREATE TABLE estoque (
+  id integer PRIMARY KEY,
+  quantidade integer CHECK (quantidade > 0),
+  minimo integer NOT NULL CHECK (minimo >= 0)
+);
+
+Cada comando das alternativas é considerado isoladamente, sobre a tabela vazia. Não existem outras restrições, gatilhos ou valores padrão. Qual comando é aceito pelas restrições declaradas?
+
+A) INSERT INTO estoque VALUES (1, 0, 0);
+B) INSERT INTO estoque VALUES (1, 1, NULL);
+C) INSERT INTO estoque VALUES (1, NULL, 0);
+D) INSERT INTO estoque VALUES (1, NULL, -1);
+E) INSERT INTO estoque VALUES (1, -1, 0);
+
+QUESTÃO 19
+No Oracle Database 19c, a tabela parcela(id NUMBER PRIMARY KEY, valor NUMBER) contém apenas (1, 8), (2, 12) e (3, 5). Não existem valores nulos. Com DBMS_OUTPUT habilitado e sem outros erros, executa-se:
+
+DECLARE
+  CURSOR c IS SELECT id, valor FROM parcela ORDER BY id;
+  v_total NUMBER := 0;
+BEGIN
+  FOR r IN c LOOP
+    IF r.id <> 2 THEN
+      v_total := v_total + r.valor;
+    END IF;
+  END LOOP;
+  DBMS_OUTPUT.PUT_LINE(v_total);
+END;
+
+O valor numérico exibido é
+
+A) 5.
+B) 13.
+C) 20.
+D) 25.
+E) 0.
+
+QUESTÃO 20
+Um cubo OLAP possui a hierarquia geográfica País → Estado → Cidade e medidas de quantidade e valor de operações. Um relatório mostra o valor de 2026 agregado por Estado. A Analista primeiro expande cada Estado em suas Cidades, mantendo o mesmo conjunto de dados e o filtro de ano. Depois retorna à apresentação agregada por Estado. Não há troca das medidas, seleção de um subconjunto de localidades nem rotação dos eixos.
+
+As duas operações conceituais realizadas, na ordem, são
+
+A) slice e dice.
+B) roll-up e drill-down.
+C) pivot e slice.
+D) drill-down e roll-up.
+E) dice e pivot.
+
+QUESTÃO 21
+Considere o código TypeScript 5.x, com a biblioteca padrão disponível:
+
+interface Cadastro {
+  readonly id: number;
+  dados: { nome: string };
+}
+
+const base = { id: 7, dados: { nome: 'Ana' } };
+const visao: Readonly<Cadastro> = base;
+base.id = 9;
+visao.dados.nome = 'Bia';
+console.log(visao.id, base.dados.nome);
+
+O código é verificado normalmente e, se não houver erro de tipos, seu JavaScript emitido é executado sem alterações adicionais, Object.freeze ou bibliotecas de imutabilidade. Nessas condições,
+
+A) compila e exibe 7 e Bia, porque Readonly copia as propriedades externas para outro objeto.
+B) compila e exibe 9 e Bia, porque há compartilhamento do objeto e readonly não congela sua estrutura em execução.
+C) compila e exibe 9 e Ana, porque a alteração de nome é silenciosamente descartada pelo JavaScript emitido.
+D) não compila, porque Readonly torna também nome uma propriedade somente para leitura do objeto interno.
+E) compila, mas lança TypeError em base.id = 9, porque Readonly impede alterações feitas por qualquer referência.
+
+QUESTÃO 22
+Um componente React utiliza:
+
+import { useEffect } from 'react';
+
+const eventos = [];
+function registrar(texto) { eventos.push(texto); }
+
+function Painel({ canal }) {
+  useEffect(() => {
+    registrar('abrir ' + canal);
+    return () => registrar('fechar ' + canal);
+  }, [canal]);
+  return null;
+}
+
+Considere execução em produção, sem StrictMode, remontagens ou outras chamadas a registrar. O componente é montado com canal = 'A', sofre um novo commit ainda com 'A', depois um commit com 'B' e, por fim, é desmontado. Cada etapa só ocorre após a conclusão dos efeitos da anterior.
+
+A sequência completa armazenada em eventos é
+
+A) abrir A → abrir A → abrir B → fechar B.
+B) abrir A → fechar B → abrir B → fechar B.
+C) abrir A → abrir B → fechar A → fechar B.
+D) abrir A → fechar A → abrir A → fechar A → abrir B → fechar B.
+E) abrir A → fechar A → abrir B → fechar B.
+
+QUESTÃO 23
+Um contêiner e seus três filhos utilizam estas regras CSS, sem outras regras que alterem suas dimensões ou alinhamento:
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  height: 200px;
+}
+.item {
+  flex: none;
+  width: 40px;
+  height: 20px;
+}
+
+Há exatamente três filhos .item. Contêiner e filhos não possuem bordas, margens ou padding, e não há gap. Considere writing-mode: horizontal-tb, direction: ltr e as coordenadas em pixels a partir do canto superior esquerdo da área de conteúdo do contêiner.
+
+Os topos dos três itens, na ordem, e a coordenada esquerda comum a eles são
+
+A) topos 0, 20 e 40; esquerda 130.
+B) topos 70, 90 e 110; esquerda 130.
+C) topos 0, 90 e 180; esquerda 130.
+D) topos 0, 70 e 140; esquerda 130.
+E) topos 0, 90 e 180; esquerda 0.
+
+QUESTÃO 24
+Uma API lista registros por id inteiro único e imutável, em ordem crescente, com páginas de no máximo dois registros. Seu contrato define que o cursor guarda o último id devolvido e que a próxima página lê os dados atuais, selecionando apenas IDs estritamente maiores que o cursor. Não há snapshot que congele o conjunto entre requisições.
+
+Inicialmente, os IDs são 10, 20, 30 e 40. A primeira página devolve 10 e 20, com cursor 20. Antes da próxima requisição, são inseridos os IDs 15 e 25. Não há outras alterações.
+
+Usando o cursor recebido, os IDs da segunda página são
+
+A) 25 e 30.
+B) 20 e 25.
+C) 30 e 40.
+D) 15 e 25.
+E) 20 e 30.
+
+QUESTÃO 25
+Um cliente leu /documentos/7 e recebeu ETag forte "r4". Outro cliente alterou o recurso, cuja representação atual passou a ter ETag forte "r5". O primeiro cliente envia PUT /documentos/7 com If-Match: "r4" e uma nova alteração que ainda não foi aplicada.
+
+O recurso existe, autenticação e autorização foram bem-sucedidas, a mensagem é válida e não há outro motivo de erro. O servidor de origem avalia as precondições segundo a RFC 9110 antes de aplicar a alteração.
+
+A resposta compatível com essa situação é
+
+A) 200 (OK), aplicando o PUT à representação atual.
+B) 304 (Not Modified), sem aplicar o PUT à representação atual.
+C) 409 (Conflict), sem aplicar o PUT à representação atual.
+D) 412 (Precondition Failed), sem aplicar o PUT à representação atual.
+E) 428 (Precondition Required), sem aplicar o PUT à representação atual.
+
+QUESTÃO 26
+Em um domínio DDD, Dinheiro é um objeto de valor imutável composto por quantia e moeda, sem identidade própria. Pagamento é uma entidade cuja identidade é o atributo id. Considere instâncias distintas em memória:
+
+a = Dinheiro(50, BRL)
+b = Dinheiro(50, BRL)
+c = Dinheiro(50, USD)
+p1 = Pagamento(id = 101, quantia = 50, moeda = BRL)
+p2 = Pagamento(id = 202, quantia = 50, moeda = BRL)
+
+Considerando a igualdade de domínio dos objetos de valor e a identidade das entidades, a classificação é
+
+A) a e b diferentes; a e c diferentes; p1 e p2 representam a mesma entidade.
+B) a e b iguais; a e c iguais; p1 e p2 representam entidades diferentes.
+C) a e b iguais; a e c diferentes; p1 e p2 representam entidades diferentes.
+D) a e b diferentes; a e c diferentes; p1 e p2 representam entidades diferentes.
+E) a e b iguais; a e c diferentes; p1 e p2 representam a mesma entidade.
+
+QUESTÃO 27
+Uma aplicação web possui três instâncias atrás de um balanceador. O cliente envia apenas um identificador opaco de sessão; o conteúdo da sessão deve permanecer no servidor. Atualmente, cada instância guarda esse conteúdo somente na própria memória, e uma requisição encaminhada a outra instância não encontra o estado anterior.
+
+O projeto exige que qualquer instância saudável possa atender a próxima requisição da mesma sessão, sem afinidade no balanceador. Há disponível um repositório externo de sessão, acessível às três instâncias, cujas disponibilidade e expiração atendem ao período considerado. Não se permite transferir o conteúdo da sessão para o cliente.
+
+A organização que atende a esses requisitos é
+
+A) Armazenar o conteúdo no repositório externo e usar o identificador recebido para recuperá-lo em qualquer instância.
+B) Conservar o conteúdo na memória de cada instância e usar o mesmo identificador opaco em todas as requisições.
+C) Vincular o identificador à instância inicial e configurar o balanceador para encaminhar a ela todas as requisições da sessão.
+D) Emitir um novo identificador quando a requisição chegar a outra instância e iniciar nela uma sessão independente.
+E) Gravar o conteúdo em arquivos no disco local de cada instância, utilizando o identificador como nome de arquivo.
+
+QUESTÃO 28
+Os serviços Auditoria, Notificação e Estatística precisam receber cada publicação do evento CadastroAtualizado. Auditoria possui duas instâncias para dividir seu trabalho: para uma publicação, o processamento lógico de Auditoria deve caber a apenas uma delas. O publicador deve enviar o evento a um único canal, sem conhecer endereços dos serviços.
+
+Considere um intermediário que oferece tópicos com assinaturas independentes, copiando cada publicação para cada assinatura interessada. Dentro de uma assinatura, os consumidores concorrem pelos itens de sua fila. Para esta questão, considere uma publicação entregue com sucesso, sem falhas nem reentregas.
+
+A configuração que atende ao cenário é
+
+A) Uma única fila compartilhada pelas duas instâncias de Auditoria e pelos consumidores de Notificação e Estatística.
+B) Um tópico com três assinaturas, uma por serviço; as duas instâncias de Auditoria consomem a mesma assinatura de Auditoria.
+C) Um tópico com quatro assinaturas, uma por instância consumidora, incluindo duas assinaturas independentes para Auditoria.
+D) Um tópico com três assinaturas, encaminhando cada publicação a somente uma delas, escolhida pelo hash do identificador do cadastro.
+E) Três chamadas HTTP feitas pelo publicador aos endereços de Auditoria, Notificação e Estatística a cada evento produzido.
+
+QUESTÃO 29
+Um endpoint possui orçamento total de 1200 ms. Sua política de planejamento reserva 400 ms para uma chamada posterior ao serviço Y e 50 ms para processamento local. O tempo restante pode ser usado nas tentativas sequenciais de chamada ao serviço X e nos intervalos entre elas.
+
+Para conferir o orçamento no pior caso, a política contabiliza 250 ms para cada tentativa de X e 100 ms de espera entre tentativas consecutivas. Não há espera antes da primeira nem depois da última. As chamadas não ocorrem em paralelo e não existem outros custos de tempo. A configuração precisa respeitar o orçamento mesmo contabilizando integralmente cada parcela prevista.
+
+O maior número total de tentativas de X, incluindo a primeira, que pode ser configurado é
+
+A) 1.
+B) 3.
+C) 4.
+D) 5.
+E) 2.
+
+QUESTÃO 30
+Uma pipeline construiu a imagem de uma aplicação, identificada pelo digest D1, e os testes de homologação aprovaram essa imagem. Antes da publicação, a tag release passou a apontar para outra imagem, de digest D2. D1 e D2 são distintos e ambas as imagens continuam disponíveis no registro. A política exige implantar em produção exatamente o conteúdo homologado; a configuração específica do ambiente será fornecida em tempo de execução.
+
+Para atender à política quanto à identidade do artefato, a etapa de publicação deve
+
+A) reconstruir a imagem a partir do mesmo commit, considerando essa origem suficiente para substituir a imagem homologada.
+B) referenciar a tag release no momento do deploy, considerando que a aprovação acompanha o nome da tag.
+C) promover D2 após conferir que sua tag tem o mesmo nome usado durante a homologação de D1.
+D) referenciar explicitamente o digest D1 no deploy, preservando o conteúdo que recebeu a aprovação.
+E) aplicar o mesmo número de versão a D2, usando esse rótulo para equivaler os dois conteúdos.
+
+QUESTÃO 31
+Em uma pipeline com as regras de dependência de jobs do GitHub Actions, build produz o pacote. Os jobs unitarios e regressao dependem de build e executam em paralelo depois dele. O job publicar depende apenas de build. A política determina que publicar seja executado somente depois do sucesso dos dois jobs de teste.
+
+Não há continue-on-error, condições if personalizadas, cancelamentos nem outros jobs. Deseja-se alterar somente o campo needs de publicar, sem mudar a execução paralela dos testes. A configuração que implementa essa política é
+
+A) needs: [build, regressao]
+B) needs: [unitarios, regressao]
+C) needs: [build]
+D) needs: [unitarios]
+E) needs: []
+
+QUESTÃO 32
+Um nó Kubernetes dispõe, para novos Pods, de 1500m de CPU e 1Gi de memória, calculados pela capacidade allocatable menos os requests já comprometidos. Um novo Pod possui um único container, com requests de 1000m de CPU e 512Mi de memória e limits de 2000m e 2Gi, respectivamente.
+
+Não há init containers, sidecars, overhead de Pod, alteração por admission controller ou outras restrições de agendamento. O nó está saudável. Considerando exclusivamente CPU e memória, a decisão de agendamento é
+
+A) viável, pois os requests cabem na capacidade ainda não comprometida, embora os limits sejam maiores que essa capacidade.
+B) inviável, pois o scheduler precisa reservar os 2000m do limit de CPU antes de escolher o nó.
+C) inviável, pois o scheduler precisa reservar os 2Gi do limit de memória antes de escolher o nó.
+D) inviável, pois os requests de CPU e memória são somados aos limits para determinar a reserva necessária.
+E) indeterminada até executar o container e medir seu consumo, pois o scheduler reserva a utilização observada.
+
+QUESTÃO 33
+Em uma sessão Bash 5 em Linux, os descritores 1 e 2 apontam inicialmente para o mesmo terminal. O programa relatorio escreve a linha OK na saída padrão e a linha AVISO na saída de erro padrão, sem alterar descritores. O arquivo saida.log pode ser aberto para escrita, não há outras saídas, e noclobber está desabilitado.
+
+São analisadas, em execuções independentes, as seguintes linhas:
+
+I.  relatorio >saida.log 2>&1
+II. relatorio 2>&1 >saida.log
+
+Quanto ao destino dessas linhas de saída, ocorre que
+
+A) em I, OK vai para o arquivo e AVISO para o terminal; em II, ambas vão para o arquivo.
+B) em I e em II, ambas vão para o arquivo, pois 2>&1 mantém permanentemente unidos os dois descritores.
+C) em I, ambas vão para o terminal; em II, OK vai para o arquivo e AVISO para o terminal.
+D) em I e em II, OK vai para o terminal e AVISO para o arquivo, pois 2>&1 troca os descritores.
+E) em I, ambas vão para o arquivo; em II, OK vai para o arquivo e AVISO para o terminal.
+
+QUESTÃO 34
+Um sistema usa paginação simples, endereçamento por byte e páginas de 1024 bytes. A tabela do processo contém as associações abaixo, todas presentes e com acesso de leitura permitido:
+
+Página virtual | Quadro físico
+0              | 4
+1              | 1
+2              | 8
+3              | 0
+4              | 2
+5              | 9
+
+Os quadros físicos começam em múltiplos de 1024 bytes. Desconsiderando outros níveis de tradução, o endereço físico correspondente ao endereço virtual decimal 5210 é
+
+A) 5210.
+B) 9216.
+C) 9306.
+D) 5129.
+E) 90.
+
+QUESTÃO 35
+Um datagrama IPv4 não fragmentado contém 3200 bytes de dados e um cabeçalho de 20 bytes, sem opções. Ele deve sair por uma interface com MTU de 1500 bytes. O bit DF vale 0. O roteador usa o maior bloco de dados possível em cada fragmento não final, respeitando as regras do IPv4; cada fragmento terá cabeçalho de 20 bytes. Não há outra fragmentação no trecho analisado.
+
+A quantidade de fragmentos e os valores de Fragment Offset, Total Length e MF do último fragmento são, respectivamente,
+
+A) 3; 2960; 260; 0.
+B) 3; 370; 260; 0.
+C) 3; 370; 240; 0.
+D) 2; 185; 1740; 0.
+E) 3; 375; 240; 1.
+
+QUESTÃO 36
+Um ponto de acesso e suas estações são compatíveis com IEEE 802.11ax. A equipe pretende transmitir dados para várias estações em uma mesma oportunidade de transmissão, atribuindo grupos diferentes de subportadoras a elas dentro do mesmo canal e do mesmo PPDU.
+
+O mecanismo OFDMA realiza essa distribuição por meio de
+
+A) atribuição de um canal completo diferente a cada estação, aumentando a largura total pela agregação dos canais.
+B) atribuição do mesmo conjunto de subportadoras a fluxos espaciais distintos, usando exclusivamente separação por antenas.
+C) alternância obrigatória entre estações em PPDUs exclusivos, sem divisão de frequências dentro de cada PPDU.
+D) atribuição de unidades de recurso, com conjuntos de subportadoras, a estações distintas no mesmo PPDU.
+E) atribuição de rótulos de prioridade aos quadros, alterando somente os intervalos de contenção de cada classe.
+
+QUESTÃO 37
+Um roteador MPLS recebe um pacote com a pilha de labels representada, do topo para o fundo, por (100, 77). Na entrada correspondente à interface de recepção, sua tabela de encaminhamento contém:
+
+Label de entrada | Interface de saída | Operação
+100              | P2                 | substituir o label do topo por 200
+77               | P3                 | substituir o label do topo por 88
+
+As entradas são válidas, não há outra operação sobre a pilha e o pacote pode ser encaminhado normalmente. A pilha resultante, na mesma ordem de representação, e a interface de saída são
+
+A) (100, 88) e P3.
+B) (200) e P2.
+C) (200, 100, 77) e P2.
+D) (77, 200) e P2.
+E) (200, 77) e P2.
+
+QUESTÃO 38
+Em laboratório, um ensaio inspirado na metodologia da RFC 2544 usa quadros de tamanho fixo e testes de 60 segundos, nas mesmas condições. Uma varredura de todas as taxas inteiras de 1000 a 1500 quadros por segundo encontra perda zero até 1340 quadros/s e perda positiva em todas as taxas superiores. No teste de 1500 quadros/s, são enviados 90000 quadros e recebidos 86400.
+
+Na precisão dessa varredura, a maior taxa sem perda identificada e o percentual de perda no teste de 1500 quadros/s são, respectivamente,
+
+A) 1340 quadros/s e 4%.
+B) 1440 quadros/s e 4%.
+C) 1500 quadros/s e 4%.
+D) 1340 quadros/s e 96%.
+E) 1340 quadros/s e 0%.
+
+QUESTÃO 39
+Uma rede utiliza SNMPv3 com o modelo de segurança USM. O gerente e o agente devem verificar a autenticidade e a integridade das mensagens e impedir que um observador de rede leia o conteúdo protegido da PDU. Exige-se proteção fornecida pelo próprio USM, sem depender de túnel ou canal externo. Os dois extremos suportam os protocolos escolhidos e poderão receber as credenciais apropriadas.
+
+A configuração de nível de segurança que atende ao conjunto desses requisitos é
+
+A) authNoPriv, com credenciais de autenticação e restrição do endereço IP de origem do gerente.
+B) noAuthNoPriv, com lista de endereços de origem permitidos e limitação das operações de escrita.
+C) authPriv, com protocolos e credenciais de autenticação e de privacidade compatíveis nos dois extremos.
+D) authNoPriv, com credenciais de autenticação e política de acesso que permita somente consultas.
+E) noAuthNoPriv, com alteração periódica da porta de escuta e do identificador do agente.
+
+QUESTÃO 40
+Uma API importa imagens de um conjunto fechado de servidores externos aprovados. Atualmente, recebe do usuário uma URL e faz a requisição no backend; um teste mostrou acesso a um serviço interno por esse caminho. A política não permite destinos internos, e a importação não precisa aceitar outros servidores. A equipe avalia controles para o risco de SSRF, no contexto da categoria A10 do OWASP Top 10:2021.
+
+O conjunto de controles que trata diretamente o destino das conexões é
+
+A) validar o host da URL na lista aprovada e deixar que o cliente HTTP siga automaticamente a cadeia de redirecionamentos para obter a imagem.
+B) validar a sintaxe dos nomes de domínio e bloquear IPs privados escritos literalmente na URL, usando essas verificações para aprovar a conexão.
+C) exigir HTTPS e certificado válido para cada host de um redirecionamento, usando a cadeia TLS como critério de aprovação dos destinos.
+D) restringir destinos aprovados, validar os endereços efetivamente usados na conexão, controlar redirecionamentos e limitar a saída de rede.
+E) aprovar o nome do host no cadastro da URL e conservar essa aprovação para as conexões futuras, mesmo que o endereço de destino seja alterado.
+
+QUESTÃO 41
+Um aplicativo nativo é um cliente público OAuth 2.0 e utiliza Authorization Code com PKCE e o método S256. O servidor já associa o code_challenge ao código de autorização emitido. Um atacante obtém somente esse código, sem conhecer o segredo aleatório criado pelo aplicativo para essa autorização. O servidor implementa corretamente a RFC 7636.
+
+Para verificar o vínculo PKCE antes de emitir tokens na troca do código, o servidor deve
+
+A) receber code_verifier no token endpoint, aplicar a transformação S256 e comparar o resultado ao code_challenge associado ao código.
+B) receber novamente code_challenge no token endpoint e comparar esse valor público diretamente ao code_challenge associado ao código.
+C) receber um client_secret comum a todas as instalações do aplicativo e usar somente essa igualdade como verificação do vínculo PKCE.
+D) receber code_verifier no token endpoint e compará-lo diretamente, sem transformação, ao code_challenge produzido com S256.
+E) receber code_verifier na requisição de autorização e recuperá-lo do próprio código, dispensando sua apresentação no token endpoint.
+
+QUESTÃO 42
+Uma aplicação precisa enviar um arquivo extenso a um destinatário cuja chave pública foi obtida por meio autenticado. O destinatário mantém a chave privada correspondente em segredo. O projeto prevê um mecanismo híbrido adequado, que combina cifragem simétrica autenticada do conteúdo e encapsulamento de uma chave de conteúdo. O objetivo analisado é a confidencialidade para o destinatário, sem exigir aqui autenticação da identidade do remetente.
+
+A sequência compatível com esse projeto é
+
+A) cifrar o arquivo com uma chave simétrica nova e enviar essa chave em claro ao lado do arquivo cifrado.
+B) cifrar o arquivo com uma chave simétrica nova, encapsular essa chave para a chave pública do destinatário e recuperá-la com a privada correspondente.
+C) cifrar o arquivo com a chave pública do destinatário e usar essa mesma chave pública para a recuperação do conteúdo.
+D) cifrar o arquivo com uma chave simétrica obtida apenas pelo hash da chave pública, usando esse dado público como segredo.
+E) cifrar o arquivo com uma chave simétrica nova e proteger essa chave somente com a chave privada do remetente, para recuperação pública.
+
+QUESTÃO 43
+Um SOC investiga acesso suspeito a uma estação e precisa relacionar eventos de autenticação, firewall e endpoint. A organização dispõe de SIEM com conectores para essas fontes e de EDR gerenciado instalado na estação. As soluções oferecem as funcionalidades pertinentes de suas classes, com suporte e permissões adequados para a investigação e a resposta. A política autoriza isolar a estação da rede após a decisão da equipe.
+
+Para correlacionar as três fontes e efetuar o isolamento pelo mecanismo de resposta do endpoint, a associação adequada entre atividades e recursos é
+
+A) correlacionar as três fontes somente no agente EDR e usar o armazenamento de logs do SIEM como mecanismo local de isolamento.
+B) correlacionar as três fontes no SIEM e usar o índice de pesquisa do SIEM como mecanismo local de isolamento, sem acionar o EDR.
+C) correlacionar as três fontes somente no firewall e usar o SIEM como substituto do agente de resposta instalado na estação.
+D) correlacionar as três fontes no EDR e usar a classificação do incidente no SOC como operação técnica de isolamento da interface.
+E) correlacionar as três fontes no SIEM e acionar a capacidade de isolamento do EDR conforme a decisão e as permissões do SOC.
+
+QUESTÃO 44
+Para um serviço em nuvem, a organização definiu RPO de no máximo 15 minutos e RTO de no máximo 40 minutos. Uma interrupção começou às 10h00. A única recuperação possível preservou todas as transações confirmadas até 9h50; as posteriores a 9h50 e anteriores à interrupção não foram recuperadas. O serviço voltou integralmente às 10h45. Os relógios estão sincronizados e não há outras parcelas de indisponibilidade ou de perda a considerar.
+
+Comparando as medidas observadas com os objetivos, a conclusão é
+
+A) janela de perda de 15 minutos e restauração em 40 minutos; os dois objetivos foram atingidos.
+B) janela de perda de 45 minutos e restauração em 10 minutos; somente o RTO foi atingido.
+C) janela de perda de 10 minutos e restauração em 45 minutos; somente o RPO foi atingido.
+D) janela de perda de 55 minutos e restauração em 45 minutos; nenhum dos dois objetivos foi atingido.
+E) janela de perda de 10 minutos e restauração em 55 minutos; os dois objetivos foram atingidos.
+
+QUESTÃO 45
+Uma equipe avalia três interfaces nativas de armazenamento gerenciado:
+
+I. Armazena documentos por identificador, com metadados, usando operações de API sobre objetos; não oferece nesse serviço uma montagem de sistema de arquivos.
+II. Compartilha uma hierarquia de diretórios e arquivos entre servidores por NFS.
+III. Apresenta um volume ao sistema operacional de uma máquina virtual, que pode criar nele seu próprio sistema de arquivos.
+
+Não são usados gateways nem camadas que convertam uma interface em outra. Os modelos de I, II e III correspondem, respectivamente, a
+
+A) arquivos, objetos e blocos.
+B) objetos, blocos e arquivos.
+C) blocos, arquivos e objetos.
+D) objetos, arquivos e blocos.
+E) arquivos, blocos e objetos.
+
+QUESTÃO 46
+Um Deployment Kubernetes apps/v1 possui replicas: 4 e estratégia RollingUpdate com maxSurge: 1 e maxUnavailable: 0, ambos inteiros. Inicialmente há quatro Pods antigos disponíveis. O controlador cria um Pod da nova revisão, que permanece indisponível por uma falha de inicialização. Não há autoscaling, falhas nos Pods antigos ou outras alterações. No instante analisado, nenhum Pod está em terminação.
+
+Para continuar o rollout respeitando esses limites, enquanto o novo Pod não ficar disponível, o controlador deve
+
+A) remover um Pod antigo e criar outro novo, permitindo que a disponibilidade caia de quatro para três.
+B) manter os quatro Pods antigos disponíveis e aguardar, sem criar um sexto Pod para esse Deployment.
+C) criar mais um Pod novo imediatamente, mantendo os quatro antigos e elevando o total para seis.
+D) remover os quatro Pods antigos e aguardar que o novo inicialize, aplicando a estratégia RollingUpdate.
+E) reduzir replicas automaticamente para três, passando a calcular maxUnavailable sobre o novo valor.
+
+QUESTÃO 47
+Um campo de cadastro aceita apenas idades inteiras de 18 a 65, inclusive. Neste exercício, consideram-se três partições ordenadas: valores menores que 18, valores de 18 a 65 e valores maiores que 65. O foco são somente as duas fronteiras entre a partição válida e as inválidas; validações de tipo ou limites físicos de armazenamento estão fora do recorte.
+
+Pela análise de valor de fronteira de dois valores, deve-se testar cada limite da partição válida e o inteiro imediatamente vizinho na partição inválida correspondente. O conjunto mínimo que cobre essas duas fronteiras é
+
+A) {17, 18, 65, 66}.
+B) {18, 19, 64, 65}.
+C) {17, 19, 64, 66}.
+D) {0, 18, 65, 120}.
+E) {16, 17, 66, 67}.
+
+QUESTÃO 48
+Uma avaliação de qualidade de um cadastro registra quatro achados independentes:
+
+I. Campos obrigatórios de contato estão vazios em parte dos registros.
+II. Há duas linhas que representam a mesma entidade, quando se exige uma linha por entidade.
+III. Há códigos preenchidos fora do formato e da faixa permitidos pelo domínio.
+IV. Há um endereço preenchido no formato permitido, mas diferente do endereço real confirmado na fonte de referência.
+
+As dimensões diretamente comprometidas em I, II, III e IV são, respectivamente,
+
+A) acurácia, unicidade, validade e completude.
+B) completude, validade, unicidade e acurácia.
+C) validade, unicidade, completude e acurácia.
+D) completude, unicidade, acurácia e validade.
+E) completude, unicidade, validade e acurácia.
+
+QUESTÃO 49
+Considere o texto autoral abaixo.
+
+The recovery exercise restored all account files from the previous night's backup. Although no files were missing, the support team could not reopen the service immediately: several files had been restored under outdated names. Staff had to match those names to the current catalogue before users could locate their records. The team therefore added a naming check to the next exercise.
+
+No texto, a construção iniciada por Although estabelece contraste entre
+
+A) a existência de nomes antigos e a decisão de conferir os nomes no próximo exercício.
+B) a necessidade de consultar o catálogo e a possibilidade de localizar os registros depois dessa consulta.
+C) a recuperação de todos os arquivos e a impossibilidade de reabrir imediatamente o serviço.
+D) a realização de um exercício e a decisão de realizar outro exercício posteriormente.
+E) o uso do backup da noite anterior e a recuperação dos arquivos armazenados nesse backup.
+
+QUESTÃO 50
+Considere o texto autoral abaixo.
+
+The configuration report was reviewed by the operations team before the update. A revised checklist was then sent to the developers by the release manager. The developers used the checklist to prepare a trial deployment, but they did not change the report.
+
+Segundo o texto, quem revisou o relatório e quem enviou o checklist aos desenvolvedores foram, respectivamente,
+
+A) o gerente de liberação e a equipe de operações.
+B) os desenvolvedores e a equipe de operações.
+C) a equipe de operações e os desenvolvedores.
+D) os desenvolvedores e o gerente de liberação.
+E) a equipe de operações e o gerente de liberação.
+

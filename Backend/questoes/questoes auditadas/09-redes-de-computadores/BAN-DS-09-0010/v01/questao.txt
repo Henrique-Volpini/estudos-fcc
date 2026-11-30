@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0010
+Versão: v01
+Matéria: Redes de computadores
+Tópico: IPv4: fragmentação, tamanho total e offset
+
+ENUNCIADO
+Um datagrama IPv4 não fragmentado contém 3200 bytes de dados e um cabeçalho de 20 bytes, sem opções. Ele deve sair por uma interface com MTU de 1500 bytes. O bit DF vale 0. O roteador usa o maior bloco de dados possível em cada fragmento não final, respeitando as regras do IPv4; cada fragmento terá cabeçalho de 20 bytes. Não há outra fragmentação no trecho analisado.
+
+A quantidade de fragmentos e os valores de Fragment Offset, Total Length e MF do último fragmento são, respectivamente,
+
+A) 3; 2960; 260; 0.
+B) 3; 370; 260; 0.
+C) 3; 370; 240; 0.
+D) 2; 185; 1740; 0.
+E) 3; 375; 240; 1.

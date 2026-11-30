@@ -1,0 +1,444 @@
+[
+  {
+    "id": "BAN-DS-04-0019",
+    "numero": 15,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, a tabela lancamento(id integer PRIMARY KEY, grupo text, valor integer) contém somente estas linhas, sem valores nulos:\n\nid | grupo | valor\n1  | X     | 10\n2  | Y     | 50\n3  | X     | 20\n4  | X     | -5\n5  | Y     | 7\n\nExecuta-se:\n\nSELECT id,\n       SUM(valor) OVER (\n         PARTITION BY grupo\n         ORDER BY id\n         ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\n       ) AS acumulado\nFROM lancamento\nORDER BY id;\n\nA sequência de valores da coluna acumulado, na ordem do resultado, é",
+    "alternativas": {
+      "A": "10, 60, 80, 75 e 82.",
+      "B": "25, 57, 25, 25 e 57.",
+      "C": "10, 50, 20, -5 e 7.",
+      "D": "10, 50, 30, 25 e 57.",
+      "E": "10, 50, 30, 35 e 57."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0020",
+    "numero": 16,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, as tabelas origem_a(codigo integer) e origem_b(codigo integer) contêm, respectivamente, os valores 1, 1, 3 e os valores 1, 2, 2, 3, sem outras linhas nem valores nulos. Duas consultas são executadas separadamente:\n\n-- Consulta I\nSELECT COUNT(*) FROM (\n  SELECT codigo FROM origem_a\n  UNION\n  SELECT codigo FROM origem_b\n) AS u;\n\n-- Consulta II\nSELECT COUNT(*) FROM (\n  SELECT codigo FROM origem_a\n  UNION ALL\n  SELECT codigo FROM origem_b\n) AS u;\n\nOs resultados das consultas I e II são, respectivamente,",
+    "alternativas": {
+      "A": "3 e 7.",
+      "B": "5 e 7.",
+      "C": "3 e 3.",
+      "D": "7 e 7.",
+      "E": "7 e 3."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0021",
+    "numero": 17,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, a tabela saldo(id integer PRIMARY KEY, valor integer) possui a linha (1, 100). Duas sessões executam a sequência abaixo, exatamente na ordem indicada. Não há outras operações, gatilhos ou erros; os SELECTs são simples, sem cláusulas de bloqueio.\n\n1. T1: BEGIN ISOLATION LEVEL REPEATABLE READ;\n2. T2: atualiza valor para 150 na linha id = 1 e confirma com COMMIT.\n3. T1: SELECT valor FROM saldo WHERE id = 1;\n4. T2: atualiza valor para 200 na linha id = 1 e confirma com COMMIT.\n5. T1: SELECT valor FROM saldo WHERE id = 1;\n6. T1: COMMIT;\n7. T1: em nova transação READ COMMITTED, executa SELECT valor FROM saldo WHERE id = 1;\n\nOs valores lidos por T1 nos passos 3, 5 e 7 são, respectivamente,",
+    "alternativas": {
+      "A": "100, 100 e 200.",
+      "B": "150, 200 e 200.",
+      "C": "100, 150 e 200.",
+      "D": "150, 150 e 150.",
+      "E": "150, 150 e 200."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0022",
+    "numero": 18,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, cria-se a tabela:\n\nCREATE TABLE estoque (\n  id integer PRIMARY KEY,\n  quantidade integer CHECK (quantidade > 0),\n  minimo integer NOT NULL CHECK (minimo >= 0)\n);\n\nCada comando das alternativas é considerado isoladamente, sobre a tabela vazia. Não existem outras restrições, gatilhos ou valores padrão. Qual comando é aceito pelas restrições declaradas?",
+    "alternativas": {
+      "A": "INSERT INTO estoque VALUES (1, 0, 0);",
+      "B": "INSERT INTO estoque VALUES (1, 1, NULL);",
+      "C": "INSERT INTO estoque VALUES (1, NULL, 0);",
+      "D": "INSERT INTO estoque VALUES (1, NULL, -1);",
+      "E": "INSERT INTO estoque VALUES (1, -1, 0);"
+    }
+  },
+  {
+    "id": "BAN-DS-04-0023",
+    "numero": 19,
+    "versao": "v01",
+    "enunciado": "No Oracle Database 19c, a tabela parcela(id NUMBER PRIMARY KEY, valor NUMBER) contém apenas (1, 8), (2, 12) e (3, 5). Não existem valores nulos. Com DBMS_OUTPUT habilitado e sem outros erros, executa-se:\n\nDECLARE\n  CURSOR c IS SELECT id, valor FROM parcela ORDER BY id;\n  v_total NUMBER := 0;\nBEGIN\n  FOR r IN c LOOP\n    IF r.id <> 2 THEN\n      v_total := v_total + r.valor;\n    END IF;\n  END LOOP;\n  DBMS_OUTPUT.PUT_LINE(v_total);\nEND;\n\nO valor numérico exibido é",
+    "alternativas": {
+      "A": "5.",
+      "B": "13.",
+      "C": "20.",
+      "D": "25.",
+      "E": "0."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0024",
+    "numero": 20,
+    "versao": "v01",
+    "enunciado": "Um cubo OLAP possui a hierarquia geográfica País → Estado → Cidade e medidas de quantidade e valor de operações. Um relatório mostra o valor de 2026 agregado por Estado. A Analista primeiro expande cada Estado em suas Cidades, mantendo o mesmo conjunto de dados e o filtro de ano. Depois retorna à apresentação agregada por Estado. Não há troca das medidas, seleção de um subconjunto de localidades nem rotação dos eixos.\n\nAs duas operações conceituais realizadas, na ordem, são",
+    "alternativas": {
+      "A": "slice e dice.",
+      "B": "roll-up e drill-down.",
+      "C": "pivot e slice.",
+      "D": "drill-down e roll-up.",
+      "E": "dice e pivot."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0016",
+    "numero": 21,
+    "versao": "v01",
+    "enunciado": "Considere o código TypeScript 5.x, com a biblioteca padrão disponível:\n\ninterface Cadastro {\n  readonly id: number;\n  dados: { nome: string };\n}\n\nconst base = { id: 7, dados: { nome: 'Ana' } };\nconst visao: Readonly<Cadastro> = base;\nbase.id = 9;\nvisao.dados.nome = 'Bia';\nconsole.log(visao.id, base.dados.nome);\n\nO código é verificado normalmente e, se não houver erro de tipos, seu JavaScript emitido é executado sem alterações adicionais, Object.freeze ou bibliotecas de imutabilidade. Nessas condições,",
+    "alternativas": {
+      "A": "compila e exibe 7 e Bia, porque Readonly copia as propriedades externas para outro objeto.",
+      "B": "compila e exibe 9 e Bia, porque há compartilhamento do objeto e readonly não congela sua estrutura em execução.",
+      "C": "compila e exibe 9 e Ana, porque a alteração de nome é silenciosamente descartada pelo JavaScript emitido.",
+      "D": "não compila, porque Readonly torna também nome uma propriedade somente para leitura do objeto interno.",
+      "E": "compila, mas lança TypeError em base.id = 9, porque Readonly impede alterações feitas por qualquer referência."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0017",
+    "numero": 22,
+    "versao": "v01",
+    "enunciado": "Um componente React utiliza:\n\nimport { useEffect } from 'react';\n\nconst eventos = [];\nfunction registrar(texto) { eventos.push(texto); }\n\nfunction Painel({ canal }) {\n  useEffect(() => {\n    registrar('abrir ' + canal);\n    return () => registrar('fechar ' + canal);\n  }, [canal]);\n  return null;\n}\n\nConsidere execução em produção, sem StrictMode, remontagens ou outras chamadas a registrar. O componente é montado com canal = 'A', sofre um novo commit ainda com 'A', depois um commit com 'B' e, por fim, é desmontado. Cada etapa só ocorre após a conclusão dos efeitos da anterior.\n\nA sequência completa armazenada em eventos é",
+    "alternativas": {
+      "A": "abrir A → abrir A → abrir B → fechar B.",
+      "B": "abrir A → fechar B → abrir B → fechar B.",
+      "C": "abrir A → abrir B → fechar A → fechar B.",
+      "D": "abrir A → fechar A → abrir A → fechar A → abrir B → fechar B.",
+      "E": "abrir A → fechar A → abrir B → fechar B."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0018",
+    "numero": 23,
+    "versao": "v01",
+    "enunciado": "Um contêiner e seus três filhos utilizam estas regras CSS, sem outras regras que alterem suas dimensões ou alinhamento:\n\n.painel {\n  display: flex;\n  flex-direction: column;\n  justify-content: space-between;\n  align-items: center;\n  width: 300px;\n  height: 200px;\n}\n.item {\n  flex: none;\n  width: 40px;\n  height: 20px;\n}\n\nHá exatamente três filhos .item. Contêiner e filhos não possuem bordas, margens ou padding, e não há gap. Considere writing-mode: horizontal-tb, direction: ltr e as coordenadas em pixels a partir do canto superior esquerdo da área de conteúdo do contêiner.\n\nOs topos dos três itens, na ordem, e a coordenada esquerda comum a eles são",
+    "alternativas": {
+      "A": "topos 0, 20 e 40; esquerda 130.",
+      "B": "topos 70, 90 e 110; esquerda 130.",
+      "C": "topos 0, 90 e 180; esquerda 130.",
+      "D": "topos 0, 70 e 140; esquerda 130.",
+      "E": "topos 0, 90 e 180; esquerda 0."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0019",
+    "numero": 24,
+    "versao": "v01",
+    "enunciado": "Uma API lista registros por id inteiro único e imutável, em ordem crescente, com páginas de no máximo dois registros. Seu contrato define que o cursor guarda o último id devolvido e que a próxima página lê os dados atuais, selecionando apenas IDs estritamente maiores que o cursor. Não há snapshot que congele o conjunto entre requisições.\n\nInicialmente, os IDs são 10, 20, 30 e 40. A primeira página devolve 10 e 20, com cursor 20. Antes da próxima requisição, são inseridos os IDs 15 e 25. Não há outras alterações.\n\nUsando o cursor recebido, os IDs da segunda página são",
+    "alternativas": {
+      "A": "25 e 30.",
+      "B": "20 e 25.",
+      "C": "30 e 40.",
+      "D": "15 e 25.",
+      "E": "20 e 30."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0020",
+    "numero": 25,
+    "versao": "v01",
+    "enunciado": "Um cliente leu /documentos/7 e recebeu ETag forte \"r4\". Outro cliente alterou o recurso, cuja representação atual passou a ter ETag forte \"r5\". O primeiro cliente envia PUT /documentos/7 com If-Match: \"r4\" e uma nova alteração que ainda não foi aplicada.\n\nO recurso existe, autenticação e autorização foram bem-sucedidas, a mensagem é válida e não há outro motivo de erro. O servidor de origem avalia as precondições segundo a RFC 9110 antes de aplicar a alteração.\n\nA resposta compatível com essa situação é",
+    "alternativas": {
+      "A": "200 (OK), aplicando o PUT à representação atual.",
+      "B": "304 (Not Modified), sem aplicar o PUT à representação atual.",
+      "C": "409 (Conflict), sem aplicar o PUT à representação atual.",
+      "D": "412 (Precondition Failed), sem aplicar o PUT à representação atual.",
+      "E": "428 (Precondition Required), sem aplicar o PUT à representação atual."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0013",
+    "numero": 26,
+    "versao": "v01",
+    "enunciado": "Em um domínio DDD, Dinheiro é um objeto de valor imutável composto por quantia e moeda, sem identidade própria. Pagamento é uma entidade cuja identidade é o atributo id. Considere instâncias distintas em memória:\n\na = Dinheiro(50, BRL)\nb = Dinheiro(50, BRL)\nc = Dinheiro(50, USD)\np1 = Pagamento(id = 101, quantia = 50, moeda = BRL)\np2 = Pagamento(id = 202, quantia = 50, moeda = BRL)\n\nConsiderando a igualdade de domínio dos objetos de valor e a identidade das entidades, a classificação é",
+    "alternativas": {
+      "A": "a e b diferentes; a e c diferentes; p1 e p2 representam a mesma entidade.",
+      "B": "a e b iguais; a e c iguais; p1 e p2 representam entidades diferentes.",
+      "C": "a e b iguais; a e c diferentes; p1 e p2 representam entidades diferentes.",
+      "D": "a e b diferentes; a e c diferentes; p1 e p2 representam entidades diferentes.",
+      "E": "a e b iguais; a e c diferentes; p1 e p2 representam a mesma entidade."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0014",
+    "numero": 27,
+    "versao": "v01",
+    "enunciado": "Uma aplicação web possui três instâncias atrás de um balanceador. O cliente envia apenas um identificador opaco de sessão; o conteúdo da sessão deve permanecer no servidor. Atualmente, cada instância guarda esse conteúdo somente na própria memória, e uma requisição encaminhada a outra instância não encontra o estado anterior.\n\nO projeto exige que qualquer instância saudável possa atender a próxima requisição da mesma sessão, sem afinidade no balanceador. Há disponível um repositório externo de sessão, acessível às três instâncias, cujas disponibilidade e expiração atendem ao período considerado. Não se permite transferir o conteúdo da sessão para o cliente.\n\nA organização que atende a esses requisitos é",
+    "alternativas": {
+      "A": "Armazenar o conteúdo no repositório externo e usar o identificador recebido para recuperá-lo em qualquer instância.",
+      "B": "Conservar o conteúdo na memória de cada instância e usar o mesmo identificador opaco em todas as requisições.",
+      "C": "Vincular o identificador à instância inicial e configurar o balanceador para encaminhar a ela todas as requisições da sessão.",
+      "D": "Emitir um novo identificador quando a requisição chegar a outra instância e iniciar nela uma sessão independente.",
+      "E": "Gravar o conteúdo em arquivos no disco local de cada instância, utilizando o identificador como nome de arquivo."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0015",
+    "numero": 28,
+    "versao": "v01",
+    "enunciado": "Os serviços Auditoria, Notificação e Estatística precisam receber cada publicação do evento CadastroAtualizado. Auditoria possui duas instâncias para dividir seu trabalho: para uma publicação, o processamento lógico de Auditoria deve caber a apenas uma delas. O publicador deve enviar o evento a um único canal, sem conhecer endereços dos serviços.\n\nConsidere um intermediário que oferece tópicos com assinaturas independentes, copiando cada publicação para cada assinatura interessada. Dentro de uma assinatura, os consumidores concorrem pelos itens de sua fila. Para esta questão, considere uma publicação entregue com sucesso, sem falhas nem reentregas.\n\nA configuração que atende ao cenário é",
+    "alternativas": {
+      "A": "Uma única fila compartilhada pelas duas instâncias de Auditoria e pelos consumidores de Notificação e Estatística.",
+      "B": "Um tópico com três assinaturas, uma por serviço; as duas instâncias de Auditoria consomem a mesma assinatura de Auditoria.",
+      "C": "Um tópico com quatro assinaturas, uma por instância consumidora, incluindo duas assinaturas independentes para Auditoria.",
+      "D": "Um tópico com três assinaturas, encaminhando cada publicação a somente uma delas, escolhida pelo hash do identificador do cadastro.",
+      "E": "Três chamadas HTTP feitas pelo publicador aos endereços de Auditoria, Notificação e Estatística a cada evento produzido."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0016",
+    "numero": 29,
+    "versao": "v01",
+    "enunciado": "Um endpoint possui orçamento total de 1200 ms. Sua política de planejamento reserva 400 ms para uma chamada posterior ao serviço Y e 50 ms para processamento local. O tempo restante pode ser usado nas tentativas sequenciais de chamada ao serviço X e nos intervalos entre elas.\n\nPara conferir o orçamento no pior caso, a política contabiliza 250 ms para cada tentativa de X e 100 ms de espera entre tentativas consecutivas. Não há espera antes da primeira nem depois da última. As chamadas não ocorrem em paralelo e não existem outros custos de tempo. A configuração precisa respeitar o orçamento mesmo contabilizando integralmente cada parcela prevista.\n\nO maior número total de tentativas de X, incluindo a primeira, que pode ser configurado é",
+    "alternativas": {
+      "A": "1.",
+      "B": "3.",
+      "C": "4.",
+      "D": "5.",
+      "E": "2."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0010",
+    "numero": 30,
+    "versao": "v01",
+    "enunciado": "Uma pipeline construiu a imagem de uma aplicação, identificada pelo digest D1, e os testes de homologação aprovaram essa imagem. Antes da publicação, a tag release passou a apontar para outra imagem, de digest D2. D1 e D2 são distintos e ambas as imagens continuam disponíveis no registro. A política exige implantar em produção exatamente o conteúdo homologado; a configuração específica do ambiente será fornecida em tempo de execução.\n\nPara atender à política quanto à identidade do artefato, a etapa de publicação deve",
+    "alternativas": {
+      "A": "reconstruir a imagem a partir do mesmo commit, considerando essa origem suficiente para substituir a imagem homologada.",
+      "B": "referenciar a tag release no momento do deploy, considerando que a aprovação acompanha o nome da tag.",
+      "C": "promover D2 após conferir que sua tag tem o mesmo nome usado durante a homologação de D1.",
+      "D": "referenciar explicitamente o digest D1 no deploy, preservando o conteúdo que recebeu a aprovação.",
+      "E": "aplicar o mesmo número de versão a D2, usando esse rótulo para equivaler os dois conteúdos."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0011",
+    "numero": 31,
+    "versao": "v01",
+    "enunciado": "Em uma pipeline com as regras de dependência de jobs do GitHub Actions, build produz o pacote. Os jobs unitarios e regressao dependem de build e executam em paralelo depois dele. O job publicar depende apenas de build. A política determina que publicar seja executado somente depois do sucesso dos dois jobs de teste.\n\nNão há continue-on-error, condições if personalizadas, cancelamentos nem outros jobs. Deseja-se alterar somente o campo needs de publicar, sem mudar a execução paralela dos testes. A configuração que implementa essa política é",
+    "alternativas": {
+      "A": "needs: [build, regressao]",
+      "B": "needs: [unitarios, regressao]",
+      "C": "needs: [build]",
+      "D": "needs: [unitarios]",
+      "E": "needs: []"
+    }
+  },
+  {
+    "id": "BAN-DS-07-0012",
+    "numero": 32,
+    "versao": "v01",
+    "enunciado": "Um nó Kubernetes dispõe, para novos Pods, de 1500m de CPU e 1Gi de memória, calculados pela capacidade allocatable menos os requests já comprometidos. Um novo Pod possui um único container, com requests de 1000m de CPU e 512Mi de memória e limits de 2000m e 2Gi, respectivamente.\n\nNão há init containers, sidecars, overhead de Pod, alteração por admission controller ou outras restrições de agendamento. O nó está saudável. Considerando exclusivamente CPU e memória, a decisão de agendamento é",
+    "alternativas": {
+      "A": "viável, pois os requests cabem na capacidade ainda não comprometida, embora os limits sejam maiores que essa capacidade.",
+      "B": "inviável, pois o scheduler precisa reservar os 2000m do limit de CPU antes de escolher o nó.",
+      "C": "inviável, pois o scheduler precisa reservar os 2Gi do limit de memória antes de escolher o nó.",
+      "D": "inviável, pois os requests de CPU e memória são somados aos limits para determinar a reserva necessária.",
+      "E": "indeterminada até executar o container e medir seu consumo, pois o scheduler reserva a utilização observada."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0007",
+    "numero": 33,
+    "versao": "v01",
+    "enunciado": "Em uma sessão Bash 5 em Linux, os descritores 1 e 2 apontam inicialmente para o mesmo terminal. O programa relatorio escreve a linha OK na saída padrão e a linha AVISO na saída de erro padrão, sem alterar descritores. O arquivo saida.log pode ser aberto para escrita, não há outras saídas, e noclobber está desabilitado.\n\nSão analisadas, em execuções independentes, as seguintes linhas:\n\nI.  relatorio >saida.log 2>&1\nII. relatorio 2>&1 >saida.log\n\nQuanto ao destino dessas linhas de saída, ocorre que",
+    "alternativas": {
+      "A": "em I, OK vai para o arquivo e AVISO para o terminal; em II, ambas vão para o arquivo.",
+      "B": "em I e em II, ambas vão para o arquivo, pois 2>&1 mantém permanentemente unidos os dois descritores.",
+      "C": "em I, ambas vão para o terminal; em II, OK vai para o arquivo e AVISO para o terminal.",
+      "D": "em I e em II, OK vai para o terminal e AVISO para o arquivo, pois 2>&1 troca os descritores.",
+      "E": "em I, ambas vão para o arquivo; em II, OK vai para o arquivo e AVISO para o terminal."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0008",
+    "numero": 34,
+    "versao": "v01",
+    "enunciado": "Um sistema usa paginação simples, endereçamento por byte e páginas de 1024 bytes. A tabela do processo contém as associações abaixo, todas presentes e com acesso de leitura permitido:\n\nPágina virtual | Quadro físico\n0              | 4\n1              | 1\n2              | 8\n3              | 0\n4              | 2\n5              | 9\n\nOs quadros físicos começam em múltiplos de 1024 bytes. Desconsiderando outros níveis de tradução, o endereço físico correspondente ao endereço virtual decimal 5210 é",
+    "alternativas": {
+      "A": "5210.",
+      "B": "9216.",
+      "C": "9306.",
+      "D": "5129.",
+      "E": "90."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0010",
+    "numero": 35,
+    "versao": "v01",
+    "enunciado": "Um datagrama IPv4 não fragmentado contém 3200 bytes de dados e um cabeçalho de 20 bytes, sem opções. Ele deve sair por uma interface com MTU de 1500 bytes. O bit DF vale 0. O roteador usa o maior bloco de dados possível em cada fragmento não final, respeitando as regras do IPv4; cada fragmento terá cabeçalho de 20 bytes. Não há outra fragmentação no trecho analisado.\n\nA quantidade de fragmentos e os valores de Fragment Offset, Total Length e MF do último fragmento são, respectivamente,",
+    "alternativas": {
+      "A": "3; 2960; 260; 0.",
+      "B": "3; 370; 260; 0.",
+      "C": "3; 370; 240; 0.",
+      "D": "2; 185; 1740; 0.",
+      "E": "3; 375; 240; 1."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0011",
+    "numero": 36,
+    "versao": "v01",
+    "enunciado": "Um ponto de acesso e suas estações são compatíveis com IEEE 802.11ax. A equipe pretende transmitir dados para várias estações em uma mesma oportunidade de transmissão, atribuindo grupos diferentes de subportadoras a elas dentro do mesmo canal e do mesmo PPDU.\n\nO mecanismo OFDMA realiza essa distribuição por meio de",
+    "alternativas": {
+      "A": "atribuição de um canal completo diferente a cada estação, aumentando a largura total pela agregação dos canais.",
+      "B": "atribuição do mesmo conjunto de subportadoras a fluxos espaciais distintos, usando exclusivamente separação por antenas.",
+      "C": "alternância obrigatória entre estações em PPDUs exclusivos, sem divisão de frequências dentro de cada PPDU.",
+      "D": "atribuição de unidades de recurso, com conjuntos de subportadoras, a estações distintas no mesmo PPDU.",
+      "E": "atribuição de rótulos de prioridade aos quadros, alterando somente os intervalos de contenção de cada classe."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0012",
+    "numero": 37,
+    "versao": "v01",
+    "enunciado": "Um roteador MPLS recebe um pacote com a pilha de labels representada, do topo para o fundo, por (100, 77). Na entrada correspondente à interface de recepção, sua tabela de encaminhamento contém:\n\nLabel de entrada | Interface de saída | Operação\n100              | P2                 | substituir o label do topo por 200\n77               | P3                 | substituir o label do topo por 88\n\nAs entradas são válidas, não há outra operação sobre a pilha e o pacote pode ser encaminhado normalmente. A pilha resultante, na mesma ordem de representação, e a interface de saída são",
+    "alternativas": {
+      "A": "(100, 88) e P3.",
+      "B": "(200) e P2.",
+      "C": "(200, 100, 77) e P2.",
+      "D": "(77, 200) e P2.",
+      "E": "(200, 77) e P2."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0007",
+    "numero": 38,
+    "versao": "v01",
+    "enunciado": "Em laboratório, um ensaio inspirado na metodologia da RFC 2544 usa quadros de tamanho fixo e testes de 60 segundos, nas mesmas condições. Uma varredura de todas as taxas inteiras de 1000 a 1500 quadros por segundo encontra perda zero até 1340 quadros/s e perda positiva em todas as taxas superiores. No teste de 1500 quadros/s, são enviados 90000 quadros e recebidos 86400.\n\nNa precisão dessa varredura, a maior taxa sem perda identificada e o percentual de perda no teste de 1500 quadros/s são, respectivamente,",
+    "alternativas": {
+      "A": "1340 quadros/s e 4%.",
+      "B": "1440 quadros/s e 4%.",
+      "C": "1500 quadros/s e 4%.",
+      "D": "1340 quadros/s e 96%.",
+      "E": "1340 quadros/s e 0%."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0008",
+    "numero": 39,
+    "versao": "v01",
+    "enunciado": "Uma rede utiliza SNMPv3 com o modelo de segurança USM. O gerente e o agente devem verificar a autenticidade e a integridade das mensagens e impedir que um observador de rede leia o conteúdo protegido da PDU. Exige-se proteção fornecida pelo próprio USM, sem depender de túnel ou canal externo. Os dois extremos suportam os protocolos escolhidos e poderão receber as credenciais apropriadas.\n\nA configuração de nível de segurança que atende ao conjunto desses requisitos é",
+    "alternativas": {
+      "A": "authNoPriv, com credenciais de autenticação e restrição do endereço IP de origem do gerente.",
+      "B": "noAuthNoPriv, com lista de endereços de origem permitidos e limitação das operações de escrita.",
+      "C": "authPriv, com protocolos e credenciais de autenticação e de privacidade compatíveis nos dois extremos.",
+      "D": "authNoPriv, com credenciais de autenticação e política de acesso que permita somente consultas.",
+      "E": "noAuthNoPriv, com alteração periódica da porta de escuta e do identificador do agente."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0013",
+    "numero": 40,
+    "versao": "v01",
+    "enunciado": "Uma API importa imagens de um conjunto fechado de servidores externos aprovados. Atualmente, recebe do usuário uma URL e faz a requisição no backend; um teste mostrou acesso a um serviço interno por esse caminho. A política não permite destinos internos, e a importação não precisa aceitar outros servidores. A equipe avalia controles para o risco de SSRF, no contexto da categoria A10 do OWASP Top 10:2021.\n\nO conjunto de controles que trata diretamente o destino das conexões é",
+    "alternativas": {
+      "A": "validar o host da URL na lista aprovada e deixar que o cliente HTTP siga automaticamente a cadeia de redirecionamentos para obter a imagem.",
+      "B": "validar a sintaxe dos nomes de domínio e bloquear IPs privados escritos literalmente na URL, usando essas verificações para aprovar a conexão.",
+      "C": "exigir HTTPS e certificado válido para cada host de um redirecionamento, usando a cadeia TLS como critério de aprovação dos destinos.",
+      "D": "restringir destinos aprovados, validar os endereços efetivamente usados na conexão, controlar redirecionamentos e limitar a saída de rede.",
+      "E": "aprovar o nome do host no cadastro da URL e conservar essa aprovação para as conexões futuras, mesmo que o endereço de destino seja alterado."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0014",
+    "numero": 41,
+    "versao": "v01",
+    "enunciado": "Um aplicativo nativo é um cliente público OAuth 2.0 e utiliza Authorization Code com PKCE e o método S256. O servidor já associa o code_challenge ao código de autorização emitido. Um atacante obtém somente esse código, sem conhecer o segredo aleatório criado pelo aplicativo para essa autorização. O servidor implementa corretamente a RFC 7636.\n\nPara verificar o vínculo PKCE antes de emitir tokens na troca do código, o servidor deve",
+    "alternativas": {
+      "A": "receber code_verifier no token endpoint, aplicar a transformação S256 e comparar o resultado ao code_challenge associado ao código.",
+      "B": "receber novamente code_challenge no token endpoint e comparar esse valor público diretamente ao code_challenge associado ao código.",
+      "C": "receber um client_secret comum a todas as instalações do aplicativo e usar somente essa igualdade como verificação do vínculo PKCE.",
+      "D": "receber code_verifier no token endpoint e compará-lo diretamente, sem transformação, ao code_challenge produzido com S256.",
+      "E": "receber code_verifier na requisição de autorização e recuperá-lo do próprio código, dispensando sua apresentação no token endpoint."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0015",
+    "numero": 42,
+    "versao": "v01",
+    "enunciado": "Uma aplicação precisa enviar um arquivo extenso a um destinatário cuja chave pública foi obtida por meio autenticado. O destinatário mantém a chave privada correspondente em segredo. O projeto prevê um mecanismo híbrido adequado, que combina cifragem simétrica autenticada do conteúdo e encapsulamento de uma chave de conteúdo. O objetivo analisado é a confidencialidade para o destinatário, sem exigir aqui autenticação da identidade do remetente.\n\nA sequência compatível com esse projeto é",
+    "alternativas": {
+      "A": "cifrar o arquivo com uma chave simétrica nova e enviar essa chave em claro ao lado do arquivo cifrado.",
+      "B": "cifrar o arquivo com uma chave simétrica nova, encapsular essa chave para a chave pública do destinatário e recuperá-la com a privada correspondente.",
+      "C": "cifrar o arquivo com a chave pública do destinatário e usar essa mesma chave pública para a recuperação do conteúdo.",
+      "D": "cifrar o arquivo com uma chave simétrica obtida apenas pelo hash da chave pública, usando esse dado público como segredo.",
+      "E": "cifrar o arquivo com uma chave simétrica nova e proteger essa chave somente com a chave privada do remetente, para recuperação pública."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0016",
+    "numero": 43,
+    "versao": "v01",
+    "enunciado": "Um SOC investiga acesso suspeito a uma estação e precisa relacionar eventos de autenticação, firewall e endpoint. A organização dispõe de SIEM com conectores para essas fontes e de EDR gerenciado instalado na estação. As soluções oferecem as funcionalidades pertinentes de suas classes, com suporte e permissões adequados para a investigação e a resposta. A política autoriza isolar a estação da rede após a decisão da equipe.\n\nPara correlacionar as três fontes e efetuar o isolamento pelo mecanismo de resposta do endpoint, a associação adequada entre atividades e recursos é",
+    "alternativas": {
+      "A": "correlacionar as três fontes somente no agente EDR e usar o armazenamento de logs do SIEM como mecanismo local de isolamento.",
+      "B": "correlacionar as três fontes no SIEM e usar o índice de pesquisa do SIEM como mecanismo local de isolamento, sem acionar o EDR.",
+      "C": "correlacionar as três fontes somente no firewall e usar o SIEM como substituto do agente de resposta instalado na estação.",
+      "D": "correlacionar as três fontes no EDR e usar a classificação do incidente no SOC como operação técnica de isolamento da interface.",
+      "E": "correlacionar as três fontes no SIEM e acionar a capacidade de isolamento do EDR conforme a decisão e as permissões do SOC."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0007",
+    "numero": 44,
+    "versao": "v01",
+    "enunciado": "Para um serviço em nuvem, a organização definiu RPO de no máximo 15 minutos e RTO de no máximo 40 minutos. Uma interrupção começou às 10h00. A única recuperação possível preservou todas as transações confirmadas até 9h50; as posteriores a 9h50 e anteriores à interrupção não foram recuperadas. O serviço voltou integralmente às 10h45. Os relógios estão sincronizados e não há outras parcelas de indisponibilidade ou de perda a considerar.\n\nComparando as medidas observadas com os objetivos, a conclusão é",
+    "alternativas": {
+      "A": "janela de perda de 15 minutos e restauração em 40 minutos; os dois objetivos foram atingidos.",
+      "B": "janela de perda de 45 minutos e restauração em 10 minutos; somente o RTO foi atingido.",
+      "C": "janela de perda de 10 minutos e restauração em 45 minutos; somente o RPO foi atingido.",
+      "D": "janela de perda de 55 minutos e restauração em 45 minutos; nenhum dos dois objetivos foi atingido.",
+      "E": "janela de perda de 10 minutos e restauração em 55 minutos; os dois objetivos foram atingidos."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0008",
+    "numero": 45,
+    "versao": "v01",
+    "enunciado": "Uma equipe avalia três interfaces nativas de armazenamento gerenciado:\n\nI. Armazena documentos por identificador, com metadados, usando operações de API sobre objetos; não oferece nesse serviço uma montagem de sistema de arquivos.\nII. Compartilha uma hierarquia de diretórios e arquivos entre servidores por NFS.\nIII. Apresenta um volume ao sistema operacional de uma máquina virtual, que pode criar nele seu próprio sistema de arquivos.\n\nNão são usados gateways nem camadas que convertam uma interface em outra. Os modelos de I, II e III correspondem, respectivamente, a",
+    "alternativas": {
+      "A": "arquivos, objetos e blocos.",
+      "B": "objetos, blocos e arquivos.",
+      "C": "blocos, arquivos e objetos.",
+      "D": "objetos, arquivos e blocos.",
+      "E": "arquivos, blocos e objetos."
+    }
+  },
+  {
+    "id": "BAN-DS-13-0004",
+    "numero": 46,
+    "versao": "v01",
+    "enunciado": "Um Deployment Kubernetes apps/v1 possui replicas: 4 e estratégia RollingUpdate com maxSurge: 1 e maxUnavailable: 0, ambos inteiros. Inicialmente há quatro Pods antigos disponíveis. O controlador cria um Pod da nova revisão, que permanece indisponível por uma falha de inicialização. Não há autoscaling, falhas nos Pods antigos ou outras alterações. No instante analisado, nenhum Pod está em terminação.\n\nPara continuar o rollout respeitando esses limites, enquanto o novo Pod não ficar disponível, o controlador deve",
+    "alternativas": {
+      "A": "remover um Pod antigo e criar outro novo, permitindo que a disponibilidade caia de quatro para três.",
+      "B": "manter os quatro Pods antigos disponíveis e aguardar, sem criar um sexto Pod para esse Deployment.",
+      "C": "criar mais um Pod novo imediatamente, mantendo os quatro antigos e elevando o total para seis.",
+      "D": "remover os quatro Pods antigos e aguardar que o novo inicialize, aplicando a estratégia RollingUpdate.",
+      "E": "reduzir replicas automaticamente para três, passando a calcular maxUnavailable sobre o novo valor."
+    }
+  },
+  {
+    "id": "BAN-DS-14-0004",
+    "numero": 47,
+    "versao": "v01",
+    "enunciado": "Um campo de cadastro aceita apenas idades inteiras de 18 a 65, inclusive. Neste exercício, consideram-se três partições ordenadas: valores menores que 18, valores de 18 a 65 e valores maiores que 65. O foco são somente as duas fronteiras entre a partição válida e as inválidas; validações de tipo ou limites físicos de armazenamento estão fora do recorte.\n\nPela análise de valor de fronteira de dois valores, deve-se testar cada limite da partição válida e o inteiro imediatamente vizinho na partição inválida correspondente. O conjunto mínimo que cobre essas duas fronteiras é",
+    "alternativas": {
+      "A": "{17, 18, 65, 66}.",
+      "B": "{18, 19, 64, 65}.",
+      "C": "{17, 19, 64, 66}.",
+      "D": "{0, 18, 65, 120}.",
+      "E": "{16, 17, 66, 67}."
+    }
+  },
+  {
+    "id": "BAN-DS-15-0004",
+    "numero": 48,
+    "versao": "v01",
+    "enunciado": "Uma avaliação de qualidade de um cadastro registra quatro achados independentes:\n\nI. Campos obrigatórios de contato estão vazios em parte dos registros.\nII. Há duas linhas que representam a mesma entidade, quando se exige uma linha por entidade.\nIII. Há códigos preenchidos fora do formato e da faixa permitidos pelo domínio.\nIV. Há um endereço preenchido no formato permitido, mas diferente do endereço real confirmado na fonte de referência.\n\nAs dimensões diretamente comprometidas em I, II, III e IV são, respectivamente,",
+    "alternativas": {
+      "A": "acurácia, unicidade, validade e completude.",
+      "B": "completude, validade, unicidade e acurácia.",
+      "C": "validade, unicidade, completude e acurácia.",
+      "D": "completude, unicidade, acurácia e validade.",
+      "E": "completude, unicidade, validade e acurácia."
+    }
+  }
+]

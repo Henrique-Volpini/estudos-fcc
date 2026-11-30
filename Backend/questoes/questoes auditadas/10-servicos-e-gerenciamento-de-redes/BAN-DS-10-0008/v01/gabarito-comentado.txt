@@ -1,0 +1,35 @@
+ID: BAN-DS-10-0008
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+No SNMPv3, authPriv combina autenticação e privacidade. No USM, os mecanismos apropriados atendem à autenticação/integridade e à confidencialidade da PDU protegida. authNoPriv não fornece privacidade; noAuthNoPriv não fornece nenhum desses dois serviços criptográficos. ACLs, políticas de operação ou portas não substituem essa proteção da mensagem.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: authNoPriv autentica, mas não cifra o conteúdo protegido da PDU contra observação de rede.
+B) Não atende: controles de origem e de operação não acrescentam autenticação e privacidade criptográficas a noAuthNoPriv.
+C) Atende: authPriv fornece os dois serviços, desde que protocolos e credenciais sejam configurados adequadamente.
+D) Não atende: permitir somente consultas não torna confidenciais os valores transmitidos sem privacidade.
+E) Não atende: mudar porta ou identificador não transforma noAuthNoPriv em um nível autenticado e privado.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 3411, An Architecture for Describing SNMP Management Frameworks | https://www.rfc-editor.org/rfc/rfc3411.html | Seção 3.4.3 securityLevel e convenção SnmpSecurityLevel: noAuthNoPriv, authNoPriv e authPriv. Fundamenta necessidade conjunta de autenticação e privacidade. Consulta em 2026-11-30.
+- IETF — RFC 3414, User-based Security Model for SNMPv3 | https://datatracker.ietf.org/doc/html/rfc3414 | Seções 1.2–1.4: serviços de autenticação, integridade e privacidade no USM. Consulta realizada no Datatracker após resposta429 do RFC Editor. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico SNMPv3/USM: autenticação e privacidade de mensagens.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

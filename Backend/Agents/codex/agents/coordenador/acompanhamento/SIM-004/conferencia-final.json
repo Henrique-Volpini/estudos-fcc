@@ -1,0 +1,15 @@
+{
+  "simulado": "SIM-004",
+  "estado": "SIMULADO_PRONTO_NAO_RESOLVIDO",
+  "total": 50,
+  "idsDistintos": 50,
+  "versoes": {
+    "v02": 13,
+    "v01": 37
+  },
+  "pareceresVigentes": 150,
+  "confirmacoesLegitimas": true,
+  "textosDosAutoresPreservadosAposPublicacao": true,
+  "retornosOriginaisPreservados": true,
+  "resolucaoDoEstudanteIniciada": false
+}

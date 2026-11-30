@@ -1,0 +1,35 @@
+ID: BAN-DS-11-0016
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+O cenário atribui ao SIEM a ingestão e a correlação das três fontes. O EDR instalado e habilitado oferece a ação de isolamento da estação; o SOC investiga e decide sua utilização conforme o processo. O acionamento pode ser feito por uma integração autorizada, mas essa orquestração não transforma o índice de logs em um mecanismo local de isolamento nem dispensa a capacidade de resposta do endpoint.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o cenário situa a correlação das fontes no SIEM e não atribui ao simples armazenamento de logs controle local da estação.
+B) Não atende: a correlação no SIEM é adequada, mas seu índice de pesquisa não constitui, por si, a ação de isolamento do endpoint.
+C) Não atende: não foi descrita ingestão das três fontes no firewall, e o SIEM não substitui automaticamente o agente de resposta.
+D) Não atende: classificar um incidente é uma decisão do processo; não executa, por si, a operação técnica de isolamento da estação.
+E) Atende: distingue correlação no SIEM, capacidade de resposta no EDR e decisão operacional do SOC, admitindo integração autorizada.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft Learn — What is Microsoft Sentinel SIEM? | https://learn.microsoft.com/en-us/azure/sentinel/overview | Seções Collect data at scale e Detect threats: ingestão de múltiplas fontes e correlação de alertas em incidentes. Exemplo de capacidade de SIEM, sem tornar o produto requisito do edital. Consulta em 2026-11-30.
+- Microsoft Learn — Take response actions on a device | https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts | Seção Isolate devices from the network: resposta de isolamento do endpoint gerenciado. Usada como exemplo documental de capacidade de EDR; condições concretas de autorização e suporte são dadas no enunciado. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico SOC, SIEM e EDR: correlação e ação em endpoint.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

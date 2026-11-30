@@ -1,0 +1,20 @@
+ID: BAN-DS-08-0007
+Versão: v01
+Matéria: Sistemas Operacionais
+Tópico: Linux/Bash: ordem dos redirecionamentos de descritores
+
+ENUNCIADO
+Em uma sessão Bash 5 em Linux, os descritores 1 e 2 apontam inicialmente para o mesmo terminal. O programa relatorio escreve a linha OK na saída padrão e a linha AVISO na saída de erro padrão, sem alterar descritores. O arquivo saida.log pode ser aberto para escrita, não há outras saídas, e noclobber está desabilitado.
+
+São analisadas, em execuções independentes, as seguintes linhas:
+
+I.  relatorio >saida.log 2>&1
+II. relatorio 2>&1 >saida.log
+
+Quanto ao destino dessas linhas de saída, ocorre que
+
+A) em I, OK vai para o arquivo e AVISO para o terminal; em II, ambas vão para o arquivo.
+B) em I e em II, ambas vão para o arquivo, pois 2>&1 mantém permanentemente unidos os dois descritores.
+C) em I, ambas vão para o terminal; em II, OK vai para o arquivo e AVISO para o terminal.
+D) em I e em II, OK vai para o terminal e AVISO para o arquivo, pois 2>&1 troca os descritores.
+E) em I, ambas vão para o arquivo; em II, OK vai para o arquivo e AVISO para o terminal.

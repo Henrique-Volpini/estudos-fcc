@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0016
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+Para n tentativas, existem n - 1 intervalos. O orçamento contabilizado é 250n + 100(n - 1) + 400 + 50 = 350n + 350 ms. Exigir no máximo 1200 ms resulta em n ≤ 850/350, portanto o maior inteiro permitido é 2. Com duas tentativas, o total é 1050 ms; com três, 1400 ms. Conta-se o total de tentativas, e não apenas as repetições posteriores à primeira. A política usa parcelas reservadas explícitas e não pressupõe que uma falha garanta o uso de todo o orçamento em uma execução real.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: uma tentativa cabe, mas não é o máximo; duas consomem 1050 ms no total contabilizado.
+B) Não atende: três tentativas e seus dois intervalos, mais as reservas, totalizam 1400 ms, excedendo 1200.
+C) Não atende: quatro tentativas exigem 1000 + 300 + 450 = 1750 ms; esse valor ignora parcelas se considerado viável.
+D) Não atende: cinco tentativas exigem 1250 + 400 + 450 = 2100 ms, acima do orçamento.
+E) Atende: duas tentativas usam 500 ms, um intervalo usa 100 ms e as reservas usam 450 ms, somando 1050 ms; três já não cabem.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Retry pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/retry | Retry strategies, Impact on performance e General guidance: limites de tentativas, intervalos de espera e aumento do atraso em políticas aninhadas. Os números e a regra de orçamento são hipóteses autorais explícitas. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico com comando para identificar um valor, seguido de cinco alternativas numéricas curtas. A questão autoral mantém um comando de valor determinado e alternativas numéricas; acrescenta cálculo autoral explicitamente delimitado.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 57, página 13, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

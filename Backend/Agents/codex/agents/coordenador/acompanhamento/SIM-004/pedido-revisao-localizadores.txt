@@ -1,0 +1,14 @@
+SIM-004 — REVISÃO EDITORIAL SOLICITADA PELA COORDENAÇÃO
+Data: 2026-11-30.
+Responsável: /root/s4_elab_a.
+Versão de origem: v01. Nova versão solicitada: v02.
+
+IDs: BAN-DS-01-0013, BAN-DS-01-0014, BAN-DS-01-0015, BAN-DS-01-0016; BAN-DS-02-0010, BAN-DS-02-0011; BAN-DS-03-0022, BAN-DS-03-0023, BAN-DS-03-0024, BAN-DS-03-0025, BAN-DS-03-0026, BAN-DS-03-0027, BAN-DS-03-0028.
+
+M01 — Corrigir localizador de arquivo FCC.
+O espaço em trt4-2022-ti-a 14-001.txt gera caminho local inexistente. O arquivo efetivamente consultado, conforme confirmação expressa do autor e verificação dos auditores, é Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt.
+O URL do PDF e o inventário fontes.json identificam corretamente a referência; a observação foi considerada não impeditiva nos perfis que já a examinaram. A coordenação solicita a correção editorial para entregar localizadores locais utilizáveis, sem classificá-la como erro técnico do conteúdo ou mudar a decisão de um auditor.
+
+Nos JSON: fontes[última].arquivo, fontes[última].localizador e referenciasEstilo[0].origem. Nos gabaritos TXT: linha Origem verificável da seção de estilo. Corrigir somente o espaço indevido e a identificação da nova versão/pastas; preservar textos públicos, letras, resoluções e comentários individuais.
+Criar v02 completa com questao.txt, gabarito-comentado.txt e resposta-a-revisao.txt por ID. Não executar o gerador original sobre v01 nem alterar pareceres existentes. Preservar v01 e os dados de entrega e retornos anteriores; apontar o controle para v02 somente após completar.
+Nenhuma alteração nas quotas ou IDs. Meta continua 50; 13 vagas passarão por reauditoria integral dos três perfis da v02. Aprovações v01 não serão transferidas automaticamente.

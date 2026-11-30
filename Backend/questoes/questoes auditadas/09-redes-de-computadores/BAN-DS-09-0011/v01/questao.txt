@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0011
+Versão: v01
+Matéria: Redes de computadores
+Tópico: IEEE 802.11ax: OFDMA e unidades de recurso
+
+ENUNCIADO
+Um ponto de acesso e suas estações são compatíveis com IEEE 802.11ax. A equipe pretende transmitir dados para várias estações em uma mesma oportunidade de transmissão, atribuindo grupos diferentes de subportadoras a elas dentro do mesmo canal e do mesmo PPDU.
+
+O mecanismo OFDMA realiza essa distribuição por meio de
+
+A) atribuição de um canal completo diferente a cada estação, aumentando a largura total pela agregação dos canais.
+B) atribuição do mesmo conjunto de subportadoras a fluxos espaciais distintos, usando exclusivamente separação por antenas.
+C) alternância obrigatória entre estações em PPDUs exclusivos, sem divisão de frequências dentro de cada PPDU.
+D) atribuição de unidades de recurso, com conjuntos de subportadoras, a estações distintas no mesmo PPDU.
+E) atribuição de rótulos de prioridade aos quadros, alterando somente os intervalos de contenção de cada classe.

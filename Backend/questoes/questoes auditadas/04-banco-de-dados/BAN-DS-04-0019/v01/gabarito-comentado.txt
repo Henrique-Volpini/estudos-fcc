@@ -1,0 +1,34 @@
+ID: BAN-DS-04-0019
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+PARTITION BY forma uma partição para X e outra para Y. O quadro ROWS vai do início da respectiva partição à linha corrente, na ordem de id. Para X: 10; 10 + 20 = 30; 10 + 20 - 5 = 25. Para Y: 50; 50 + 7 = 57. O ORDER BY externo intercala esses resultados pelos IDs 1 a 5, produzindo 10, 50, 30, 25 e 57. A função de janela preserva uma linha de saída para cada linha de entrada.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: essa sequência acumula globalmente as linhas, ignorando a separação por grupo.
+B) Não atende: esses são os totais completos das partições, repetidos em cada linha; o quadro termina na linha corrente.
+C) Não atende: esses são os valores originais, sem a soma das linhas anteriores do mesmo grupo.
+D) Atende: X acumula 10, 30 e 25 nos IDs 1, 3 e 4; Y acumula 50 e 57 nos IDs 2 e 5.
+E) Não atende: o valor -5 reduz o acumulado de X de 30 para 25; ele não é somado como +5.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Window Functions | https://www.postgresql.org/docs/15/tutorial-window.html | Seção 3.5: PARTITION BY, ordenação de janela e diferença entre quadro e partição. Consulta efetiva em 2026-11-30.
+- PostgreSQL 15 — Window Function Calls | https://www.postgresql.org/docs/15/sql-expressions.html#SYNTAX-WINDOW-FUNCTIONS | Seção 4.2.8: frame_clause, ROWS, UNBOUNDED PRECEDING e CURRENT ROW. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

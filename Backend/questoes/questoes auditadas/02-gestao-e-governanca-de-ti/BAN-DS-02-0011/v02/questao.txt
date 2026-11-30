@@ -1,0 +1,18 @@
+ID: BAN-DS-02-0011
+Versão: v02
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: TOGAF: objetivos dos grupos de fases B/C/D e E/F/G do ADM
+
+ENUNCIADO
+Em um trabalho de arquitetura corporativa orientado pelo TOGAF, foram separados dois conjuntos de atividades:
+
+I. Desenvolver as arquiteturas de negócio, de sistemas de informação e de tecnologia.
+II. Planejar transições, governar a implementação e apoiar a realização da arquitetura.
+
+Considerando os agrupamentos de fases do Architecture Development Method (ADM), esses conjuntos correspondem, correta e respectivamente, aos grupos
+
+A) E, F e G; B, C e D.
+B) A, B e C; F, G e H.
+C) B, C e D; A, B e C.
+D) F, G e H; E, F e G.
+E) B, C e D; E, F e G.

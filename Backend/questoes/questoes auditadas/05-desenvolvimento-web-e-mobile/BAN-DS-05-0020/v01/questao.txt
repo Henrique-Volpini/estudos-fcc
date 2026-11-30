@@ -1,0 +1,17 @@
+ID: BAN-DS-05-0020
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: APIs REST: atualização condicionada por If-Match e ETag forte
+
+ENUNCIADO
+Um cliente leu /documentos/7 e recebeu ETag forte "r4". Outro cliente alterou o recurso, cuja representação atual passou a ter ETag forte "r5". O primeiro cliente envia PUT /documentos/7 com If-Match: "r4" e uma nova alteração que ainda não foi aplicada.
+
+O recurso existe, autenticação e autorização foram bem-sucedidas, a mensagem é válida e não há outro motivo de erro. O servidor de origem avalia as precondições segundo a RFC 9110 antes de aplicar a alteração.
+
+A resposta compatível com essa situação é
+
+A) 200 (OK), aplicando o PUT à representação atual.
+B) 304 (Not Modified), sem aplicar o PUT à representação atual.
+C) 409 (Conflict), sem aplicar o PUT à representação atual.
+D) 412 (Precondition Failed), sem aplicar o PUT à representação atual.
+E) 428 (Precondition Required), sem aplicar o PUT à representação atual.

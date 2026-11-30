@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0024
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+Drill-down leva a visualização a um nível mais detalhado da hierarquia, neste caso de Estado para Cidade. Roll-up realiza a consolidação no sentido inverso, agrupando novamente as cidades em seus estados. O filtro de 2026 é conservado nas duas operações. A tarefa permanece conceitual: não exige sintaxe MDX, o operador SQL ROLLUP ou a construção física de um cubo.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: slice e dice selecionam subconjuntos por dimensões; as mudanças descritas são de nível na hierarquia.
+B) Não atende: a ordem foi invertida; primeiro há maior detalhamento, e somente depois ocorre a consolidação.
+C) Não atende: pivot reorganiza os eixos de apresentação e slice seleciona um recorte; nenhum descreve a sequência inteira.
+D) Atende: descer de Estado para Cidade detalha a hierarquia; subir de Cidade para Estado agrega os valores novamente.
+E) Não atende: não se seleciona um subcubo por várias dimensões nem se rotaciona a apresentação.
+
+FONTES TÉCNICAS CONSULTADAS
+- IBM — What is OLAP? | https://www.ibm.com/think/topics/olap | Seções Drill-down, Roll up, Slice and dice e Pivot: diferenciação das operações conceituais. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: conceitos de data warehouse, data mart, OLAP e data lake em nível conceitual; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis. A questão autoral delimita requisitos do cenário e solicita a conduta, configuração ou interpretação que os satisfaz, sem reproduzir o assunto do exemplo.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 32, página 8, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

@@ -1,0 +1,273 @@
+{
+  "elaborador": "01",
+  "responsavel": "/root/s4_elab_a",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0013",
+      "numero": 1,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "BPMN: temporizador de borda interruptivo e não interruptivo",
+      "versao": "v01",
+      "enunciado": "Uma atividade de conferência é representada em dois modelos BPMN 2.0.2 independentes. Em cada modelo, há um temporizador de borda de ocorrência única, ligado a um fluxo que inicia a tarefa Enviar aviso. No modelo 1, cancelActivity é true; no modelo 2, é false.\n\nConsidere que, em cada execução, o temporizador dispara enquanto a atividade de conferência ainda está em andamento. Não há outros eventos, cancelamentos nem repetição do temporizador. Imediatamente após esse disparo,",
+      "alternativas": {
+        "A": "a conferência é interrompida nos dois modelos, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.",
+        "B": "a conferência continua ativa nos dois modelos, e o fluxo de Enviar aviso é iniciado nos dois modelos.",
+        "C": "a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.",
+        "D": "a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos.",
+        "E": "a conferência continua ativa no modelo 1 e é interrompida no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: o temporizador não interruptivo do modelo 2 não cancela a conferência e também produz seu fluxo de borda.",
+        "B": "Não atende: cancelActivity=true interrompe a conferência do modelo 1; somente no modelo 2 ela continua ativa.",
+        "C": "Não atende: a descrição das conferências está adequada, mas o evento não interruptivo também gera o fluxo para Enviar aviso.",
+        "D": "Atende: associa true à interrupção, false à continuação da atividade e reconhece o fluxo de borda em ambos os casos.",
+        "E": "Não atende: inverte o efeito de cancelActivity sobre a atividade de conferência."
+      },
+      "resolucao": "O temporizador de borda com cancelActivity=true é interruptivo: seu disparo termina a atividade à qual está anexado e produz o fluxo de tratamento. Com cancelActivity=false, a atividade permanece ativa e o fluxo de tratamento é produzido em paralelo. Logo, somente a conferência do modelo 1 é interrompida, mas Enviar aviso pode ser iniciada a partir da borda em ambas as execuções. Isso não significa que a atividade principal do modelo 2 já tenha terminado.",
+      "fontes": [
+        {
+          "titulo": "OMG — Business Process Model and Notation, versão 2.0.2, formal/2013-12-09",
+          "url": "https://www.omg.org/spec/BPMN/2.0.2/PDF",
+          "localizador": "Handling Events attached to an Activity, página impressa 276, página 306 do PDF: distinção entre borda interruptiva e não interruptiva e geração de fluxo; tabela 10.91, atributo cancelActivity. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — BPMN; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, questão 32, página 8. Contexto técnico delimitado seguido de cinco afirmações sobre o comportamento de um mecanismo; aqui são comparados dois modelos com condições explícitas. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Contexto técnico delimitado seguido de cinco afirmações sobre o comportamento de um mecanismo; aqui são comparados dois modelos com condições explícitas.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-01-0014",
+      "numero": 2,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "UML 2.5: interação em diagrama de sequência e fragmento loop",
+      "versao": "v01",
+      "enunciado": "Em um diagrama de sequência UML 2.5, uma interação contém, nesta ordem: a mensagem abrir, um fragmento combinado identificado por loop(2), e a mensagem fechar. O fragmento contém somente a mensagem consultar. Não há expressão booleana adicional, outro fragmento, desvio ou exceção; todas as mensagens são concluídas normalmente.\n\nA sequência completa de mensagens compatível com essa interação é",
+      "alternativas": {
+        "A": "abrir → consultar → fechar.",
+        "B": "abrir → consultar → consultar → fechar.",
+        "C": "abrir → consultar → fechar → consultar.",
+        "D": "abrir → consultar → consultar → consultar → fechar.",
+        "E": "abrir → fechar."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: contém uma única execução do operando, abaixo do mínimo de duas indicado por loop(2).",
+        "B": "Atende: executa abrir uma vez, o operando consultar duas vezes e fechar uma vez, na ordem definida.",
+        "C": "Não atende: coloca fechar entre as iterações, embora essa mensagem esteja fora e depois do fragmento.",
+        "D": "Não atende: contém três execuções de consultar e ultrapassa o máximo de duas iterações.",
+        "E": "Não atende: omite o operando, embora o limite mínimo do fragmento seja dois, e não zero."
+      },
+      "resolucao": "Na notação de loop da UML 2.5, quando é informado apenas um limite inteiro, esse valor representa simultaneamente o mínimo e o máximo de iterações. Assim, loop(2) repete duas vezes seu único operando. A mensagem abrir precede o fragmento e fechar o sucede; ambas ocorrem uma vez. A sequência é abrir, consultar, consultar, fechar.",
+      "fontes": [
+        {
+          "titulo": "OMG — Unified Modeling Language, versão 2.5, formal/2015-03-01",
+          "url": "https://www.omg.org/spec/UML/2.5/PDF",
+          "localizador": "Seções 17.6.3.17, Loop, página impressa 582, e 17.6.4.9, Loop interactionOperator, página impressa 584 (páginas 624 e 626 do PDF). Um único limite significa minint=maxint. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — UML 2.5; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, questão 43, página 10. Material estruturado completo no enunciado, seguido de alternativas que representam a interpretação do fragmento; aplicado a uma interação UML descrita textualmente. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Material estruturado completo no enunciado, seguido de alternativas que representam a interpretação do fragmento; aplicado a uma interação UML descrita textualmente.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-01-0015",
+      "numero": 3,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Modelagem: distinção entre dados estruturados, semiestruturados e não estruturados",
+      "versao": "v01",
+      "enunciado": "Um projeto precisa representar três conjuntos de dados:\n\nI. Registros de funcionários com os mesmos campos previamente definidos e tipados: matrícula, data de admissão e salário.\nII. Documentos JSON com chaves e estruturas aninhadas, nos quais diferentes registros podem apresentar conjuntos distintos de atributos, sem um esquema tabular comum previamente imposto.\nIII. Gravações de conversas, consideradas pelo conteúdo de áudio, sem transcrição ou extração de campos de negócio.\n\nQuanto à organização lógica descrita, a classificação dos conjuntos I, II e III é, respectivamente,",
+      "alternativas": {
+        "A": "semiestruturados; estruturados; não estruturados.",
+        "B": "estruturados; não estruturados; semiestruturados.",
+        "C": "não estruturados; semiestruturados; estruturados.",
+        "D": "semiestruturados; não estruturados; estruturados.",
+        "E": "estruturados; semiestruturados; não estruturados."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: I já tem esquema comum e campos tipados; II admite estrutura variável e não corresponde ao modelo tabular fixo descrito em I.",
+        "B": "Não atende: II possui chaves e aninhamento que organizam o conteúdo, enquanto III não foi representado em campos ou documentos autodescritivos.",
+        "C": "Não atende: os campos fixos de I não são conteúdo livre, e a gravação de III não possui a organização de campos atribuída a dados estruturados.",
+        "D": "Não atende: troca as três classificações relevantes: I tem esquema fixo, II tem estrutura variável identificável e III é áudio sem extração de campos.",
+        "E": "Atende: relaciona o esquema fixo de I, a organização flexível de II e o conteúdo de áudio de III às três classes correspondentes."
+      },
+      "resolucao": "I utiliza campos e tipos definidos por um esquema comum, caracterizando dados estruturados. II apresenta organização identificável por chaves e aninhamento, mas admite estruturas variáveis entre documentos: trata-se de dados semiestruturados no cenário. III consiste no conteúdo de áudio sem uma representação em campos de negócio, caracterizando dados não estruturados. A classificação é lógica; a existência de cabeçalhos técnicos no arquivo de áudio não o converte em tabela de informações de negócio.",
+      "fontes": [
+        {
+          "titulo": "AWS — Structured Data vs Unstructured Data",
+          "url": "https://aws.amazon.com/compare/the-difference-between-structured-data-and-unstructured-data/",
+          "localizador": "Seções What is structured data?, What is unstructured data? e Summary of differences: esquema previamente definido versus conteúdo não organizado nesse modelo. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "AWS — Semi-structured data in Amazon Redshift",
+          "url": "https://docs.aws.amazon.com/redshift/latest/dg/super-overview.html",
+          "localizador": "Introdução e Concepts for SUPER data type use: JSON com estruturas aninhadas e atributos variáveis como dados semiestruturados. A questão não cobra configuração do Redshift. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — modelagem de dados estruturados, semiestruturados (XML, JSON) e não estruturados; Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, questão 33, página 8. Comando que relaciona elementos descritos a classificações em ordem e alternativas com combinações paralelas; aqui a correspondência envolve três conjuntos de dados. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Comando que relaciona elementos descritos a classificações em ordem e alternativas com combinações paralelas; aqui a correspondência envolve três conjuntos de dados.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-01-0016",
+      "numero": 4,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Revisão de código: análise estática por pares e registro de correções",
+      "versao": "v01",
+      "enunciado": "Uma equipe registra os seguintes trabalhos sobre uma alteração de software:\n\nI. Um revisor lê o diff, compara a lógica com os requisitos e relaciona comentários a trechos do código. O autor responde aos comentários e registra as correções. Nenhuma execução do programa ocorre nesse trabalho.\nII. Um processo automatizado executa o programa com entradas previamente definidas e compara os resultados obtidos com os esperados.\n\nA caracterização adequada dos trabalhos I e II é, respectivamente,",
+      "alternativas": {
+        "A": "revisão estática de código por pares e teste dinâmico do software.",
+        "B": "teste dinâmico do software e revisão estática de código por pares.",
+        "C": "revisão estática de código por pares e revisão estática dos requisitos.",
+        "D": "teste de carga do software e teste de aceitação do usuário.",
+        "E": "revisão estática dos requisitos e teste de desempenho do software."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: descreve o exame por leitura do código em I e a avaliação mediante execução em II, sem inventar um subtipo de teste.",
+        "B": "Não atende: inverte as características: I não executa o programa, enquanto II o executa.",
+        "C": "Não atende: a primeira classificação é adequada, mas II observa resultados de execução, não se limita à leitura dos requisitos.",
+        "D": "Não atende: I não aplica carga ao software; II não foi identificado como aceitação por usuário nem recebeu esse objetivo.",
+        "E": "Não atende: I examina o diff do código, usando requisitos como referência, e II não tem objetivo de desempenho declarado."
+      },
+      "resolucao": "O primeiro trabalho examina o código por leitura e comparação, com comentários e correções rastreáveis, sem executar o programa: é uma revisão de código por pares de caráter estático nesse caso. O segundo observa o comportamento durante a execução e compara resultados, caracterizando teste dinâmico. Não foram fornecidos objetivo de carga, desempenho ou aceitação nem condições que permitam atribuir esses subtipos ao segundo trabalho.",
+      "fontes": [
+        {
+          "titulo": "Google Engineering Practices — What to look for in a code review",
+          "url": "https://google.github.io/eng-practices/review/reviewer/looking-for.html",
+          "localizador": "Seções Design, Functionality e Tests: leitura de código, comparação do comportamento pretendido, revisão e testes como atividades complementares. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Google Engineering Practices — How to write code review comments",
+          "url": "https://google.github.io/eng-practices/review/reviewer/comments.html",
+          "localizador": "Seções Explain Why e Giving Guidance: fundamentação dos comentários e responsabilidade do autor por corrigir a alteração. O caso declara expressamente ausência de execução em I. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "ISTQB — Certified Tester Foundation Level Syllabus, versão 4.0.1, 15/09/2024",
+          "url": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+          "localizador": "Seção 1.1, página 15: teste dinâmico envolve execução, teste estático não; revisões estão incluídas no teste estático. A referência apoia a distinção terminológica, sem impor certificação ao elaborador ou ao candidato. Consulta efetiva em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — revisão de código (code review). Delimitação do conteúdo."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação, A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, questão 33, página 8. Cenário com duas descrições e pedido de identificação correta e respectiva; alternativas comparáveis como pares de termos. Consulta em 2026-11-30; apenas estilo."
+        }
+      ],
+      "autor": "/root/s4_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.",
+        "Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.",
+        "Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.",
+        "Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Cenário com duas descrições e pedido de identificação correta e respectiva; alternativas comparáveis como pares de termos.",
+          "limites": "Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal."
+        }
+      ]
+    }
+  ]
+}

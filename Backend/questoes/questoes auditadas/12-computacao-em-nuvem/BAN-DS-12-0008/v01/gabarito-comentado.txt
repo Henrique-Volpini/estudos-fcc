@@ -1,0 +1,34 @@
+ID: BAN-DS-12-0008
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+I apresenta acesso nativo por objetos identificados e metadados. II apresenta um sistema de arquivos compartilhado por NFS. III apresenta blocos de um volume, sobre os quais o sistema operacional pode criar seu sistema de arquivos. O tipo do conteúdo, como documento, não determina sozinho a categoria; a interface de armazenamento descrita é o critério. A exclusão de gateways evita confundir modelos com interfaces adaptadas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte I e II; operações por objeto não são a hierarquia NFS descrita em II.
+B) Não atende: troca II e III; o compartilhamento NFS é de arquivos e o volume apresentado ao sistema operacional é de blocos.
+C) Não atende: classifica como blocos o acesso por identificador de objeto e como objetos o volume de III.
+D) Atende: associa corretamente a API de objetos, o compartilhamento de arquivos e o volume em blocos.
+E) Não atende: I não oferece a montagem de arquivos e II não apresenta um disco bruto ao sistema operacional.
+
+FONTES TÉCNICAS CONSULTADAS
+- AWS Decision Guides — Choosing an AWS storage service | https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-storage-service.html | Seções How storage categories overlap e Definitions: modelos de acesso de objetos, arquivos e blocos. O cenário exclui gateways/camadas de adaptação; não se afirma exclusividade absoluta de uma interface em todos os produtos. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo.
+- Aplicação nesta questão autoral: Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Serviços gerenciados: modelos de acesso de objetos, arquivos e blocos.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

@@ -1,0 +1,17 @@
+ID: BAN-DS-06-0016
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Resiliência: quantidade de tentativas dentro do orçamento de tempo total
+
+ENUNCIADO
+Um endpoint possui orçamento total de 1200 ms. Sua política de planejamento reserva 400 ms para uma chamada posterior ao serviço Y e 50 ms para processamento local. O tempo restante pode ser usado nas tentativas sequenciais de chamada ao serviço X e nos intervalos entre elas.
+
+Para conferir o orçamento no pior caso, a política contabiliza 250 ms para cada tentativa de X e 100 ms de espera entre tentativas consecutivas. Não há espera antes da primeira nem depois da última. As chamadas não ocorrem em paralelo e não existem outros custos de tempo. A configuração precisa respeitar o orçamento mesmo contabilizando integralmente cada parcela prevista.
+
+O maior número total de tentativas de X, incluindo a primeira, que pode ser configurado é
+
+A) 1.
+B) 3.
+C) 4.
+D) 5.
+E) 2.

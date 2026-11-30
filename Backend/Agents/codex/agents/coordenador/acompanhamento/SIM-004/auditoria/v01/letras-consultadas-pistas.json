@@ -1,0 +1,352 @@
+[
+  {
+    "id": "BAN-DS-01-0013",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-01-0014",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-01-0015",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-01-0016",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-02-0010",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-02-0011",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-02-0012",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0012/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0022",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0023",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0024",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0025",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0026",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0027",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-03-0028",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-04-0019",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0019/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-04-0020",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0020/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-04-0021",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0021/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-04-0022",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0022/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-04-0023",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0023/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-04-0024",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0024/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-05-0016",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0016/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-05-0017",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0017/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-05-0018",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0018/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-05-0019",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0019/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-05-0020",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0020/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-06-0013",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0013/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-06-0014",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0014/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-06-0015",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0015/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-06-0016",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0016/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-07-0010",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0010/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-07-0011",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0011/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-07-0012",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0012/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-08-0007",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0007/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-08-0008",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0008/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-09-0010",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0010/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-09-0011",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0011/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-09-0012",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0012/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-10-0007",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0007/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-10-0008",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0008/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-11-0013",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0013/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-11-0014",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0014/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-11-0015",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0015/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-11-0016",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0016/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-12-0007",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0007/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-12-0008",
+    "versao": "v01",
+    "gabaritoProposto": "D",
+    "arquivo": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0008/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-13-0004",
+    "versao": "v01",
+    "gabaritoProposto": "B",
+    "arquivo": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0004/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-14-0004",
+    "versao": "v01",
+    "gabaritoProposto": "A",
+    "arquivo": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0004/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-15-0004",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0004/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-16-0007",
+    "versao": "v01",
+    "gabaritoProposto": "C",
+    "arquivo": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0007/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  },
+  {
+    "id": "BAN-DS-16-0008",
+    "versao": "v01",
+    "gabaritoProposto": "E",
+    "arquivo": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0008/v01/gabarito-comentado.txt",
+    "hashConferido": true
+  }
+]

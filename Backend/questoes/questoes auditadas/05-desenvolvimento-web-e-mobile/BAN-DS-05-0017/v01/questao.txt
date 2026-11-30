@@ -1,0 +1,30 @@
+ID: BAN-DS-05-0017
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: React: ordem de setup e cleanup de useEffect com dependência
+
+ENUNCIADO
+Um componente React utiliza:
+
+import { useEffect } from 'react';
+
+const eventos = [];
+function registrar(texto) { eventos.push(texto); }
+
+function Painel({ canal }) {
+  useEffect(() => {
+    registrar('abrir ' + canal);
+    return () => registrar('fechar ' + canal);
+  }, [canal]);
+  return null;
+}
+
+Considere execução em produção, sem StrictMode, remontagens ou outras chamadas a registrar. O componente é montado com canal = 'A', sofre um novo commit ainda com 'A', depois um commit com 'B' e, por fim, é desmontado. Cada etapa só ocorre após a conclusão dos efeitos da anterior.
+
+A sequência completa armazenada em eventos é
+
+A) abrir A → abrir A → abrir B → fechar B.
+B) abrir A → fechar B → abrir B → fechar B.
+C) abrir A → abrir B → fechar A → fechar B.
+D) abrir A → fechar A → abrir A → fechar A → abrir B → fechar B.
+E) abrir A → fechar A → abrir B → fechar B.

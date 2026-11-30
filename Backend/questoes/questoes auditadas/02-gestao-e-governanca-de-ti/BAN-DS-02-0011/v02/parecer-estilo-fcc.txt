@@ -1,0 +1,52 @@
+Simulado: SIM-004
+Questão: BAN-DS-02-0011
+Versão examinada: v02
+Responsável: /root/s4_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum nesta versão; parecer da v01 preservado em Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/parecer-estilo-fcc.txt.
+Escopo: conformidade editorial no perfil ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/controle.txt — identificação, versão atual e caminhos.
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v02/questao.txt — texto público v02 integral, relido antes das referências.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/v02/publico-revisadas.json — primeira releitura desta versão.
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v02/gabarito-comentado.txt — referências de estilo e conferência da alteração de localizador após a primeira releitura.
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v01/parecer-estilo-fcc.txt — critérios e decisão anteriores, como histórico e não como aprovação automática da nova versão.
+- Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v02/resposta-a-revisao.txt — resposta ao pedidoM01 da coordenação.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/pedido-revisao-localizadores.txt.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt — exemplos identificados abaixo, efetivamente relidos.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json — identidade e origem da cópia.
+- Regras gerais de auditoria, modelo de parecer e perfil ESTILO_FCC em Backend/Agents/codex/agents/.
+
+PRIMEIRA LEITURA SEM GABARITO
+Releitura v02: dois conjuntos de atividades e resposta em pares de grupos de fases, com ordem explicitada. Vocabulário e forma de apresentação permanecem uniformes.
+Registro: auditoria/v02/primeiras-observacoes-estilo.json, entrada BAN-DS-02-0011, antes dos novos comentários e referências. O auditor já conhecia v01; a ordem de trabalho foi observada para a nova versão sem afirmar eliminação desse conhecimento anterior.
+
+CRITÉRIOS EXAMINADOS NA V02
+- Ordem de leitura: atendida; releitura pública registrada antes das novas referências.
+- Identidade, origem e acesso ao exemplo FCC: atendidos. O caminho corrigido é um arquivo regular e seu SHA256 confere com o identificado na resposta à revisão. A14, Tipo001, órgão, cargo e páginas foram conferidos no material.
+- Comando, cenário e estrutura: atendidos. Dois conjuntos de atividades e cinco pares de grupos têm associação expressa por respectivamente. A33 sustenta a estrutura de identificação ordenada; o vocabulário de ADM é estável e os elementos de cada alternativa são comparáveis.
+- Vocabulário: atendido; os termos e identificadores do cenário continuam uniformes na narrativa e nas alternativas, sem introdução editorial desconexa.
+- Alternativas: atendidas; cinco opções comparáveis, com notação e classe de resposta coerentes com o comando conforme a releitura individual.
+- Formato de código, sequências e enumerações quando aplicável: atendido; blocos e dados necessários continuam identificados e íntegros. Não se impõe formato único nem comprimento fixo.
+- Coerência da aplicação e autoria: atendidas; referências sustentam os traços descritos, sem simples reprodução de seus dados, assuntos ou textos.
+- Limites e competência específica: reconhecidos; nenhuma destas13 é de inglês. Não se infere frequência da banca, dificuldade estatística nem validade técnica do gabarito a partir da comparação editorial.
+- RevisãoM01: respondida e conferida; localizador corrigido e utilizável. A comparação textual confirmou que os componentes públicos e os demais textos permaneceram intactos, o que não dispensou sua releitura e avaliação na nova versão.
+
+ACHADOS
+Nenhum achado impeditivo em ESTILO_FCC na v02.
+
+REFERÊNCIAS DE ESTILO
+- FCC, TRT da 4ª Região, Analista Judiciário — Tecnologia da Informação, 2022, caderno A14, Tipo001, questão 33, página 8: Contexto Swagger com elementos A/B e pedido de identificação respectiva, respondido por cinco pares de anotações. Texto efetivamente relido em Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+Limites: cópia secundária de prova identificada no inventário; o hash confirma a cópia local, não um download direto da FCC. Os exemplos demonstram características editoriais, sem comprovar conteúdo técnico ou incidência.
+
+RESPOSTA À REVISÃO
+M01 foi atendido: removido o espaço indevido em ti-a 14-001.txt. O caminho atual Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt existe e foi usado na releitura dos exemplos. A observação de localização da v01 está resolvida; a decisão desta versão resulta da reavaliação integral do perfil.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva no perfil ESTILO_FCC. A fundamentação técnica continua sob responsabilidade do elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC após reavaliar todos os critérios pertinentes da v02 e conferir as referências corretas. Não houve transferência automática do parecerv01 nem aprovação em nome de outros perfis; não se certifica o gabarito técnico.

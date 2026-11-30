@@ -1,0 +1,19 @@
+ID: BAN-DS-12-0008
+Versão: v01
+Matéria: Computação em nuvem
+Tópico: Serviços gerenciados: modelos de acesso de objetos, arquivos e blocos
+
+ENUNCIADO
+Uma equipe avalia três interfaces nativas de armazenamento gerenciado:
+
+I. Armazena documentos por identificador, com metadados, usando operações de API sobre objetos; não oferece nesse serviço uma montagem de sistema de arquivos.
+II. Compartilha uma hierarquia de diretórios e arquivos entre servidores por NFS.
+III. Apresenta um volume ao sistema operacional de uma máquina virtual, que pode criar nele seu próprio sistema de arquivos.
+
+Não são usados gateways nem camadas que convertam uma interface em outra. Os modelos de I, II e III correspondem, respectivamente, a
+
+A) arquivos, objetos e blocos.
+B) objetos, blocos e arquivos.
+C) blocos, arquivos e objetos.
+D) objetos, arquivos e blocos.
+E) arquivos, blocos e objetos.

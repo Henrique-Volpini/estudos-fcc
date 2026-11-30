@@ -1,0 +1,15 @@
+ID: BAN-DS-13-0004
+Versão: v01
+Matéria: Git, Kubernetes, Rancher, deploy e CI/CD
+Tópico: Kubernetes Deployment: excesso de réplicas e disponibilidade durante rollout
+
+ENUNCIADO
+Um Deployment Kubernetes apps/v1 possui replicas: 4 e estratégia RollingUpdate com maxSurge: 1 e maxUnavailable: 0, ambos inteiros. Inicialmente há quatro Pods antigos disponíveis. O controlador cria um Pod da nova revisão, que permanece indisponível por uma falha de inicialização. Não há autoscaling, falhas nos Pods antigos ou outras alterações. No instante analisado, nenhum Pod está em terminação.
+
+Para continuar o rollout respeitando esses limites, enquanto o novo Pod não ficar disponível, o controlador deve
+
+A) remover um Pod antigo e criar outro novo, permitindo que a disponibilidade caia de quatro para três.
+B) manter os quatro Pods antigos disponíveis e aguardar, sem criar um sexto Pod para esse Deployment.
+C) criar mais um Pod novo imediatamente, mantendo os quatro antigos e elevando o total para seis.
+D) remover os quatro Pods antigos e aguardar que o novo inicialize, aplicando a estratégia RollingUpdate.
+E) reduzir replicas automaticamente para três, passando a calcular maxUnavailable sobre o novo valor.

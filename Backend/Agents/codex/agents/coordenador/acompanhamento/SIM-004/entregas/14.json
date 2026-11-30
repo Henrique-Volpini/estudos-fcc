@@ -1,0 +1,68 @@
+{
+  "elaborador": "14",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-14-0004",
+      "numero": 47,
+      "materia": "Levantamento de requisitos, testes, integração e documentação técnica",
+      "topico": "Projeto de testes: fronteiras entre partições válidas e inválidas",
+      "versao": "v01",
+      "enunciado": "Um campo de cadastro aceita apenas idades inteiras de 18 a 65, inclusive. Neste exercício, consideram-se três partições ordenadas: valores menores que 18, valores de 18 a 65 e valores maiores que 65. O foco são somente as duas fronteiras entre a partição válida e as inválidas; validações de tipo ou limites físicos de armazenamento estão fora do recorte.\n\nPela análise de valor de fronteira de dois valores, deve-se testar cada limite da partição válida e o inteiro imediatamente vizinho na partição inválida correspondente. O conjunto mínimo que cobre essas duas fronteiras é",
+      "alternativas": {
+        "A": "{17, 18, 65, 66}.",
+        "B": "{18, 19, 64, 65}.",
+        "C": "{17, 19, 64, 66}.",
+        "D": "{0, 18, 65, 120}.",
+        "E": "{16, 17, 66, 67}."
+      },
+      "gabarito": "A",
+      "resolucao": "As duas fronteiras de aceitação são 17/18 e 65/66. No limite inferior, 18 é aceito e 17 é o vizinho rejeitado; no superior, 65 é aceito e 66 é o vizinho rejeitado. Os quatro valores atendem ao recorte explicitado. Testar um representante distante de cada partição pode cobrir classes de equivalência, mas não substitui os vizinhos necessários à cobertura de fronteira pedida.",
+      "justificativas": {
+        "A": "Atende: contém os limites válidos 18 e 65 e seus vizinhos inválidos 17 e 66.",
+        "B": "Não atende: contém apenas valores válidos; 19 e 64 não exercitam as partições inválidas adjacentes.",
+        "C": "Não atende: omite os limites válidos 18 e 65, substituindo-os por 19 e 64.",
+        "D": "Não atende:0 e 120 podem representar partições inválidas, mas não são seus vizinhos imediatos nas fronteiras dadas.",
+        "E": "Não atende: contém apenas valores inválidos e não verifica o lado válido de nenhuma das duas fronteiras."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "ISTQB — Certified Tester Foundation Level Syllabus v4.0.1",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+          "localizador": "Seções 4.2.1 e 4.2.2, páginas 39–40: partições de equivalência e análise de fronteira de 2 valores, considerando fronteira e vizinho da partição adjacente. Referência técnica de projeto de testes, sem apresentá-la como norma obrigatória do edital. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Levantamento de requisitos, testes, integração e documentação técnica. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico Projeto de testes: fronteiras entre partições válidas e inválidas.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

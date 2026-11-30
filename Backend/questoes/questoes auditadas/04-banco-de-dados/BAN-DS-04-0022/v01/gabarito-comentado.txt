@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0022
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+Um CHECK é satisfeito quando sua expressão é verdadeira ou desconhecida por resultar em NULL; ele só rejeita a linha quando a expressão é falsa. Por isso, CHECK (quantidade > 0) não exclui, sozinho, quantidade nula. Já minimo tem duas exigências cumulativas: não ser nulo e ser maior ou igual a zero. A única linha proposta que satisfaz ambas as colunas e a chave primária é (1, NULL, 0). As alternativas são independentes, portanto não ocorre colisão de chave por todas utilizarem id = 1.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: quantidade = 0 torna quantidade > 0 falsa e viola seu CHECK.
+B) Não atende: minimo = NULL viola NOT NULL, mesmo que um CHECK isolado não rejeitasse o resultado desconhecido.
+C) Atende: quantidade = NULL não torna seu CHECK falso; minimo = 0 atende a NOT NULL e a minimo >= 0.
+D) Não atende: a ausência de quantidade não impede essa inserção, mas minimo = -1 torna minimo >= 0 falso.
+E) Não atende: quantidade = -1 torna quantidade > 0 falsa; minimo válido não compensa essa violação.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Constraints | https://www.postgresql.org/docs/15/ddl-constraints.html | Seções 5.4.1 e 5.4.2: CHECK com true ou null, restrição NOT NULL e combinação de restrições. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: PostgreSQL versões 14 e 15; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Dados ou fragmento técnico fornecidos no enunciado, seguidos de cinco representações alternativas do resultado solicitado. A questão autoral oferece os próprios dados e condições e pede a representação da execução ou transformação, preservando cinco saídas comparáveis.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 43, página 10, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

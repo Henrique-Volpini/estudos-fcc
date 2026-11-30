@@ -1,0 +1,34 @@
+ID: BAN-DS-01-0013
+Versão: v02
+Gabarito proposto: D
+O que o comando pede: Identificar conjuntamente o estado da atividade e a produção do fluxo de borda nos dois modelos.
+
+RESOLUÇÃO
+O temporizador de borda com cancelActivity=true é interruptivo: seu disparo termina a atividade à qual está anexado e produz o fluxo de tratamento. Com cancelActivity=false, a atividade permanece ativa e o fluxo de tratamento é produzido em paralelo. Logo, somente a conferência do modelo 1 é interrompida, mas Enviar aviso pode ser iniciada a partir da borda em ambas as execuções. Isso não significa que a atividade principal do modelo 2 já tenha terminado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o temporizador não interruptivo do modelo 2 não cancela a conferência e também produz seu fluxo de borda.
+B) Não atende: cancelActivity=true interrompe a conferência do modelo 1; somente no modelo 2 ela continua ativa.
+C) Não atende: a descrição das conferências está adequada, mas o evento não interruptivo também gera o fluxo para Enviar aviso.
+D) Atende: associa true à interrupção, false à continuação da atividade e reconhece o fluxo de borda em ambos os casos.
+E) Não atende: inverte o efeito de cancelActivity sobre a atividade de conferência.
+
+FONTES TÉCNICAS CONSULTADAS
+- OMG — Business Process Model and Notation, versão 2.0.2, formal/2013-12-09 | https://www.omg.org/spec/BPMN/2.0.2/PDF | Handling Events attached to an Activity, página impressa 276, página 306 do PDF: distinção entre borda interruptiva e não interruptiva e geração de fluxo; tabela 10.91, atributo cancelActivity. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — BPMN; Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Contexto técnico delimitado seguido de cinco afirmações sobre o comportamento de um mecanismo; aqui são comparados dois modelos com condições explícitas.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

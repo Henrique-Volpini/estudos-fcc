@@ -1,0 +1,29 @@
+ID: BAN-DS-04-0020
+Versão: v01
+Matéria: Banco de Dados
+Tópico: SQL: cardinalidade de UNION e UNION ALL com repetições
+
+ENUNCIADO
+No PostgreSQL 15, as tabelas origem_a(codigo integer) e origem_b(codigo integer) contêm, respectivamente, os valores 1, 1, 3 e os valores 1, 2, 2, 3, sem outras linhas nem valores nulos. Duas consultas são executadas separadamente:
+
+-- Consulta I
+SELECT COUNT(*) FROM (
+  SELECT codigo FROM origem_a
+  UNION
+  SELECT codigo FROM origem_b
+) AS u;
+
+-- Consulta II
+SELECT COUNT(*) FROM (
+  SELECT codigo FROM origem_a
+  UNION ALL
+  SELECT codigo FROM origem_b
+) AS u;
+
+Os resultados das consultas I e II são, respectivamente,
+
+A) 3 e 7.
+B) 5 e 7.
+C) 3 e 3.
+D) 7 e 7.
+E) 7 e 3.

@@ -1,0 +1,68 @@
+{
+  "elaborador": "13",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-13-0004",
+      "numero": 46,
+      "materia": "Git, Kubernetes, Rancher, deploy e CI/CD",
+      "topico": "Kubernetes Deployment: excesso de réplicas e disponibilidade durante rollout",
+      "versao": "v01",
+      "enunciado": "Um Deployment Kubernetes apps/v1 possui replicas: 4 e estratégia RollingUpdate com maxSurge: 1 e maxUnavailable: 0, ambos inteiros. Inicialmente há quatro Pods antigos disponíveis. O controlador cria um Pod da nova revisão, que permanece indisponível por uma falha de inicialização. Não há autoscaling, falhas nos Pods antigos ou outras alterações. No instante analisado, nenhum Pod está em terminação.\n\nPara continuar o rollout respeitando esses limites, enquanto o novo Pod não ficar disponível, o controlador deve",
+      "alternativas": {
+        "A": "remover um Pod antigo e criar outro novo, permitindo que a disponibilidade caia de quatro para três.",
+        "B": "manter os quatro Pods antigos disponíveis e aguardar, sem criar um sexto Pod para esse Deployment.",
+        "C": "criar mais um Pod novo imediatamente, mantendo os quatro antigos e elevando o total para seis.",
+        "D": "remover os quatro Pods antigos e aguardar que o novo inicialize, aplicando a estratégia RollingUpdate.",
+        "E": "reduzir replicas automaticamente para três, passando a calcular maxUnavailable sobre o novo valor."
+      },
+      "gabarito": "B",
+      "resolucao": "maxSurge: 1 permite até uma réplica acima das quatro desejadas, totalizando cinco Pods não terminantes no instante delimitado. maxUnavailable: 0 exige preservar quatro disponíveis durante a substituição. Com o único Pod novo ainda indisponível, remover um antigo deixaria apenas três disponíveis; criar outro excederia o surge. Sem disponibilidade da nova revisão, o rollout não avança por essas ações. O controlador não altera automaticamente replicas para contornar a configuração.",
+      "justificativas": {
+        "A": "Não atende: remover um antigo nesse instante reduziria a disponibilidade a três, abaixo do limite de quatro.",
+        "B": "Atende: mantém quatro disponíveis e respeita o total de cinco, aguardando a disponibilidade necessária para progredir.",
+        "C": "Não atende: seis Pods não terminantes seriam dois acima das quatro réplicas desejadas, excedendo maxSurge: 1.",
+        "D": "Não atende: esse desligamento reduziria a disponibilidade a zero e se aproximaria de Recreate, contrariando os limites dados.",
+        "E": "Não atende: não há autoscaling ou pedido de escala; o controlador não reduz a especificação desejada para contornar o rollout."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "difícil",
+      "fontes": [
+        {
+          "titulo": "Kubernetes Documentation — Deployments",
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "localizador": "Seções Rolling Update Deployment, Max Unavailable, Max Surge e nota sobre Pods em terminação: controle de réplicas disponíveis e excesso durante o rollout; limites inteiros explicitados no cenário. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Git, Kubernetes, Rancher, deploy e CI/CD. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico Kubernetes Deployment: excesso de réplicas e disponibilidade durante rollout.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

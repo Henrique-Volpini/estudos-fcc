@@ -1,0 +1,34 @@
+ID: BAN-DS-16-0008
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: Identificar agentes de duas ações e distinguir o remetente dos destinatários em construções passivas contextualizadas.
+
+RESOLUÇÃO
+Na primeira frase, was reviewed by the operations team atribui a revisão do relatório à equipe de operações. Na segunda, was then sent ... by the release manager atribui o envio do checklist ao gerente de liberação; os desenvolvedores são os destinatários, indicados por to the developers. A última frase informa a ação posterior dos desenvolvedores, que usam o checklist e não alteram o relatório. A ordem pedida é equipe de operações e gerente de liberação.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: troca os agentes das duas ações; o gerente envia o checklist e a equipe de operações revisa o relatório.
+B) Não atende: os desenvolvedores usam o checklist e não são os revisores do relatório; a equipe de operações não é identificada como remetente do checklist.
+C) Não atende: identifica adequadamente o primeiro agente, mas transforma os destinatários do checklist em seus remetentes.
+D) Não atende: o gerente de liberação é o remetente, mas a revisão do relatório pertence à equipe de operações, não aos desenvolvedores.
+E) Atende: preserva os dois agentes introduzidos por by nas construções passivas e os apresenta na ordem solicitada.
+
+FONTES TÉCNICAS CONSULTADAS
+- British Council LearnEnglish — Passives | https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives | Seções Grammar explanation e How we make the passive: foco no objeto da ação, construção com be+particípio e agente introduzido por by. Somente a explicação institucional foi usada; comentários de leitores não fundamentam a questão. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 7ª Região; Analista Judiciário — Tecnologia da Informação; 2009.
+- Caderno, questão e página: tipo não obtido na consulta; Q128174, identificador do acervo; número original não obtido; paginação original não obtida.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado também conferido visualmente em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.
+- Característica observada e aplicação nesta questão autoral: Compreensão de informação expressa em texto técnico em inglês e cinco alternativas em português; aplicado à atribuição dos agentes de ações relatadas em voz passiva, sem copiar a passagem de imprensa.
+- Limites da referência: Acervo secundário consultado diretamente, com identificação da FCC/órgão/cargo/ano; não foi obtido o caderno original. A comparação é de compreensão de inglês em contexto, sem reproduzir a passagem de imprensa nem suas alternativas.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

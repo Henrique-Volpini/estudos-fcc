@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0013
+Versão: v02
+Matéria: Processo de desenvolvimento de software
+Tópico: BPMN: temporizador de borda interruptivo e não interruptivo
+
+ENUNCIADO
+Uma atividade de conferência é representada em dois modelos BPMN 2.0.2 independentes. Em cada modelo, há um temporizador de borda de ocorrência única, ligado a um fluxo que inicia a tarefa Enviar aviso. No modelo 1, cancelActivity é true; no modelo 2, é false.
+
+Considere que, em cada execução, o temporizador dispara enquanto a atividade de conferência ainda está em andamento. Não há outros eventos, cancelamentos nem repetição do temporizador. Imediatamente após esse disparo,
+
+A) a conferência é interrompida nos dois modelos, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.
+B) a conferência continua ativa nos dois modelos, e o fluxo de Enviar aviso é iniciado nos dois modelos.
+C) a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado apenas no modelo 1.
+D) a conferência é interrompida no modelo 1 e continua ativa no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos.
+E) a conferência continua ativa no modelo 1 e é interrompida no modelo 2, e o fluxo de Enviar aviso é iniciado nos dois modelos.

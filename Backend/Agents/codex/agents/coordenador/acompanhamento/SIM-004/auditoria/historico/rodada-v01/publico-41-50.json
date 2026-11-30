@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-11-0014",
+    "numero": 41,
+    "versao": "v01",
+    "enunciado": "Um aplicativo nativo é um cliente público OAuth 2.0 e utiliza Authorization Code com PKCE e o método S256. O servidor já associa o code_challenge ao código de autorização emitido. Um atacante obtém somente esse código, sem conhecer o segredo aleatório criado pelo aplicativo para essa autorização. O servidor implementa corretamente a RFC 7636.\n\nPara verificar o vínculo PKCE antes de emitir tokens na troca do código, o servidor deve",
+    "alternativas": {
+      "A": "receber code_verifier no token endpoint, aplicar a transformação S256 e comparar o resultado ao code_challenge associado ao código.",
+      "B": "receber novamente code_challenge no token endpoint e comparar esse valor público diretamente ao code_challenge associado ao código.",
+      "C": "receber um client_secret comum a todas as instalações do aplicativo e usar somente essa igualdade como verificação do vínculo PKCE.",
+      "D": "receber code_verifier no token endpoint e compará-lo diretamente, sem transformação, ao code_challenge produzido com S256.",
+      "E": "receber code_verifier na requisição de autorização e recuperá-lo do próprio código, dispensando sua apresentação no token endpoint."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0015",
+    "numero": 42,
+    "versao": "v01",
+    "enunciado": "Uma aplicação precisa enviar um arquivo extenso a um destinatário cuja chave pública foi obtida por meio autenticado. O destinatário mantém a chave privada correspondente em segredo. O projeto prevê um mecanismo híbrido adequado, que combina cifragem simétrica autenticada do conteúdo e encapsulamento de uma chave de conteúdo. O objetivo analisado é a confidencialidade para o destinatário, sem exigir aqui autenticação da identidade do remetente.\n\nA sequência compatível com esse projeto é",
+    "alternativas": {
+      "A": "cifrar o arquivo com uma chave simétrica nova e enviar essa chave em claro ao lado do arquivo cifrado.",
+      "B": "cifrar o arquivo com uma chave simétrica nova, encapsular essa chave para a chave pública do destinatário e recuperá-la com a privada correspondente.",
+      "C": "cifrar o arquivo com a chave pública do destinatário e usar essa mesma chave pública para a recuperação do conteúdo.",
+      "D": "cifrar o arquivo com uma chave simétrica obtida apenas pelo hash da chave pública, usando esse dado público como segredo.",
+      "E": "cifrar o arquivo com uma chave simétrica nova e proteger essa chave somente com a chave privada do remetente, para recuperação pública."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0016",
+    "numero": 43,
+    "versao": "v01",
+    "enunciado": "Um SOC investiga acesso suspeito a uma estação e precisa relacionar eventos de autenticação, firewall e endpoint. A organização dispõe de SIEM com conectores para essas fontes e de EDR gerenciado instalado na estação. As soluções oferecem as funcionalidades pertinentes de suas classes, com suporte e permissões adequados para a investigação e a resposta. A política autoriza isolar a estação da rede após a decisão da equipe.\n\nPara correlacionar as três fontes e efetuar o isolamento pelo mecanismo de resposta do endpoint, a associação adequada entre atividades e recursos é",
+    "alternativas": {
+      "A": "correlacionar as três fontes somente no agente EDR e usar o armazenamento de logs do SIEM como mecanismo local de isolamento.",
+      "B": "correlacionar as três fontes no SIEM e usar o índice de pesquisa do SIEM como mecanismo local de isolamento, sem acionar o EDR.",
+      "C": "correlacionar as três fontes somente no firewall e usar o SIEM como substituto do agente de resposta instalado na estação.",
+      "D": "correlacionar as três fontes no EDR e usar a classificação do incidente no SOC como operação técnica de isolamento da interface.",
+      "E": "correlacionar as três fontes no SIEM e acionar a capacidade de isolamento do EDR conforme a decisão e as permissões do SOC."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0007",
+    "numero": 44,
+    "versao": "v01",
+    "enunciado": "Para um serviço em nuvem, a organização definiu RPO de no máximo 15 minutos e RTO de no máximo 40 minutos. Uma interrupção começou às 10h00. A única recuperação possível preservou todas as transações confirmadas até 9h50; as posteriores a 9h50 e anteriores à interrupção não foram recuperadas. O serviço voltou integralmente às 10h45. Os relógios estão sincronizados e não há outras parcelas de indisponibilidade ou de perda a considerar.\n\nComparando as medidas observadas com os objetivos, a conclusão é",
+    "alternativas": {
+      "A": "janela de perda de 15 minutos e restauração em 40 minutos; os dois objetivos foram atingidos.",
+      "B": "janela de perda de 45 minutos e restauração em 10 minutos; somente o RTO foi atingido.",
+      "C": "janela de perda de 10 minutos e restauração em 45 minutos; somente o RPO foi atingido.",
+      "D": "janela de perda de 55 minutos e restauração em 45 minutos; nenhum dos dois objetivos foi atingido.",
+      "E": "janela de perda de 10 minutos e restauração em 55 minutos; os dois objetivos foram atingidos."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0008",
+    "numero": 45,
+    "versao": "v01",
+    "enunciado": "Uma equipe avalia três interfaces nativas de armazenamento gerenciado:\n\nI. Armazena documentos por identificador, com metadados, usando operações de API sobre objetos; não oferece nesse serviço uma montagem de sistema de arquivos.\nII. Compartilha uma hierarquia de diretórios e arquivos entre servidores por NFS.\nIII. Apresenta um volume ao sistema operacional de uma máquina virtual, que pode criar nele seu próprio sistema de arquivos.\n\nNão são usados gateways nem camadas que convertam uma interface em outra. Os modelos de I, II e III correspondem, respectivamente, a",
+    "alternativas": {
+      "A": "arquivos, objetos e blocos.",
+      "B": "objetos, blocos e arquivos.",
+      "C": "blocos, arquivos e objetos.",
+      "D": "objetos, arquivos e blocos.",
+      "E": "arquivos, blocos e objetos."
+    }
+  },
+  {
+    "id": "BAN-DS-13-0004",
+    "numero": 46,
+    "versao": "v01",
+    "enunciado": "Um Deployment Kubernetes apps/v1 possui replicas: 4 e estratégia RollingUpdate com maxSurge: 1 e maxUnavailable: 0, ambos inteiros. Inicialmente há quatro Pods antigos disponíveis. O controlador cria um Pod da nova revisão, que permanece indisponível por uma falha de inicialização. Não há autoscaling, falhas nos Pods antigos ou outras alterações. No instante analisado, nenhum Pod está em terminação.\n\nPara continuar o rollout respeitando esses limites, enquanto o novo Pod não ficar disponível, o controlador deve",
+    "alternativas": {
+      "A": "remover um Pod antigo e criar outro novo, permitindo que a disponibilidade caia de quatro para três.",
+      "B": "manter os quatro Pods antigos disponíveis e aguardar, sem criar um sexto Pod para esse Deployment.",
+      "C": "criar mais um Pod novo imediatamente, mantendo os quatro antigos e elevando o total para seis.",
+      "D": "remover os quatro Pods antigos e aguardar que o novo inicialize, aplicando a estratégia RollingUpdate.",
+      "E": "reduzir replicas automaticamente para três, passando a calcular maxUnavailable sobre o novo valor."
+    }
+  },
+  {
+    "id": "BAN-DS-14-0004",
+    "numero": 47,
+    "versao": "v01",
+    "enunciado": "Um campo de cadastro aceita apenas idades inteiras de 18 a 65, inclusive. Neste exercício, consideram-se três partições ordenadas: valores menores que 18, valores de 18 a 65 e valores maiores que 65. O foco são somente as duas fronteiras entre a partição válida e as inválidas; validações de tipo ou limites físicos de armazenamento estão fora do recorte.\n\nPela análise de valor de fronteira de dois valores, deve-se testar cada limite da partição válida e o inteiro imediatamente vizinho na partição inválida correspondente. O conjunto mínimo que cobre essas duas fronteiras é",
+    "alternativas": {
+      "A": "{17, 18, 65, 66}.",
+      "B": "{18, 19, 64, 65}.",
+      "C": "{17, 19, 64, 66}.",
+      "D": "{0, 18, 65, 120}.",
+      "E": "{16, 17, 66, 67}."
+    }
+  },
+  {
+    "id": "BAN-DS-15-0004",
+    "numero": 48,
+    "versao": "v01",
+    "enunciado": "Uma avaliação de qualidade de um cadastro registra quatro achados independentes:\n\nI. Campos obrigatórios de contato estão vazios em parte dos registros.\nII. Há duas linhas que representam a mesma entidade, quando se exige uma linha por entidade.\nIII. Há códigos preenchidos fora do formato e da faixa permitidos pelo domínio.\nIV. Há um endereço preenchido no formato permitido, mas diferente do endereço real confirmado na fonte de referência.\n\nAs dimensões diretamente comprometidas em I, II, III e IV são, respectivamente,",
+    "alternativas": {
+      "A": "acurácia, unicidade, validade e completude.",
+      "B": "completude, validade, unicidade e acurácia.",
+      "C": "validade, unicidade, completude e acurácia.",
+      "D": "completude, unicidade, acurácia e validade.",
+      "E": "completude, unicidade, validade e acurácia."
+    }
+  },
+  {
+    "id": "BAN-DS-16-0007",
+    "numero": 49,
+    "versao": "v01",
+    "enunciado": "Considere o texto autoral abaixo.\n\nThe recovery exercise restored all account files from the previous night's backup. Although no files were missing, the support team could not reopen the service immediately: several files had been restored under outdated names. Staff had to match those names to the current catalogue before users could locate their records. The team therefore added a naming check to the next exercise.\n\nNo texto, a construção iniciada por Although estabelece contraste entre",
+    "alternativas": {
+      "A": "a existência de nomes antigos e a decisão de conferir os nomes no próximo exercício.",
+      "B": "a necessidade de consultar o catálogo e a possibilidade de localizar os registros depois dessa consulta.",
+      "C": "a recuperação de todos os arquivos e a impossibilidade de reabrir imediatamente o serviço.",
+      "D": "a realização de um exercício e a decisão de realizar outro exercício posteriormente.",
+      "E": "o uso do backup da noite anterior e a recuperação dos arquivos armazenados nesse backup."
+    }
+  },
+  {
+    "id": "BAN-DS-16-0008",
+    "numero": 50,
+    "versao": "v01",
+    "enunciado": "Considere o texto autoral abaixo.\n\nThe configuration report was reviewed by the operations team before the update. A revised checklist was then sent to the developers by the release manager. The developers used the checklist to prepare a trial deployment, but they did not change the report.\n\nSegundo o texto, quem revisou o relatório e quem enviou o checklist aos desenvolvedores foram, respectivamente,",
+    "alternativas": {
+      "A": "o gerente de liberação e a equipe de operações.",
+      "B": "os desenvolvedores e a equipe de operações.",
+      "C": "a equipe de operações e os desenvolvedores.",
+      "D": "os desenvolvedores e o gerente de liberação.",
+      "E": "a equipe de operações e o gerente de liberação."
+    }
+  }
+]

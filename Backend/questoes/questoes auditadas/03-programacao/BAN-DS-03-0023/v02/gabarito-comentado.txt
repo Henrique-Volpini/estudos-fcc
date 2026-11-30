@@ -1,0 +1,35 @@
+ID: BAN-DS-03-0023
+Versão: v02
+Gabarito proposto: D
+O que o comando pede: Determinar tamanho e resultado de busca em HashSet com equals/hashCode coerentes e campos imutáveis.
+
+RESOLUÇÃO
+As duas instâncias construídas com numero=4 são iguais segundo equals e retornam o mesmo hashCode. A segunda inserção não cria outra entrada no HashSet. A instância com numero=9 é distinta e adiciona a segunda entrada. O novo objeto criado na consulta contains também é igual à chave 4 já presente. Como numero é final e não sofre alteração, a coleção permanece consistente com esses valores. O resultado é 2:true; não é necessário supor qualquer ordem de iteração do conjunto.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: supõe que as três construções de objetos produzam três entradas e que contains dependa da identidade da referência, ignorando equals.
+B) Não atende: contains realmente encontra uma chave igual a 4, mas o conjunto elimina a duplicidade lógica das duas primeiras inserções e tem tamanho 2.
+C) Não atende: o tamanho 2 está adequado, mas uma nova instância pode ser encontrada quando é igual, por equals, à instância já armazenada.
+D) Atende: há duas chaves logicamente distintas e a consulta por uma instância igual à chave 4 retorna true.
+E) Não atende: numero=9 não é igual a numero=4; o conjunto conserva duas classes de igualdade, e não apenas uma.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle — Java SE 21 API, java.util.HashSet | https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/HashSet.html | Métodos add, contains e size: presença definida pela igualdade dos elementos; uma inserção de elemento já presente não altera o conjunto. Consulta efetiva em 2026-11-30.
+- Oracle — Java SE 21 API, java.lang.Object | https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html | Contratos de equals e hashCode, especialmente igualdade de objetos implicando igualdade dos códigos hash. No exemplo, os dois métodos são sobrescritos de modo coerente. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; definição de classes, interfaces, métodos e atributos; sobrecarga e sobrescrita de métodos; Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Enunciado com material de linguagem completo e cinco representações alternativas de um resultado; a comparação é editorial, sem equiparar a referência XML/JSON à semântica de Java.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Não houve execução do cenário ou do código desta questão; a conferência técnica foi documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

@@ -1,0 +1,15 @@
+ID: BAN-DS-03-0027
+Versão: v01
+Matéria: Programação
+Tópico: BDD: cenário Given/When/Then orientado a comportamento
+
+ENUNCIADO
+Uma equipe descreve, em um cenário BDD com Gherkin, a aplicação de um cupom de 10% a um pedido elegível de R$ 80,00. O Given estabelece o pedido e o cupom; o When descreve a solicitação de cálculo do total pelo cliente.
+
+Para o Then expressar o resultado de negócio esperado desse cenário, a formulação mais adequada é
+
+A) Then existe uma linha com valor 72 na tabela interna desconto_execucao.
+B) Then o método privado calcularCupom foi chamado uma vez pela classe Pedido.
+C) Then a variável temporária total recebeu 72 dentro da implementação do serviço.
+D) Then o sistema informa ao cliente que o total do pedido é R$ 72,00.
+E) Then a instrução UPDATE foi executada na tabela de totais intermediários.

@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0011
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Regressão automatizada: dependências de jobs e bloqueio da publicação
+
+ENUNCIADO
+Em uma pipeline com as regras de dependência de jobs do GitHub Actions, build produz o pacote. Os jobs unitarios e regressao dependem de build e executam em paralelo depois dele. O job publicar depende apenas de build. A política determina que publicar seja executado somente depois do sucesso dos dois jobs de teste.
+
+Não há continue-on-error, condições if personalizadas, cancelamentos nem outros jobs. Deseja-se alterar somente o campo needs de publicar, sem mudar a execução paralela dos testes. A configuração que implementa essa política é
+
+A) needs: [build, regressao]
+B) needs: [unitarios, regressao]
+C) needs: [build]
+D) needs: [unitarios]
+E) needs: []

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "BAN-DS-01-0013",
+    "numero": 1,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: comparação dos efeitos em dois modelos e cinco proposições paralelas. O comando continua apoiado no cenário e não apresenta novo desvio editorial."
+  },
+  {
+    "id": "BAN-DS-01-0014",
+    "numero": 2,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: interação textual completa, seguida de cinco sequências homogêneas de mensagens. Nenhuma dependência de figura ausente ou mudança pública de formato identificada."
+  },
+  {
+    "id": "BAN-DS-01-0015",
+    "numero": 3,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: I–III organizam os conjuntos e o comando solicita classificação na ordem. Cinco trios mantêm a mesma construção de correspondência."
+  },
+  {
+    "id": "BAN-DS-01-0016",
+    "numero": 4,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: atividades I/II identificadas e caracterização por pares. A delimitação da execução permanece integrada à descrição, com cinco respostas do mesmo tipo."
+  },
+  {
+    "id": "BAN-DS-02-0010",
+    "numero": 5,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: cenário de governança, orientação e cinco proposições institucionais. Mantido o registro formal e a relação das alternativas com o arranjo solicitado."
+  },
+  {
+    "id": "BAN-DS-02-0011",
+    "numero": 6,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: dois conjuntos de atividades e resposta em pares de grupos de fases, com ordem explicitada. Vocabulário e forma de apresentação permanecem uniformes."
+  },
+  {
+    "id": "BAN-DS-03-0022",
+    "numero": 8,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: código Python curto com versão e comando de saída; cinco sequências numéricas paralelas. Não foi identificado novo defeito de construção."
+  },
+  {
+    "id": "BAN-DS-03-0023",
+    "numero": 9,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: programa Java completo e saída candidata no formato número:booleano em todas as opções. A extensão do fragmento permanece funcional à leitura."
+  },
+  {
+    "id": "BAN-DS-03-0024",
+    "numero": 10,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: programa C# completo, hipótese de operação normal e cinco sequências de saída. Código e comando estão separados e legíveis."
+  },
+  {
+    "id": "BAN-DS-03-0025",
+    "numero": 11,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: fragmento C preserva literal e separador de saída; alternativas são pares numéricos. Nenhum tratamento editorial novo que altere a leitura do literal."
+  },
+  {
+    "id": "BAN-DS-03-0026",
+    "numero": 12,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: código PHP com valores iniciais e chamada, seguido de cinco triplas de saída. O formato continua integral e homogêneo."
+  },
+  {
+    "id": "BAN-DS-03-0027",
+    "numero": 13,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: cenário de negócio e pedido de formulação Then com cinco sentenças completas. O registro técnico e a comparação entre propostas permanecem claros."
+  },
+  {
+    "id": "BAN-DS-03-0028",
+    "numero": 14,
+    "versao": "v02",
+    "responsavel": "/root/s4_aud_estilo",
+    "fase": "PRIMEIRA_LEITURA_V02_ANTES_DOS_NOVOS_GABARITOS",
+    "limite": "O auditor já examinou v01; esta releitura de v02 ocorreu antes dos novos comentários e referências, sem pretensão de apagar o conhecimento da versão anterior.",
+    "observacao": "Releitura v02: cenário profissional de validação e cinco procedimentos propostos. Comando de evidência e alternativas seguem a mesma construção, sem mudança pública de objetivo."
+  }
+]

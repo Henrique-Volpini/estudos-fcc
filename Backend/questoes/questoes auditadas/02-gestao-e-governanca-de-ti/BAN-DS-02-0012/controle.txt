@@ -1,0 +1,16 @@
+ID: BAN-DS-02-0012
+Matéria: 02 - Gestão e Governança de Tecnologia da Informação
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/02-gestao-e-governanca-de-ti.txt
+Tópico do conteúdo: GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão financeira de TI (TCO, ROI, CAPEX, OPEX e FinOps);
+Objetivo da questão: Calcular o custo médio por requisição de uma aplicação após rateio proporcional dos custos compartilhados.
+Tarefa de origem: SIM-004; IDs, quantidades e tópicos reservados pelo coordenador.
+Responsável pela elaboração: /root/s4_elab_a
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0012/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0012/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando auditorias independentes.
+Histórico:
+- 2026-11-30 | v01 | Elaboração autoral completa com fontes primárias e referência editorial FCC; /root/s4_elab_a.

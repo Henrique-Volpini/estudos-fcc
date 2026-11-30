@@ -1,0 +1,26 @@
+ID: BAN-DS-05-0016
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: TypeScript: readonly, aliasing e mutabilidade de objeto interno
+
+ENUNCIADO
+Considere o código TypeScript 5.x, com a biblioteca padrão disponível:
+
+interface Cadastro {
+  readonly id: number;
+  dados: { nome: string };
+}
+
+const base = { id: 7, dados: { nome: 'Ana' } };
+const visao: Readonly<Cadastro> = base;
+base.id = 9;
+visao.dados.nome = 'Bia';
+console.log(visao.id, base.dados.nome);
+
+O código é verificado normalmente e, se não houver erro de tipos, seu JavaScript emitido é executado sem alterações adicionais, Object.freeze ou bibliotecas de imutabilidade. Nessas condições,
+
+A) compila e exibe 7 e Bia, porque Readonly copia as propriedades externas para outro objeto.
+B) compila e exibe 9 e Bia, porque há compartilhamento do objeto e readonly não congela sua estrutura em execução.
+C) compila e exibe 9 e Ana, porque a alteração de nome é silenciosamente descartada pelo JavaScript emitido.
+D) não compila, porque Readonly torna também nome uma propriedade somente para leitura do objeto interno.
+E) compila, mas lança TypeError em base.id = 9, porque Readonly impede alterações feitas por qualquer referência.

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-03-0025",
+    "numero": 11,
+    "versao": "v02",
+    "enunciado": "Considere o programa C11, sem entrada externa:\n\n#include <stdio.h>\n#include <string.h>\n\nint main(void) {\n    char texto[] = \"AB\\0CD\";\n    printf(\"%zu:%zu\", sizeof texto, strlen(texto));\n    return 0;\n}\n\nA saída produzida é",
+    "alternativas": {
+      "A": "5:4",
+      "B": "6:5",
+      "C": "5:2",
+      "D": "6:4",
+      "E": "6:2"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0026",
+    "numero": 12,
+    "versao": "v02",
+    "enunciado": "Em PHP 8.2, considere o código:\n\n<?php\nfunction alterar($a, &$b) {\n    $a += 4;\n    $b = $a + $b;\n    return $a;\n}\n$x = 3;\n$y = 2;\n$z = alterar($x, $y);\necho $x . \":\" . $y . \":\" . $z;\n?>\n\nO texto exibido é",
+    "alternativas": {
+      "A": "7:9:7",
+      "B": "3:9:7",
+      "C": "3:2:7",
+      "D": "7:5:7",
+      "E": "3:5:7"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0027",
+    "numero": 13,
+    "versao": "v02",
+    "enunciado": "Uma equipe descreve, em um cenário BDD com Gherkin, a aplicação de um cupom de 10% a um pedido elegível de R$ 80,00. O Given estabelece o pedido e o cupom; o When descreve a solicitação de cálculo do total pelo cliente.\n\nPara o Then expressar o resultado de negócio esperado desse cenário, a formulação mais adequada é",
+    "alternativas": {
+      "A": "Then existe uma linha com valor 72 na tabela interna desconto_execucao.",
+      "B": "Then o método privado calcularCupom foi chamado uma vez pela classe Pedido.",
+      "C": "Then a variável temporária total recebeu 72 dentro da implementação do serviço.",
+      "D": "Then o sistema informa ao cliente que o total do pedido é R$ 72,00.",
+      "E": "Then a instrução UPDATE foi executada na tabela de totais intermediários."
+    }
+  },
+  {
+    "id": "BAN-DS-03-0028",
+    "numero": 14,
+    "versao": "v02",
+    "enunciado": "Um assistente de código propôs uma alteração para uma biblioteca usada pela equipe. O trecho tem boa aparência e o assistente também forneceu uma explicação de seu funcionamento. A equipe conhece os requisitos de negócio e a versão da biblioteca efetivamente instalada, mas ainda não confirmou se a sugestão atende a esse contrato.\n\nAntes da integração, a proposta que fornece evidência independente da sugestão é",
+    "alternativas": {
+      "A": "conferir o contrato na documentação da versão utilizada e testar o trecho com resultados esperados derivados dos requisitos da aplicação.",
+      "B": "executar testes cujos resultados esperados tenham sido copiados das próprias saídas do trecho sugerido, usando a coincidência como confirmação das regras de negócio.",
+      "C": "verificar formatação e compilação do trecho, usando a aprovação dessas duas checagens como prova de atendimento dos requisitos de negócio.",
+      "D": "confirmar a existência das chamadas na documentação de outra versão da biblioteca e tratar a semelhança dos nomes como confirmação da versão instalada.",
+      "E": "obter do mesmo assistente uma segunda explicação da sugestão e tratar a concordância entre as duas explicações como confirmação independente do contrato."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0019",
+    "numero": 15,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, a tabela lancamento(id integer PRIMARY KEY, grupo text, valor integer) contém somente estas linhas, sem valores nulos:\n\nid | grupo | valor\n1  | X     | 10\n2  | Y     | 50\n3  | X     | 20\n4  | X     | -5\n5  | Y     | 7\n\nExecuta-se:\n\nSELECT id,\n       SUM(valor) OVER (\n         PARTITION BY grupo\n         ORDER BY id\n         ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\n       ) AS acumulado\nFROM lancamento\nORDER BY id;\n\nA sequência de valores da coluna acumulado, na ordem do resultado, é",
+    "alternativas": {
+      "A": "10, 60, 80, 75 e 82.",
+      "B": "25, 57, 25, 25 e 57.",
+      "C": "10, 50, 20, -5 e 7.",
+      "D": "10, 50, 30, 25 e 57.",
+      "E": "10, 50, 30, 35 e 57."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0020",
+    "numero": 16,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, as tabelas origem_a(codigo integer) e origem_b(codigo integer) contêm, respectivamente, os valores 1, 1, 3 e os valores 1, 2, 2, 3, sem outras linhas nem valores nulos. Duas consultas são executadas separadamente:\n\n-- Consulta I\nSELECT COUNT(*) FROM (\n  SELECT codigo FROM origem_a\n  UNION\n  SELECT codigo FROM origem_b\n) AS u;\n\n-- Consulta II\nSELECT COUNT(*) FROM (\n  SELECT codigo FROM origem_a\n  UNION ALL\n  SELECT codigo FROM origem_b\n) AS u;\n\nOs resultados das consultas I e II são, respectivamente,",
+    "alternativas": {
+      "A": "3 e 7.",
+      "B": "5 e 7.",
+      "C": "3 e 3.",
+      "D": "7 e 7.",
+      "E": "7 e 3."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0021",
+    "numero": 17,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, a tabela saldo(id integer PRIMARY KEY, valor integer) possui a linha (1, 100). Duas sessões executam a sequência abaixo, exatamente na ordem indicada. Não há outras operações, gatilhos ou erros; os SELECTs são simples, sem cláusulas de bloqueio.\n\n1. T1: BEGIN ISOLATION LEVEL REPEATABLE READ;\n2. T2: atualiza valor para 150 na linha id = 1 e confirma com COMMIT.\n3. T1: SELECT valor FROM saldo WHERE id = 1;\n4. T2: atualiza valor para 200 na linha id = 1 e confirma com COMMIT.\n5. T1: SELECT valor FROM saldo WHERE id = 1;\n6. T1: COMMIT;\n7. T1: em nova transação READ COMMITTED, executa SELECT valor FROM saldo WHERE id = 1;\n\nOs valores lidos por T1 nos passos 3, 5 e 7 são, respectivamente,",
+    "alternativas": {
+      "A": "100, 100 e 200.",
+      "B": "150, 200 e 200.",
+      "C": "100, 150 e 200.",
+      "D": "150, 150 e 150.",
+      "E": "150, 150 e 200."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0022",
+    "numero": 18,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, cria-se a tabela:\n\nCREATE TABLE estoque (\n  id integer PRIMARY KEY,\n  quantidade integer CHECK (quantidade > 0),\n  minimo integer NOT NULL CHECK (minimo >= 0)\n);\n\nCada comando das alternativas é considerado isoladamente, sobre a tabela vazia. Não existem outras restrições, gatilhos ou valores padrão. Qual comando é aceito pelas restrições declaradas?",
+    "alternativas": {
+      "A": "INSERT INTO estoque VALUES (1, 0, 0);",
+      "B": "INSERT INTO estoque VALUES (1, 1, NULL);",
+      "C": "INSERT INTO estoque VALUES (1, NULL, 0);",
+      "D": "INSERT INTO estoque VALUES (1, NULL, -1);",
+      "E": "INSERT INTO estoque VALUES (1, -1, 0);"
+    }
+  },
+  {
+    "id": "BAN-DS-04-0023",
+    "numero": 19,
+    "versao": "v01",
+    "enunciado": "No Oracle Database 19c, a tabela parcela(id NUMBER PRIMARY KEY, valor NUMBER) contém apenas (1, 8), (2, 12) e (3, 5). Não existem valores nulos. Com DBMS_OUTPUT habilitado e sem outros erros, executa-se:\n\nDECLARE\n  CURSOR c IS SELECT id, valor FROM parcela ORDER BY id;\n  v_total NUMBER := 0;\nBEGIN\n  FOR r IN c LOOP\n    IF r.id <> 2 THEN\n      v_total := v_total + r.valor;\n    END IF;\n  END LOOP;\n  DBMS_OUTPUT.PUT_LINE(v_total);\nEND;\n\nO valor numérico exibido é",
+    "alternativas": {
+      "A": "5.",
+      "B": "13.",
+      "C": "20.",
+      "D": "25.",
+      "E": "0."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0024",
+    "numero": 20,
+    "versao": "v01",
+    "enunciado": "Um cubo OLAP possui a hierarquia geográfica País → Estado → Cidade e medidas de quantidade e valor de operações. Um relatório mostra o valor de 2026 agregado por Estado. A Analista primeiro expande cada Estado em suas Cidades, mantendo o mesmo conjunto de dados e o filtro de ano. Depois retorna à apresentação agregada por Estado. Não há troca das medidas, seleção de um subconjunto de localidades nem rotação dos eixos.\n\nAs duas operações conceituais realizadas, na ordem, são",
+    "alternativas": {
+      "A": "slice e dice.",
+      "B": "roll-up e drill-down.",
+      "C": "pivot e slice.",
+      "D": "drill-down e roll-up.",
+      "E": "dice e pivot."
+    }
+  }
+]

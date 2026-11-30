@@ -1,0 +1,19 @@
+ID: BAN-DS-09-0012
+Versão: v01
+Matéria: Redes de computadores
+Tópico: MPLS: operação de swap sobre o topo da pilha
+
+ENUNCIADO
+Um roteador MPLS recebe um pacote com a pilha de labels representada, do topo para o fundo, por (100, 77). Na entrada correspondente à interface de recepção, sua tabela de encaminhamento contém:
+
+Label de entrada | Interface de saída | Operação
+100              | P2                 | substituir o label do topo por 200
+77               | P3                 | substituir o label do topo por 88
+
+As entradas são válidas, não há outra operação sobre a pilha e o pacote pode ser encaminhado normalmente. A pilha resultante, na mesma ordem de representação, e a interface de saída são
+
+A) (100, 88) e P3.
+B) (200) e P2.
+C) (200, 100, 77) e P2.
+D) (77, 200) e P2.
+E) (200, 77) e P2.

@@ -1,0 +1,34 @@
+ID: BAN-DS-05-0020
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que representa o resultado ou a organização solicitada nas condições explícitas.
+
+RESOLUÇÃO
+If-Match usa comparação forte e condiciona a alteração à correspondência da representação atual com uma das tags enviadas. A tag atual r5 não corresponde a r4. A RFC 9110 impede executar o método quando essa precondição é falsa e prevê 412, ressalvada a hipótese de reconhecer que a mesma alteração já foi aplicada. O enunciado exclui essa hipótese e outros erros anteriores à avaliação. Portanto, o servidor responde 412 sem efetuar o PUT solicitado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a comparação forte entre r4 e r5 falha, e a alteração não foi aplicada anteriormente; não há sucesso a reconhecer.
+B) Não atende: 304 não é a resposta para falha de If-Match em PUT; é associado a certas requisições condicionais de leitura.
+C) Não atende: embora conflito seja um conceito geral, a precondição If-Match falsa tem a resposta específica 412 nas condições fornecidas.
+D) Atende: nenhuma tag da lista If-Match corresponde à tag forte atual, e a operação nova não pode ser aplicada.
+E) Não atende: a requisição já traz a precondição; o problema é que ela não é satisfeita, e não que esteja ausente.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 9110, HTTP Semantics, junho de 2022 | https://www.rfc-editor.org/rfc/rfc9110.html | Seções 13.1.1 (If-Match), 13.2.2 (ordem de avaliação) e 15.5.13 (412). Comparação forte, não execução de método com precondição falsa e exceção de alteração já aplicada. A referência a 304 é contrastada com a seção 13.1.2. Consulta efetiva em 2026-11-30.
+- IETF — RFC 6585, Additional HTTP Status Codes, abril de 2012 | https://www.rfc-editor.org/rfc/rfc6585.html | Seção 3: 428 Precondition Required, usado quando o servidor exige uma requisição condicional. Contraste com a precondição já fornecida, mas falsa, no cenário. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: desenvolvimento de APIs RESTful; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico delimitado seguido de comando direto e cinco alternativas de comportamento ou organização comparáveis. A questão autoral delimita requisitos do cenário e solicita a conduta, configuração ou interpretação que os satisfaz, sem reproduzir o assunto do exemplo.
+- Limites da referência: Referência editorial concreta, obtida em cópia secundária; não mede frequência de formatos, não comprova a técnica da questão autoral e não implica identidade de assunto ou dificuldade.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: documentação primária listada consultada pela web em 2026-11-30, nas seções indicadas; verificadas condições e regras usadas na solução.
+- Analítica: desenvolvida a solução e examinadas individualmente as cinco alternativas; não houve execução da consulta, do componente ou do sistema descrito.
+- Editorial: questão 32, página 8, do TRT4/2022 efetivamente lida na extração local. Histórico dos 150 itens anteriores consultado para rodízio de objetivos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

@@ -1,0 +1,15 @@
+ID: BAN-DS-12-0007
+Versão: v01
+Matéria: Computação em nuvem
+Tópico: Recuperação em nuvem: janelas de perda e restauração diante de RPO/RTO
+
+ENUNCIADO
+Para um serviço em nuvem, a organização definiu RPO de no máximo 15 minutos e RTO de no máximo 40 minutos. Uma interrupção começou às 10h00. A única recuperação possível preservou todas as transações confirmadas até 9h50; as posteriores a 9h50 e anteriores à interrupção não foram recuperadas. O serviço voltou integralmente às 10h45. Os relógios estão sincronizados e não há outras parcelas de indisponibilidade ou de perda a considerar.
+
+Comparando as medidas observadas com os objetivos, a conclusão é
+
+A) janela de perda de 15 minutos e restauração em 40 minutos; os dois objetivos foram atingidos.
+B) janela de perda de 45 minutos e restauração em 10 minutos; somente o RTO foi atingido.
+C) janela de perda de 10 minutos e restauração em 45 minutos; somente o RPO foi atingido.
+D) janela de perda de 55 minutos e restauração em 45 minutos; nenhum dos dois objetivos foi atingido.
+E) janela de perda de 10 minutos e restauração em 55 minutos; os dois objetivos foram atingidos.

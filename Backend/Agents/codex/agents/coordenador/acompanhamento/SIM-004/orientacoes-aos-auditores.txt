@@ -1,0 +1,30 @@
+SIM-004 — ENCAMINHAMENTO À AUDITORIA
+Data de produção: 2026-11-30.
+
+Responsáveis designados:
+- /root/s4_aud_estilo: ESTILO_FCC.
+- /root/s4_aud_pistas: PISTAS_DE_RESPOSTA.
+- /root/s4_aud_redacao: REDACAO_E_CONFORMIDADE.
+Autores: /root/s4_elab_a (01,02,03,16); /root/s4_elab_b (04,05,06); /root/s4_elab_c (07–15).
+Os três auditores são distintos entre si e dos autores. Esta atribuição não representa avaliação realizada nem aprovação.
+
+Ler regras gerais/auditores.txt, modelo-de-parecer.txt e o próprio perfil em auditores/.
+Usar o manifesto encaminhado pelo coordenador para identificar ID, versão exata, caminhos e hash SHA256 dos textos efetivamente examinados.
+Começar pelos arquivos publico-*.json da rodada: enunciado e alternativas sem gabarito, comentários, tópicos internos ou referências do autor. Registrar observações individuais antes de acessar os componentes adicionais previstos no perfil.
+Depois consultar somente o material necessário ao próprio perfil: letra para comparação de pistas; referências reais FCC para comparação editorial; controle e componentes do gabarito para conformidade formal. O auditor de estilo precisa ler os exemplos FCC citados; a lista de referências não substitui a leitura. Inglês exige referência de inglês.
+
+Avaliar individualmente todas as questões em todos os critérios do perfil atribuído, sem aprovações automáticas. Não resolver nem certificar o gabarito técnico. Achados impeditivos devem ser localizados, fundamentados e acionáveis. Questão simples ou alternativa mais longa, isoladamente, não constitui defeito.
+Não editar textos, controles ou pareceres de outro responsável. Não mover questões. Parecer na pasta exata da versão examinada com o nome previsto nas regras; complementação da mesma versão recebe sufixo sequencial e identifica a decisão substituída.
+Uma versão revisada exige nova primeira leitura e reavaliação completa dos três perfis. Não transferir aprovações da versão anterior.
+
+Retorno estruturado do próprio perfil em auditoria/retornos-estilo.json, retornos-pistas.json ou retornos-redacao.json:
+- simulado: SIM-004.
+- responsavel: identidade real do agente responsável.
+- perfil: ESTILO_FCC, PISTAS_DE_RESPOSTA ou REDACAO_E_CONFORMIDADE.
+- questoes: lista com objetos contendo id, versao, resultado, parecer, pendencias e sha256Textos.
+- resultado por ID: APROVADA, REVISAR ou BLOQUEADA.
+- parecer: caminho real do arquivo salvo.
+- sha256Textos: hash dos textos examinados, conforme método do manifesto.
+Usar chaves JSON exatamente como descritas; valores reais, sem placeholders.
+Confirmar expressamente na conversa os resultados e versões; é permitido remeter ao arquivo completo de retornos individuais identificado na confirmação.
+Em reavaliação, preservar o retorno anterior e atualizar somente as entradas das versões revistas no retorno vigente; os caminhos dos pareceres antigos permanecem no histórico.

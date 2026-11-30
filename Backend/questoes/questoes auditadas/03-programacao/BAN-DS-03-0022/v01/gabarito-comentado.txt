@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0022
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: Determinar o resultado de filtro, transformação e substituição de chaves em uma compreensão de dicionário.
+
+RESOLUÇÃO
+O filtro mantém os três pares com valores positivos e descarta ("z",0). A primeira ocorrência de x insere o valor 3, e y recebe 6. A segunda ocorrência de x substitui o valor anteriormente associado a essa chave por 8. O dicionário final tem as chaves x e y, com valores 8 e 6. Assim, len(d)=2 e a saída é 2 8 6. A ordem de iteração do dicionário não interfere, pois os acessos são feitos explicitamente pelas chaves.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: há duas chaves distintas após o filtro, x tem o último valor associado,8, e y tem 6.
+B) Não atende: conta três pares positivos como três chaves distintas, mas as duas ocorrências de x ocupam uma única entrada.
+C) Não atende: conserva o primeiro valor de x,3; em uma compreensão de dicionário, o valor posterior para a mesma chave prevalece.
+D) Não atende: ignora a transformação valor+1 e apresenta os valores originais 7 e 5.
+E) Não atende: usa o número de registros de entrada como tamanho do dicionário, ignorando o filtro e a substituição da chave repetida.
+
+FONTES TÉCNICAS CONSULTADAS
+- Python Software Foundation — Python 3.14 Language Reference, Expressions | https://docs.python.org/3.14/reference/expressions.html#dictionary-displays | Seções Displays for lists, sets and dictionaries e Dictionary displays: cláusulas for/if e prevalência do último valor em chaves repetidas. A documentação consultada se identifica como Python 3.14.10. Consulta efetiva em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do conteúdo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a 14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento completo e alternativas textuais que representam resultados possíveis da transformação de dados; aqui a execução é determinada pela semântica da compreensão.
+- Limites da referência: Comparação editorial com exemplo efetivamente lido; a referência não fundamenta tecnicamente o conteúdo autoral, não demonstra incidência nem impõe um formato universal.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias indicadas efetivamente consultadas nos localizadores registrados; versões do cenário distinguidas das versões exigidas pelo conteúdo-base.
+- Analítica: solução obtida a partir das condições expressas, com exame individual das cinco alternativas e unicidade da resposta.
+- Editorial: exemplo FCC identificado efetivamente lido; enunciado, dados, comandos e alternativas autorais; objetivo comparado aos 150 itens de questoes-anteriores.json do SIM-004.
+- Execução real complementar: CPython 3.14.10, Windows, sem entrada externa, com exatamente as três instruções do enunciado; saída observada: 2 8 6. Conferidas documentalmente as regras e analiticamente os cinco resultados propostos.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

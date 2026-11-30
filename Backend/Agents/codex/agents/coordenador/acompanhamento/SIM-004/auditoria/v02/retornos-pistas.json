@@ -1,0 +1,111 @@
+{
+  "simulado": "SIM-004",
+  "responsavel": "/root/s4_aud_pistas",
+  "perfil": "PISTAS_DE_RESPOSTA",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0013",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0013/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "f763bf89f8f1d263b37ccebb92fee25a47b43f08866e0cc74aa551b243161633"
+    },
+    {
+      "id": "BAN-DS-01-0014",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0014/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "44ad5426178cb6cb7b7ba777889f4afeb081d0a3aee327c6cbef59b2b5501572"
+    },
+    {
+      "id": "BAN-DS-01-0015",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0015/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "1c687c1b47c54696365adf3d3a24991862ddf94014d33754e36c7a1c32205361"
+    },
+    {
+      "id": "BAN-DS-01-0016",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0016/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "a250bee36313e77a4a0e87c678fd1ce16002f8dc30d615026b36e36e3893490a"
+    },
+    {
+      "id": "BAN-DS-02-0010",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0010/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "e080c76876a8f9cf5f2b7312578abe88673b072f09f62659cebb6e1e7e5d550c"
+    },
+    {
+      "id": "BAN-DS-02-0011",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0011/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "f3e2b42740efdbdccf5a295af947101504596d09457475bc44c939c259058ddb"
+    },
+    {
+      "id": "BAN-DS-03-0022",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0022/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "70f84f7f7dcb5859b448ab28468a61432a874abc270ed5ca699208d786b118fe"
+    },
+    {
+      "id": "BAN-DS-03-0023",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0023/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "4d4ac777e145f587a645a668ab95e0e962978b65cd97f9d97351d1246fc576c5"
+    },
+    {
+      "id": "BAN-DS-03-0024",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0024/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "cb7400b024d6b2d401082c8022128e449a632cf3e287b36ca82ac5d2abc459d9"
+    },
+    {
+      "id": "BAN-DS-03-0025",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0025/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "10ed2aa7292c95b49a83371fe4f48ff3c0542b0bce3ae9e20d99f5ec6a828aed"
+    },
+    {
+      "id": "BAN-DS-03-0026",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0026/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "3b6290225f2913c1f36eaff58d1368ed2c46b6b858b625de689d454a9e4b1cf8"
+    },
+    {
+      "id": "BAN-DS-03-0027",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0027/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "fc3c875ac2d3b59f90c1b4636c6a6ef446596082961c1725b6a258d4c99968a0"
+    },
+    {
+      "id": "BAN-DS-03-0028",
+      "versao": "v02",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0028/v02/parecer-pistas-de-resposta.txt",
+      "pendencias": "nenhuma no perfil PISTAS_DE_RESPOSTA",
+      "sha256Textos": "8263da29e592d464a4e3ae14975d555bead1b061c89e4a2ca4f46d4435ca46ac"
+    }
+  ]
+}

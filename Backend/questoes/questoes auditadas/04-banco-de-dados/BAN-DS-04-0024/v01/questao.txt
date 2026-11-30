@@ -1,0 +1,15 @@
+ID: BAN-DS-04-0024
+Versão: v01
+Matéria: Banco de Dados
+Tópico: OLAP conceitual: detalhamento e consolidação em hierarquia geográfica
+
+ENUNCIADO
+Um cubo OLAP possui a hierarquia geográfica País → Estado → Cidade e medidas de quantidade e valor de operações. Um relatório mostra o valor de 2026 agregado por Estado. A Analista primeiro expande cada Estado em suas Cidades, mantendo o mesmo conjunto de dados e o filtro de ano. Depois retorna à apresentação agregada por Estado. Não há troca das medidas, seleção de um subconjunto de localidades nem rotação dos eixos.
+
+As duas operações conceituais realizadas, na ordem, são
+
+A) slice e dice.
+B) roll-up e drill-down.
+C) pivot e slice.
+D) drill-down e roll-up.
+E) dice e pivot.

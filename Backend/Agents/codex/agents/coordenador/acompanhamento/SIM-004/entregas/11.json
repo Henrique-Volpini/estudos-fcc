@@ -1,0 +1,259 @@
+{
+  "elaborador": "11",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-11-0013",
+      "numero": 40,
+      "materia": "Segurança da Informação",
+      "topico": "OWASP Top 10:2021/A10: prevenção de SSRF em serviço de importação",
+      "versao": "v01",
+      "enunciado": "Uma API importa imagens de um conjunto fechado de servidores externos aprovados. Atualmente, recebe do usuário uma URL e faz a requisição no backend; um teste mostrou acesso a um serviço interno por esse caminho. A política não permite destinos internos, e a importação não precisa aceitar outros servidores. A equipe avalia controles para o risco de SSRF, no contexto da categoria A10 do OWASP Top 10:2021.\n\nO conjunto de controles que trata diretamente o destino das conexões é",
+      "alternativas": {
+        "A": "validar o host da URL na lista aprovada e deixar que o cliente HTTP siga automaticamente a cadeia de redirecionamentos para obter a imagem.",
+        "B": "validar a sintaxe dos nomes de domínio e bloquear IPs privados escritos literalmente na URL, usando essas verificações para aprovar a conexão.",
+        "C": "exigir HTTPS e certificado válido para cada host de um redirecionamento, usando a cadeia TLS como critério de aprovação dos destinos.",
+        "D": "restringir destinos aprovados, validar os endereços efetivamente usados na conexão, controlar redirecionamentos e limitar a saída de rede.",
+        "E": "aprovar o nome do host no cadastro da URL e conservar essa aprovação para as conexões futuras, mesmo que o endereço de destino seja alterado."
+      },
+      "gabarito": "D",
+      "resolucao": "SSRF permite que uma entrada determine requisições feitas pelo servidor a destinos indevidos. Como os servidores legítimos formam um conjunto fechado, a política pode ser aplicada na validação de destinos e no controle de saída. A verificação deve alcançar os endereços realmente conectados e os redirecionamentos, evitando validar um nome e depois conectar a outro destino não aprovado. Formato, login, TLS e limites de resposta têm outros papéis e não substituem essa autorização de destino.",
+      "justificativas": {
+        "A": "Não atende: aprovar a URL inicial não autoriza automaticamente o destino de um redirecionamento, que também precisa atender à política.",
+        "B": "Não atende: um nome sintaticamente válido pode resolver para endereço interno; bloquear somente literais de IP privado não verifica o endereço conectado.",
+        "C": "Não atende: um host com HTTPS e certificado válido pode continuar fora do conjunto aprovado; a cadeia TLS não substitui a autorização de destino.",
+        "D": "Atende: combina verificação de destino na aplicação e restrição de egress, considerando os endereços usados e mudanças por redirecionamento.",
+        "E": "Não atende: a aprovação anterior de um nome não autoriza mudanças para endereços proibidos; a política precisa alcançar a conexão efetivamente realizada."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "OWASP — Server Side Request Forgery Prevention Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "localizador": "Case1, Application layer e Network layer: allowlist de destinos conhecidos, validação dos endereços de conexão e restrições de egress; tratamento de redirecionamentos e DNS. Fonte técnica complementar de prevenção; o recorte A10:2021 é o do conteúdo programático, sem substituí-lo por edição posterior do Top10. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico OWASP Top 10:2021/A10: prevenção de SSRF em serviço de importação.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0014",
+      "numero": 41,
+      "materia": "Segurança da Informação",
+      "topico": "OAuth 2.0: vínculo PKCE entre autorização e troca do código",
+      "versao": "v01",
+      "enunciado": "Um aplicativo nativo é um cliente público OAuth 2.0 e utiliza Authorization Code com PKCE e o método S256. O servidor já associa o code_challenge ao código de autorização emitido. Um atacante obtém somente esse código, sem conhecer o segredo aleatório criado pelo aplicativo para essa autorização. O servidor implementa corretamente a RFC 7636.\n\nPara verificar o vínculo PKCE antes de emitir tokens na troca do código, o servidor deve",
+      "alternativas": {
+        "A": "receber code_verifier no token endpoint, aplicar a transformação S256 e comparar o resultado ao code_challenge associado ao código.",
+        "B": "receber novamente code_challenge no token endpoint e comparar esse valor público diretamente ao code_challenge associado ao código.",
+        "C": "receber um client_secret comum a todas as instalações do aplicativo e usar somente essa igualdade como verificação do vínculo PKCE.",
+        "D": "receber code_verifier no token endpoint e compará-lo diretamente, sem transformação, ao code_challenge produzido com S256.",
+        "E": "receber code_verifier na requisição de autorização e recuperá-lo do próprio código, dispensando sua apresentação no token endpoint."
+      },
+      "gabarito": "A",
+      "resolucao": "O aplicativo mantém o code_verifier e envia seu code_challenge S256 na autorização. Na troca, apresenta o verifier. O servidor calcula BASE64URL-ENCODE(SHA256(ASCII(code_verifier))) e compara com o challenge associado ao código. A posse do código, isoladamente, não fornece o verifier necessário. Essa é a verificação adicional de PKCE, sem dispensar as demais validações OAuth aplicáveis.",
+      "justificativas": {
+        "A": "Atende: reproduz a apresentação do verifier na troca e a comparação da transformação S256 ao challenge vinculado ao código.",
+        "B": "Não atende: challenge não é a prova secreta mantida pelo aplicativo; reapresentá-lo não comprova posse do verifier.",
+        "C": "Não atende: um segredo comum embutido em cliente público não é o mecanismo PKCE nem substitui o verifier por autorização.",
+        "D": "Não atende: a comparação direta é a regra de plain; o cenário selecionou S256, que exige a transformação.",
+        "E": "Não atende: o verifier não deve ser apresentado como prova na autorização nem é dispensado na troca; o challenge é enviado inicialmente."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 7636, Proof Key for Code Exchange by OAuth Public Clients",
+          "url": "https://www.rfc-editor.org/rfc/rfc7636.html",
+          "localizador": "Seções 4.1–4.6, principalmente4.3, 4.5 e 4.6: envio de code_challenge na autorização, code_verifier na troca e comparação S256 antes de emitir tokens. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico OAuth 2.0: vínculo PKCE entre autorização e troca do código.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0015",
+      "numero": 42,
+      "materia": "Segurança da Informação",
+      "topico": "Criptografia híbrida: chave de conteúdo e chave do destinatário",
+      "versao": "v01",
+      "enunciado": "Uma aplicação precisa enviar um arquivo extenso a um destinatário cuja chave pública foi obtida por meio autenticado. O destinatário mantém a chave privada correspondente em segredo. O projeto prevê um mecanismo híbrido adequado, que combina cifragem simétrica autenticada do conteúdo e encapsulamento de uma chave de conteúdo. O objetivo analisado é a confidencialidade para o destinatário, sem exigir aqui autenticação da identidade do remetente.\n\nA sequência compatível com esse projeto é",
+      "alternativas": {
+        "A": "cifrar o arquivo com uma chave simétrica nova e enviar essa chave em claro ao lado do arquivo cifrado.",
+        "B": "cifrar o arquivo com uma chave simétrica nova, encapsular essa chave para a chave pública do destinatário e recuperá-la com a privada correspondente.",
+        "C": "cifrar o arquivo com a chave pública do destinatário e usar essa mesma chave pública para a recuperação do conteúdo.",
+        "D": "cifrar o arquivo com uma chave simétrica obtida apenas pelo hash da chave pública, usando esse dado público como segredo.",
+        "E": "cifrar o arquivo com uma chave simétrica nova e proteger essa chave somente com a chave privada do remetente, para recuperação pública."
+      },
+      "gabarito": "B",
+      "resolucao": "Na combinação híbrida, a operação simétrica protege o volume de dados e o mecanismo de chave pública permite que apenas o detentor da privada correspondente recupere a chave de conteúdo. A chave simétrica não deve ser exposta junto ao arquivo. O fato de qualquer pessoa poder usar a pública do destinatário para cifrar não autentica, por si, a identidade do remetente; esse objetivo foi separado no cenário.",
+      "justificativas": {
+        "A": "Não atende: divulgar a chave de conteúdo em claro permite a terceiros decifrar o arquivo, apesar da cifragem simétrica.",
+        "B": "Atende: combina cifragem simétrica do arquivo e encapsulamento dirigido ao destinatário, que recupera a chave com sua privada.",
+        "C": "Não atende: a chave pública não deve permitir recuperar o conteúdo cifrado para o destinatário; além disso, omite a combinação híbrida descrita.",
+        "D": "Não atende: um hash calculável a partir de informação pública não fornece um segredo exclusivo para cifragem confidencial.",
+        "E": "Não atende: proteção reversível publicamente com a chave do remetente não restringe a recuperação ao destinatário."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Google — Tink, Hybrid Encryption",
+          "url": "https://developers.google.com/tink/hybrid",
+          "localizador": "Introdução e propriedades da primitiva: uso de chave simétrica fresca para o conteúdo, encapsulamento com chave pública do destinatário e desencapsulamento com a privada; não garante por si a identidade do remetente. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Criptografia híbrida: chave de conteúdo e chave do destinatário.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0016",
+      "numero": 43,
+      "materia": "Segurança da Informação",
+      "topico": "SOC, SIEM e EDR: correlação e ação em endpoint",
+      "versao": "v01",
+      "enunciado": "Um SOC investiga acesso suspeito a uma estação e precisa relacionar eventos de autenticação, firewall e endpoint. A organização dispõe de SIEM com conectores para essas fontes e de EDR gerenciado instalado na estação. As soluções oferecem as funcionalidades pertinentes de suas classes, com suporte e permissões adequados para a investigação e a resposta. A política autoriza isolar a estação da rede após a decisão da equipe.\n\nPara correlacionar as três fontes e efetuar o isolamento pelo mecanismo de resposta do endpoint, a associação adequada entre atividades e recursos é",
+      "alternativas": {
+        "A": "correlacionar as três fontes somente no agente EDR e usar o armazenamento de logs do SIEM como mecanismo local de isolamento.",
+        "B": "correlacionar as três fontes no SIEM e usar o índice de pesquisa do SIEM como mecanismo local de isolamento, sem acionar o EDR.",
+        "C": "correlacionar as três fontes somente no firewall e usar o SIEM como substituto do agente de resposta instalado na estação.",
+        "D": "correlacionar as três fontes no EDR e usar a classificação do incidente no SOC como operação técnica de isolamento da interface.",
+        "E": "correlacionar as três fontes no SIEM e acionar a capacidade de isolamento do EDR conforme a decisão e as permissões do SOC."
+      },
+      "gabarito": "E",
+      "resolucao": "O cenário atribui ao SIEM a ingestão e a correlação das três fontes. O EDR instalado e habilitado oferece a ação de isolamento da estação; o SOC investiga e decide sua utilização conforme o processo. O acionamento pode ser feito por uma integração autorizada, mas essa orquestração não transforma o índice de logs em um mecanismo local de isolamento nem dispensa a capacidade de resposta do endpoint.",
+      "justificativas": {
+        "A": "Não atende: o cenário situa a correlação das fontes no SIEM e não atribui ao simples armazenamento de logs controle local da estação.",
+        "B": "Não atende: a correlação no SIEM é adequada, mas seu índice de pesquisa não constitui, por si, a ação de isolamento do endpoint.",
+        "C": "Não atende: não foi descrita ingestão das três fontes no firewall, e o SIEM não substitui automaticamente o agente de resposta.",
+        "D": "Não atende: classificar um incidente é uma decisão do processo; não executa, por si, a operação técnica de isolamento da estação.",
+        "E": "Atende: distingue correlação no SIEM, capacidade de resposta no EDR e decisão operacional do SOC, admitindo integração autorizada."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Microsoft Learn — What is Microsoft Sentinel SIEM?",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+          "localizador": "Seções Collect data at scale e Detect threats: ingestão de múltiplas fontes e correlação de alertas em incidentes. Exemplo de capacidade de SIEM, sem tornar o produto requisito do edital. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Microsoft Learn — Take response actions on a device",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts",
+          "localizador": "Seção Isolate devices from the network: resposta de isolamento do endpoint gerenciado. Usada como exemplo documental de capacidade de EDR; condições concretas de autorização e suporte são dadas no enunciado. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico SOC, SIEM e EDR: correlação e ação em endpoint.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

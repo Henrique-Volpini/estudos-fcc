@@ -1,0 +1,23 @@
+ID: BAN-DS-08-0008
+Versão: v01
+Matéria: Sistemas Operacionais
+Tópico: Paginação: tradução de endereço virtual para físico
+
+ENUNCIADO
+Um sistema usa paginação simples, endereçamento por byte e páginas de 1024 bytes. A tabela do processo contém as associações abaixo, todas presentes e com acesso de leitura permitido:
+
+Página virtual | Quadro físico
+0              | 4
+1              | 1
+2              | 8
+3              | 0
+4              | 2
+5              | 9
+
+Os quadros físicos começam em múltiplos de 1024 bytes. Desconsiderando outros níveis de tradução, o endereço físico correspondente ao endereço virtual decimal 5210 é
+
+A) 5210.
+B) 9216.
+C) 9306.
+D) 5129.
+E) 90.

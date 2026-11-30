@@ -1,0 +1,45 @@
+Simulado: SIM-004
+Questão: BAN-DS-06-0016
+Versão examinada: v01
+Responsável: /root/s4_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-11-30
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade editorial no perfil ESTILO_FCC; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0016/controle.txt — identificação e versão atual.
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0016/v01/questao.txt — texto público v01, cotejado ao lote parcial.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-004/auditoria/parcial-b/publico.json — primeira leitura sem resposta.
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0016/v01/gabarito-comentado.txt — somente seção REFERÊNCIAS REAIS DE ESTILO FCC, após registrar a primeira leitura.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt — identificação do caderno e questões 57 efetivamente lidas.
+- Backend/Agents/conteudo/referencias-fcc/fontes.json — origem do material e hash do PDF correspondente, conferido.
+- Regras gerais dos auditores, perfil ESTILO_FCC e modelo de parecer em Backend/Agents/codex/agents/.
+
+PRIMEIRA LEITURA SEM GABARITO
+Orçamento de tempo com parcelas declaradas e comando de máximo de tentativas. Cinco quantidades; ordem não crescente das alternativas não configura por si defeito editorial nem regra FCC violada.
+Registro anterior à consulta às referências: auditoria/v01/primeiras-observacoes-estilo.json, entrada BAN-DS-06-0016.
+
+CRITÉRIOS EXAMINADOS
+- Ordem de leitura: atendida; observação registrada antes da seção de referências do autor.
+- Referências verificáveis e efetivamente lidas: atendido; exemplos identificados abaixo, com página, origem e características concretas. Material secundário identificado como tal.
+- Tipo de comando e construção do enunciado: atendidos. A57 é um exemplo concreto de cenário técnico com comando de valor e cinco alternativas numéricas. O item autoral aplica a forma a um orçamento de tempo e pede um máximo, com cinco quantidades; não presume que a referência comprove a técnica de cálculo.
+- Cenário e vocabulário: atendidos. Parcelas e condições temporais são explicitadas em dois parágrafos; o comando diferencia número total de tentativas e primeira tentativa para orientar a leitura.
+- Organização das alternativas: atendida. As cinco quantidades são do mesmo tipo e completam o comando. A ordem não crescente dos números não é impedimento editorial fundamentado pela referência.
+- Formato de fragmentos, valores e proposições quando aplicável: atendido conforme a primeira leitura e a comparação individual; não se impõe um único formato para todos os assuntos.
+- Coerência da aplicação e autoria editorial: atendidas; os dados, mecanismos e condições são próprios do novo item, sem simples substituição de nomes ou números do exemplo FCC consultado.
+- Limites da amostra e da decisão: reconhecidos; não se infere frequência, dificuldade estatística nem formato universal da FCC. O item não é de inglês técnico; referência específica de idioma não se aplica.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+- FCC, Tribunal Regional do Trabalho da 4ª Região, Analista Judiciário — Tecnologia da Informação, 2022, caderno A14 Tipo001, questão57, página13. Cenário ICMP e pedido de um valor com cinco alternativas numéricas curtas. Origem: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf.
+Limites: cópia secundária da prova, com identidade do caderno e origem registradas; o hash confere a cópia local com o inventário, não certifica proveniência de download direto da FCC. A comparação é editorial e não comprova a resposta técnica da questão autoral.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma pendência impeditiva no perfil ESTILO_FCC. A fundamentação técnica permanece com o elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC porque a comparação individual sustenta a construção editorial do comando, cenário e cinco alternativas, sem reprodução do item de referência nem defeito impeditivo identificado. A decisão não se estende aos outros perfis e não certifica o gabarito.

@@ -1,0 +1,20 @@
+ID: BAN-DS-15-0004
+Versão: v01
+Matéria: Governança de dados, autenticação e controle de acesso
+Tópico: Governança de dados: distinguir dimensões de qualidade
+
+ENUNCIADO
+Uma avaliação de qualidade de um cadastro registra quatro achados independentes:
+
+I. Campos obrigatórios de contato estão vazios em parte dos registros.
+II. Há duas linhas que representam a mesma entidade, quando se exige uma linha por entidade.
+III. Há códigos preenchidos fora do formato e da faixa permitidos pelo domínio.
+IV. Há um endereço preenchido no formato permitido, mas diferente do endereço real confirmado na fonte de referência.
+
+As dimensões diretamente comprometidas em I, II, III e IV são, respectivamente,
+
+A) acurácia, unicidade, validade e completude.
+B) completude, validade, unicidade e acurácia.
+C) validade, unicidade, completude e acurácia.
+D) completude, unicidade, acurácia e validade.
+E) completude, unicidade, validade e acurácia.

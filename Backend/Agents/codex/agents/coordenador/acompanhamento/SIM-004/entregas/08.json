@@ -1,0 +1,130 @@
+{
+  "elaborador": "08",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-08-0007",
+      "numero": 33,
+      "materia": "Sistemas Operacionais",
+      "topico": "Linux/Bash: ordem dos redirecionamentos de descritores",
+      "versao": "v01",
+      "enunciado": "Em uma sessão Bash 5 em Linux, os descritores 1 e 2 apontam inicialmente para o mesmo terminal. O programa relatorio escreve a linha OK na saída padrão e a linha AVISO na saída de erro padrão, sem alterar descritores. O arquivo saida.log pode ser aberto para escrita, não há outras saídas, e noclobber está desabilitado.\n\nSão analisadas, em execuções independentes, as seguintes linhas:\n\nI.  relatorio >saida.log 2>&1\nII. relatorio 2>&1 >saida.log\n\nQuanto ao destino dessas linhas de saída, ocorre que",
+      "alternativas": {
+        "A": "em I, OK vai para o arquivo e AVISO para o terminal; em II, ambas vão para o arquivo.",
+        "B": "em I e em II, ambas vão para o arquivo, pois 2>&1 mantém permanentemente unidos os dois descritores.",
+        "C": "em I, ambas vão para o terminal; em II, OK vai para o arquivo e AVISO para o terminal.",
+        "D": "em I e em II, OK vai para o terminal e AVISO para o arquivo, pois 2>&1 troca os descritores.",
+        "E": "em I, ambas vão para o arquivo; em II, OK vai para o arquivo e AVISO para o terminal."
+      },
+      "gabarito": "E",
+      "resolucao": "O Bash aplica redirecionamentos da esquerda para a direita. Em I, 1 passa a referir-se ao arquivo e, depois, 2 duplica esse destino. Em II, 2 duplica o destino que 1 ainda possui, o terminal; o redirecionamento seguinte muda apenas 1 para o arquivo. Duplicar o descritor não cria um vínculo que acompanhe futuras mudanças do outro descritor. A ordem relativa das linhas no arquivo não é objeto da questão.",
+      "justificativas": {
+        "A": "Não atende: inverte o efeito das duas ordens; a duplicação de 2 ocorre depois da abertura do arquivo em I.",
+        "B": "Não atende:2>&1 copia o destino naquele momento e não mantém uma associação dinâmica entre os descritores.",
+        "C": "Não atende: o redirecionamento de 1 para o arquivo em I é válido e afeta a saída OK.",
+        "D": "Não atende:2>&1 duplica 1 em 2; não troca os destinos nem encaminha a saída padrão ao terminal após sua mudança.",
+        "E": "Atende: considera corretamente a ordem em I e preserva, em II, o destino terminal previamente duplicado para 2."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "GNU — Bash Reference Manual",
+          "url": "https://www.gnu.org/software/bash/manual/bash.html#Redirections",
+          "localizador": "Seção 3.6 Redirections: ordem da esquerda para a direita, exemplo de >arquivo 2>&1 versus 2>&1 >arquivo. Trecho primário indexado do manual consultado pelo mecanismo de busca; tentativas de abrir o documento integral retornaram timeout. A evidência legível inclui as duas ordens e a explicação da duplicação de descritores. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Apresentação de estrutura técnica delimitada e cinco representações/configurações candidatas, com diferenças formais ou semânticas pertinentes ao comando. A aplicação utiliza dados, contexto e alternativas autorais do tópico Linux/Bash: ordem dos redirecionamentos de descritores.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    },
+    {
+      "id": "BAN-DS-08-0008",
+      "numero": 34,
+      "materia": "Sistemas Operacionais",
+      "topico": "Paginação: tradução de endereço virtual para físico",
+      "versao": "v01",
+      "enunciado": "Um sistema usa paginação simples, endereçamento por byte e páginas de 1024 bytes. A tabela do processo contém as associações abaixo, todas presentes e com acesso de leitura permitido:\n\nPágina virtual | Quadro físico\n0              | 4\n1              | 1\n2              | 8\n3              | 0\n4              | 2\n5              | 9\n\nOs quadros físicos começam em múltiplos de 1024 bytes. Desconsiderando outros níveis de tradução, o endereço físico correspondente ao endereço virtual decimal 5210 é",
+      "alternativas": {
+        "A": "5210.",
+        "B": "9216.",
+        "C": "9306.",
+        "D": "5129.",
+        "E": "90."
+      },
+      "gabarito": "C",
+      "resolucao": "Dividindo5210 por 1024, obtêm-se página virtual 5 e deslocamento 90, pois 5×1024=5120. A página 5 reside no quadro físico 9. Conserva-se o deslocamento:9×1024+90=9216+90=9306. Todas as entradas pertinentes estão presentes, portanto não é necessário supor falta de página.",
+      "justificativas": {
+        "A": "Não atende: mantém o endereço virtual sem substituir o número da página pelo quadro indicado na tabela.",
+        "B": "Não atende: corresponde apenas à base do quadro 9 e descarta o deslocamento 90.",
+        "C": "Atende: combina a base do quadro 9 com o deslocamento 90 preservado da tradução.",
+        "D": "Não atende: soma o índice do quadro 9 à base virtual 5120, em vez de calcular a base física 9×1024 e preservar o deslocamento 90.",
+        "E": "Não atende:90 é somente o deslocamento; a tradução deve acrescentá-lo à base física do quadro 9."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Remzi H. Arpaci-Dusseau e Andrea C. Arpaci-Dusseau — Operating Systems: Three Easy Pieces",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf",
+          "localizador": "Capítulo 18, Paging: Introduction, seção 18.1, páginas 2–4 do PDF: decomposição em número da página e offset, consulta à tabela e substituição pelo quadro físico. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico Paginação: tradução de endereço virtual para físico.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+ID: BAN-DS-12-0007
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação solicitada.
+
+RESOLUÇÃO
+O ponto recuperável precede a interrupção em 10 minutos, de 9h50 a 10h00; essa janela fica dentro do RPO máximo de 15 minutos. A indisponibilidade vai de 10h00 a 10h45, totalizando 45 minutos, acima do RTO máximo de 40 minutos. RPO e RTO são objetivos, e os valores observados devem ser comparados a eles, sem substituí-los pelos limites pretendidos ou somar os intervalos indevidamente.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: repete os valores dos objetivos como se fossem medições, desconsiderando os horários do evento.
+B) Não atende: troca as janelas de perda e restauração; 45 minutos são posteriores à interrupção, não anteriores ao ponto recuperável.
+C) Atende: compara 10≤15 para a perda e 45>40 para a restauração, atendendo somente ao RPO.
+D) Não atende:55 minutos somam o intervalo anterior à falha à indisponibilidade; a janela de perda recuperável é 10 minutos.
+E) Não atende: o tempo de restauração é 45 minutos e já excede 40; mesmo 55 minutos não atenderiam ao RTO.
+
+FONTES TÉCNICAS CONSULTADAS
+- AWS Well-Architected — Disaster Recovery objectives | https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/disaster-recovery-dr-objectives.html | Definições de RTO e RPO: atraso máximo aceitável até restauração e janela máxima aceitável desde o ponto recuperável até a interrupção. Aplicação conceitual, sem exigir serviço específico AWS. Consulta em 2026-11-30.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo da elaboração.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais.
+- Aplicação nesta questão autoral: Cenário técnico delimitado seguido de pedido de determinação de valor e cinco alternativas curtas; aplicado aqui a cálculos e combinações numéricas autorais. A aplicação utiliza dados, contexto e alternativas autorais do tópico Recuperação em nuvem: janelas de perda e restauração diante de RPO/RTO.
+- Limites da referência: Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.
+Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.
+Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

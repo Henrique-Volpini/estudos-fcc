@@ -1,0 +1,31 @@
+ID: BAN-DS-05-0018
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: CSS Flexbox: distribuição no eixo principal vertical
+
+ENUNCIADO
+Um contêiner e seus três filhos utilizam estas regras CSS, sem outras regras que alterem suas dimensões ou alinhamento:
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 300px;
+  height: 200px;
+}
+.item {
+  flex: none;
+  width: 40px;
+  height: 20px;
+}
+
+Há exatamente três filhos .item. Contêiner e filhos não possuem bordas, margens ou padding, e não há gap. Considere writing-mode: horizontal-tb, direction: ltr e as coordenadas em pixels a partir do canto superior esquerdo da área de conteúdo do contêiner.
+
+Os topos dos três itens, na ordem, e a coordenada esquerda comum a eles são
+
+A) topos 0, 20 e 40; esquerda 130.
+B) topos 70, 90 e 110; esquerda 130.
+C) topos 0, 90 e 180; esquerda 130.
+D) topos 0, 70 e 140; esquerda 130.
+E) topos 0, 90 e 180; esquerda 0.

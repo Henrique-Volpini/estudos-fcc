@@ -1,0 +1,68 @@
+{
+  "elaborador": "15",
+  "responsavel": "/root/s4_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-15-0004",
+      "numero": 48,
+      "materia": "Governança de dados, autenticação e controle de acesso",
+      "topico": "Governança de dados: distinguir dimensões de qualidade",
+      "versao": "v01",
+      "enunciado": "Uma avaliação de qualidade de um cadastro registra quatro achados independentes:\n\nI. Campos obrigatórios de contato estão vazios em parte dos registros.\nII. Há duas linhas que representam a mesma entidade, quando se exige uma linha por entidade.\nIII. Há códigos preenchidos fora do formato e da faixa permitidos pelo domínio.\nIV. Há um endereço preenchido no formato permitido, mas diferente do endereço real confirmado na fonte de referência.\n\nAs dimensões diretamente comprometidas em I, II, III e IV são, respectivamente,",
+      "alternativas": {
+        "A": "acurácia, unicidade, validade e completude.",
+        "B": "completude, validade, unicidade e acurácia.",
+        "C": "validade, unicidade, completude e acurácia.",
+        "D": "completude, unicidade, acurácia e validade.",
+        "E": "completude, unicidade, validade e acurácia."
+      },
+      "gabarito": "E",
+      "resolucao": "Campos ausentes comprometem completude; repetição de uma entidade onde deveria haver representação única compromete unicidade; valores fora das regras de domínio comprometem validade; informação formalmente válida que não corresponde à realidade compromete acurácia. Um registro preenchido pode ser inexato, assim como um valor com formato correto pode estar errado quanto à realidade que representa.",
+      "justificativas": {
+        "A": "Não atende: troca ausência de valores, em I, por inexatidão e classifica a divergência com a realidade de IV como falta de preenchimento.",
+        "B": "Não atende: duplica a confusão entre regras de domínio e duplicidade de entidades, invertendo II e III.",
+        "C": "Não atende: campos vazios em I não são o achado de domínio de III; códigos preenchidos fora da faixa não caracterizam ausência de dados.",
+        "D": "Não atende: formato/faixa inadequados em III dizem respeito a validade; a divergência com a realidade de IV diz respeito a acurácia.",
+        "E": "Atende: relaciona os quatro defeitos às dimensões correspondentes e distingue validade formal de correspondência com a realidade."
+      },
+      "autor": "/root/s4_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "UK Government — The Government Data Quality Framework",
+          "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+          "localizador": "Seção Data quality dimensions: completeness, uniqueness, validity e accuracy. O enunciado adota essas dimensões usuais para classificar defeitos distintos, sem importar legislação britânica. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32; exemplo realmente lido para o formato editorial. Consulta em 2026-11-30."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo da elaboração."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico breve seguido de comando direto e cinco afirmações comparáveis sobre a configuração ou o comportamento de um mecanismo. A aplicação utiliza dados, contexto e alternativas autorais do tópico Governança de dados: distinguir dimensões de qualidade.",
+          "limites": "Referência usada apenas para construção editorial. Não certifica a técnica desta questão, não mede frequência da banca e não implica integridade de uma cópia oficial obtida da FCC."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias acima consultadas pela web, com localizadores registrados; limites de acesso explicitados quando pertinentes.",
+        "Analítica: resolução do cenário e exame separado das cinco alternativas; unicidade da resposta proposta e ausência de premissas externas indispensáveis conferidas.",
+        "Editorial: leitura dos exemplos reais FCC citados; conferência do histórico de SIM-001, SIM-002 e SIM-003 para não repetir o objetivo. Não houve execução do ambiente técnico descrito na questão."
+      ]
+    }
+  ]
+}
