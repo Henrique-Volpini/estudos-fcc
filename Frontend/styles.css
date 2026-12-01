@@ -199,54 +199,60 @@ tbody tr:last-child td { border-bottom: 0; padding-bottom: 0; }
 :root[data-theme="dark"] {
   color-scheme: dark;
   color: var(--ink);
-  background: #0f1c24;
-  --ink: #e4edf2;
-  --muted: #a4b8c2;
-  --line: #304752;
-  --teal: #55d3c0;
-  --teal-dark: #88e4d5;
-  --teal-light: #193f3d;
+  background: #0a0a0a;
+  --ink: #f2f2f2;
+  --muted: #b3b3b3;
+  --line: #333333;
+  --teal: #e5e5e5;
+  --teal-dark: #ffffff;
+  --teal-light: #292929;
   --red: #f4a1a8;
-  --red-light: #422a33;
+  --red-light: #292929;
   --shadow: 0 8px 28px #00000026;
-  --surface: #172831;
-  --surface-raised: #203640;
+  --surface: #181818;
+  --surface-raised: #262626;
   --success: #95dfb9;
-  --success-background: #193d32;
+  --success-background: #262626;
   --success-border: #3f8068;
   --failure-border: #995563;
 }
-:root[data-theme="dark"] .sidebar { background: #10232c; }
-:root[data-theme="dark"] .topbar { background: #172831e8; }
+:root[data-theme="dark"] :is(button, a, [tabindex]):focus-visible { outline-color: #d4d4d4; }
+:root[data-theme="dark"] .sidebar { background: #111111; }
+:root[data-theme="dark"] .brand-mark { background: #333333; color: var(--ink); }
+:root[data-theme="dark"] :is(.brand-subtitle, .nav-label, .nav-button, .nav-count, .sidebar-note) { color: var(--muted); }
+:root[data-theme="dark"] :is(.nav-button:hover, .nav-button.active, .sidebar-note strong) { color: var(--ink); }
+:root[data-theme="dark"] .nav-button.active { box-shadow: inset 3px 0 #d4d4d4; }
+:root[data-theme="dark"] .topbar { background: #181818e8; }
 :root[data-theme="dark"] :is(.metric, .exam-card, .empty-state, .question-card, .progress-card, .feedback, .confidence-card, .summary-hero, .summary-card) { background: var(--surface); }
 :root[data-theme="dark"] :is(.workspace-badge, .button-text, .exam-meta, .progress-label, .small-note, .save-state, .question-subject, .answer-hint, .progress-count span, .progress-row, .progress-tip, .sources summary, .sources ul, .confidence-card p, .navigation-position, .score-caption, .summary-hero p, .summary-counts span, th, .tag-stat, .summary-footnote) { color: var(--muted); }
-:root[data-theme="dark"] :is(.question-text, .resolution, .explanation p, td) { color: #c8d8df; }
+:root[data-theme="dark"] :is(.question-text, .resolution, .explanation p, td) { color: #d4d4d4; }
 :root[data-theme="dark"] :is(.progress-row strong, .summary-counts strong, .tag-stat strong) { color: var(--ink); }
 :root[data-theme="dark"] :is(.card-footer, .progress-tip, .sources, th, td, .tag-stat:last-child) { border-color: var(--line); }
-:root[data-theme="dark"] .button-primary { color: #102c2b; }
-:root[data-theme="dark"] .button-primary:disabled { background: #34575a; color: #b9cdd1; }
-:root[data-theme="dark"] .button-secondary { background: var(--surface); color: var(--ink); border-color: #435b67; }
+:root[data-theme="dark"] .button-primary { color: #171717; }
+:root[data-theme="dark"] .button-primary:hover:not(:disabled) { box-shadow: 0 4px 12px #00000026; }
+:root[data-theme="dark"] .button-primary:disabled { background: #404040; color: #a3a3a3; }
+:root[data-theme="dark"] .button-secondary { background: var(--surface); color: var(--ink); border-color: #525252; }
 :root[data-theme="dark"] .button-secondary:hover:not(:disabled) { background: var(--surface-raised); }
-:root[data-theme="dark"] .button-secondary:disabled { color: #8c9fa9; background: #1b2c35; border-color: var(--line); }
+:root[data-theme="dark"] .button-secondary:disabled { color: #a3a3a3; background: #202020; border-color: var(--line); }
 :root[data-theme="dark"] .button-reset { color: var(--red); border-color: var(--failure-border); }
 :root[data-theme="dark"] .button-reset:hover:not(:disabled) { color: #ffc2c7; background: var(--red-light); }
-:root[data-theme="dark"] .metric-icon { color: #b1cad5; background: var(--surface-raised); }
+:root[data-theme="dark"] .metric-icon { color: #d4d4d4; background: var(--surface-raised); }
 :root[data-theme="dark"] .metric:first-child .metric-icon { color: var(--teal); background: var(--teal-light); }
-:root[data-theme="dark"] .badge { color: #bed0da; background: var(--surface-raised); }
+:root[data-theme="dark"] .badge { color: #d4d4d4; background: var(--surface-raised); }
 :root[data-theme="dark"] .badge-teal { color: var(--teal); background: var(--teal-light); }
-:root[data-theme="dark"] .badge-blue { color: #b4caff; background: #273957; }
+:root[data-theme="dark"] .badge-blue { color: #e5e5e5; background: #333333; }
 :root[data-theme="dark"] progress { background: var(--line); }
 :root[data-theme="dark"] progress::-webkit-progress-bar { background: var(--line); }
 :root[data-theme="dark"] .alert { background: var(--red-light); color: #ffc2c7; border-color: var(--failure-border); }
-:root[data-theme="dark"] .alert-warning { background: #3b3423; border-color: #7d6835; color: #ecd08c; }
+:root[data-theme="dark"] .alert-warning { background: var(--surface-raised); border-color: #7d6835; color: #ecd08c; }
 :root[data-theme="dark"] .spinner { border-color: var(--line); border-top-color: var(--teal); }
-:root[data-theme="dark"] .alternative { color: #d1dfe5; background: var(--surface); border-color: #435b67; }
+:root[data-theme="dark"] .alternative { color: #e5e5e5; background: var(--surface); border-color: #525252; }
 :root[data-theme="dark"] .alternative:hover:not(:disabled) { background: var(--teal-light); border-color: var(--teal); }
-:root[data-theme="dark"] .alternative-letter { color: #c1d2db; background: var(--surface-raised); border-color: #435b67; }
+:root[data-theme="dark"] .alternative-letter { color: #d4d4d4; background: var(--surface-raised); border-color: #525252; }
 :root[data-theme="dark"] .alternative.correct { color: var(--success); background: var(--success-background); border-color: var(--success-border); }
-:root[data-theme="dark"] .alternative.correct .alternative-letter { color: #102c23; background: var(--success); border-color: var(--success); }
+:root[data-theme="dark"] .alternative.correct .alternative-letter { color: var(--success); background: var(--surface-raised); border-color: var(--success-border); }
 :root[data-theme="dark"] .alternative.incorrect { color: #ffc2c7; background: var(--red-light); border-color: var(--failure-border); }
-:root[data-theme="dark"] .alternative.incorrect .alternative-letter { color: #391a23; background: #f4a1a8; border-color: #f4a1a8; }
+:root[data-theme="dark"] .alternative.incorrect .alternative-letter { color: var(--red); background: var(--surface-raised); border-color: var(--failure-border); }
 :root[data-theme="dark"] .progress-row.success strong,
 :root[data-theme="dark"] .explanation-label { color: var(--success); }
 :root[data-theme="dark"] .progress-row.failure strong { color: var(--red); }
@@ -255,13 +261,13 @@ tbody tr:last-child td { border-bottom: 0; padding-bottom: 0; }
 :root[data-theme="dark"] .feedback-heading { background: var(--success-background); color: var(--success); }
 :root[data-theme="dark"] .feedback.wrong .feedback-heading { background: var(--red-light); color: #ffc2c7; }
 :root[data-theme="dark"] .feedback-status-icon { background: #ffffff0d; }
-:root[data-theme="dark"] .explanation-letter { color: #c1d2db; background: var(--surface-raised); }
+:root[data-theme="dark"] .explanation-letter { color: #d4d4d4; background: var(--surface-raised); }
 :root[data-theme="dark"] .explanation.correct .explanation-letter { color: var(--success); background: var(--success-background); }
-:root[data-theme="dark"] .confidence-button { color: #c1d2db; background: var(--surface); border-color: #435b67; }
+:root[data-theme="dark"] .confidence-button { color: #d4d4d4; background: var(--surface); border-color: #525252; }
 :root[data-theme="dark"] .confidence-button:hover:not(:disabled) { background: var(--teal-light); border-color: var(--teal); }
 :root[data-theme="dark"] .confidence-button.selected { color: var(--teal-dark); border-color: var(--teal); background: var(--teal-light); }
-:root[data-theme="dark"] .quiz-navigation { background: #172831ed; border-color: var(--line); box-shadow: var(--shadow); }
-:root[data-theme="dark"] .score-circle { background: var(--teal-light); border-color: #2c5a50; }
+:root[data-theme="dark"] .quiz-navigation { background: #181818ed; border-color: var(--line); box-shadow: var(--shadow); }
+:root[data-theme="dark"] .score-circle { background: var(--teal-light); border-color: #525252; }
 
 @media (min-width: 1450px) { .main-content { padding-top: 49px; } }
 @media (max-width: 1150px) {
