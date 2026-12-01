@@ -35,6 +35,8 @@ const iconPaths = {
   bulb: ['M9 18h6', 'M10 21h4', 'M9 15c0-2-3-3-3-6a6 6 0 1 1 12 0c0 3-3 4-3 6'],
   shuffle: ['M3 6h3c5 0 7 12 12 12h3', 'm18 15 3 3-3 3', 'M3 18h3c2 0 3-2 5-5', 'M14 8c1-1 2-2 4-2h3', 'm18 3 3 3-3 3'],
   chart: ['M4 20h16', 'M7 16V9', 'M12 16V4', 'M17 16v-5'],
+  moon: ['M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z'],
+  sun: ['M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z', 'M12 2v2', 'M12 20v2', 'm4.9 4.9 1.4 1.4', 'm17.7 17.7 1.4 1.4', 'M2 12h2', 'M20 12h2', 'm4.9 19.1 1.4-1.4', 'm17.7 6.3 1.4-1.4'],
 };
 
 function icon(name) {
@@ -301,12 +303,35 @@ function renderSidebar() {
   sidebar.append(nav, note); return sidebar;
 }
 
+function renderThemeToggle() {
+  const control = button('', {
+    className: 'theme-toggle', testId: 'theme-toggle', action: () => {
+      const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = theme;
+      try { localStorage.setItem('estudos-fcc-theme', theme); }
+      catch { /* Theme switching remains available without browser storage. */ }
+      updateLabel();
+      announce(theme === 'dark' ? 'Modo escuro ativado.' : 'Modo claro ativado.');
+    },
+  });
+  function updateLabel() {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    const label = dark ? 'Modo claro' : 'Modo escuro';
+    control.replaceChildren(icon(dark ? 'sun' : 'moon'), node('span', '', label));
+    control.setAttribute('aria-label', `Ativar ${label.toLowerCase()}`);
+    control.title = `Ativar ${label.toLowerCase()}`;
+  }
+  updateLabel();
+  return control;
+}
+
 function renderTopbar() {
   const header = node('header', 'topbar');
   const breadcrumb = node('div', 'breadcrumb');
   breadcrumb.append(icon('book'), node('span', '', 'Seu espaço de estudo'), node('span', '', '/'), node('strong', '', state.view === 'library' ? 'Simulados' : state.view === 'summary' ? 'Resultado' : 'Em prática'));
   const badge = node('div', 'workspace-badge'); badge.append(icon('circleCheck'), node('span', '', 'Preparação para FCC'));
-  header.append(breadcrumb, badge); return header;
+  const actions = node('div', 'topbar-actions'); actions.append(badge, renderThemeToggle());
+  header.append(breadcrumb, actions); return header;
 }
 
 function renderError() {

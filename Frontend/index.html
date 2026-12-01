@@ -6,6 +6,12 @@
     <meta name="theme-color" content="#132b34" />
     <meta name="description" content="Seu espaço de estudo com simulados, comentários e acompanhamento das respostas." />
     <title>Estudos FCC · Simulados</title>
+    <script>
+      try {
+        const theme = localStorage.getItem('estudos-fcc-theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch { /* Keep the default theme when browser storage is unavailable. */ }
+    </script>
     <link rel="stylesheet" href="./styles.css" />
     <script type="module" src="./app.js"></script>
   </head>
