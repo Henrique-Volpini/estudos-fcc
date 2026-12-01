@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0027
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A restrição compara o conjunto das duas colunas: apelido nulo não é proibido, mas passa a participar da detecção de pares repetidos. A linha (X, NULL) já existe, enquanto (Y, NULL) é um par novo. Também devem ser atendidas a chave primária de id e a obrigatoriedade de sistema. Assim, somente a inserção de (3, Y, NULL) atende a todas as restrições.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: o par (Y, NULL) ainda não existe; a chave 3 é nova e sistema não é nulo.
+B) Não atende: (X, NULL) repete o par da linha 1, pois os nulos são tratados como não distintos nessa restrição.
+C) Não atende: o par (Y, ana) já está presente na linha 2 e viola a unicidade composta.
+D) Não atende: a chave primária id = 1 já existe, embora o par de sistema e apelido fosse novo.
+E) Não atende: sistema = NULL viola NOT NULL, independentemente da unicidade do par.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Constraints | https://www.postgresql.org/docs/15/ddl-constraints.html | Seção 5.4.3 Unique Constraints: unicidade de grupos de colunas e cláusula NULLS NOT DISTINCT; seções 5.4.2 e 5.4.4: NOT NULL e chave primária. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: PostgreSQL versões 14 e 15; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

@@ -1,0 +1,34 @@
+ID: BAN-DS-05-0024
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+O critério usa como referência 24 × 24 pixels CSS e prevê exceções. I atende ao espaçamento exigido para alvos menores. II não atende ao tamanho e perde a exceção de espaçamento devido à sobreposição; o enunciado exclui outras exceções. III é admitido por estar inserido em uma frase. Portanto, somente I e III atendem nos aspectos avaliados; isso não certifica a página em todos os critérios de acessibilidade.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: I satisfaz a exceção de espaçamento, e III é um alvo em linha no texto; II não dispõe de exceção aplicável.
+B) Não atende: II possui alvos menores que 24 × 24 sem o espaçamento exigido; III foi indevidamente excluído.
+C) Não atende: II falha na condição de espaçamento, enquanto I a atende.
+D) Não atende: inclui II, embora os círculos se sobreponham e não exista outra exceção aplicável.
+E) Não atende: III é admitido, mas I também satisfaz o critério pela exceção de espaçamento.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — Web Content Accessibility Guidelines 2.2 | https://www.w3.org/TR/WCAG22/#target-size-minimum | Critério 2.5.8 Target Size (Minimum), nível AA: tamanho de 24 × 24 pixels CSS e exceções Spacing e Inline. Consulta efetiva em 2026-12-01.
+- W3C WAI — Understanding SC 2.5.8 Target Size (Minimum) | https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html | Success Criterion, Spacing e Inline; documento explicativo oficial sobre os círculos centrados nos retângulos delimitadores. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 38 | página 9.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Itens numerados apresentados no enunciado e comando de seleção do conjunto que atende ao critério; alternativas com combinações dos itens. Três casos autorais são avaliados por critério explicitamente indicado; alternativas distinguem a combinação dos casos admitidos, sem reutilizar o tema da prova.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

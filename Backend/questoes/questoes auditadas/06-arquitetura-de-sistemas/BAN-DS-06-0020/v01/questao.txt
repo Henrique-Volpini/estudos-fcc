@@ -1,0 +1,15 @@
+ID: BAN-DS-06-0020
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: DDD: linguagem ubíqua compartilhada entre conversas, modelo e código
+
+ENUNCIADO
+Dentro de um mesmo contexto delimitado, especialistas e desenvolvedores de uma instituição distinguem dois conceitos: reservar recursos, mantendo-os retidos provisoriamente, e liquidar uma operação, efetuando a transferência definitiva. Nas reuniões usam esses termos, mas o código e os testes chamam ambas as ações de processar, exigindo traduções frequentes para explicar qual regra foi implementada.
+
+Para aplicar a linguagem ubíqua de DDD a esse problema, a equipe deve
+
+A) construir em conjunto os significados de reserva e liquidação e expressar essa distinção de modo consistente nas conversas, no modelo, no código e nos testes.
+B) preservar processar no modelo e no código e concentrar os significados de reserva e liquidação em um glossário utilizado pelos especialistas nas reuniões.
+C) adotar termos técnicos escolhidos pelos desenvolvedores no modelo e no código, deixando aos especialistas a tradução para os conceitos empregados nas reuniões.
+D) padronizar reserva e liquidação nas telas e nos documentos, mantendo a distinção entre as regras fora do vocabulário dos testes e do modelo.
+E) selecionar reserva como nome único para as duas ações no modelo e nos testes, mantendo liquidação apenas como expressão informal utilizada pelos especialistas.

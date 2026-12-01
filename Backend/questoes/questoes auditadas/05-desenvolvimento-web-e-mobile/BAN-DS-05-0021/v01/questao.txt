@@ -1,0 +1,22 @@
+ID: BAN-DS-05-0021
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: JavaScript: captura de vínculos por iteração em laço com let
+
+ENUNCIADO
+Em JavaScript conforme ECMAScript 2023, executa-se integralmente o código síncrono abaixo, sem outras alterações nos dados:
+
+const funcoes = [];
+for (let i = 1; i <= 3; i++) {
+  funcoes.push(() => i * 2);
+}
+const a = funcoes[0]();
+const b = funcoes[2]();
+
+Os valores de a e b são, respectivamente,
+
+A) 2 e 8.
+B) 6 e 6.
+C) 8 e 8.
+D) 2 e 6.
+E) 1 e 3.

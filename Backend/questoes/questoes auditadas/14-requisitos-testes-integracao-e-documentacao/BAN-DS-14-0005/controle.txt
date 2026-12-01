@@ -1,0 +1,16 @@
+ID: BAN-DS-14-0005
+Matéria: 14 - Levantamento de requisitos, testes, integração e documentação técnica
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/14-requisitos-testes-integracao-e-documentacao.txt
+Tópico do conteúdo: LEVANTAMENTO DE REQUISITOS, TESTES, INTEGRAÇÃO E DOCUMENTAÇÃO TÉCNICA.
+Objetivo da questão: Testes: instruções executadas e resultados das decisões cobertos
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.

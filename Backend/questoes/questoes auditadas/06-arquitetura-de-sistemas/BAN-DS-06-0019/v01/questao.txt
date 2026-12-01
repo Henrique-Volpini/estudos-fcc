@@ -1,0 +1,17 @@
+ID: BAN-DS-06-0019
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Circuit breaker: transições após falha, prazo de abertura e tentativa de recuperação
+
+ENUNCIADO
+Um cliente utiliza circuit breaker com a seguinte política: no estado fechado, duas falhas consecutivas abrem o circuito; no estado aberto, chamadas comuns são rejeitadas sem acessar o serviço; após 10 s nesse estado, o circuito passa a semiaberto e admite uma chamada de teste. Se essa chamada falhar, o circuito volta a aberto; se tiver sucesso, volta a fechado.
+
+Partindo do estado fechado, ocorrem duas falhas consecutivas. Não há nova chamada durante os 10 s seguintes. Encerrado esse prazo, uma chamada de teste é admitida e falha.
+
+Os estados imediatamente após a segunda falha, após o prazo de 10 s antes da chamada de teste, e após a falha dessa chamada são, respectivamente,
+
+A) fechado, aberto e semiaberto.
+B) aberto, fechado e semiaberto.
+C) semiaberto, aberto e fechado.
+D) aberto, semiaberto e aberto.
+E) aberto, semiaberto e fechado.

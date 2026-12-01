@@ -1,0 +1,21 @@
+ID: BAN-DS-04-0030
+Versão: v01
+Matéria: Banco de Dados
+Tópico: Modelagem dimensional: saldo como medida semi-aditiva no tempo
+
+ENUNCIADO
+Uma tabela fato de posição diária possui o grão de uma linha por conta e data, sem duplicidades. As duas únicas contas pertencem à mesma carteira, e a medida saldo_final representa o saldo de encerramento do dia:
+
+conta | data       | saldo_final
+A     | 2026-10-05 | 100
+B     | 2026-10-05 | 200
+A     | 2026-10-06 | 120
+B     | 2026-10-06 | 230
+
+Deseja-se o saldo total da carteira no encerramento de 6 de outubro, sem calcular saldo médio ou movimentação. Considerando a aditividade dessa medida, a interpretação adequada é
+
+A) 650, pois o saldo final é aditivo em todas as dimensões e as quatro linhas devem participar da soma.
+B) 325, pois o saldo da carteira é a média da soma das posições dos dois dias.
+C) 350, pois somam-se as contas na data desejada, sem acumular suas posições ao longo dos dias.
+D) 50, pois o saldo da carteira corresponde à diferença entre os totais das duas datas.
+E) 175, pois o saldo não pode ser somado entre contas e deve ser obtido pela média das posições do dia.

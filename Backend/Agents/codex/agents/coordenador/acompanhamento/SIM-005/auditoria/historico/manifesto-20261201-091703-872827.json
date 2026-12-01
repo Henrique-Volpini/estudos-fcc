@@ -1,0 +1,216 @@
+{
+  "simulado": "SIM-005",
+  "hashMetodo": "SHA256 de questao UTF8-sig normalizada LF + NUL + gabarito UTF8-sig normalizado LF, codificados UTF8",
+  "totalDisponivel": 19,
+  "questoes": [
+    {
+      "id": "BAN-DS-07-0013",
+      "numero": 30,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/v01",
+      "questao": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/v01/gabarito-comentado.txt",
+      "sha256Textos": "fa708a5b1717c3bc4b48a10cc10e298e825d25ed5ab3ea83b3e82a1d1ef5e21b"
+    },
+    {
+      "id": "BAN-DS-07-0014",
+      "numero": 31,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0014/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0014/v01",
+      "questao": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0014/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0014/v01/gabarito-comentado.txt",
+      "sha256Textos": "63d04b12acebdcceaf203abba6d8759143fb187c120115f39c1b1d0aca19380d"
+    },
+    {
+      "id": "BAN-DS-07-0015",
+      "numero": 32,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0015/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0015/v01",
+      "questao": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0015/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0015/v01/gabarito-comentado.txt",
+      "sha256Textos": "dd321d8c53feb0443a29fb09bb6e28c70f808dc9990f9f5b29b23792aab651a9"
+    },
+    {
+      "id": "BAN-DS-08-0009",
+      "numero": 33,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/v01",
+      "questao": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/v01/gabarito-comentado.txt",
+      "sha256Textos": "df3595aa72b4f94f9caa1872f350037f989e19896673a4a1a34a08c6e83650b5"
+    },
+    {
+      "id": "BAN-DS-08-0010",
+      "numero": 34,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0010/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0010/v01",
+      "questao": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0010/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0010/v01/gabarito-comentado.txt",
+      "sha256Textos": "d5f9a39e95fdf64763e6e5079018376d3311d07d4a080d80237fb0b0a2bb4a3b"
+    },
+    {
+      "id": "BAN-DS-09-0013",
+      "numero": 35,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0013/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0013/v01",
+      "questao": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0013/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0013/v01/gabarito-comentado.txt",
+      "sha256Textos": "5f0271301928a7bcea3774ef1f3e7eb180c3982304c75d403f593d3aafc33639"
+    },
+    {
+      "id": "BAN-DS-09-0014",
+      "numero": 36,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0014/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0014/v01",
+      "questao": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0014/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0014/v01/gabarito-comentado.txt",
+      "sha256Textos": "79bebcfbd6f3391ce34efbcca821f87a1311d778615469bb5572402f63d99733"
+    },
+    {
+      "id": "BAN-DS-09-0015",
+      "numero": 37,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/v01",
+      "questao": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/v01/gabarito-comentado.txt",
+      "sha256Textos": "b5c7affde33edea31b9dd8f05e528756b6fb5bb61fee2159289c149965d03b32"
+    },
+    {
+      "id": "BAN-DS-10-0009",
+      "numero": 38,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01",
+      "questao": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/gabarito-comentado.txt",
+      "sha256Textos": "89759a0422a06c9e97c6a3245ca9b35683b9232a78a3c0f34939a4c62271267e"
+    },
+    {
+      "id": "BAN-DS-10-0010",
+      "numero": 39,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/v01",
+      "questao": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/v01/gabarito-comentado.txt",
+      "sha256Textos": "4c6a061f7bf0168a26dc53199ad46573833014f88611de1210838bca9d152f39"
+    },
+    {
+      "id": "BAN-DS-11-0017",
+      "numero": 40,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0017/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0017/v01",
+      "questao": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0017/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0017/v01/gabarito-comentado.txt",
+      "sha256Textos": "7184baf5eab2408b0574b3cc00bbab3a0866fb5af0c9c50c9519dc10fea977d3"
+    },
+    {
+      "id": "BAN-DS-11-0018",
+      "numero": 41,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0018/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0018/v01",
+      "questao": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0018/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0018/v01/gabarito-comentado.txt",
+      "sha256Textos": "19304735256f45e1054d050d4bc8db2a8bb5d11cf33b97e7e93247c3b4770671"
+    },
+    {
+      "id": "BAN-DS-11-0019",
+      "numero": 42,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0019/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0019/v01",
+      "questao": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0019/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0019/v01/gabarito-comentado.txt",
+      "sha256Textos": "fc052c7fd80b1b59da60bf195560b983acf2311338dad8dcf9fa89b56ce776ff"
+    },
+    {
+      "id": "BAN-DS-11-0020",
+      "numero": 43,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0020/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0020/v01",
+      "questao": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0020/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0020/v01/gabarito-comentado.txt",
+      "sha256Textos": "b7367be30f3ac7e9f42156728d9d02ac3a840a96c255d5698349d38e5eed3cea"
+    },
+    {
+      "id": "BAN-DS-12-0009",
+      "numero": 44,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/v01",
+      "questao": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/v01/gabarito-comentado.txt",
+      "sha256Textos": "e763358c02304b5b2b0cf4d2c9ac54b3233ac6c6ce1508587562cf10367852b9"
+    },
+    {
+      "id": "BAN-DS-12-0010",
+      "numero": 45,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0010/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0010/v01",
+      "questao": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0010/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0010/v01/gabarito-comentado.txt",
+      "sha256Textos": "7b1efa9a5ac0318c45351c7c5e7fb231ec011364cf690d8f1cd515272e3c1499"
+    },
+    {
+      "id": "BAN-DS-13-0005",
+      "numero": 46,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005/v01",
+      "questao": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005/v01/gabarito-comentado.txt",
+      "sha256Textos": "b2cf6b8415ae54bfe98738cfb65d59e7866d1972ed49d69d6d4bc435127086ee"
+    },
+    {
+      "id": "BAN-DS-14-0005",
+      "numero": 47,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/v01",
+      "questao": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/v01/gabarito-comentado.txt",
+      "sha256Textos": "7cd83f61cb1a33486331413c81f863d0ebc1dd907aa45c0361f18b8379d6e152"
+    },
+    {
+      "id": "BAN-DS-15-0005",
+      "numero": 48,
+      "versao": "v01",
+      "autor": "/root/s5_elab_c",
+      "controle": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005/controle.txt",
+      "pasta": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005/v01",
+      "questao": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005/v01/questao.txt",
+      "gabarito": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005/v01/gabarito-comentado.txt",
+      "sha256Textos": "e36fd4af5e02d30bf0bccc59a82923960a902fa047716e51af6fdac9bee5659c"
+    }
+  ]
+}

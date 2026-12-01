@@ -1,0 +1,326 @@
+{
+  "elaborador": "05",
+  "responsavel": "/root/s5_elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-05-0021",
+      "numero": 21,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "JavaScript: captura de vínculos por iteração em laço com let",
+      "versao": "v01",
+      "enunciado": "Em JavaScript conforme ECMAScript 2023, executa-se integralmente o código síncrono abaixo, sem outras alterações nos dados:\n\nconst funcoes = [];\nfor (let i = 1; i <= 3; i++) {\n  funcoes.push(() => i * 2);\n}\nconst a = funcoes[0]();\nconst b = funcoes[2]();\n\nOs valores de a e b são, respectivamente,",
+      "alternativas": {
+        "A": "2 e 8.",
+        "B": "6 e 6.",
+        "C": "8 e 8.",
+        "D": "2 e 6.",
+        "E": "1 e 3."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: a terceira função conserva o vínculo da iteração com i = 3, não o valor 4 após o laço.",
+        "B": "Não atende: as funções não compartilham um único vínculo de i com valor final 3.",
+        "C": "Não atende: esse resultado corresponderia ao uso de um vínculo compartilhado final com i = 4; o let do laço cria vínculos por iteração.",
+        "D": "Atende: a primeira função usa i = 1 e a terceira usa i = 3; multiplicadas por 2, produzem 2 e 6.",
+        "E": "Não atende: 1 e 3 são os valores capturados de i, mas cada função retorna o dobro deles."
+      },
+      "resolucao": "A declaração let no cabeçalho desse for produz um vínculo de i próprio para cada iteração. As funções guardadas referenciam os vínculos de 1, 2 e 3. Ao chamá-las depois do laço, a primeira calcula 1 × 2 e a terceira calcula 3 × 2. Não há agendamento assíncrono nem mutação posterior dos vínculos capturados.",
+      "fontes": [
+        {
+          "titulo": "ECMA International — ECMAScript 2023, 14ª edição",
+          "url": "https://262.ecma-international.org/14.0/#sec-createperiterationenvironment",
+          "localizador": "Seções 14.7.4.2 ForLoopEvaluation, 14.7.4.3 ForBodyEvaluation e 14.7.4.4 CreatePerIterationEnvironment: vínculos lexicais por iteração. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0022",
+      "numero": 22,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "CSS Grid: dimensões de área entre linhas explícitas e espaçamentos",
+      "versao": "v01",
+      "enunciado": "Uma página utiliza CSS Grid Layout Level 1. O contêiner .painel tem escrita horizontal da esquerda para a direita, sem bordas ou preenchimento. Não há outras regras de estilo que alterem a grade. Seu único item é .item:\n\n.painel {\n  display: grid;\n  grid-template-columns: 100px 100px 100px;\n  grid-template-rows: 40px 60px;\n  column-gap: 10px;\n  row-gap: 5px;\n}\n.item {\n  grid-column: 2 / 4;\n  grid-row: 1 / 3;\n}\n\nA largura e a altura da área da grade delimitada para .item são, em pixels CSS, respectivamente,",
+      "alternativas": {
+        "A": "200 e 100.",
+        "B": "210 e 105.",
+        "C": "320 e 105.",
+        "D": "210 e 60.",
+        "E": "100 e 105."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: soma as trilhas, mas omite o espaçamento de 10 entre colunas e de 5 entre linhas abrangidas.",
+        "B": "Atende: a área abrange duas colunas de 100 com um intervalo de 10 e duas linhas de 40 e 60 com um intervalo de 5.",
+        "C": "Não atende: 320 é a largura das três colunas e dos dois intervalos; a área começa na linha de coluna 2.",
+        "D": "Não atende: a área vai da linha de grade 1 à 3 e abrange as duas trilhas de linhas, não somente a segunda.",
+        "E": "Não atende: entre as linhas de coluna 2 e 4 existem duas trilhas, e não apenas uma."
+      },
+      "resolucao": "As linhas de coluna 2 e 4 delimitam a segunda e a terceira colunas: 100 + 10 + 100 = 210. As linhas de grade 1 e 3 delimitam a primeira e a segunda trilhas de linhas: 40 + 5 + 60 = 105. Os números do posicionamento identificam linhas delimitadoras, não quantidades de colunas ou de linhas a ocupar.",
+      "fontes": [
+        {
+          "titulo": "W3C — CSS Grid Layout Module Level 1",
+          "url": "https://www.w3.org/TR/css-grid-1/#line-placement",
+          "localizador": "Seções 8.3 Line-based Placement e 8.4 Placement Shorthands: grid-column e grid-row; seção 10.1 Gutters: inclusão dos espaçamentos entre trilhas. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Leitura editorial em 2026-12-01. Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas. O cálculo usa dados autorais e premissas suficientes; as alternativas mantêm a apresentação numérica direta.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0023",
+      "numero": 23,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "OpenAPI 3.0.3: presença obrigatória de propriedade que aceita valor nulo",
+      "versao": "v01",
+      "enunciado": "O corpo JSON de uma requisição é validado exclusivamente pelo seguinte Schema Object de um contrato OpenAPI 3.0.3, sem outras restrições:\n\ntype: object\nrequired: [codigo]\nproperties:\n  codigo:\n    type: string\n    nullable: true\n  apelido:\n    type: string\n\nQual corpo atende ao schema?",
+      "alternativas": {
+        "A": "{}",
+        "B": "{\"codigo\": 7}",
+        "C": "{\"codigo\": \"Q\", \"apelido\": null}",
+        "D": "{\"apelido\": \"Lia\"}",
+        "E": "{\"codigo\": null, \"apelido\": \"Lia\"}"
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: required exige que a propriedade codigo esteja presente, mesmo podendo conter valor nulo.",
+        "B": "Não atende: codigo admite string ou null; o número 7 não pertence a esses tipos.",
+        "C": "Não atende: codigo é válido, mas apelido, quando presente, deve ser string e não foi declarado nullable.",
+        "D": "Não atende: apelido é string válida, porém a propriedade obrigatória codigo foi omitida.",
+        "E": "Atende: codigo está presente com null autorizado por nullable; apelido contém uma string."
+      },
+      "resolucao": "required e nullable tratam de condições diferentes. required: [codigo] exige a presença da propriedade. type: string junto com nullable: true admite que seu valor seja string ou null. Já apelido é opcional, mas seu schema não permite null quando a propriedade aparece. O último corpo atende cumulativamente a essas condições.",
+      "fontes": [
+        {
+          "titulo": "OpenAPI Initiative — OpenAPI Specification 3.0.3",
+          "url": "https://spec.openapis.org/oas/v3.0.3#schema-object",
+          "localizador": "Seções 4.7.24.1 Properties: required segue JSON Schema; 4.7.24.2 Fixed Fields, nullable: true adiciona null ao tipo explicitamente definido. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "JSON Schema — Validation, draft-04",
+          "url": "https://json-schema.org/draft-04/json-schema-validation",
+          "localizador": "Seção 5.4.3 required: presença dos nomes de propriedades na instância de objeto; regra incorporada pelo Schema Object do OpenAPI. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: contratos de API (OpenAPI/Swagger); Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0024",
+      "numero": 24,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "WCAG 2.2: aplicação das exceções de espaçamento e de alvo em linha no critério 2.5.8",
+      "versao": "v01",
+      "enunciado": "Uma equipe avalia exclusivamente o critério de sucesso 2.5.8 — Tamanho do alvo (mínimo), nível AA, da WCAG 2.2. Considere os casos independentes:\n\nI. Um botão de 20 × 20 pixels CSS possui espaçamento tal que o círculo de 24 pixels CSS de diâmetro centrado em seu retângulo delimitador não intersecta outro alvo nem o círculo correspondente a outro alvo pequeno.\nII. Dois botões de 20 × 20 pixels CSS estão tão próximos que os círculos de 24 pixels CSS centrados em seus retângulos se sobrepõem.\nIII. Um link de 18 × 18 pixels CSS está inserido em uma frase de texto corrido.\n\nOs tamanhos são definidos pelo autor; não há controles equivalentes na página nem apresentação essencial ou imposição legal. Além das condições descritas, não se aplica outra exceção. Atendem ao critério, nos aspectos apresentados, APENAS",
+      "alternativas": {
+        "A": "I e III.",
+        "B": "I e II.",
+        "C": "II e III.",
+        "D": "I, II e III.",
+        "E": "III."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: I satisfaz a exceção de espaçamento, e III é um alvo em linha no texto; II não dispõe de exceção aplicável.",
+        "B": "Não atende: II possui alvos menores que 24 × 24 sem o espaçamento exigido; III foi indevidamente excluído.",
+        "C": "Não atende: II falha na condição de espaçamento, enquanto I a atende.",
+        "D": "Não atende: inclui II, embora os círculos se sobreponham e não exista outra exceção aplicável.",
+        "E": "Não atende: III é admitido, mas I também satisfaz o critério pela exceção de espaçamento."
+      },
+      "resolucao": "O critério usa como referência 24 × 24 pixels CSS e prevê exceções. I atende ao espaçamento exigido para alvos menores. II não atende ao tamanho e perde a exceção de espaçamento devido à sobreposição; o enunciado exclui outras exceções. III é admitido por estar inserido em uma frase. Portanto, somente I e III atendem nos aspectos avaliados; isso não certifica a página em todos os critérios de acessibilidade.",
+      "fontes": [
+        {
+          "titulo": "W3C — Web Content Accessibility Guidelines 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/#target-size-minimum",
+          "localizador": "Critério 2.5.8 Target Size (Minimum), nível AA: tamanho de 24 × 24 pixels CSS e exceções Spacing e Inline. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "W3C WAI — Understanding SC 2.5.8 Target Size (Minimum)",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+          "localizador": "Success Criterion, Spacing e Inline; documento explicativo oficial sobre os círculos centrados nos retângulos delimitadores. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 9 ===, questão 38. Leitura editorial em 2026-12-01. Itens numerados apresentados no enunciado e comando de seleção do conjunto que atende ao critério; alternativas com combinações dos itens."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 38,
+          "pagina": 9,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Itens numerados apresentados no enunciado e comando de seleção do conjunto que atende ao critério; alternativas com combinações dos itens. Três casos autorais são avaliados por critério explicitamente indicado; alternativas distinguem a combinação dos casos admitidos, sem reutilizar o tema da prova.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-05-0025",
+      "numero": 25,
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "Vue.js 3: invalidação e reutilização do resultado de computed",
+      "versao": "v01",
+      "enunciado": "Em um módulo Vue.js 3 com Composition API, ref e computed são importados do pacote vue. Executa-se, de forma síncrona:\n\nconst quantidade = ref(3);\nconst dobro = computed(() => quantidade.value * 2);\nconst a = dobro.value;\nquantidade.value = 4;\nconst b = dobro.value;\nconst c = dobro.value;\n\nO getter de dobro depende somente de quantidade.value e não produz efeitos colaterais. Não há outras alterações de estado. Os valores de a, b e c, e o comportamento da última leitura, são",
+      "alternativas": {
+        "A": "6, 6 e 6; o valor calculado é fixado quando computed é criado.",
+        "B": "6, 8 e 8; o getter é executado novamente em toda leitura, mesmo sem mudança de dependências.",
+        "C": "6, 8 e 8; a leitura de c reutiliza o resultado calculado na leitura de b.",
+        "D": "6, 6 e 8; o novo valor só fica disponível depois de uma leitura intermediária.",
+        "E": "8, 8 e 8; a alteração da referência atualiza retroativamente o valor guardado em a."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: quantidade é dependência reativa; sua alteração invalida o resultado calculado anteriormente.",
+        "B": "Não atende: os valores estão certos, mas computed reutiliza o resultado enquanto as dependências reativas não mudam.",
+        "C": "Atende: a primeira leitura resulta em 6; após a mudança, a leitura seguinte calcula 8, reutilizado na última leitura.",
+        "D": "Não atende: a leitura de b já observa a dependência alterada e obtém 8; não existe essa leitura de atraso.",
+        "E": "Não atende: a guarda o número 6 obtido antes da mudança; ele não é uma referência computada que passe a valer 8."
+      },
+      "resolucao": "A primeira leitura de dobro.value usa quantidade = 3 e produz 6. A atribuição de 4 invalida o valor em cache. A leitura de b calcula 8, e a de c reaproveita esse resultado porque a dependência permanece igual. a, b e c guardam os valores numéricos das leituras, não o próprio computed ref.",
+      "fontes": [
+        {
+          "titulo": "Vue.js — Computed Properties, documentação Vue 3",
+          "url": "https://vuejs.org/guide/essentials/computed.html",
+          "localizador": "Basic Example: computed ref e acesso por .value; Computed Caching vs. Methods: cache segundo dependências reativas e reavaliação após mudança. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    }
+  ]
+}

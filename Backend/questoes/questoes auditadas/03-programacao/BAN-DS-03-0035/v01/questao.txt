@@ -1,0 +1,15 @@
+ID: BAN-DS-03-0035
+Versão: v01
+Matéria: Programação
+Tópico: GitFlow: hotfix e integração entre ramos de manutenção e desenvolvimento
+
+ENUNCIADO
+Uma equipe utiliza o GitFlow descrito por Vincent Driessen, com os ramos permanentes master e develop. master contém a versão em produção; develop contém funcionalidades ainda não liberadas. É necessário corrigir um defeito urgente da produção sem incluir essas funcionalidades. Não existe ramo release em andamento e a correção também deve integrar o próximo desenvolvimento.
+
+O fluxo adequado para o ramo hotfix é
+
+A) originar em develop e reintegrar somente em master, deixando develop com a correção original.
+B) originar em master e reintegrar em master e develop após concluir a correção.
+C) originar em develop e reintegrar em master e develop, levando as funcionalidades pendentes à produção.
+D) originar em master e reintegrar somente em develop, mantendo master sem novo commit.
+E) originar em master e reintegrar somente em master, descartando a correção no desenvolvimento.

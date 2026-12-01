@@ -1,0 +1,122 @@
+[
+  {
+    "id": "BAN-DS-05-0021",
+    "numero": 21,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "c3f83cfe3d99e3ac1de7438e0b4e7c90419c58d29db6b7e16d153148c91ea8b3",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- ECMA International — ECMAScript 2023, 14ª edição | https://262.ecma-international.org/14.0/#sec-createperiterationenvironment | Seções 14.7.4.2 ForLoopEvaluation, 14.7.4.3 ForBodyEvaluation e 14.7.4.4 CreatePerIterationEnvironment: vínculos lexicais por iteração. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-05-0022",
+    "numero": 22,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "6a1973eaa3ce2a3057f5c8249224947acc8233eb3e5089c9f504d00011aaff81",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- W3C — CSS Grid Layout Module Level 1 | https://www.w3.org/TR/css-grid-1/#line-placement | Seções 8.3 Line-based Placement e 8.4 Placement Shorthands: grid-column e grid-row; seção 10.1 Gutters: inclusão dos espaçamentos entre trilhas. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-05-0023",
+    "numero": 23,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "8830e97f477862c7ec77d8da42f8e7a7da8e5c4112e695f1b15af4ac68b4f20b",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- OpenAPI Initiative — OpenAPI Specification 3.0.3 | https://spec.openapis.org/oas/v3.0.3#schema-object | Seções 4.7.24.1 Properties: required segue JSON Schema; 4.7.24.2 Fixed Fields, nullable: true adiciona null ao tipo explicitamente definido. Consulta efetiva em 2026-12-01.\n- JSON Schema — Validation, draft-04 | https://json-schema.org/draft-04/json-schema-validation | Seção 5.4.3 required: presença dos nomes de propriedades na instância de objeto; regra incorporada pelo Schema Object do OpenAPI. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: contratos de API (OpenAPI/Swagger); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-05-0024",
+    "numero": 24,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "c2522b5d1efe33b1058a5ac5a67dbcdd3c2c5dd6b28d2e5a98c6c3d3ea983b73",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- W3C — Web Content Accessibility Guidelines 2.2 | https://www.w3.org/TR/WCAG22/#target-size-minimum | Critério 2.5.8 Target Size (Minimum), nível AA: tamanho de 24 × 24 pixels CSS e exceções Spacing e Inline. Consulta efetiva em 2026-12-01.\n- W3C WAI — Understanding SC 2.5.8 Target Size (Minimum) | https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html | Success Criterion, Spacing e Inline; documento explicativo oficial sobre os círculos centrados nos retângulos delimitadores. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-05-0025",
+    "numero": 25,
+    "versao": "v01",
+    "gabarito": "C",
+    "sha256Textos": "affcd7b32ca257c10329539517e760352e167f5743aa2127df4d830bd252bf8d",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Vue.js — Computed Properties, documentação Vue 3 | https://vuejs.org/guide/essentials/computed.html | Basic Example: computed ref e acesso por .value; Computed Caching vs. Methods: cache segundo dependências reativas e reavaliação após mudança. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-06-0017",
+    "numero": 26,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "ed4afd0a1eab35634bc97c28febb019e4aab6972e2645193cb3257ac8c6587e2",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Alistair Cockburn — Hexagonal architecture, artigo original de 2005 | https://alistair.cockburn.us/hexagonal-architecture | Nature of the Solution: protocolo da porta definido pela finalidade da conversa e vários adaptadores que atendem à mesma porta; exemplos de interface, testes e persistência. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-06-0018",
+    "numero": 27,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "f1076f3d9f46730ef51de47b7f7c5c1e8c0ea4b092d615b151024a9722197742",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- RabbitMQ — Work Queues, tutorial oficial | https://www.rabbitmq.com/tutorials/tutorial-two-python | What This Tutorial Focuses On e Round-robin dispatching: tarefas compartilhadas entre múltiplos trabalhadores e paralelização. Tempos de execução são dados autorais do enunciado. Consulta efetiva em 2026-12-01.\n- RabbitMQ — Queues, documentação oficial | https://www.rabbitmq.com/docs/queues#message-ordering | Message Ordering: ordem FIFO de enfileiramento e entrega; distinção das condições com consumidores ativos e reentregas. O cenário fixa as entregas e exclui reentregas. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-06-0019",
+    "numero": 28,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "abdc3708b17b090f1e4ec00084fea14fe36bb954ea84801d656aa2aa29ffcadf",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Microsoft — Circuit Breaker pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker | Solution, Closed, Open e Half-Open: bloqueio temporário, admissão limitada de teste e retorno ao estado aberto se a tentativa falha. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-06-0020",
+    "numero": 29,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "e2ee16cde6e57e702363f28ab4608c70cbe30af00797644b006fea83b869396e",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Vaughn Vernon — Getting Started with Domain-Driven Design, How To Do DDD | https://www.informit.com/articles/article.aspx?p=1944876&seqNum=3 | Ubiquitous Language: linguagem desenvolvida conjuntamente por especialistas e desenvolvedores; Table 1.5 e discussão sobre expressar os conceitos de domínio no código. Artigo do autor publicado pela editora InformIT em 9/11/2012. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-07-0013",
+    "numero": 30,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "fa708a5b1717c3bc4b48a10cc10e298e825d25ed5ab3ea83b3e82a1d1ef5e21b",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Sigstore — Verifying Signatures | https://docs.sigstore.dev/cosign/verifying/verify/ | Seções Keyless verification using OpenID Connect e Verify attestation: checagem da identidade e do emissor esperados e verificação de atestações. Exemplo documental de verificação de origem no pipeline, sem exigir conhecimento do produto no enunciado. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  }
+]

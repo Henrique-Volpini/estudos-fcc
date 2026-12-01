@@ -1,0 +1,16 @@
+ID: BAN-DS-07-0013
+Matéria: 07 - DevOps e DevSecOps
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/07-devops-e-devsecops.txt
+Tópico do conteúdo: segurança em pipelines (DevSecOps); observabilidade (logs, métricas e traces); Docker;
+Objetivo da questão: DevSecOps: verificação da identidade do produtor e da origem atestada do artefato
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.

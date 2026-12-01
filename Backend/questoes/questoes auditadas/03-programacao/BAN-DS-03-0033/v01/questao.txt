@@ -1,0 +1,23 @@
+ID: BAN-DS-03-0033
+Versão: v01
+Matéria: Programação
+Tópico: PHP 8: igualdade, identidade e comparações entre tipos
+
+ENUNCIADO
+Em PHP 8.3, considere o programa:
+
+<?php
+$codigo = "07";
+$numero = 7;
+$texto = "7";
+echo ($codigo == $numero ? "1" : "0"),
+     ($codigo === $numero ? "1" : "0"),
+     ($codigo === $texto ? "1" : "0");
+
+O texto exibido é
+
+A) 111
+B) 000
+C) 101
+D) 100
+E) 110

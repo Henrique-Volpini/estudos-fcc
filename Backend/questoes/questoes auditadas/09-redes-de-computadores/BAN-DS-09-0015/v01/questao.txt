@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0015
+Versão: v01
+Matéria: Redes de computadores
+Tópico: OSPFv2: caminhos intra-área de igual custo após alteração de enlace
+
+ENUNCIADO
+Em uma única área OSPFv2, R1 alcança R4 somente por três caminhos: direto, de custo 12; por R2, com custos 3 e 5; por R3, com custos 6 e 3. Os custos são os da direção de R1 para R4 e já incluem todos os enlaces de cada caminho. Não há rotas externas ou de outros protocolos.
+
+O custo do enlace direto é reduzido de 12 para 8 e ocorre nova convergência. R1 está configurado para instalar até dois próximos saltos OSPF de igual custo. Os próximos saltos instalados para R4 e o custo das rotas são
+
+A) somente R4, custo 8.
+B) somente R2, custo 8.
+C) R2 e R3, custo 8.
+D) R3 e R4, custo 9.
+E) R2 e R4, custo 8.

@@ -1,0 +1,29 @@
+ID: BAN-DS-04-0029
+Versão: v01
+Matéria: Banco de Dados
+Tópico: Oracle 19c PL/SQL: transferência de valores pelos modos IN e IN OUT
+
+ENUNCIADO
+No Oracle Database 19c, com DBMS_OUTPUT habilitado e sem erros, executa-se:
+
+DECLARE
+  v_delta NUMBER := 3;
+  v_total NUMBER := 10;
+  PROCEDURE somar(p_delta IN NUMBER, p_total IN OUT NUMBER) IS
+  BEGIN
+    p_total := p_total + p_delta;
+  END;
+BEGIN
+  somar(v_delta, v_total);
+  v_delta := v_delta + 2;
+  somar(v_delta, v_total);
+  DBMS_OUTPUT.PUT_LINE(v_delta || ',' || v_total);
+END;
+
+Os valores numéricos finais de v_delta e v_total são, respectivamente,
+
+A) 3 e 18.
+B) 5 e 18.
+C) 5 e 15.
+D) 5 e 10.
+E) 3 e 13.

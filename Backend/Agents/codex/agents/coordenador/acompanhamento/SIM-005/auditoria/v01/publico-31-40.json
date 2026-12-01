@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-07-0014",
+    "numero": 31,
+    "versao": "v01",
+    "enunciado": "Um container Docker chamado app utiliza o volume nomeado registros, montado em /dados. Uma aplicação gravou um arquivo nesse diretório e concluiu a gravação. O container foi parado e removido, sem remoção do volume. Em seguida, outro container monta registros em /dados. Não houve exclusão de arquivos, limpeza de volumes ou falha de armazenamento.\n\nNessas condições, o arquivo",
+    "alternativas": {
+      "A": "será descartado, pois a remoção do container elimina também todo volume nomeado montado.",
+      "B": "poderá ser encontrado em /dados no novo container, pois o volume foi preservado e reutilizado.",
+      "C": "será incorporado à imagem do novo container, pois volumes modificam as camadas da imagem.",
+      "D": "ficará acessível somente ao container removido, pois o nome do volume não pode ser reutilizado.",
+      "E": "será recriado vazio, pois a montagem de um volume existente reinicializa seus arquivos."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0015",
+    "numero": 32,
+    "versao": "v01",
+    "enunciado": "Uma requisição passa pelos serviços A, B e C. A equipe precisa correlacionar as operações dessa requisição em um trace distribuído, distinguindo a duração de cada operação. A instrumentação adota propagação compatível com W3C Trace Context e cria um span para cada operação local.\n\nPara manter a correlação ao longo dessa cadeia, os serviços devem",
+    "alternativas": {
+      "A": "gerar um trace independente em cada serviço e usar o nome da aplicação como chave comum.",
+      "B": "reutilizar o mesmo identificador de span em todas as operações, descartando a relação entre elas.",
+      "C": "agrupar as operações somente pelo minuto do registro, dispensando o contexto recebido.",
+      "D": "gerar um trace independente por operação e relacioná-los apenas pelo usuário autenticado.",
+      "E": "propagar o identificador do trace e preservar as relações entre os spans das operações."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0009",
+    "numero": 33,
+    "versao": "v01",
+    "enunciado": "Duas threads executam repetidamente uma atualização não atômica da variável compartilhada total. Cada atualização lê total, soma um e grava o resultado. Um semáforo S será usado exclusivamente por essas threads. As operações wait e post são atômicas; wait só permite prosseguir quando obtém uma unidade disponível. Não há falhas nem caminhos que omitam a liberação.\n\nA configuração que assegura exclusão mútua durante cada atualização é",
+    "alternativas": {
+      "A": "iniciar S em 1; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+      "B": "iniciar S em 2; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+      "C": "iniciar S em 0; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+      "D": "iniciar S em 1; executar post(S) antes de ler total e wait(S) depois de gravá-lo.",
+      "E": "iniciar S em 1; executar wait(S) após ler total e post(S) após calcular a soma."
+    }
+  },
+  {
+    "id": "BAN-DS-08-0010",
+    "numero": 34,
+    "versao": "v01",
+    "enunciado": "Em um domínio Active Directory com Windows Server 2022, os objetos de computador das estações de uma unidade estão na OU Estacoes. Deseja-se aplicar uma configuração de computador somente a essas estações. Não há herança bloqueada, filtros WMI, restrições de segurança, loopback ou outras GPOs que interfiram.\n\nPara definir o escopo pela localização desses objetos no diretório, o administrador deve",
+    "alternativas": {
+      "A": "vincular a GPO ao grupo de segurança que contém os usuários da unidade.",
+      "B": "vincular a GPO à OU dos usuários e incluir a regra em Configuração do Usuário.",
+      "C": "vincular a GPO à OU Estacoes e incluir a regra em Configuração do Computador.",
+      "D": "vincular a GPO ao domínio e usar o nome da OU como descrição da regra.",
+      "E": "vincular a GPO à conta de um administrador e incluir a regra no perfil desse usuário."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0013",
+    "numero": 35,
+    "versao": "v01",
+    "enunciado": "Um endereço IPv6 foi registrado como\n\n2001:0db8:0000:0000:0034:0000:0000:009a\n\nA representação abaixo que é sintaticamente válida e identifica exatamente esse mesmo endereço é",
+    "alternativas": {
+      "A": "2001:db8::34::9a",
+      "B": "2001:db8:34::9a",
+      "C": "2001:db8::34:0:9a",
+      "D": "2001:db8::34:0:0:9a",
+      "E": "2001:db8:0:0:3400::9a"
+    }
+  },
+  {
+    "id": "BAN-DS-09-0014",
+    "numero": 36,
+    "versao": "v01",
+    "enunciado": "Um switch possui somente três portas, P1, P2 e P3, todas ativas na mesma VLAN. A tabela MAC está inicialmente vazia. Primeiro chega a P1 um quadro unicast com origem A e destino B. Depois chega a P2 um quadro unicast com origem B e destino A. Não há outros quadros, expiração de entradas, limitações de aprendizagem ou filtros.\n\nAs portas de saída do primeiro e do segundo quadro são, respectivamente,",
+    "alternativas": {
+      "A": "P2; P1 e P3.",
+      "B": "P2 e P3; P1.",
+      "C": "P1, P2 e P3; P1.",
+      "D": "P2 e P3; P1 e P3.",
+      "E": "P3; P2."
+    }
+  },
+  {
+    "id": "BAN-DS-09-0015",
+    "numero": 37,
+    "versao": "v01",
+    "enunciado": "Em uma única área OSPFv2, R1 alcança R4 somente por três caminhos: direto, de custo 12; por R2, com custos 3 e 5; por R3, com custos 6 e 3. Os custos são os da direção de R1 para R4 e já incluem todos os enlaces de cada caminho. Não há rotas externas ou de outros protocolos.\n\nO custo do enlace direto é reduzido de 12 para 8 e ocorre nova convergência. R1 está configurado para instalar até dois próximos saltos OSPF de igual custo. Os próximos saltos instalados para R4 e o custo das rotas são",
+    "alternativas": {
+      "A": "somente R4, custo 8.",
+      "B": "somente R2, custo 8.",
+      "C": "R2 e R3, custo 8.",
+      "D": "R3 e R4, custo 9.",
+      "E": "R2 e R4, custo 8."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0009",
+    "numero": 38,
+    "versao": "v02",
+    "enunciado": "Uma equipe analisa uma captura de tráfego de uma chamada de telefonia IP. Foram identificados os protocolos SIP e RTP, mensagens INVITE e BYE e um fluxo contínuo de pacotes com amostras de voz. A equipe precisa distinguir as funções dos protocolos nessa comunicação.\n\nA descrição correta dessas funções é",
+    "alternativas": {
+      "A": "SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.",
+      "B": "SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.",
+      "C": "SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.",
+      "D": "SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.",
+      "E": "SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes."
+    }
+  },
+  {
+    "id": "BAN-DS-10-0010",
+    "numero": 39,
+    "versao": "v01",
+    "enunciado": "Um banco disponibiliza o endereço público portal.exemplo. As requisições recebidas nesse endereço chegam a um servidor HTTP, que as encaminha aos servidores internos de aplicação e devolve as respostas aos clientes. Os clientes utilizam a URL do portal e não configuram esse servidor como intermediário de sua navegação em outros sites.\n\nO papel exercido pelo servidor HTTP nesse fluxo é o de",
+    "alternativas": {
+      "A": "proxy direto dos clientes, selecionando qualquer destino externo da navegação.",
+      "B": "servidor DNS recursivo, resolvendo nomes antes de cada resposta HTTP.",
+      "C": "proxy reverso dos serviços internos, recebendo o tráfego destinado ao portal.",
+      "D": "cliente DHCP dos navegadores, distribuindo endereços aos usuários externos.",
+      "E": "agente SNMP das aplicações, convertendo requisições HTTP em consultas à MIB."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0017",
+    "numero": 40,
+    "versao": "v01",
+    "enunciado": "Em um sistema RBAC sem hierarquia de papéis, Ana possui somente o papel Analista, e Bruno possui somente o papel Supervisor. O papel Analista contém consultar e exportar; Supervisor contém consultar e aprovar. Não existem permissões diretas, outros papéis ou regras de exceção. Cada nova autorização consulta a configuração vigente, sem cache.\n\nO administrador remove exportar do papel Analista, preservando as demais associações. A consequência para as novas autorizações é",
+    "alternativas": {
+      "A": "Ana mantém exportar por continuar associada ao papel, e Bruno perde aprovar.",
+      "B": "Ana perde consultar e exportar, enquanto Bruno conserva somente aprovar.",
+      "C": "Ana passa a obter exportar de Supervisor, mesmo sem associação a esse papel.",
+      "D": "Ana conserva consultar e perde exportar, enquanto Bruno conserva suas duas permissões.",
+      "E": "Ana perde apenas o nome do papel, mas as duas permissões ficam atribuídas diretamente a ela."
+    }
+  }
+]

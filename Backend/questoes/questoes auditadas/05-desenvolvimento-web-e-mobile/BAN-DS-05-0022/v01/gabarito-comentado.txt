@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0022
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+As linhas de coluna 2 e 4 delimitam a segunda e a terceira colunas: 100 + 10 + 100 = 210. As linhas de grade 1 e 3 delimitam a primeira e a segunda trilhas de linhas: 40 + 5 + 60 = 105. Os números do posicionamento identificam linhas delimitadoras, não quantidades de colunas ou de linhas a ocupar.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: soma as trilhas, mas omite o espaçamento de 10 entre colunas e de 5 entre linhas abrangidas.
+B) Atende: a área abrange duas colunas de 100 com um intervalo de 10 e duas linhas de 40 e 60 com um intervalo de 5.
+C) Não atende: 320 é a largura das três colunas e dos dois intervalos; a área começa na linha de coluna 2.
+D) Não atende: a área vai da linha de grade 1 à 3 e abrange as duas trilhas de linhas, não somente a segunda.
+E) Não atende: entre as linhas de coluna 2 e 4 existem duas trilhas, e não apenas uma.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — CSS Grid Layout Module Level 1 | https://www.w3.org/TR/css-grid-1/#line-placement | Seções 8.3 Line-based Placement e 8.4 Placement Shorthands: grid-column e grid-row; seção 10.1 Gutters: inclusão dos espaçamentos entre trilhas. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas. O cálculo usa dados autorais e premissas suficientes; as alternativas mantêm a apresentação numérica direta.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

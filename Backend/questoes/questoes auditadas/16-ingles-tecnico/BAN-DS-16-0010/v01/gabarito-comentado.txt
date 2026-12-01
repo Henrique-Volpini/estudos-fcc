@@ -1,0 +1,35 @@
+ID: BAN-DS-16-0010
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Interpretar obrigação, recomendação e permissão em instruções técnicas em inglês.
+
+RESOLUÇÃO
+Must record e cannot be omitted tornam o identificador obrigatório, antes da implantação. Should expressa a recomendação sobre a nota, esclarecida pela possibilidade de prosseguir sem ela. May attach e if they wish permitem o diagrama sem obrigá-lo. A alternativa D conserva essas três relações.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte a obrigatoriedade do identificador e a recomendação da nota.
+B) Não atende: may não exige o diagrama e before não permite adiar o identificador.
+C) Não atende: transforma recomendações/permissões em exigências e enfraquece must.
+D) Atende: preserva o momento obrigatório, a recomendação e a faculdade indicados.
+E) Não atende: o texto proíbe omitir o identificador e não autoriza substituí-lo pela nota.
+
+FONTES TÉCNICAS CONSULTADAS
+- British Council — Suggestions and obligations | https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations | Suggestions e Obligations; should para conselho e must para obrigação. Consulta efetiva em 2026-12-01.
+- British Council — Modals: permission and obligation | https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation | Permission — can e may; Obligation — must. As permissões e recomendações também são explicitadas no texto autoral. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 7ª Região; Analista Judiciário — Tecnologia da Informação; 2009.
+- Caderno, questão e página: tipo original não obtido; Q128174, identificador do acervo; numeração original não obtida; paginação original não obtida.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.
+- Característica observada e aplicação nesta questão autoral: Comando Segundo o texto e cinco paráfrases em português para verificar informações da passagem inglesa; aqui se comparam obrigação, recomendação e permissão em contexto técnico.
+- Limites da referência: Consulta direta ao acervo secundário Qconcursos. O texto e as alternativas aqui são autorais. Caderno e página originais indisponíveis, sem inferência de frequência atual.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

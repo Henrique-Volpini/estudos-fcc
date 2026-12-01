@@ -1,0 +1,1798 @@
+Banestes - Desenvolvimento de Sistemas - Simulado 05 — Gabarito comentado
+
+QUESTÃO 01
+ID: BAN-DS-01-0017
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir o refinamento contínuo da seleção de itens no Sprint Planning.
+
+RESOLUÇÃO
+O refinamento torna itens do Product Backlog mais precisos e pode ocorrer ao longo da Sprint; não é um evento formal adicional entre Sprints. No Sprint Planning, os Developers discutem com o Product Owner e selecionam os itens para a Sprint. Portanto, a atividade descrita pode continuar e não substitui o planejamento.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inventa uma posição obrigatória para um evento que o Guia não define.
+B) Não atende: a seleção para a Sprint não passa ao Scrum Master por causa do refinamento.
+C) Não atende: detalhar itens futuros não exige cancelar a Sprint em andamento.
+D) Atende: diferencia o detalhamento contínuo da seleção de itens no planejamento.
+E) Não atende: itens mais precisos continuam sujeitos ao Sprint Planning.
+
+FONTES TÉCNICAS CONSULTADAS
+- Schwaber e Sutherland — The Scrum Guide, novembro de 2020 | https://scrumguides.org/scrum-guide.html | Seções The Sprint, Sprint Planning — Topic Two: What can be Done this Sprint?, e Product Backlog; refinamento contínuo e seleção de itens pelos Developers com o Product Owner. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cinco afirmações paralelas sobre um mecanismo após contextualização técnica; aplicado à relação entre duas atividades do Scrum.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 02
+ID: BAN-DS-01-0018
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Associar reutilização obrigatória e acréscimo condicional às relações include/extend e suas direções.
+
+RESOLUÇÃO
+O comportamento reutilizado integra o caso que o inclui: include parte de Solicitar limite e aponta para Validar identidade. Já Notificar representante acrescenta comportamento condicional ao caso base completo: extend parte da extensão e aponta para Solicitar limite.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte tanto a origem de include quanto a de extend.
+B) Atende: a inclusão aponta para Validar identidade, e a extensão aponta para o caso base Solicitar limite.
+C) Não atende: troca os papéis de inclusão e extensão nos dois comportamentos.
+D) Não atende: a inclusão está adequada, mas a extensão deve partir de Notificar representante.
+E) Não atende: troca as relações de reutilização obrigatória e de acréscimo condicional.
+
+FONTES TÉCNICAS CONSULTADAS
+- OMG — Unified Modeling Language 2.5, formal/2015-03-01 | https://www.omg.org/spec/UML/2.5/PDF | Seções 18.1.3.2 Extends e 18.1.3.3 Includes, páginas impressas 638–639, páginas 680–681 do PDF; semântica e direção das relações. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — UML 2.5; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 33; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cenário de trabalho de analista que exige associar corretamente dois elementos técnicos; aplicado a duas relações e às respectivas direções.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 03
+ID: BAN-DS-01-0019
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: Avaliar o atendimento de um requisito não funcional com proporção e prazo definidos.
+
+RESOLUÇÃO
+O critério verificável combina carga, ambiente, pontos de medição, prazo e proporção mínima. A proporção no prazo é 940/1.000 = 94%, inferior aos 95% exigidos. Concluir sem erros ou em até 3 segundos não satisfaz o limite declarado de 2 segundos.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: ausência de erros não substitui o limite de tempo e de proporção.
+B) Não atende: usa a proporção no prazo de 3 segundos, diferente do exigido.
+C) Não atende: desempenho pode ser especificado por condições e limiares verificáveis.
+D) Não atende: mede a cauda acima de 3 segundos e ignora as 45 consultas que também excederam 2 segundos.
+E) Atende: compara a proporção relevante de 94% com a meta mínima de 95%.
+
+FONTES TÉCNICAS CONSULTADAS
+- NASA — Systems Engineering Handbook, Appendix C: How to Write a Good Requirement | https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/ | C.4, Performance e Verifiability/Testability; requisitos de desempenho e critérios verificáveis. Os números, o cenário e os cálculos são autorais. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — engenharia de requisitos; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Dados completos seguidos de alternativas para sua interpretação correta; aplicado a um ensaio e ao critério de desempenho explicitado.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 04
+ID: BAN-DS-01-0020
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: Identificar as duas práticas de XP a partir de comportamentos da equipe.
+
+RESOLUÇÃO
+O trabalho simultâneo e colaborativo de dois programadores na mesma tarefa, com alternância de papéis, caracteriza programação em pares. A possibilidade de integrantes alterarem o código necessário ao trabalho, sem exclusividade do autor original, caracteriza propriedade coletiva. Testes e convenções continuam a orientar as alterações.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a primeira prática está adequada; a segunda descrição trata de quem pode alterar o código, não da frequência de integração.
+B) Não atende: o exame ocorre durante o trabalho conjunto e os arquivos não são exclusivos de um autor.
+C) Atende: associa a colaboração simultânea à programação em pares e a responsabilidade compartilhada à propriedade coletiva.
+D) Não atende: alternar papéis na implementação não descreve planejamento da iteração.
+E) Não atende: substitui o trabalho simultâneo por revisão posterior e confunde permissão de mudança com integração.
+
+FONTES TÉCNICAS CONSULTADAS
+- Agile Alliance — Pair Programming | https://agilealliance.org/glossary/pair-programming/ | What is Pair Programming?; trabalho compartilhado, driver/navigator e alternância de papéis. Consulta efetiva em 2026-12-01.
+- Agile Alliance — Collective Ownership | https://agilealliance.org/glossary/collective-ownership/ | What is Collective Ownership?, Expected Benefits e Origins; alteração de arquivos pelos integrantes e papel dos testes/convenções em XP. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 33; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Associação de duas descrições técnicas a dois conceitos, com cinco pares de respostas; aplicado às práticas de XP.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 05
+ID: BAN-DS-02-0013
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: Aplicar os fatores de desenho à revisão de prioridades e níveis-alvo diante de mudança do contexto.
+
+RESOLUÇÃO
+No COBIT 2019, o modelo de referência serve de ponto de partida para um desenho adaptado. Mudanças na estratégia, na função da TI e nas exigências de conformidade justificam reavaliar os fatores de desenho e suas consequências para prioridades e níveis-alvo. Não é necessário aguardar uma edição nova do framework.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: aplica a adaptação do desenho às características atuais da instituição.
+B) Não atende: mudar nomes não reavalia os efeitos da nova estratégia e da conformidade.
+C) Não atende: um nível uniforme ignora a priorização orientada pelos fatores de desenho.
+D) Não atende: conformidade influencia o desenho e não transfere a decisão organizacional ao fornecedor.
+E) Não atende: a revisão do contexto não depende de mudança da edição do COBIT.
+
+FONTES TÉCNICAS CONSULTADAS
+- ISACA — Designing Your Organization’s Custom COBIT, 04/03/2019 | https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit | Parágrafos sobre contexto, processo iterativo de desenho, fatores e determinação de prioridades e target capability levels. Consulta efetiva em 2026-12-01.
+- ISACA — COBIT Design Factors, 04/02/2019 | https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors | Seção COBIT Design Factors: The Solution; princípios Dynamic governance system e Tailored to enterprise needs. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — COBIT 2019; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de cinco afirmações discriminando uma orientação válida; aplicado à mudança do contexto de governança.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 06
+ID: BAN-DS-02-0014
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir SLA com cliente interno e OLA entre equipes do provedor.
+
+RESOLUÇÃO
+O cliente do serviço pode ser interno. Assim, o compromisso de nível do serviço entre negócios e a TI provedora é um SLA. Já os compromissos entre equipes que apoiam a operação da TI provedora caracterizam um OLA. O papel desempenhado por cada parte, e não apenas sua localização na instituição, distingue os documentos.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte o acordo com o cliente e os compromissos internos de suporte.
+B) Não atende: um cliente interno também pode celebrar SLA com o provedor.
+C) Não atende: infraestrutura foi apresentada como parte da TI, sem fornecedor externo.
+D) Atende: distingue a relação cliente–provedor da relação operacional dentro do provedor.
+E) Não atende: o acordo entre equipes provedoras apoia o SLA, sem se tornar por isso um SLA com o cliente.
+
+FONTES TÉCNICAS CONSULTADAS
+- IBM Redbooks — Best Practices for SOA Management, Redpaper REDP-4233, 2007 | https://www.redbooks.ibm.com/redpapers/pdfs/redp4233.pdf | Seção 2.2.1, Relationship of non-functional requirements and SLAs, página impressa 24, página 37 do PDF; cliente interno/externo e função de OLAs. Referência conceitual de SLA/OLA, sem atribuição à ITIL Version 5. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de níveis de serviço (SLAs e OLAs); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 33; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Descrição de duas funções e identificação em pares; aplicado aos documentos de relação com cliente interno e de suporte operacional.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 07
+ID: BAN-DS-02-0015
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: Identificar Check e distinguir avaliação de resultados de execução e padronização.
+
+RESOLUÇÃO
+Plan definiu a mudança e a meta; Do correspondeu à realização do piloto. Confrontar o resultado de 6% com a meta de até 8% é Check. A decisão e as ações de adotar, ajustar ou ampliar a mudança pertencem a Act e ainda não foram tomadas no cenário.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a oportunidade e a meta já foram definidas antes do piloto.
+B) Não atende: o piloto já ocorreu; o trecho focaliza sua avaliação.
+C) Não atende: a comparação antecede a decisão de padronizar ou ampliar a mudança.
+D) Não atende: a análise do teste é uma etapa própria, sem reinício automático do planejamento.
+E) Atende: identifica a verificação do resultado, usando indicador e critério previamente fixados.
+
+FONTES TÉCNICAS CONSULTADAS
+- ASQ — What is the Plan-Do-Check-Act (PDCA) Cycle? | https://asq.org/quality-resources/pdca-cycle | The Plan-do-check-act Procedure, passos Plan, Do, Check e Act; análise dos resultados do teste em Check e ação posterior em Act. Dados do piloto autorais. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — melhoria contínua; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 48; 11.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 11 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Situação de uma analista com ações delimitadas, seguida da identificação da abordagem; aplicado à etapa do PDCA que realiza a comparação indicada.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 08
+ID: BAN-DS-03-0029
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Determinar os valores gerados, o efeito da mudança de uma variável e o estado após consumo.
+
+RESOLUÇÃO
+next consome o primeiro valor quando fator vale 3: 2 × 3 = 6. Os itens restantes são calculados após fator receber 4: 5 × 4 = 20 e 8 × 4 = 32. A conversão em lista esgota o gerador; a conversão seguinte resulta em lista vazia. A saída é 6 [20, 32] [].
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: congela fator em 3 para os valores ainda não produzidos.
+B) Atende: considera a avaliação sob demanda e o consumo definitivo do iterador.
+C) Não atende: aplica fator=4 ao valor já consumido antes da atribuição.
+D) Não atende: supõe reinício automático do gerador depois de esgotado.
+E) Não atende: inclui novamente o primeiro elemento que next já consumiu.
+
+FONTES TÉCNICAS CONSULTADAS
+- Python Software Foundation — Python 3.14 Language Reference, Expressions | https://docs.python.org/3.14/reference/expressions.html#generator-expressions | Seção 6.2.9 Generator expressions; avaliação sob demanda. A saída foi também conferida pela execução local indicada nas verificações. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento completo no enunciado e cinco representações alternativas de seu resultado; aplicado a saída de programa autoral.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Execução local em CPython 3.14.10 (Windows), pelo arquivo verificar-python-a.py; saída observada: 6 [20, 32] [].
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 09
+ID: BAN-DS-03-0030
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir imutabilidade do objeto String e reatribuição de uma referência.
+
+RESOLUÇÃO
+String é imutável. concat retorna uma string cujo valor, neste código, é descartado; a continua com "saldo". substring(0,3) retorna "sal", atribuído somente a b. A concatenação final produz saldo/sal.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: atribui a concat um efeito de alteração do objeto original.
+B) Não atende: trata a atribuição de substring a b como se também reatribuísse a.
+C) Não atende: ignora a atribuição do resultado de substring a b.
+D) Atende: mantém a e altera a referência b para a substring retornada.
+E) Não atende: supõe concat mutável e ignora a nova atribuição a b.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle — Java SE 17 API, java.lang.String | https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html | Descrição da classe: imutabilidade; métodos concat(String) e substring(int beginIndex, int endIndex), com limite final exclusivo. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — variáveis, literais e strings; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento estruturado completo seguido da representação correta de seu efeito; aplicado ao estado de duas referências e à saída do programa.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 10
+ID: BAN-DS-03-0031
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: Distinguir snapshot materializado por ToList de enumerações posteriores da consulta.
+
+RESOLUÇÃO
+ToList materializa 3 e 5 antes de Add(7), e essa lista de inteiros não muda com a origem. A primeira enumeração posterior de consulta encontra 3,5,7. Após Remove(3), a próxima enumeração encontra 5,7. Não há modificação durante uma enumeração: cada alteração termina antes da chamada que a percorre. As barras nas alternativas separam linhas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: trata as enumerações de consulta como se reutilizassem a lista materializada.
+B) Não atende: inclui 7 na copia, embora ToList tenha sido chamado antes de Add(7).
+C) Atende: distingue a cópia materializada das duas enumerações posteriores da consulta.
+D) Não atende: ignora a remoção de 3 antes da última enumeração.
+E) Não atende: antecipa a remoção de 3 para a enumeração feita antes de Remove(3).
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Enumerable.ToList<TSource>, .NET 8 | https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.tolist?view=net-8.0 | Remarks; materialização imediata dos resultados em List<T>. Consulta efetiva em 2026-12-01.
+- Microsoft — Deferred execution and lazy evaluation | https://learn.microsoft.com/en-us/dotnet/standard/linq/deferred-execution-lazy-evaluation | Deferred execution; avaliação quando o resultado é solicitado; aplicado a nova enumeração após alterações anteriores ao percurso. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; arcabouço de desenvolvimento .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Material estruturado no enunciado, com cinco resultados alternativos completos; aplicado à leitura de uma sequência de enumerações.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 11
+ID: BAN-DS-03-0032
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: Determinar diferença de ponteiros em elementos e os valores após avanço dentro do array.
+
+RESOLUÇÃO
+p inicia no índice 1 e q no índice 4. A diferença q-p é 3 elementos, guardada em d. Após p+=2, p aponta para o índice 3, cujo valor é 44. q-1 também aponta para o índice 3. A saída é 3 44 44, independentemente do número de bytes ocupado por int.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: usa diferença em elementos e localiza ambos os acessos no índice 3.
+B) Não atende: avança p somente um elemento, em vez dos dois indicados por p+=2.
+C) Não atende: usa distância errada e lê q, em vez de q-1.
+D) Não atende: os dois primeiros valores estão adequados, mas q-1 acessa 44, não 55.
+E) Não atende: erra a distância entre índices e o avanço de p.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — C Additive Operators | https://learn.microsoft.com/en-us/cpp/c-language/c-additive-operators?view=msvc-170 | Operadores aditivos de C e remissão a Additive Operators: + and -. Consulta efetiva em 2026-12-01.
+- Microsoft — Additive Operators: + and - | https://learn.microsoft.com/en-us/cpp/cpp/additive-operators-plus-and?view=msvc-170 | Pointer addition e Pointer subtraction; avanço por elementos e resultado ptrdiff_t na subtração de ponteiros do mesmo array. Regras comuns ao caso de C analisado; não há uso de recurso exclusivo de C++. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; operadores e precedência; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento delimitado e cinco interpretações completas do resultado; aplicado a valores obtidos por ponteiros no mesmo array.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 12
+ID: BAN-DS-03-0033
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir igualdade com conversão e identidade de tipos e conteúdos em PHP.
+
+RESOLUÇÃO
+Na comparação ==, a string numérica "07" e o inteiro 7 têm igualdade numérica, produzindo 1. === exige também o mesmo tipo: string e inteiro não são idênticos, produzindo 0. Entre duas strings, === preserva seus conteúdos distintos: "07" difere de "7", produzindo 0. A saída é 100.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: transforma igualdade numérica em identidade nas duas últimas comparações.
+B) Não atende: ignora a igualdade numérica reconhecida pelo primeiro operador.
+C) Não atende: considera idênticas strings com sequências de caracteres diferentes.
+D) Atende: distingue a conversão usada em == das exigências de ===.
+E) Não atende: considera idênticos os valores de tipos string e inteiro na segunda comparação.
+
+FONTES TÉCNICAS CONSULTADAS
+- PHP Group — PHP Manual, Comparison Operators | https://www.php.net/manual/en/language.operators.comparison.php | Tabela Comparison Operators: == Equal e === Identical; regras de comparação de string numérica com número, aplicáveis a PHP 8.3. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; tipos primitivos de dados; operadores e precedência; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento completo seguido da representação compatível com ele; aplicado à sequência de três resultados de comparação.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 13
+ID: BAN-DS-03-0034
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: Reconhecer fortalecimento indevido de precondição em implementação substituível.
+
+RESOLUÇÃO
+O cliente pode solicitar qualquer valor positivo até o saldo, inclusive 20. Recusar esse valor por exigir mínimo de 100 acrescenta uma precondição ausente e invalida uma chamada permitida pelo contrato. Mudar algoritmo, representação ou acrescentar operações não constitui por si só essa violação quando o comportamento contratado é preservado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o registro interno não rompe o saldo final nem a conclusão normal prometidos.
+B) Não atende: um algoritmo diferente pode preservar o conjunto de chamadas válidas.
+C) Não atende: representação interna diferente é compatível se o contrato observável permanece válido.
+D) Não atende: acrescentar método não invalida, por si só, o comportamento da operação existente.
+E) Atende: a restrição mínima fortalece a precondição e rejeita chamadas que o cliente pode legitimamente fazer.
+
+FONTES TÉCNICAS CONSULTADAS
+- Barbara Liskov e Jeannette Wing — A Behavioral Notion of Subtyping, ACM TOPLAS 16(6), 1994 | https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf | Seção 5.2.1, páginas impressas 1822–1823, páginas 12–13 do PDF; pre-condition rule, post-condition rule e preservação do comportamento dos métodos. Contrato e exemplo autorais. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — princípios de orientação a objetos e princípios SOLID; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cinco afirmações alternativas sobre as condições de uso de um mecanismo; aplicado a um contrato comportamental explicitado.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 14
+ID: BAN-DS-03-0035
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Selecionar origem e destinos do hotfix no GitFlow sem ramo release ativo.
+
+RESOLUÇÃO
+No cenário sem release ativo, o hotfix parte de master para trabalhar sobre a versão de produção. A correção concluída retorna a master e também a develop, preservando-a no desenvolvimento futuro. Partir de develop arriscaria incluir as funcionalidades que o enunciado exige manter fora da liberação urgente.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: partir de develop usa a linha com funcionalidades ainda não liberadas.
+B) Atende: isola a correção da produção e a mantém nas duas linhas permanentes necessárias.
+C) Não atende: explicita a inclusão das funcionalidades que deveriam ficar fora da liberação.
+D) Não atende: sem reintegração a master, a linha de produção fica sem a correção.
+E) Não atende: omite a propagação da correção ao desenvolvimento, exigida no cenário.
+
+FONTES TÉCNICAS CONSULTADAS
+- Vincent Driessen — A successful Git branching model, 05/01/2010 | https://nvie.com/posts/a-successful-git-branching-model/ | Seções Hotfix branches, Creating the hotfix branch e Finishing a hotfix branch; origem em master, integração em master/develop e exceção para release ativo, explicitamente ausente no cenário. A nota de 2020 do autor delimita a aplicabilidade do modelo, sem torná-lo obrigatório para todo projeto. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — fluxos de trabalho colaborativos (GitFlow, pull requests e code review); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Condições de configuração expostas no enunciado e escolha de uma afirmação operacional; aplicado a uma necessidade de manutenção com ramos delimitados.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 15
+ID: BAN-DS-04-0025
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+Em I, o teste para 20 é falso. Para 10 e 30, a comparação com 20 é diferente, mas a comparação com NULL é desconhecida; NOT IN não se torna verdadeiro. O WHERE conserva apenas condições verdadeiras, portanto I não retorna linhas. Em II, a igualdade i.id = c.id é verdadeira somente para o candidato 20. Para 10 e 30 não há linha correspondente, logo NOT EXISTS é verdadeiro e ambos são retornados.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: para 10 e 30, a presença do nulo torna NOT IN desconhecido; essas linhas não passam pelo WHERE da consulta I.
+B) Não atende: inverte os resultados; NOT EXISTS encontra ausência de correspondência para 10 e 30.
+C) Atende: I não seleciona linhas; em II, apenas 20 possui uma linha com igualdade verdadeira na subconsulta.
+D) Não atende: 10 e 30 têm o mesmo comportamento em cada consulta; nenhum deles encontra igualdade com o valor 20.
+E) Não atende: a subconsulta de II encontra o impedimento de ID 20, e NOT EXISTS o exclui.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Subquery Expressions | https://www.postgresql.org/docs/15/functions-subquery.html | Seções 9.23.1 EXISTS e 9.23.3 NOT IN: existência de linhas e resultado desconhecido causado por NULL. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 16
+ID: BAN-DS-04-0026
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A partição A possui valores 100, 140 e 130; seus predecessores são 0, 100 e 140. As diferenças são 100, 40 e -10. A partição B possui 200 e 170, com predecessores 0 e 200, produzindo 200 e -30. O ORDER BY externo apresenta as linhas pelos IDs de 1 a 5. O valor padrão é utilizado por falta de predecessor, não substitui o valor atual.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: nas primeiras linhas de cada grupo, LAG retorna o padrão 0; subtrair 0 preserva 100 e 200.
+B) Não atende: compara linhas consecutivas globais, desconsiderando PARTITION BY grupo.
+C) Não atende: conserva o valor original também onde há linha anterior; para o ID 3, por exemplo, a diferença é 40.
+D) Não atende: usa os valores da linha seguinte para algumas diferenças, mas LAG acessa a anterior.
+E) Atende: as diferenças de A são 100, 40 e -10; as de B são 200 e -30, intercaladas pelo ID externo.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Window Functions | https://www.postgresql.org/docs/15/functions-window.html | Tabela 9.63, função lag(value, offset, default); separação por partição e ordenação da janela. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 17
+ID: BAN-DS-04-0027
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A restrição compara o conjunto das duas colunas: apelido nulo não é proibido, mas passa a participar da detecção de pares repetidos. A linha (X, NULL) já existe, enquanto (Y, NULL) é um par novo. Também devem ser atendidas a chave primária de id e a obrigatoriedade de sistema. Assim, somente a inserção de (3, Y, NULL) atende a todas as restrições.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: o par (Y, NULL) ainda não existe; a chave 3 é nova e sistema não é nulo.
+B) Não atende: (X, NULL) repete o par da linha 1, pois os nulos são tratados como não distintos nessa restrição.
+C) Não atende: o par (Y, ana) já está presente na linha 2 e viola a unicidade composta.
+D) Não atende: a chave primária id = 1 já existe, embora o par de sistema e apelido fosse novo.
+E) Não atende: sistema = NULL viola NOT NULL, independentemente da unicidade do par.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Constraints | https://www.postgresql.org/docs/15/ddl-constraints.html | Seção 5.4.3 Unique Constraints: unicidade de grupos de colunas e cláusula NULLS NOT DISTINCT; seções 5.4.2 e 5.4.4: NOT NULL e chave primária. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: PostgreSQL versões 14 e 15; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 18
+ID: BAN-DS-04-0028
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A busca não encontra id = 9. O SELECT INTO sem STRICT atribui nulos ao destino quando não há linha, e define FOUND como falso. A inicialização com 99 não serve como valor substituto para uma consulta vazia. A execução alcança o RAISE NOTICE; a alternativa trata dos valores internos, sem depender da representação textual usada para imprimir NULL.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a ausência de linha não preserva o valor inicial e não torna FOUND verdadeiro.
+B) Não atende: FOUND é falso, mas o destino recebe NULL em vez de conservar 99.
+C) Não atende: o destino é nulo, porém FOUND somente seria verdadeiro se uma linha fosse obtida.
+D) Atende: sem STRICT e sem linha retornada, o destino recebe NULL e FOUND fica falso.
+E) Não atende: nesse SELECT INTO sem STRICT, a ausência de linhas não lança NO_DATA_FOUND.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — PL/pgSQL Basic Statements | https://www.postgresql.org/docs/15/plpgsql-statements.html | Seção 43.5.3 Executing a Command with a Single-Row Result, parágrafo If STRICT is not specified; seção 43.5.5 Obtaining the Result Status, SELECT INTO e FOUND. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 19
+ID: BAN-DS-04-0029
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+IN recebe o valor de v_delta em cada chamada. IN OUT recebe o total corrente e o devolve atualizado ao término normal. Primeiro: 10 + 3 = 13. A atribuição do bloco altera delta para 5. Na segunda chamada: 13 + 5 = 18. Os argumentos são variáveis distintas; não há aliasing, NOCOPY ou término por exceção que exija outra hipótese.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a atribuição v_delta := v_delta + 2 altera a variável do bloco de 3 para 5.
+B) Atende: a primeira chamada eleva o total a 13; após o incremento local de delta para 5, a segunda o eleva a 18.
+C) Não atende: 15 considera somente a segunda parcela sobre o total inicial; a primeira chamada já devolveu 13.
+D) Não atende: IN OUT devolve ao argumento o valor atualizado; o total não permanece em 10.
+E) Não atende: ignora a atualização de v_delta e a segunda chamada da procedure.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle Database 19c — Subprogram Parameters | https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/subprogram-parameters.html | Subprogram Parameter Modes, tabelas 8-1 e 8-2: IN recebe valor; IN OUT recebe valor inicial e devolve valor atualizado; nota sobre término normal. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 20
+ID: BAN-DS-04-0030
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+As linhas são posições, não fluxos. Para a data solicitada, o total é 120 + 230 = 350. Esse saldo é semi-aditivo: pode ser somado entre contas na mesma data, mas sua soma ao longo dos dias não representa o saldo de encerramento. As outras operações propostas respondem a perguntas diferentes ou acumulam posições indevidamente.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 650 soma posições de dias diferentes, contando os saldos de encerramento mais de uma vez no tempo.
+B) Não atende: 325 é a média dos totais diários 300 e 350, mas não se pediu saldo médio.
+C) Atende: na data de 6 de outubro, 120 + 230 = 350; a soma entre contas é válida nessa posição temporal.
+D) Não atende: 50 representa a variação do total, não o saldo de encerramento solicitado.
+E) Não atende: 175 é a média entre contas; os saldos das duas contas podem ser somados na mesma data.
+
+FONTES TÉCNICAS CONSULTADAS
+- Kimball Group — Additive, Semi-Additive, and Non-Additive Facts | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/ | Parágrafo que classifica saldos como medidas semi-aditivas, com restrição de soma na dimensão tempo. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: conceitos de modelagem dimensional (fatos, dimensões, métricas, esquemas estrela e floco de neve); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 21
+ID: BAN-DS-05-0021
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A declaração let no cabeçalho desse for produz um vínculo de i próprio para cada iteração. As funções guardadas referenciam os vínculos de 1, 2 e 3. Ao chamá-las depois do laço, a primeira calcula 1 × 2 e a terceira calcula 3 × 2. Não há agendamento assíncrono nem mutação posterior dos vínculos capturados.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a terceira função conserva o vínculo da iteração com i = 3, não o valor 4 após o laço.
+B) Não atende: as funções não compartilham um único vínculo de i com valor final 3.
+C) Não atende: esse resultado corresponderia ao uso de um vínculo compartilhado final com i = 4; o let do laço cria vínculos por iteração.
+D) Atende: a primeira função usa i = 1 e a terceira usa i = 3; multiplicadas por 2, produzem 2 e 6.
+E) Não atende: 1 e 3 são os valores capturados de i, mas cada função retorna o dobro deles.
+
+FONTES TÉCNICAS CONSULTADAS
+- ECMA International — ECMAScript 2023, 14ª edição | https://262.ecma-international.org/14.0/#sec-createperiterationenvironment | Seções 14.7.4.2 ForLoopEvaluation, 14.7.4.3 ForBodyEvaluation e 14.7.4.4 CreatePerIterationEnvironment: vínculos lexicais por iteração. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 22
+ID: BAN-DS-05-0022
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+As linhas de coluna 2 e 4 delimitam a segunda e a terceira colunas: 100 + 10 + 100 = 210. As linhas de grade 1 e 3 delimitam a primeira e a segunda trilhas de linhas: 40 + 5 + 60 = 105. Os números do posicionamento identificam linhas delimitadoras, não quantidades de colunas ou de linhas a ocupar.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: soma as trilhas, mas omite o espaçamento de 10 entre colunas e de 5 entre linhas abrangidas.
+B) Atende: a área abrange duas colunas de 100 com um intervalo de 10 e duas linhas de 40 e 60 com um intervalo de 5.
+C) Não atende: 320 é a largura das três colunas e dos dois intervalos; a área começa na linha de coluna 2.
+D) Não atende: a área vai da linha de grade 1 à 3 e abrange as duas trilhas de linhas, não somente a segunda.
+E) Não atende: entre as linhas de coluna 2 e 4 existem duas trilhas, e não apenas uma.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — CSS Grid Layout Module Level 1 | https://www.w3.org/TR/css-grid-1/#line-placement | Seções 8.3 Line-based Placement e 8.4 Placement Shorthands: grid-column e grid-row; seção 10.1 Gutters: inclusão dos espaçamentos entre trilhas. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas. O cálculo usa dados autorais e premissas suficientes; as alternativas mantêm a apresentação numérica direta.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 23
+ID: BAN-DS-05-0023
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+required e nullable tratam de condições diferentes. required: [codigo] exige a presença da propriedade. type: string junto com nullable: true admite que seu valor seja string ou null. Já apelido é opcional, mas seu schema não permite null quando a propriedade aparece. O último corpo atende cumulativamente a essas condições.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: required exige que a propriedade codigo esteja presente, mesmo podendo conter valor nulo.
+B) Não atende: codigo admite string ou null; o número 7 não pertence a esses tipos.
+C) Não atende: codigo é válido, mas apelido, quando presente, deve ser string e não foi declarado nullable.
+D) Não atende: apelido é string válida, porém a propriedade obrigatória codigo foi omitida.
+E) Atende: codigo está presente com null autorizado por nullable; apelido contém uma string.
+
+FONTES TÉCNICAS CONSULTADAS
+- OpenAPI Initiative — OpenAPI Specification 3.0.3 | https://spec.openapis.org/oas/v3.0.3#schema-object | Seções 4.7.24.1 Properties: required segue JSON Schema; 4.7.24.2 Fixed Fields, nullable: true adiciona null ao tipo explicitamente definido. Consulta efetiva em 2026-12-01.
+- JSON Schema — Validation, draft-04 | https://json-schema.org/draft-04/json-schema-validation | Seção 5.4.3 required: presença dos nomes de propriedades na instância de objeto; regra incorporada pelo Schema Object do OpenAPI. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: contratos de API (OpenAPI/Swagger); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 24
+ID: BAN-DS-05-0024
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+O critério usa como referência 24 × 24 pixels CSS e prevê exceções. I atende ao espaçamento exigido para alvos menores. II não atende ao tamanho e perde a exceção de espaçamento devido à sobreposição; o enunciado exclui outras exceções. III é admitido por estar inserido em uma frase. Portanto, somente I e III atendem nos aspectos avaliados; isso não certifica a página em todos os critérios de acessibilidade.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: I satisfaz a exceção de espaçamento, e III é um alvo em linha no texto; II não dispõe de exceção aplicável.
+B) Não atende: II possui alvos menores que 24 × 24 sem o espaçamento exigido; III foi indevidamente excluído.
+C) Não atende: II falha na condição de espaçamento, enquanto I a atende.
+D) Não atende: inclui II, embora os círculos se sobreponham e não exista outra exceção aplicável.
+E) Não atende: III é admitido, mas I também satisfaz o critério pela exceção de espaçamento.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — Web Content Accessibility Guidelines 2.2 | https://www.w3.org/TR/WCAG22/#target-size-minimum | Critério 2.5.8 Target Size (Minimum), nível AA: tamanho de 24 × 24 pixels CSS e exceções Spacing e Inline. Consulta efetiva em 2026-12-01.
+- W3C WAI — Understanding SC 2.5.8 Target Size (Minimum) | https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html | Success Criterion, Spacing e Inline; documento explicativo oficial sobre os círculos centrados nos retângulos delimitadores. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 38 | página 9.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Itens numerados apresentados no enunciado e comando de seleção do conjunto que atende ao critério; alternativas com combinações dos itens. Três casos autorais são avaliados por critério explicitamente indicado; alternativas distinguem a combinação dos casos admitidos, sem reutilizar o tema da prova.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 25
+ID: BAN-DS-05-0025
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A primeira leitura de dobro.value usa quantidade = 3 e produz 6. A atribuição de 4 invalida o valor em cache. A leitura de b calcula 8, e a de c reaproveita esse resultado porque a dependência permanece igual. a, b e c guardam os valores numéricos das leituras, não o próprio computed ref.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: quantidade é dependência reativa; sua alteração invalida o resultado calculado anteriormente.
+B) Não atende: os valores estão certos, mas computed reutiliza o resultado enquanto as dependências reativas não mudam.
+C) Atende: a primeira leitura resulta em 6; após a mudança, a leitura seguinte calcula 8, reutilizado na última leitura.
+D) Não atende: a leitura de b já observa a dependência alterada e obtém 8; não existe essa leitura de atraso.
+E) Não atende: a guarda o número 6 obtido antes da mudança; ele não é uma referência computada que passe a valer 8.
+
+FONTES TÉCNICAS CONSULTADAS
+- Vue.js — Computed Properties, documentação Vue 3 | https://vuejs.org/guide/essentials/computed.html | Basic Example: computed ref e acesso por .value; Computed Caching vs. Methods: cache segundo dependências reativas e reavaliação após mudança. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 26
+ID: BAN-DS-06-0017
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+Uma porta representa o contrato de uma interação com determinada finalidade. Um adaptador concretiza esse contrato para uma tecnologia ou situação externa. Como CotarMoeda permanece o único contrato e já admite duas implementações, o adaptador SOAP é a terceira implementação da mesma porta. O desenho não impõe uma correspondência de uma porta para cada protocolo nem uma quantidade fixa de seis portas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a porta continua única, mas o adaptador SOAP se soma aos dois adaptadores existentes.
+B) Atende: os três adaptadores atendem ao mesmo contrato de cotação, representado por uma única porta.
+C) Não atende: a adição de uma tecnologia externa não exige outra porta quando a finalidade e o contrato são os mesmos.
+D) Não atende: inverte os papéis; REST, teste e SOAP são três implementações externas do contrato único.
+E) Não atende: confunde quantidade de adaptadores com quantidade de portas; uma porta pode possuir implementações alternativas.
+
+FONTES TÉCNICAS CONSULTADAS
+- Alistair Cockburn — Hexagonal architecture, artigo original de 2005 | https://alistair.cockburn.us/hexagonal-architecture | Nature of the Solution: protocolo da porta definido pela finalidade da conversa e vários adaptadores que atendem à mesma porta; exemplos de interface, testes e persistência. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas. O cálculo usa dados autorais e premissas suficientes; as alternativas mantêm a apresentação numérica direta.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 27
+ID: BAN-DS-06-0018
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A conclusão de A ocorre em 8 s. B é entregue depois, mas conclui em 3 s. A ordem de retirada ou entrega de uma fila não estabelece, por si só, a ordem de conclusão quando consumidores trabalham em paralelo e as tarefas têm durações diferentes. A afirmação limita-se à execução descrita, que exclui falhas e reentregas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: FIFO organiza a entrega; os tempos e o paralelismo definidos não preservam a ordem de término.
+B) Não atende: C2 inicia B em 1 s, por determinação expressa, sem aguardar C1.
+C) Não atende: consumidores concorrentes dividem as tarefas; o cenário entrega A a C1 e B a C2, sem copiar ambas para cada um.
+D) Não atende: o término de B não cancela a tarefa distinta que C1 está processando.
+E) Atende: B termina em 1 + 2 = 3 s; A termina em 0 + 8 = 8 s, apesar da ordem de entrega A, B.
+
+FONTES TÉCNICAS CONSULTADAS
+- RabbitMQ — Work Queues, tutorial oficial | https://www.rabbitmq.com/tutorials/tutorial-two-python | What This Tutorial Focuses On e Round-robin dispatching: tarefas compartilhadas entre múltiplos trabalhadores e paralelização. Tempos de execução são dados autorais do enunciado. Consulta efetiva em 2026-12-01.
+- RabbitMQ — Queues, documentação oficial | https://www.rabbitmq.com/docs/queues#message-ordering | Message Ordering: ordem FIFO de enfileiramento e entrega; distinção das condições com consumidores ativos e reentregas. O cenário fixa as entregas e exclui reentregas. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 28
+ID: BAN-DS-06-0019
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+As duas falhas acionam o limiar e colocam o circuito em aberto. O prazo de abertura termina sem provar a recuperação do serviço, por isso se permite apenas a chamada de teste no estado semiaberto. A falha dessa chamada restabelece o estado aberto e o período de proteção. Os valores de limiar e prazo são a política explícita da questão, e não constantes universais do padrão.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o limiar de duas falhas já abre o circuito, e a tentativa de recuperação só aparece após o prazo.
+B) Não atende: o prazo permite uma tentativa em semiaberto; ele não demonstra recuperação para fechar o circuito.
+C) Não atende: semiaberto não é o estado alcançado ao atingir o limiar inicial de falhas.
+D) Atende: o limiar abre o circuito; o prazo leva ao semiaberto; a falha da chamada de teste o abre novamente.
+E) Não atende: a última transição seria para fechado se a chamada de teste tivesse sucesso; ela falhou.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Circuit Breaker pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker | Solution, Closed, Open e Half-Open: bloqueio temporário, admissão limitada de teste e retorno ao estado aberto se a tentativa falha. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 29
+ID: BAN-DS-06-0020
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+Linguagem ubíqua é desenvolvida conjuntamente e deve representar os conceitos do domínio de forma coerente no contexto delimitado. O problema é a distância entre os termos compartilhados nas conversas e a representação genérica no software. A distinção entre reservar e liquidar precisa integrar o modelo e suas expressões em código e testes, com significados acordados. Um glossário isolado ou a imposição de termos de apenas um grupo mantém a tradução e não resolve a divergência descrita.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: a linguagem é compartilhada por especialistas e desenvolvedores e conecta o entendimento dos conceitos à representação no software.
+B) Não atende: mantém a tradução entre a linguagem das conversas e a do modelo e do código, justamente o problema descrito.
+C) Não atende: estabelece uma linguagem técnica separada para os desenvolvedores, em vez de uma linguagem construída e usada pela equipe.
+D) Não atende: a linguagem fica restrita à apresentação e à documentação, sem alcançar o modelo e os testes que representam as regras.
+E) Não atende: apaga do vocabulário do modelo uma distinção de domínio relevante que a equipe já identificou.
+
+FONTES TÉCNICAS CONSULTADAS
+- Vaughn Vernon — Getting Started with Domain-Driven Design, How To Do DDD | https://www.informit.com/articles/article.aspx?p=1944876&seqNum=3 | Ubiquitous Language: linguagem desenvolvida conjuntamente por especialistas e desenvolvedores; Table 1.5 e discussão sobre expressar os conceitos de domínio no código. Artigo do autor publicado pela editora InformIT em 9/11/2012. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.
+
+QUESTÃO 30
+ID: BAN-DS-07-0013
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A política exige conjuntamente a identidade aprovada e o vínculo de origem. A validade criptográfica não autoriza uma identidade diferente. O commit esperado satisfaz apenas parte das condições; a publicação deve permanecer bloqueada até o requisito de confiança ser atendido.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: validade criptográfica e autorização do signatário são verificações distintas.
+B) Não atende: o commit esperado não elimina a exigência adicional de identidade aprovada.
+C) Não atende: a indicação do repositório não transforma a identidade de quem assinou.
+D) Atende: aplica a exigência de identidade que permaneceu insatisfeita no cenário.
+E) Não atende: os dois mecanismos podem ser usados em conjunto; o defeito é a identidade.
+
+FONTES TÉCNICAS CONSULTADAS
+- Sigstore — Verifying Signatures | https://docs.sigstore.dev/cosign/verifying/verify/ | Seções Keyless verification using OpenID Connect e Verify attestation: checagem da identidade e do emissor esperados e verificação de atestações. Exemplo documental de verificação de origem no pipeline, sem exigir conhecimento do produto no enunciado. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico DevSecOps: verificação da identidade do produtor e da origem atestada do artefato.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 31
+ID: BAN-DS-07-0014
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A remoção do container elimina sua camada gravável, mas o cenário preserva o volume nomeado. A nova montagem usa os mesmos dados persistentes; ela não reconstrói o arquivo, não modifica a imagem e não reinicializa o volume.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o volume foi preservado expressamente; não integra a camada gravável removida.
+B) Atende: a nova montagem dá acesso ao conteúdo mantido no volume registros.
+C) Não atende: gravar no volume não acrescenta o arquivo às camadas da imagem.
+D) Não atende: volumes nomeados podem ser montados por outros containers.
+E) Não atende: montar um volume existente não determina truncar os arquivos nele gravados.
+
+FONTES TÉCNICAS CONSULTADAS
+- Docker Engine — Volumes | https://docs.docker.com/engine/storage/volumes/ | Seções A volume's lifecycle e Named and anonymous volumes: conteúdo do volume fora do ciclo de vida de um container; persistência após remoção do container e reutilização do volume nomeado. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Docker: reutilização de volume nomeado após remoção do container.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 32
+ID: BAN-DS-07-0015
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O identificador do trace correlaciona a execução distribuída. Spans representam operações distintas e mantêm relações de causalidade pelo contexto propagado. Nomes, usuários ou horários não identificam de forma suficiente essa requisição específica.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o nome é compartilhado por muitas requisições e os traces ficariam separados.
+B) Não atende: operações distintas precisam manter sua identidade e relação no trace.
+C) Não atende: diferentes requisições podem ocorrer no mesmo minuto.
+D) Não atende: um usuário pode realizar várias requisições e isso não preserva a cadeia do trace.
+E) Atende: mantém a correlação da requisição e a distinção entre suas operações.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — Trace Context, Recommendation de 23/11/2021 | https://www.w3.org/TR/trace-context/ | Seções 3.2.2.3 trace-id e 3.2.2.4 parent-id: identificação do trace completo e da requisição/span conhecido pelo chamador. Aplicação conceitual à propagação, sem exigir formato hexadecimal. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Observabilidade: propagação de trace e distinção dos spans de uma requisição.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 33
+ID: BAN-DS-08-0009
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Uma unidade inicial permite a entrada de uma thread. A aquisição antes da leitura e a liberação após a escrita abrangem toda a operação composta. Inicializar em 2 permite concorrência; iniciar em 0 bloqueia ambas. Inverter ou encurtar a região protegida não garante exclusão na atualização inteira.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: uma única permissão protege leitura, soma e escrita em conjunto.
+B) Não atende: duas permissões permitem que ambas as threads executem a atualização ao mesmo tempo.
+C) Não atende: ambas aguardariam uma permissão que ninguém chega a liberar.
+D) Não atende: o post anterior à entrada aumenta a disponibilidade em vez de adquirir exclusão.
+E) Não atende: a leitura e a gravação ficam fora da proteção completa, permitindo perda de atualização.
+
+FONTES TÉCNICAS CONSULTADAS
+- Arpaci-Dusseau e Arpaci-Dusseau — Operating Systems: Three Easy Pieces, Semaphores | https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf | Capítulo 31, seção 31.2 Binary Semaphores (Locks), páginas 3–4 do capítulo/PDF: inicialização em 1 e operações wait/post envolvendo a seção crítica. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 43; página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada.
+- Aplicação nesta questão autoral: Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada. Dados e alternativas autorais aplicam essa construção ao tópico Sincronização: exclusão mútua com semáforo compartilhado.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 34
+ID: BAN-DS-08-0010
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A localização relevante é a dos objetos de computador. O vínculo à OU Estacoes delimita o escopo pretendido, e a regra pertence à parte Configuração do Computador. Grupos e contas individuais não são locais de vínculo de GPO; uma descrição não restringe um vínculo ao domínio.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: um grupo pode participar de filtragem de segurança, mas não é local de vínculo de GPO.
+B) Não atende: troca o objeto de computador pelo usuário e usa a categoria errada para a configuração solicitada.
+C) Atende: combina o contêiner dos computadores com a categoria de configuração correspondente.
+D) Não atende: o vínculo ao domínio tem outro escopo; a descrição não o restringe à OU.
+E) Não atende: a conta individual não é local de vínculo e não define o escopo dos computadores.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft Learn — Group Policy overview for Windows Server | https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview | Seção What is a Group Policy: configurações de usuário e computador; vínculo de GPO a sites, domínios e unidades organizacionais. A página inclui Windows Server 2019/2022 no campo Applies to. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Active Directory: vínculo de GPO à OU de computadores.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 35
+ID: BAN-DS-09-0013
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Em 2001:db8::34:0:0:9a há seis grupos explícitos; :: representa os dois grupos de zeros que faltam. A expansão produz 2001:0db8:0000:0000:0034:0000:0000:009a. Zeros à esquerda podem ser omitidos, mas a posição e o valor dos grupos devem ser preservados.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: duas ocorrências de :: tornam a representação inválida.
+B) Não atende: coloca o grupo 34 na terceira posição, diferente da quinta posição original.
+C) Não atende: com cinco grupos explícitos, :: insere três zeros e desloca 34 para a sexta posição.
+D) Atende: a expansão dos dois grupos omitidos reproduz todos os oito grupos originais.
+E) Não atende: 3400 representa valor diferente de 0034; zeros à direita não podem ser descartados.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 4291, IP Version 6 Addressing Architecture | https://www.rfc-editor.org/rfc/rfc4291.html | Seção 2.2, página 4: omissão de zeros à esquerda nos grupos e ocorrência única de :: para comprimir grupos contíguos de 16 bits iguais a zero. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo.
+- Aplicação nesta questão autoral: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico IPv6: equivalência de representação textual com compressão de zeros.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 36
+ID: BAN-DS-09-0014
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+No primeiro quadro, o switch aprende A em P1, mas ainda não conhece B: envia às demais portas da VLAN, P2 e P3. No segundo, aprende B em P2 e já conhece A em P1: encaminha somente a P1. A aprendizagem usa o endereço de origem; a decisão de saída considera o destino.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: B era desconhecido no primeiro quadro, e A já era conhecido no segundo.
+B) Atende: aplica flooding inicialmente e encaminhamento seletivo após aprender A.
+C) Não atende: o primeiro quadro não deve voltar à própria porta de entrada P1.
+D) Não atende: o segundo quadro tem destino A conhecido e não exige cópia para P3.
+E) Não atende: não há fundamento para selecionar apenas P3 inicialmente ou devolver o segundo a P2.
+
+FONTES TÉCNICAS CONSULTADAS
+- Cisco — Unicast Flooding in Switched Campus Networks, documento 23563 | https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6000-series-switches/23563-143.html | Seções Problem Definition e Cause 1: Asymmetric Routing: encaminhamento por MAC de destino na VLAN, flooding de destino desconhecido e aprendizagem de MAC de origem. Consulta complementada pelo exemplo de switch aprendendo S1 no mesmo documento. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo.
+- Aplicação nesta questão autoral: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico Ethernet: aprendizagem por MAC de origem e flooding de destino desconhecido.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 37
+ID: BAN-DS-09-0015
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Antes da mudança, o caminho por R2 soma 3+5=8 e o por R3 soma 6+3=9. Após a redução, o direto também custa 8. Portanto R2 e R4 são os dois próximos saltos de menor custo. A quantidade de saltos não desfaz o empate em custo OSPF nesse cenário.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: omite o caminho por R2, que também custa 8 e cabe no limite de dois caminhos.
+B) Não atende: omite o enlace direto, cujo novo custo é 8.
+C) Não atende: o caminho por R3 custa 9, superior ao mínimo.
+D) Não atende: mistura o caminho de custo 9 com o direto, que custa 8.
+E) Atende: conserva os dois próximos saltos cujo custo acumulado mínimo é 8.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 2328, OSPF Version 2 | https://www.rfc-editor.org/rfc/rfc2328.html | Seções 2.4 Equal-cost multipath, página 26, e 16.1 Calculating the shortest-path tree, definição de Distance from root: custo acumulado e conservação de múltiplos próximos saltos de mesmo custo. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo.
+- Aplicação nesta questão autoral: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico OSPFv2: caminhos intra-área de igual custo após alteração de enlace.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 38
+ID: BAN-DS-10-0009
+Versão: v02
+Gabarito proposto: A
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+SIP realiza a sinalização da sessão; INVITE e BYE são mensagens desse protocolo. RTP transporta a mídia em tempo real. RTP não fornece, isoladamente, reserva de recursos, garantia de entrega ou atraso constante; tais garantias não decorrem da adoção desses dois protocolos.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: atribui a sinalização de sessão ao SIP e o transporte da mídia ao RTP.
+B) Não atende: inverte as funções de sinalização e transporte de mídia.
+C) Não atende: RTP transporta mídia; IP não define conteúdo obrigatório de voz.
+D) Não atende: troca a função do SIP e atribui reserva de recursos ao RTP.
+E) Não atende: SIP não é reserva de enlace e RTP não fornece as garantias enunciadas.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 3261, SIP: Session Initiation Protocol | https://www.rfc-editor.org/rfc/rfc3261.html | Abstract e seção 2 Overview of SIP Functionality: sinalização para criar, modificar e encerrar sessões, incluindo telefonia IP. Consulta efetiva pela web em 2026-12-01.
+- IETF — RFC 3550, RTP: A Transport Protocol for Real-Time Applications | https://www.rfc-editor.org/rfc/rfc3550.html | Abstract e seção 1 Introduction: funções de transporte de áudio/vídeo em tempo real e ausência de garantia de qualidade de serviço pelo RTP isoladamente. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico VoIP: distinção entre sinalização SIP e mídia RTP.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+Revisão v02: retirada da abertura a associação entre cada protocolo e sua função, conforme achado 01 de /root/s5_aud_pistas. O cenário mantém os protocolos e elementos observados sem oferecer a associação solicitada. Cinco alternativas e fundamentação reconferidas analiticamente; não houve execução ou captura real de rede.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 39
+ID: BAN-DS-10-0010
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O intermediário representa o serviço publicado: recebe tráfego destinado ao portal, consulta backends e responde ao cliente. Esse é o fluxo de proxy reverso. No proxy direto, o intermediário atua para clientes que o usam para alcançar outros destinos.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o cenário publica um serviço e não descreve navegação dos clientes por proxy direto.
+B) Não atende: resolver nomes não é a atividade HTTP de intermediação dos backends descrita.
+C) Atende: identifica a representação dos serviços internos diante dos clientes externos.
+D) Não atende: o fluxo não distribui parâmetros de rede nem executa DHCP.
+E) Não atende: as requisições são encaminhadas às aplicações, sem conversão para SNMP.
+
+FONTES TÉCNICAS CONSULTADAS
+- Apache HTTP Server 2.4 — Reverse Proxy Guide | https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html | Introdução e seção Simple reverse proxying: recepção de requisições dos clientes, encaminhamento a backends e devolução da resposta pelo proxy reverso. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Web Proxy: identificação do papel reverso diante dos servidores de aplicação.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 40
+ID: BAN-DS-11-0017
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Permissões são obtidas pelos papéis atribuídos. A remoção altera o conjunto de Analista para {consultar}; Supervisor não é modificado. Nas novas verificações, sem cache, Ana não obtém exportar e Bruno continua obtendo consultar e aprovar.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a associação ao papel não preserva uma permissão removida, e Supervisor não foi alterado.
+B) Não atende: consultar permanece em Analista e em Supervisor.
+C) Não atende: Ana não possui Supervisor, e esse papel nem contém exportar.
+D) Atende: aplica a alteração ao papel afetado e preserva as associações restantes.
+E) Não atende: remover uma permissão do papel não converte permissões em atribuições diretas.
+
+FONTES TÉCNICAS CONSULTADAS
+- NIST CSRC — Role Based Access Control, FAQs | https://csrc.nist.gov/projects/role-based-access-control/faqs | General, What Is Role Based Access Control? e Core RBAC: relações usuário-papel e permissão-papel e ativação de papel. Cálculo dos conjuntos e efeito da remoção são derivados analiticamente das condições explícitas da questão. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico RBAC: remoção central de permissão e autorizações futuras.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 41
+ID: BAN-DS-11-0018
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A entrada autenticada são os bytes de F, não sua apresentação visual. O cenário exclui normalização e declara alteração de bytes; S não deve validar F2. Uma assinatura destacada é válida como forma de armazenamento, mas precisa ser verificada contra o conteúdo correspondente.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: reconhece que a alteração da entrada rompe a verificação da assinatura original.
+B) Não atende: equivalência visual não implica igualdade dos bytes assinados.
+C) Não atende: a chave pública participa da verificação criptográfica, não dessa conversão textual.
+D) Não atende: o armazenamento destacado não impede assinar e verificar texto.
+E) Não atende: o enunciado exclui normalização; não há dispensa automática desses bytes.
+
+FONTES TÉCNICAS CONSULTADAS
+- NIST — FIPS 186-5, Digital Signature Standard (DSS) | https://csrc.nist.gov/pubs/fips/186-5/final | Abstract: detecção de alterações não autorizadas e autenticação da identidade do signatário. Uso conceitual de assinatura; não cobra algoritmo específico ou requisito normativo fora do edital. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Assinatura digital: verificação sobre a sequência de bytes assinada.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 42
+ID: BAN-DS-11-0019
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Defesa em profundidade combina barreiras para que a falha de uma delas não esgote a proteção. Detecção e resposta continuam relevantes após uma prevenção falhar; a análise também deve orientar a correção da barreira. A simples presença de uma credencial válida não elimina os demais controles.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a monitoração é especialmente útil para identificar atividades que superaram a prevenção.
+B) Não atende: concentra a proteção e descarta uma camada que pode limitar o alcance da atividade.
+C) Não atende: uma barreira única não preserva a proteção por camadas complementares.
+D) Não atende: repetir prevenção não executa as atividades de investigação e resposta.
+E) Atende: mantém a complementaridade e usa o incidente para melhorar o controle que falhou.
+
+FONTES TÉCNICAS CONSULTADAS
+- NIST CSRC Glossary — defense-in-depth | https://csrc.nist.gov/glossary/term/defense_in_depth | Definitions, especialmente entradas de NIST SP 800-53 Rev. 5 e NISTIR 8183: barreiras em várias camadas e tecnologias heterogêneas para tratar ataques que ultrapassem um controle. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Defesa em profundidade: resposta ao fracasso de uma barreira preventiva.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 43
+ID: BAN-DS-11-0020
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Quando nonce foi enviado na requisição, o valor no ID Token deve coincidir com ele. Essa comparação vincula a resposta à tentativa de autenticação e ajuda a mitigar replay. As outras validações aprovadas não dispensam a verificação que falhou; mudar o valor esperado a partir da resposta a inutilizaria.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: verificar a assinatura não demonstra correspondência com o nonce da sessão.
+B) Atende: rejeita a resposta cujo vínculo com a tentativa iniciada não foi confirmado.
+C) Não atende: ajustar o valor esperado ao recebido elimina a finalidade da comparação.
+D) Não atende: a identidade do emissor é tratada por iss, não por um nonce livremente substituível.
+E) Não atende: a audiência identifica o destinatário do token e pode se repetir em muitas tentativas.
+
+FONTES TÉCNICAS CONSULTADAS
+- OpenID Foundation — OpenID Connect Core 1.0, errata set 2 | https://openid.net/specs/openid-connect-core-1_0.html | Seção 2 ID Token, claim nonce, e seção 3.1.3.7 ID Token Validation, item 11: nonce recebido precisa coincidir com o enviado na requisição de autenticação; mitiga replay. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico OpenID Connect: validação do nonce vinculado à requisição de autenticação.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 44
+ID: BAN-DS-12-0009
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+I amplia a capacidade de cada recurso, caracterizando escalabilidade vertical. II amplia a quantidade de instâncias de mesmo tamanho, caracterizando escalabilidade horizontal. A classificação decorre do recurso alterado, não da duplicação numérica dos totais.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte as duas formas de ampliação descritas.
+B) Não atende: I não altera a quantidade de instâncias.
+C) Não atende: II não altera o tamanho individual dos recursos.
+D) Atende: distingue capacidade por instância de quantidade de instâncias.
+E) Não atende: I descreve apenas aumento vertical; II descreve aumento horizontal.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft Learn — Azure Architecture Center, Autoscaling | https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling | Introdução: escalabilidade vertical altera a capacidade do recurso; horizontal altera a quantidade de instâncias. O exemplo usa recursos e condições próprios e não exige produto Azure. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 57; página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo.
+- Aplicação nesta questão autoral: Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico Nuvem: classificação de alterações verticais e horizontais de capacidade.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 45
+ID: BAN-DS-12-0010
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O contrato separa a operação da plataforma e a definição dos acessos da aplicação. O gerenciamento pelo provedor não elimina as decisões que permanecem sob controle da instituição. Ela deve administrar as permissões conforme sua política e revisar concessões excessivas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: serviço gerenciado não equivale a publicação irrestrita das tabelas.
+B) Não atende: operar infraestrutura não estabelece quais usuários podem acessar os dados.
+C) Atende: mantém com a instituição a decisão de acesso explicitamente atribuída a ela.
+D) Não atende: usuários e autorizações continuam necessários; o sistema operacional não decide a política de negócio.
+E) Não atende: as duas responsabilidades podem ser separadas conforme o contrato do cenário.
+
+FONTES TÉCNICAS CONSULTADAS
+- AWS — Security in Amazon RDS | https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html | Seções Security of the cloud e Security in the cloud; gestão de acesso aos recursos RDS e ao banco pelo cliente. Base conceitual da responsabilidade compartilhada, delimitada pelo contrato descrito no enunciado. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Banco gerenciado em nuvem: responsabilidade pelo acesso aos dados.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 46
+ID: BAN-DS-13-0005
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O fetch obtém os objetos e atualiza as referências de acompanhamento de acordo com o refspec. Assim, origin/main passa a C2. Ele não executa merge ou rebase na main selecionada, que permanece em C1; tampouco cria um commit de integração.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: atualiza a referência de acompanhamento sem integrar a mudança à branch local.
+B) Não atende: pressupõe avanço de main que fetch, isoladamente, não realiza.
+C) Não atende: inverte a referência atualizada e a que permanece inalterada.
+D) Não atende: ignora a atualização prevista pelo refspec e pela execução bem-sucedida.
+E) Não atende: buscar objetos e referências não cria um commit de merge.
+
+FONTES TÉCNICAS CONSULTADAS
+- Git — git-fetch Documentation | https://git-scm.com/docs/git-fetch | Seções DESCRIPTION, CONFIGURED REMOTE-TRACKING BRANCHES e descrição de refspec: transferência de objetos e atualização das referências de acompanhamento segundo o refspec configurado, sem merge na branch de trabalho. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Git, Kubernetes, Rancher, deploy e CI/CD. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 43; página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada.
+- Aplicação nesta questão autoral: Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada. Dados e alternativas autorais aplicam essa construção ao tópico Git: efeito de fetch sobre referência remota e branch local.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 47
+ID: BAN-DS-14-0005
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O teste executa as linhas 1, 3, 6 e 8: 4/4=100% das instruções definidas. Ele exercita o resultado verdadeiro de cada decisão, mas nenhum resultado falso: 2/4=50%. Isso ilustra que executar todas as instruções não implica exercitar os dois resultados de todas as decisões.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: todas as quatro instruções indicadas são executadas, não apenas metade.
+B) Não atende: inverte a situação das instruções e dos resultados das decisões.
+C) Não atende: não há uma das quatro instruções definida como não executada.
+D) Não atende: os resultados falsos de ambos os se não foram exercitados.
+E) Atende: conta quatro instruções e dois dos quatro resultados das decisões.
+
+FONTES TÉCNICAS CONSULTADAS
+- ISTQB — CTFL Syllabus v4.0.1 | https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf | Seções 4.3.1 Statement Testing and Statement Coverage, página 42 impressa, e 4.3.2 Branch Testing and Branch Coverage, página 43 impressa (páginas 42–43 do PDF): cobertura das instruções e dos ramos. O enunciado define os denominadores explicitamente e usa cobertura dos resultados das decisões. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Levantamento de requisitos, testes, integração e documentação técnica. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 43; página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada.
+- Aplicação nesta questão autoral: Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada. Dados e alternativas autorais aplicam essa construção ao tópico Testes: instruções executadas e resultados das decisões cobertos.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 48
+ID: BAN-DS-15-0005
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A mudança é uma decisão de significado de negócio reservada ao owner. O steward prepara o encaminhamento e mantém a documentação conforme a decisão aprovada. Publicar antes da aprovação, manter documentação divergente ou fragmentar uma definição compartilhada contraria as atribuições dadas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: antecipa uma decisão cuja aprovação pertence ao owner.
+B) Atende: organiza a análise operacional, respeita a alçada decisória e mantém o glossário coerente.
+C) Não atende: os primeiros usuários dos relatórios não receberam a responsabilidade de aprovação.
+D) Não atende: preserva divergência deliberada entre a definição documentada e os relatórios.
+E) Não atende: elimina a coordenação de um domínio cujo significado afeta várias áreas.
+
+FONTES TÉCNICAS CONSULTADAS
+- UK Government Digital Service — Data ownership model | https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model | Seção 6, subtítulos Data owners e Data stewards: responsabilidades decisórias do owner e atividades operacionais de governança do steward. Referência conceitual; a política local é dada na questão e não se importa legislação estrangeira. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Governança de dados: decisão do owner e execução operacional pelo steward.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.
+
+QUESTÃO 49
+ID: BAN-DS-16-0009
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: Compreender a finalidade e a condição expressas em texto técnico em inglês.
+
+RESOLUÇÃO
+A oração introduzida por so that apresenta a finalidade de guardar o pacote: dar ao engenheiro de plantão a possibilidade de restaurá-lo se a nova versão falhar. O prazo de sete dias se refere à guarda. A última frase afirma que os testes anteriores à implantação continuam necessários.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: preserva o objetivo expresso em so that e a condição if the new version fails.
+B) Não atende: contradiz does not replace the tests.
+C) Não atende: o armazenamento ocorre antes da implantação e não é apresentado como impedimento.
+D) Não atende: os sete dias se referem à guarda do pacote, não a um período de teste da nova versão.
+E) Não atende: restore significa restaurar; o texto não atribui ao repositório a correção de código.
+
+FONTES TÉCNICAS CONSULTADAS
+- BBC Learning English — Grammar Challenge: To, for, so that, 2007 | https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_37_to_for_sothat.pdf | Catherine’s Grammar Explanation, páginas 1–2: so that seguido de sujeito e verbo para expressar finalidade. Texto técnico inteiramente autoral. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 7ª Região; Analista Judiciário — Tecnologia da Informação; 2009.
+- Caderno, questão e página: tipo original não obtido; Q128173, identificador do acervo; numeração original não obtida; paginação original não obtida.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.
+- Característica observada e aplicação nesta questão autoral: Texto em inglês e comando em português que pede uma informação apoiada na passagem, com cinco interpretações alternativas; aqui se avalia a finalidade expressa por so that.
+- Limites da referência: Consulta direta ao acervo secundário Qconcursos. O texto e as alternativas aqui são autorais. Caderno e página originais indisponíveis, sem inferência de frequência atual.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+
+QUESTÃO 50
+ID: BAN-DS-16-0010
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Interpretar obrigação, recomendação e permissão em instruções técnicas em inglês.
+
+RESOLUÇÃO
+Must record e cannot be omitted tornam o identificador obrigatório, antes da implantação. Should expressa a recomendação sobre a nota, esclarecida pela possibilidade de prosseguir sem ela. May attach e if they wish permitem o diagrama sem obrigá-lo. A alternativa D conserva essas três relações.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte a obrigatoriedade do identificador e a recomendação da nota.
+B) Não atende: may não exige o diagrama e before não permite adiar o identificador.
+C) Não atende: transforma recomendações/permissões em exigências e enfraquece must.
+D) Atende: preserva o momento obrigatório, a recomendação e a faculdade indicados.
+E) Não atende: o texto proíbe omitir o identificador e não autoriza substituí-lo pela nota.
+
+FONTES TÉCNICAS CONSULTADAS
+- British Council — Suggestions and obligations | https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations | Suggestions e Obligations; should para conselho e must para obrigação. Consulta efetiva em 2026-12-01.
+- British Council — Modals: permission and obligation | https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation | Permission — can e may; Obligation — must. As permissões e recomendações também são explicitadas no texto autoral. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 7ª Região; Analista Judiciário — Tecnologia da Informação; 2009.
+- Caderno, questão e página: tipo original não obtido; Q128174, identificador do acervo; numeração original não obtida; paginação original não obtida.
+- Origem verificável: https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.
+- Característica observada e aplicação nesta questão autoral: Comando Segundo o texto e cinco paráfrases em português para verificar informações da passagem inglesa; aqui se comparam obrigação, recomendação e permissão em contexto técnico.
+- Limites da referência: Consulta direta ao acervo secundário Qconcursos. O texto e as alternativas aqui são autorais. Caderno e página originais indisponíveis, sem inferência de frequência atual.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.
+

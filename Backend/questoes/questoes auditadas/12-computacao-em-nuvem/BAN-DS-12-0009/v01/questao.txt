@@ -1,0 +1,15 @@
+ID: BAN-DS-12-0009
+Versão: v01
+Matéria: Computação em nuvem
+Tópico: Nuvem: classificação de alterações verticais e horizontais de capacidade
+
+ENUNCIADO
+Em uma aplicação em nuvem, a ação I substitui cada máquina de 2 vCPUs e 4 GiB por uma de 4 vCPUs e 8 GiB, preservando a quantidade de máquinas. A ação II mantém o tamanho de cada máquina e aumenta a quantidade de duas para quatro instâncias. A aplicação admite ambas as configurações; não se pede avaliar custo ou disponibilidade.
+
+As ações I e II correspondem, respectivamente, a escalabilidade
+
+A) horizontal e vertical.
+B) horizontal e horizontal.
+C) vertical e vertical.
+D) vertical e horizontal.
+E) híbrida e vertical.

@@ -1,0 +1,252 @@
+{
+  "BAN-DS-01-0017": {
+    "versao": "v01",
+    "observacao": "Cenário distingue a atividade durante a Sprint da afirmação do integrante; comando completivo e cinco frases compatíveis. Não há instruções internas expostas.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-01-0018": {
+    "versao": "v01",
+    "observacao": "Nomes dos três casos de uso e notação origem → destino estão definidos; todas as opções apresentam duas relações na mesma ordem. Leitura do comando inequívoca.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-01-0019": {
+    "versao": "v01",
+    "observacao": "Carga, ambiente, prazo, proporção e total de consultas são identificados; alternativas completam a avaliação do requisito e não há comando negativo.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-01-0020": {
+    "versao": "v01",
+    "observacao": "Duas práticas são narradas em sequência; respectivamente estabelece a ordem dos pares e as alternativas preservam esse paralelismo.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-02-0013": {
+    "versao": "v01",
+    "observacao": "A mudança de contexto e a proposta do gestor estão identificadas; comando pede orientação sobre fatores de desenho. Cinco ações redigidas no infinitivo.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-02-0014": {
+    "versao": "v01",
+    "observacao": "O papel da área de negócios, das equipes de TI e a inexistência de fornecedor externo estão explicitados; respectivamente ordena os dois documentos.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-02-0015": {
+    "versao": "v01",
+    "observacao": "Meta, piloto e comparação são apresentados na sequência temporal; comando seleciona uma etapa do PDCA e todas as opções nomeiam uma etapa seguida de explicação.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0029": {
+    "versao": "v01",
+    "observacao": "Programa com versão Python declarada e linhas preservadas; comando pede saída, e as opções são saídas com estrutura homogênea.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0030": {
+    "versao": "v01",
+    "observacao": "Classe, método e chamada de impressão aparecem completos; Java 17 identificado; as cinco opções correspondem ao mesmo tipo de saída textual.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0031": {
+    "versao": "v01",
+    "observacao": "Versões C# e .NET declaradas; programa legível; a convenção / separando linhas está explicada antes das alternativas.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0032": {
+    "versao": "v01",
+    "observacao": "Código C11 com includes e main; a hipótese de operações dentro do array está escrita; opções em três valores, conforme a impressão.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0033": {
+    "versao": "v01",
+    "observacao": "PHP 8.3 declarado; código e três expressões de impressão preservados; alternativas são sequências de três caracteres sem comentários misturados.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0034": {
+    "versao": "v01",
+    "observacao": "Contrato, domínio de valores e ausência de restrições adicionais estão descritos. O comando pede a implementação que viola esse contrato, sem dupla negação.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-03-0035": {
+    "versao": "v01",
+    "observacao": "Ramos permanentes, estado de produção, funcionalidades pendentes e ausência de release estão delimitados. Todas as opções tratam origem e reintegração do hotfix.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-04-0025": {
+    "versao": "v01",
+    "observacao": "Esquemas, dados incluindo NULL e duas consultas numeradas estão presentes; respectivamente define a ordem dos dois conjuntos de resultados.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-04-0026": {
+    "versao": "v01",
+    "observacao": "Tabela textual e janela SQL são legíveis; ordem de apresentação definida por ORDER BY id. Cinco sequências de cinco valores atendem ao formato pedido.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-04-0027": {
+    "versao": "v01",
+    "observacao": "DDL, estado inicial e hipótese de avaliação isolada aparecem antes do comando; cada alternativa contém um INSERT único.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-04-0028": {
+    "versao": "v01",
+    "observacao": "Tabela, bloco DO e instante anterior ao RAISE NOTICE são identificados. Alternativas dizem respeito ao mesmo par de variáveis.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-04-0029": {
+    "versao": "v01",
+    "observacao": "Ambiente Oracle 19c e condição de execução sem erros estão explícitos; parâmetros locais e ordem das chamadas legíveis; alternativas preservam o par solicitado.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-04-0030": {
+    "versao": "v01",
+    "observacao": "Grão, contas, datas, objetivo de saldo em uma data e exclusão de média/movimentação estão descritos; alternativas associam número à interpretação da medida.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-05-0021": {
+    "versao": "v01",
+    "observacao": "Versão ECMAScript 2023 e execução síncrona delimitadas; código completo para a tarefa e comando explícito sobre a e b, com cinco pares de valores.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-05-0022": {
+    "versao": "v01",
+    "observacao": "Eixos, ausência de interferências e regras de grade estão definidos; comando pede área delimitada e mantém unidade pixels CSS e ordem largura/altura.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-05-0023": {
+    "versao": "v01",
+    "observacao": "Versão OpenAPI 3.0.3 declarada e schema em linhas indentadas; o comando seleciona um corpo JSON, com cinco objetos legíveis.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-05-0024": {
+    "versao": "v01",
+    "observacao": "Três casos numerados, critério/nível/versão indicados e exceções delimitadas. APENAS está destacado, com cinco combinações paralelas de casos.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-05-0025": {
+    "versao": "v01",
+    "observacao": "Importação de ref/computed, versão Vue 3, sincronismo e ausência de efeitos colaterais explicitados. Cada alternativa apresenta a mesma sequência e interpretação da última leitura.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-06-0017": {
+    "versao": "v01",
+    "observacao": "Uma interação, contrato estável, dois adaptadores iniciais e um adicional delimitados. Comando pede dois quantitativos na ordem portas/implementações.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-06-0018": {
+    "versao": "v01",
+    "observacao": "Instantes de entrega, processamento independente e durações estão descritos sem referência temporal ambígua. As alternativas tratam comportamento da mesma execução.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-06-0019": {
+    "versao": "v01",
+    "observacao": "Política de transição do circuit breaker é explícita; três instantes solicitados em sequência e todas as alternativas contêm três estados.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-06-0020": {
+    "versao": "v01",
+    "observacao": "Reserva e liquidação são distinguidas dentro de um contexto; o problema de tradução entre reuniões/código/testes é narrado e as opções descrevem ações da equipe.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-07-0013": {
+    "versao": "v01",
+    "observacao": "Política, conta signatária diferente e vínculo da atestação são explicitados; as alternativas são decisões com justificativas, sem comando contraditório.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-07-0014": {
+    "versao": "v01",
+    "observacao": "Container, volume, montagem, remoção e reutilização têm nomes consistentes; hipóteses de preservação estão presentes e o comando completivo se encaixa nas cinco opções.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-07-0015": {
+    "versao": "v01",
+    "observacao": "Cadeia A–B–C, trace e spans são definidos; o comando pede ação dos serviços para correlação e as alternativas são formas de identificar/agrupar operações.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-08-0009": {
+    "versao": "v01",
+    "observacao": "Atualização não atômica e semântica de wait/post definidas; as cinco configurações indicam valor inicial e posição das operações, com redação paralela.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-08-0010": {
+    "versao": "v01",
+    "observacao": "Domínio, objetos de computador, OU e versão Windows Server declarados; exceções que interfeririam no escopo são explicitamente afastadas. Opções indicam vinculação e configuração.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-09-0013": {
+    "versao": "v01",
+    "observacao": "Endereço original está isolado e legível; comando exige simultaneamente validade sintática e identidade do endereço, sem exigir formato canônico.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-09-0014": {
+    "versao": "v01",
+    "observacao": "Portas, VLAN, tabela inicial, origem/destino de cada quadro e ausência de outras alterações são identificados; ordem dos dois conjuntos de saídas inequívoca.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-09-0015": {
+    "versao": "v01",
+    "observacao": "Caminhos/custos, sentido, área, convergência e limite de próximos saltos definidos; opções preservam a estrutura próximos saltos/custo.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-10-0009": {
+    "versao": "v01",
+    "observacao": "Redação e comando de associação são claros; SIP/RTP e mensagens estão legíveis. A relação já exposta na primeira frase merece o perfil de pistas, sem prejudicar a identificação formal da tarefa.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-10-0010": {
+    "versao": "v01",
+    "observacao": "Fluxo externo–servidor–aplicações e forma de acesso dos clientes estão delimitados; cinco papéis de servidor com descrições comparáveis, sem instrução interna.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-11-0017": {
+    "versao": "v01",
+    "observacao": "Usuários, papéis, permissões e ausência de hierarquia/cache/exceções identificados; comando restringe consequência às novas autorizações.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-11-0018": {
+    "versao": "v01",
+    "observacao": "F, S e F2 são nomeados distintamente; transformação LF/CRLF e hipótese sobre bytes/normalização explicitadas. Comando completa verificação e as opções usam sucesso/falha com causa.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-11-0019": {
+    "versao": "v01",
+    "observacao": "Contexto de falha de uma barreira e permanência da estratégia são identificados; as cinco decisões relacionam controles e resposta sem instrução contraditória.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-11-0020": {
+    "versao": "v01",
+    "observacao": "Nonce enviado/recebido identificados por N1/N2, com demais verificações e sessão delimitadas. Comando pede conduta do cliente para vinculação da resposta.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-12-0009": {
+    "versao": "v01",
+    "observacao": "Ações I e II distinguem tamanho e quantidade; configuração original/final explicitada. Respectivamente ordena as duas classificações.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-12-0010": {
+    "versao": "v01",
+    "observacao": "Contrato delimita atribuições de provedor/instituição; proposta de equipe é atribuída ao personagem. Cinco respostas completam o que a instituição deve fazer.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-13-0005": {
+    "versao": "v01",
+    "observacao": "Ramo selecionado, commit local/remoto, ancestralidade e refspec são declarados; comando restringe operação a fetch e pede os dois destinos na ordem estabelecida.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-14-0005": {
+    "versao": "v01",
+    "observacao": "Pseudocódigo numerado e denominadores das duas métricas explicitados; teste único identificado, sem ambiguidade de quais linhas contam como instruções.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-15-0005": {
+    "versao": "v01",
+    "observacao": "Política define as atribuições dos dois papéis para este cenário; a mudança proposta e ausência de aprovação estão identificadas. Comando solicita encaminhamento conforme essa distribuição.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-16-0009": {
+    "versao": "v01",
+    "observacao": "Texto em inglês autoral e comando em português claramente separados; referente pacote anterior é explícito e as opções apresentam finalidades em forma paralela.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  },
+  "BAN-DS-16-0010": {
+    "versao": "v01",
+    "observacao": "Texto em inglês distingue orientações e o comando em português pede aderência a elas; cinco alternativas são frases completas comparáveis, sem solicitar tradução indevida.",
+    "fase": "Leitura de enunciado e alternativas, antes do gabarito e controle."
+  }
+}

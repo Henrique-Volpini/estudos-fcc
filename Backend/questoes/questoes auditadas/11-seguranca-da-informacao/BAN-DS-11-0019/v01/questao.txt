@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0019
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: Defesa em profundidade: resposta ao fracasso de uma barreira preventiva
+
+ENUNCIADO
+Uma instituição utiliza segmentação de rede, autenticação multifator e detecção de atividades suspeitas com resposta operacional. Uma credencial válida foi usada indevidamente e uma barreira preventiva não conteve a tentativa. A equipe precisa preservar a estratégia de defesa em profundidade.
+
+A decisão coerente com essa estratégia é
+
+A) retirar a monitoração, pois ela só tem utilidade quando os controles preventivos funcionam.
+B) concentrar os controles na autenticação, pois a validade da credencial torna dispensável a segmentação.
+C) substituir as camadas por um único controle, tratando sua aprovação como garantia de proteção integral.
+D) dispensar a resposta operacional, pois a repetição de controles preventivos substitui a investigação.
+E) acionar os controles de detecção e resposta e revisar a barreira falha, mantendo camadas complementares.

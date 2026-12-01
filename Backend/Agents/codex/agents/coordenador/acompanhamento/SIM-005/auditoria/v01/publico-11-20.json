@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-03-0032",
+    "numero": 11,
+    "versao": "v01",
+    "enunciado": "Em C11, considere o programa abaixo. Os valores intermediários cabem nos tipos utilizados e todas as operações com ponteiros permanecem no array declarado.\n\n#include <stdio.h>\n#include <stddef.h>\n\nint main(void) {\n    int v[] = {11, 22, 33, 44, 55};\n    int *p = v + 1;\n    int *q = v + 4;\n    ptrdiff_t d = q - p;\n    p += 2;\n    printf(\"%td %d %d\", d, *p, *(q - 1));\n    return 0;\n}\n\nO texto exibido é",
+    "alternativas": {
+      "A": "3 44 44",
+      "B": "3 33 44",
+      "C": "4 44 55",
+      "D": "3 44 55",
+      "E": "4 33 44"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0033",
+    "numero": 12,
+    "versao": "v01",
+    "enunciado": "Em PHP 8.3, considere o programa:\n\n<?php\n$codigo = \"07\";\n$numero = 7;\n$texto = \"7\";\necho ($codigo == $numero ? \"1\" : \"0\"),\n     ($codigo === $numero ? \"1\" : \"0\"),\n     ($codigo === $texto ? \"1\" : \"0\");\n\nO texto exibido é",
+    "alternativas": {
+      "A": "111",
+      "B": "000",
+      "C": "101",
+      "D": "100",
+      "E": "110"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0034",
+    "numero": 13,
+    "versao": "v01",
+    "enunciado": "Uma interface de programação define o seguinte contrato para sacar(valor): para qualquer valor positivo que não exceda o saldo disponível, a operação deve concluir normalmente e reduzir o saldo exatamente nesse valor. Não há outras restrições de saque no contrato. Um cliente foi escrito usando apenas essa interface.\n\nConsiderando o princípio de substituição de Liskov, a implementação que viola o contrato ao substituir a interface é a que",
+    "alternativas": {
+      "A": "mantém o mesmo saldo final e registra a operação em uma estrutura interna de auditoria.",
+      "B": "utiliza outro algoritmo de verificação e aceita todos os valores admitidos no contrato.",
+      "C": "armazena o saldo em outra representação e preserva os resultados observáveis prometidos.",
+      "D": "acrescenta outro método e mantém o comportamento contratado de sacar(valor).",
+      "E": "recusa com exceção todo saque inferior a 100, mesmo havendo saldo suficiente para ele."
+    }
+  },
+  {
+    "id": "BAN-DS-03-0035",
+    "numero": 14,
+    "versao": "v01",
+    "enunciado": "Uma equipe utiliza o GitFlow descrito por Vincent Driessen, com os ramos permanentes master e develop. master contém a versão em produção; develop contém funcionalidades ainda não liberadas. É necessário corrigir um defeito urgente da produção sem incluir essas funcionalidades. Não existe ramo release em andamento e a correção também deve integrar o próximo desenvolvimento.\n\nO fluxo adequado para o ramo hotfix é",
+    "alternativas": {
+      "A": "originar em develop e reintegrar somente em master, deixando develop com a correção original.",
+      "B": "originar em master e reintegrar em master e develop após concluir a correção.",
+      "C": "originar em develop e reintegrar em master e develop, levando as funcionalidades pendentes à produção.",
+      "D": "originar em master e reintegrar somente em develop, mantendo master sem novo commit.",
+      "E": "originar em master e reintegrar somente em master, descartando a correção no desenvolvimento."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0025",
+    "numero": 15,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, as tabelas candidato(id integer PRIMARY KEY) e impedimento(id integer) contêm somente os seguintes dados:\n\ncandidato.id: 10, 20, 30\nimpedimento.id: 20, NULL\n\nExecutam-se, separadamente:\n\n-- Consulta I\nSELECT c.id FROM candidato AS c\nWHERE c.id NOT IN (SELECT i.id FROM impedimento AS i)\nORDER BY c.id;\n\n-- Consulta II\nSELECT c.id FROM candidato AS c\nWHERE NOT EXISTS (\n  SELECT 1 FROM impedimento AS i WHERE i.id = c.id\n)\nORDER BY c.id;\n\nOs IDs retornados pelas consultas I e II são, respectivamente,",
+    "alternativas": {
+      "A": "10 e 30; 10 e 30.",
+      "B": "10 e 30; nenhum ID.",
+      "C": "nenhum ID; 10 e 30.",
+      "D": "10; 30.",
+      "E": "nenhum ID; 10, 20 e 30."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0026",
+    "numero": 16,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, a tabela movimento(id integer PRIMARY KEY, grupo text, valor integer) contém apenas:\n\nid | grupo | valor\n1  | A     | 100\n2  | B     | 200\n3  | A     | 140\n4  | A     | 130\n5  | B     | 170\n\nExecuta-se:\n\nSELECT id,\n       valor - LAG(valor, 1, 0) OVER (\n         PARTITION BY grupo ORDER BY id\n       ) AS variacao\nFROM movimento\nORDER BY id;\n\nA sequência de valores de variacao, na ordem de apresentação, é",
+    "alternativas": {
+      "A": "0, 0, 40, -10 e -30.",
+      "B": "100, 100, -60, -10 e 40.",
+      "C": "100, 200, 140, 130 e 170.",
+      "D": "40, -30, -10, 130 e 170.",
+      "E": "100, 200, 40, -10 e -30."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0027",
+    "numero": 17,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, cria-se e preenche-se a tabela:\n\nCREATE TABLE identificacao (\n  id integer PRIMARY KEY,\n  sistema text NOT NULL,\n  apelido text,\n  UNIQUE NULLS NOT DISTINCT (sistema, apelido)\n);\nINSERT INTO identificacao VALUES (1, 'X', NULL), (2, 'Y', 'ana');\n\nCada inserção abaixo é avaliada isoladamente sobre esse estado inicial. Não existem outras restrições nem gatilhos. A inserção aceita é",
+    "alternativas": {
+      "A": "INSERT INTO identificacao VALUES (3, 'Y', NULL);",
+      "B": "INSERT INTO identificacao VALUES (3, 'X', NULL);",
+      "C": "INSERT INTO identificacao VALUES (3, 'Y', 'ana');",
+      "D": "INSERT INTO identificacao VALUES (1, 'Z', 'bia');",
+      "E": "INSERT INTO identificacao VALUES (3, NULL, 'bia');"
+    }
+  },
+  {
+    "id": "BAN-DS-04-0028",
+    "numero": 18,
+    "versao": "v01",
+    "enunciado": "No PostgreSQL 15, a tabela tarifa(id integer PRIMARY KEY, valor integer) contém somente (1, 12) e (2, 18). Executa-se o bloco PL/pgSQL:\n\nDO $$\nDECLARE\n  v_valor integer := 99;\nBEGIN\n  SELECT valor INTO v_valor FROM tarifa WHERE id = 9;\n  RAISE NOTICE 'valor=%, found=%', v_valor, FOUND;\nEND;\n$$;\n\nImediatamente antes do RAISE NOTICE, os valores de v_valor e FOUND são, respectivamente,",
+    "alternativas": {
+      "A": "99 e true.",
+      "B": "99 e false.",
+      "C": "NULL e true.",
+      "D": "NULL e false.",
+      "E": "indefinidos, pois o SELECT lança NO_DATA_FOUND."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0029",
+    "numero": 19,
+    "versao": "v01",
+    "enunciado": "No Oracle Database 19c, com DBMS_OUTPUT habilitado e sem erros, executa-se:\n\nDECLARE\n  v_delta NUMBER := 3;\n  v_total NUMBER := 10;\n  PROCEDURE somar(p_delta IN NUMBER, p_total IN OUT NUMBER) IS\n  BEGIN\n    p_total := p_total + p_delta;\n  END;\nBEGIN\n  somar(v_delta, v_total);\n  v_delta := v_delta + 2;\n  somar(v_delta, v_total);\n  DBMS_OUTPUT.PUT_LINE(v_delta || ',' || v_total);\nEND;\n\nOs valores numéricos finais de v_delta e v_total são, respectivamente,",
+    "alternativas": {
+      "A": "3 e 18.",
+      "B": "5 e 18.",
+      "C": "5 e 15.",
+      "D": "5 e 10.",
+      "E": "3 e 13."
+    }
+  },
+  {
+    "id": "BAN-DS-04-0030",
+    "numero": 20,
+    "versao": "v01",
+    "enunciado": "Uma tabela fato de posição diária possui o grão de uma linha por conta e data, sem duplicidades. As duas únicas contas pertencem à mesma carteira, e a medida saldo_final representa o saldo de encerramento do dia:\n\nconta | data       | saldo_final\nA     | 2026-10-05 | 100\nB     | 2026-10-05 | 200\nA     | 2026-10-06 | 120\nB     | 2026-10-06 | 230\n\nDeseja-se o saldo total da carteira no encerramento de 6 de outubro, sem calcular saldo médio ou movimentação. Considerando a aditividade dessa medida, a interpretação adequada é",
+    "alternativas": {
+      "A": "650, pois o saldo final é aditivo em todas as dimensões e as quatro linhas devem participar da soma.",
+      "B": "325, pois o saldo da carteira é a média da soma das posições dos dois dias.",
+      "C": "350, pois somam-se as contas na data desejada, sem acumular suas posições ao longo dos dias.",
+      "D": "50, pois o saldo da carteira corresponde à diferença entre os totais das duas datas.",
+      "E": "175, pois o saldo não pode ser somado entre contas e deve ser obtido pela média das posições do dia."
+    }
+  }
+]

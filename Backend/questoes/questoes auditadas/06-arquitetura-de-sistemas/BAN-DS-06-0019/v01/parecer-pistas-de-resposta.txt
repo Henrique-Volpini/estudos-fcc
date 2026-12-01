@@ -1,0 +1,46 @@
+Simulado: SIM-005
+Questão: BAN-DS-06-0019
+Versão examinada: v01
+Responsável: /root/s5_aud_pistas
+Papel: AUDITOR
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-12-01
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-pistas-v01-34.json — leitura do corpo público e alternativas de BAN-DS-06-0019 v01, registrada antes da consulta à letra proposta.
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0019/v01/questao.txt — identificação e comparação do corpo com o material público, versão v01.
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0019/controle.txt — identificação, autoria e versão atual completa.
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0019/v01/gabarito-comentado.txt — somente a letra proposta para comparação de pistas; o arquivo integra mecanicamente o hash, sem avaliação técnica de resolução ou fontes.
+- Backend/Agents/codex/agents/regras gerais/auditores.txt
+- Backend/Agents/codex/agents/regras gerais/modelo-de-parecer.txt
+- Backend/Agents/codex/agents/auditores/02-pistas-de-resposta.txt
+
+PRIMEIRA LEITURA SEM GABARITO
+O enunciado declara uma política para simulação de estados e a sequência de eventos; as cinco opções são trincas com os mesmos termos e exigem acompanhar as transições.
+
+CRITÉRIOS EXAMINADOS
+- Revelação dentro do texto público: atendido. Não foi observada explicação resolvida, comentário de correção ou resposta declarada. O enunciado declara uma política para simulação de estados e a sequência de eventos; as cinco opções são trincas com os mesmos termos e exigem acompanhar as transições.
+- Correspondência exclusiva de palavras/siglas: atendido. As repetições pertinentes pertencem aos dados e conceitos avaliados; não foi identificada associação verbal que, por si só, dispensasse a competência pedida.
+- Concordância e encaixe gramatical: atendido. As cinco alternativas foram lidas como complementos ou respostas ao comando, sem uma única concordância que permita selecionar uma letra. Trechos identificadores: A) fechado, aberto e semiaberto. | B) aberto, fechado e semiaberto. | C) semiaberto, aberto e fechado. | D) aberto, semiaberto e aberto. | E) aberto, semiaberto e fechado.
+- Singularidade de tratamento editorial: atendido. Não foram encontradas marcas de resposta, explicação anexada apenas a uma opção ou detalhamento que produzisse vantagem extrínseca; diferenças de extensão foram avaliadas no contexto do comando, sem usar comprimento como reprovação isolada.
+- Distratores e relação com o comando: atendido. As opções respondem à tarefa apresentada. Seu descarte demanda interpretação dos dados, do texto ou das distinções conceituais; não foi identificado defeito de linguagem que elimine uma opção e indique mecanicamente a proposta.
+- Marcas, formatação e metadados: atendido. O corpo público não exibe letra de gabarito, selo de correção, histórico de produção ou comentários internos. Identificadores em código e dados fazem parte do cenário.
+- Negativas e exceções: não se aplica a seleção de alternativa INCORRETA/EXCEÇÃO. Delimitadores de cenário, APENAS em combinações e negações dentro de hipóteses foram lidos no seu papel substantivo, sem indício de destaque revelador.
+
+COMPARAÇÃO POSTERIOR COM A LETRA PROPOSTA
+A letra proposta consultada depois da primeira leitura é D. Como não houve alternativa favorecida por pista involuntária registrada na primeira fase, a comparação não revelou correspondência impeditiva. Nenhuma solução técnica foi refeita.
+
+ACHADOS
+Nenhum achado impeditivo no escopo PISTAS_DE_RESPOSTA.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável neste perfil. Não foi feita comparação com prova FCC nem certificação de estilo.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma no perfil examinado. A correção técnica do conteúdo permanece com o elaborador.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA exclusivamente no perfil PISTAS_DE_RESPOSTA: os sete critérios foram examinados e a leitura do texto público não identificou vantagem involuntária impeditiva. A aprovação não certifica resposta, conceitos, normas ou outros perfis.

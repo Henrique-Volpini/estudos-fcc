@@ -1,0 +1,34 @@
+ID: BAN-DS-07-0015
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O identificador do trace correlaciona a execução distribuída. Spans representam operações distintas e mantêm relações de causalidade pelo contexto propagado. Nomes, usuários ou horários não identificam de forma suficiente essa requisição específica.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o nome é compartilhado por muitas requisições e os traces ficariam separados.
+B) Não atende: operações distintas precisam manter sua identidade e relação no trace.
+C) Não atende: diferentes requisições podem ocorrer no mesmo minuto.
+D) Não atende: um usuário pode realizar várias requisições e isso não preserva a cadeia do trace.
+E) Atende: mantém a correlação da requisição e a distinção entre suas operações.
+
+FONTES TÉCNICAS CONSULTADAS
+- W3C — Trace Context, Recommendation de 23/11/2021 | https://www.w3.org/TR/trace-context/ | Seções 3.2.2.3 trace-id e 3.2.2.4 parent-id: identificação do trace completo e da requisição/span conhecido pelo chamador. Aplicação conceitual à propagação, sem exigir formato hexadecimal. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Observabilidade: propagação de trace e distinção dos spans de uma requisição.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

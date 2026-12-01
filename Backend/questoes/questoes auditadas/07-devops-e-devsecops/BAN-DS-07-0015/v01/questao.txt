@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0015
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Observabilidade: propagação de trace e distinção dos spans de uma requisição
+
+ENUNCIADO
+Uma requisição passa pelos serviços A, B e C. A equipe precisa correlacionar as operações dessa requisição em um trace distribuído, distinguindo a duração de cada operação. A instrumentação adota propagação compatível com W3C Trace Context e cria um span para cada operação local.
+
+Para manter a correlação ao longo dessa cadeia, os serviços devem
+
+A) gerar um trace independente em cada serviço e usar o nome da aplicação como chave comum.
+B) reutilizar o mesmo identificador de span em todas as operações, descartando a relação entre elas.
+C) agrupar as operações somente pelo minuto do registro, dispensando o contexto recebido.
+D) gerar um trace independente por operação e relacioná-los apenas pelo usuário autenticado.
+E) propagar o identificador do trace e preservar as relações entre os spans das operações.

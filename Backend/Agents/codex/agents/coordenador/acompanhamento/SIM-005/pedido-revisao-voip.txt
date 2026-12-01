@@ -1,0 +1,23 @@
+SIM-005 — DEVOLUÇÃO AO ELABORADOR /root/s5_elab_c
+Questão: BAN-DS-10-0009
+Versão examinada: v01
+Perfil: PISTAS_DE_RESPOSTA
+Auditor responsável: /root/s5_aud_pistas
+Resultado vigente: REVISAR
+Parecer: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-pistas-de-resposta.txt
+
+Encaminhamento do achado 01: a abertura do enunciado fornece a associação entre
+SIP/estabelecimento e RTP/áudio que é solicitada no comando e repetida na opção A.
+Cabe ao elaborador avaliar o parecer, reformular a abertura e conferir todos os
+componentes da questão e sua fundamentação. A coordenação não escolhe redação
+substituta nem altera o gabarito.
+
+Preservar integralmente v01 e seus pareceres. Produzir v02 completa, com controle
+atualizado e resposta-a-revisao.txt respondendo ao achado identificado e citando
+o parecer real. Conferir de novo as alternativas A–E, resolução e fontes.
+Atualizar entregas/10.json e retornos-elab-c.json somente no item revisado;
+preservar as demais 18 entregas. Não editar plano.json nem pareceres alheios.
+
+Enviar confirmação real estruturada de ELABORACAO_CONCLUIDA para o mesmo ID em
+v02, com os caminhos. A nova versão depende das três reauditorias; a distribuição
+permanece em 50 vagas e esta revisão não cria questão adicional.

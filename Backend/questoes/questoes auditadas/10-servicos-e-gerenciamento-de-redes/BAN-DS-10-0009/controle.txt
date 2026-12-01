@@ -1,0 +1,18 @@
+ID: BAN-DS-10-0009
+Matéria: 10 - Serviços e gerenciamento de redes
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/10-servicos-e-gerenciamento-de-redes.txt
+Tópico do conteúdo: serviços de e-mail, DHCP e Web Proxy; VoIP, ToIP e videoconferência: SIP, H.323, Multicast e IGMP;
+Objetivo da questão: VoIP: distinção entre sinalização SIP e mídia RTP
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_REAUDITORIA
+Versão atual completa: v02
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três reauditorias independentes da v02.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.
+- 2026-12-01 | v01 | /root/s5_elab_c | Recebido achado 01 de /root/s5_aud_pistas: associação protocolo/função revelada na abertura; preparação de v02.
+- 2026-12-01 | v02 | /root/s5_elab_c | Achado 01 respondido; abertura reformulada, cinco alternativas e gabarito reconferidos; v01 e seus pareceres preservados.

@@ -1,0 +1,37 @@
+ID: BAN-DS-10-0009
+Versão: v02
+Gabarito proposto: A
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+SIP realiza a sinalização da sessão; INVITE e BYE são mensagens desse protocolo. RTP transporta a mídia em tempo real. RTP não fornece, isoladamente, reserva de recursos, garantia de entrega ou atraso constante; tais garantias não decorrem da adoção desses dois protocolos.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: atribui a sinalização de sessão ao SIP e o transporte da mídia ao RTP.
+B) Não atende: inverte as funções de sinalização e transporte de mídia.
+C) Não atende: RTP transporta mídia; IP não define conteúdo obrigatório de voz.
+D) Não atende: troca a função do SIP e atribui reserva de recursos ao RTP.
+E) Não atende: SIP não é reserva de enlace e RTP não fornece as garantias enunciadas.
+
+FONTES TÉCNICAS CONSULTADAS
+- IETF — RFC 3261, SIP: Session Initiation Protocol | https://www.rfc-editor.org/rfc/rfc3261.html | Abstract e seção 2 Overview of SIP Functionality: sinalização para criar, modificar e encerrar sessões, incluindo telefonia IP. Consulta efetiva pela web em 2026-12-01.
+- IETF — RFC 3550, RTP: A Transport Protocol for Real-Time Applications | https://www.rfc-editor.org/rfc/rfc3550.html | Abstract e seção 1 Introduction: funções de transporte de áudio/vídeo em tempo real e ausência de garantia de qualidade de serviço pelo RTP isoladamente. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico VoIP: distinção entre sinalização SIP e mídia RTP.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+Revisão v02: retirada da abertura a associação entre cada protocolo e sua função, conforme achado 01 de /root/s5_aud_pistas. O cenário mantém os protocolos e elementos observados sem oferecer a associação solicitada. Cinco alternativas e fundamentação reconferidas analiticamente; não houve execução ou captura real de rede.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

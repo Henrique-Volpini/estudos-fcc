@@ -1,0 +1,15 @@
+ID: BAN-DS-02-0015
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: Melhoria contínua: ciclo PDCA e indicadores de resultado em serviço de TI
+
+ENUNCIADO
+Em uma iniciativa de melhoria contínua, a equipe definiu a meta de reduzir a taxa de reabertura de chamados de 12% para, no máximo, 8%, usando a mesma fórmula e a mesma janela mensal de medição. Depois de testar um novo roteiro de atendimento em um piloto, apurou taxa de 6% e compara esse resultado com a meta, antes de decidir pela adoção mais ampla.
+
+No ciclo PDCA, essa comparação corresponde à etapa
+
+A) Plan, pois medir o piloto define pela primeira vez a oportunidade de mudança.
+B) Do, pois a comparação equivale à execução do roteiro no atendimento.
+C) Act, pois confrontar um indicador com a meta já significa padronizar o roteiro.
+D) Plan, pois qualquer análise de resultado exige reiniciar o planejamento.
+E) Check, pois examina o resultado do teste diante do objetivo previamente definido.

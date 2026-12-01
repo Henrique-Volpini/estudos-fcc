@@ -1,0 +1,15 @@
+ID: BAN-DS-15-0005
+Versão: v01
+Matéria: Governança de dados, autenticação e controle de acesso
+Tópico: Governança de dados: decisão do owner e execução operacional pelo steward
+
+ENUNCIADO
+Uma política de governança atribui ao data owner a aprovação das definições de negócio de um domínio de dados e ao data steward a manutenção do glossário e a triagem de problemas de qualidade segundo essas definições. A área de cadastro propõe mudar o significado de cliente ativo. A proposta afeta relatórios de outras áreas e ainda não foi aprovada.
+
+Conforme essa distribuição de responsabilidades, o encaminhamento adequado é
+
+A) o steward publicar a nova definição como definitiva e solicitar aprovação apenas se houver reclamação.
+B) o steward reunir os impactos e submeter a mudança ao owner, atualizando o glossário após a aprovação.
+C) o owner transferir sua aprovação aos usuários que primeiro consultarem os relatórios afetados.
+D) o steward alterar somente os relatórios, mantendo a definição antiga no glossário para evitar revisão.
+E) o owner deixar a definição a cargo de cada área, dispensando a coordenação do domínio compartilhado.

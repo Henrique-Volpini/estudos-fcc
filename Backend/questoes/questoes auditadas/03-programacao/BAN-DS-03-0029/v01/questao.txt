@@ -1,0 +1,23 @@
+ID: BAN-DS-03-0029
+Versão: v01
+Matéria: Programação
+Tópico: Python 3: geradores, consumo e avaliação sob demanda
+
+ENUNCIADO
+Em Python 3.14, um analista executa o programa abaixo:
+
+valores = [2, 5, 8]
+fator = 3
+gerador = (n * fator for n in valores)
+primeiro = next(gerador)
+fator = 4
+restante = list(gerador)
+print(primeiro, restante, list(gerador))
+
+A saída produzida é
+
+A) 6 [15, 24] []
+B) 6 [20, 32] []
+C) 8 [20, 32] []
+D) 6 [20, 32] [8, 20, 32]
+E) 6 [8, 20, 32] []

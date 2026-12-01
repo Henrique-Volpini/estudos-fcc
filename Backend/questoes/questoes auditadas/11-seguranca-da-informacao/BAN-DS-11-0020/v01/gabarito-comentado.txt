@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0020
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Quando nonce foi enviado na requisição, o valor no ID Token deve coincidir com ele. Essa comparação vincula a resposta à tentativa de autenticação e ajuda a mitigar replay. As outras validações aprovadas não dispensam a verificação que falhou; mudar o valor esperado a partir da resposta a inutilizaria.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: verificar a assinatura não demonstra correspondência com o nonce da sessão.
+B) Atende: rejeita a resposta cujo vínculo com a tentativa iniciada não foi confirmado.
+C) Não atende: ajustar o valor esperado ao recebido elimina a finalidade da comparação.
+D) Não atende: a identidade do emissor é tratada por iss, não por um nonce livremente substituível.
+E) Não atende: a audiência identifica o destinatário do token e pode se repetir em muitas tentativas.
+
+FONTES TÉCNICAS CONSULTADAS
+- OpenID Foundation — OpenID Connect Core 1.0, errata set 2 | https://openid.net/specs/openid-connect-core-1_0.html | Seção 2 ID Token, claim nonce, e seção 3.1.3.7 ID Token Validation, item 11: nonce recebido precisa coincidir com o enviado na requisição de autenticação; mitiga replay. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico OpenID Connect: validação do nonce vinculado à requisição de autenticação.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

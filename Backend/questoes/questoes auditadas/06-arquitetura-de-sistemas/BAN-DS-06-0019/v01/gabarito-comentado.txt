@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0019
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+As duas falhas acionam o limiar e colocam o circuito em aberto. O prazo de abertura termina sem provar a recuperação do serviço, por isso se permite apenas a chamada de teste no estado semiaberto. A falha dessa chamada restabelece o estado aberto e o período de proteção. Os valores de limiar e prazo são a política explícita da questão, e não constantes universais do padrão.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o limiar de duas falhas já abre o circuito, e a tentativa de recuperação só aparece após o prazo.
+B) Não atende: o prazo permite uma tentativa em semiaberto; ele não demonstra recuperação para fechar o circuito.
+C) Não atende: semiaberto não é o estado alcançado ao atingir o limiar inicial de falhas.
+D) Atende: o limiar abre o circuito; o prazo leva ao semiaberto; a falha da chamada de teste o abre novamente.
+E) Não atende: a última transição seria para fechado se a chamada de teste tivesse sucesso; ela falhou.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Circuit Breaker pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker | Solution, Closed, Open e Half-Open: bloqueio temporário, admissão limitada de teste e retorno ao estado aberto se a tentativa falha. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

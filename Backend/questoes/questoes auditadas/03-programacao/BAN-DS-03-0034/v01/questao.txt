@@ -1,0 +1,15 @@
+ID: BAN-DS-03-0034
+Versão: v01
+Matéria: Programação
+Tópico: SOLID: substituição de Liskov e contratos comportamentais
+
+ENUNCIADO
+Uma interface de programação define o seguinte contrato para sacar(valor): para qualquer valor positivo que não exceda o saldo disponível, a operação deve concluir normalmente e reduzir o saldo exatamente nesse valor. Não há outras restrições de saque no contrato. Um cliente foi escrito usando apenas essa interface.
+
+Considerando o princípio de substituição de Liskov, a implementação que viola o contrato ao substituir a interface é a que
+
+A) mantém o mesmo saldo final e registra a operação em uma estrutura interna de auditoria.
+B) utiliza outro algoritmo de verificação e aceita todos os valores admitidos no contrato.
+C) armazena o saldo em outra representação e preserva os resultados observáveis prometidos.
+D) acrescenta outro método e mantém o comportamento contratado de sacar(valor).
+E) recusa com exceção todo saque inferior a 100, mesmo havendo saldo suficiente para ele.

@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0030
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir imutabilidade do objeto String e reatribuição de uma referência.
+
+RESOLUÇÃO
+String é imutável. concat retorna uma string cujo valor, neste código, é descartado; a continua com "saldo". substring(0,3) retorna "sal", atribuído somente a b. A concatenação final produz saldo/sal.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: atribui a concat um efeito de alteração do objeto original.
+B) Não atende: trata a atribuição de substring a b como se também reatribuísse a.
+C) Não atende: ignora a atribuição do resultado de substring a b.
+D) Atende: mantém a e altera a referência b para a substring retornada.
+E) Não atende: supõe concat mutável e ignora a nova atribuição a b.
+
+FONTES TÉCNICAS CONSULTADAS
+- Oracle — Java SE 17 API, java.lang.String | https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html | Descrição da classe: imutabilidade; métodos concat(String) e substring(int beginIndex, int endIndex), com limite final exclusivo. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — variáveis, literais e strings; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento estruturado completo seguido da representação correta de seu efeito; aplicado ao estado de duas referências e à saída do programa.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

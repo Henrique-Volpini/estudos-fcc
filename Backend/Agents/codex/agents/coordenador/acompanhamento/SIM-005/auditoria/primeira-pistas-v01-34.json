@@ -1,0 +1,688 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_pistas",
+  "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+  "registradoEm": "2026-12-01T09:18:44.104719-03:00",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0025",
+      "versao": "v01",
+      "sha256Textos": "fc90f0f04ba6c6db9e2060f9ff6ca3be787338dcf78b2651439622842967da3d",
+      "publico": {
+        "id": "BAN-DS-04-0025",
+        "numero": 15,
+        "versao": "v01",
+        "enunciado": "No PostgreSQL 15, as tabelas candidato(id integer PRIMARY KEY) e impedimento(id integer) contêm somente os seguintes dados:\n\ncandidato.id: 10, 20, 30\nimpedimento.id: 20, NULL\n\nExecutam-se, separadamente:\n\n-- Consulta I\nSELECT c.id FROM candidato AS c\nWHERE c.id NOT IN (SELECT i.id FROM impedimento AS i)\nORDER BY c.id;\n\n-- Consulta II\nSELECT c.id FROM candidato AS c\nWHERE NOT EXISTS (\n  SELECT 1 FROM impedimento AS i WHERE i.id = c.id\n)\nORDER BY c.id;\n\nOs IDs retornados pelas consultas I e II são, respectivamente,",
+        "alternativas": {
+          "A": "10 e 30; 10 e 30.",
+          "B": "10 e 30; nenhum ID.",
+          "C": "nenhum ID; 10 e 30.",
+          "D": "10; 30.",
+          "E": "nenhum ID; 10, 20 e 30."
+        }
+      },
+      "observacao": "As opções trazem pares de conjuntos de IDs; não há comentário resolvido no enunciado. A presença de NULL é dado da consulta, exigindo interpretar a semântica dos predicados.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-04-0026",
+      "versao": "v01",
+      "sha256Textos": "2dbed986379fc3702b2794550f986a024670866f38e5c908a72b69d46874f115",
+      "publico": {
+        "id": "BAN-DS-04-0026",
+        "numero": 16,
+        "versao": "v01",
+        "enunciado": "No PostgreSQL 15, a tabela movimento(id integer PRIMARY KEY, grupo text, valor integer) contém apenas:\n\nid | grupo | valor\n1  | A     | 100\n2  | B     | 200\n3  | A     | 140\n4  | A     | 130\n5  | B     | 170\n\nExecuta-se:\n\nSELECT id,\n       valor - LAG(valor, 1, 0) OVER (\n         PARTITION BY grupo ORDER BY id\n       ) AS variacao\nFROM movimento\nORDER BY id;\n\nA sequência de valores de variacao, na ordem de apresentação, é",
+        "alternativas": {
+          "A": "0, 0, 40, -10 e -30.",
+          "B": "100, 100, -60, -10 e 40.",
+          "C": "100, 200, 140, 130 e 170.",
+          "D": "40, -30, -10, 130 e 170.",
+          "E": "100, 200, 40, -10 e -30."
+        }
+      },
+      "observacao": "Cinco sequências numéricas no mesmo formato; LAG, partição e ordenação integram o problema e não anunciam a sequência de saída.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-04-0027",
+      "versao": "v01",
+      "sha256Textos": "bf3fd4e5c77e4d241c0d5ab47c96c4d27723e6968032224cbbcf904cecd5b46e",
+      "publico": {
+        "id": "BAN-DS-04-0027",
+        "numero": 17,
+        "versao": "v01",
+        "enunciado": "No PostgreSQL 15, cria-se e preenche-se a tabela:\n\nCREATE TABLE identificacao (\n  id integer PRIMARY KEY,\n  sistema text NOT NULL,\n  apelido text,\n  UNIQUE NULLS NOT DISTINCT (sistema, apelido)\n);\nINSERT INTO identificacao VALUES (1, 'X', NULL), (2, 'Y', 'ana');\n\nCada inserção abaixo é avaliada isoladamente sobre esse estado inicial. Não existem outras restrições nem gatilhos. A inserção aceita é",
+        "alternativas": {
+          "A": "INSERT INTO identificacao VALUES (3, 'Y', NULL);",
+          "B": "INSERT INTO identificacao VALUES (3, 'X', NULL);",
+          "C": "INSERT INTO identificacao VALUES (3, 'Y', 'ana');",
+          "D": "INSERT INTO identificacao VALUES (1, 'Z', 'bia');",
+          "E": "INSERT INTO identificacao VALUES (3, NULL, 'bia');"
+        }
+      },
+      "observacao": "As cinco opções são INSERT completos com o mesmo molde. As diferenças de valores são os dados que precisam ser confrontados com as restrições.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-04-0028",
+      "versao": "v01",
+      "sha256Textos": "26548725a74716b657697648fafd74ba8e292a7795b404fb224d07e7fcbcfbb6",
+      "publico": {
+        "id": "BAN-DS-04-0028",
+        "numero": 18,
+        "versao": "v01",
+        "enunciado": "No PostgreSQL 15, a tabela tarifa(id integer PRIMARY KEY, valor integer) contém somente (1, 12) e (2, 18). Executa-se o bloco PL/pgSQL:\n\nDO $$\nDECLARE\n  v_valor integer := 99;\nBEGIN\n  SELECT valor INTO v_valor FROM tarifa WHERE id = 9;\n  RAISE NOTICE 'valor=%, found=%', v_valor, FOUND;\nEND;\n$$;\n\nImediatamente antes do RAISE NOTICE, os valores de v_valor e FOUND são, respectivamente,",
+        "alternativas": {
+          "A": "99 e true.",
+          "B": "99 e false.",
+          "C": "NULL e true.",
+          "D": "NULL e false.",
+          "E": "indefinidos, pois o SELECT lança NO_DATA_FOUND."
+        }
+      },
+      "observacao": "As quatro combinações valor/booleano e a possibilidade de exceção respondem ao mesmo ponto do fluxo; o comando não indica o resultado e exige conhecer SELECT INTO.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-04-0029",
+      "versao": "v01",
+      "sha256Textos": "a7c5527bf7644abb7002f8014271dcef28a2c730f4b91acc4075324f17fc9b06",
+      "publico": {
+        "id": "BAN-DS-04-0029",
+        "numero": 19,
+        "versao": "v01",
+        "enunciado": "No Oracle Database 19c, com DBMS_OUTPUT habilitado e sem erros, executa-se:\n\nDECLARE\n  v_delta NUMBER := 3;\n  v_total NUMBER := 10;\n  PROCEDURE somar(p_delta IN NUMBER, p_total IN OUT NUMBER) IS\n  BEGIN\n    p_total := p_total + p_delta;\n  END;\nBEGIN\n  somar(v_delta, v_total);\n  v_delta := v_delta + 2;\n  somar(v_delta, v_total);\n  DBMS_OUTPUT.PUT_LINE(v_delta || ',' || v_total);\nEND;\n\nOs valores numéricos finais de v_delta e v_total são, respectivamente,",
+        "alternativas": {
+          "A": "3 e 18.",
+          "B": "5 e 18.",
+          "C": "5 e 15.",
+          "D": "5 e 10.",
+          "E": "3 e 13."
+        }
+      },
+      "observacao": "Os pares numéricos são paralelos e a saída não está comentada no código; nomes delta e total exercem função identificadora, sem indicar a opção.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-04-0030",
+      "versao": "v01",
+      "sha256Textos": "4150f7ea97edbefd4df6421e220bf82f012e55a6e776bae3ebdda688386f3310",
+      "publico": {
+        "id": "BAN-DS-04-0030",
+        "numero": 20,
+        "versao": "v01",
+        "enunciado": "Uma tabela fato de posição diária possui o grão de uma linha por conta e data, sem duplicidades. As duas únicas contas pertencem à mesma carteira, e a medida saldo_final representa o saldo de encerramento do dia:\n\nconta | data       | saldo_final\nA     | 2026-10-05 | 100\nB     | 2026-10-05 | 200\nA     | 2026-10-06 | 120\nB     | 2026-10-06 | 230\n\nDeseja-se o saldo total da carteira no encerramento de 6 de outubro, sem calcular saldo médio ou movimentação. Considerando a aditividade dessa medida, a interpretação adequada é",
+        "alternativas": {
+          "A": "650, pois o saldo final é aditivo em todas as dimensões e as quatro linhas devem participar da soma.",
+          "B": "325, pois o saldo da carteira é a média da soma das posições dos dois dias.",
+          "C": "350, pois somam-se as contas na data desejada, sem acumular suas posições ao longo dos dias.",
+          "D": "50, pois o saldo da carteira corresponde à diferença entre os totais das duas datas.",
+          "E": "175, pois o saldo não pode ser somado entre contas e deve ser obtido pela média das posições do dia."
+        }
+      },
+      "observacao": "A data-alvo, a ausência de média e a medida de encerramento delimitam o objetivo de agregação. As alternativas oferecem valores e interpretações, sem opção marcada ou explicação resolvida no enunciado.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-05-0021",
+      "versao": "v01",
+      "sha256Textos": "c3f83cfe3d99e3ac1de7438e0b4e7c90419c58d29db6b7e16d153148c91ea8b3",
+      "publico": {
+        "id": "BAN-DS-05-0021",
+        "numero": 21,
+        "versao": "v01",
+        "enunciado": "Em JavaScript conforme ECMAScript 2023, executa-se integralmente o código síncrono abaixo, sem outras alterações nos dados:\n\nconst funcoes = [];\nfor (let i = 1; i <= 3; i++) {\n  funcoes.push(() => i * 2);\n}\nconst a = funcoes[0]();\nconst b = funcoes[2]();\n\nOs valores de a e b são, respectivamente,",
+        "alternativas": {
+          "A": "2 e 8.",
+          "B": "6 e 6.",
+          "C": "8 e 8.",
+          "D": "2 e 6.",
+          "E": "1 e 3."
+        }
+      },
+      "observacao": "As opções são pares numéricos equivalentes na forma; as closures não contêm comentários com o resultado e o comando exige acompanhar os vínculos de let.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-05-0022",
+      "versao": "v01",
+      "sha256Textos": "6a1973eaa3ce2a3057f5c8249224947acc8233eb3e5089c9f504d00011aaff81",
+      "publico": {
+        "id": "BAN-DS-05-0022",
+        "numero": 22,
+        "versao": "v01",
+        "enunciado": "Uma página utiliza CSS Grid Layout Level 1. O contêiner .painel tem escrita horizontal da esquerda para a direita, sem bordas ou preenchimento. Não há outras regras de estilo que alterem a grade. Seu único item é .item:\n\n.painel {\n  display: grid;\n  grid-template-columns: 100px 100px 100px;\n  grid-template-rows: 40px 60px;\n  column-gap: 10px;\n  row-gap: 5px;\n}\n.item {\n  grid-column: 2 / 4;\n  grid-row: 1 / 3;\n}\n\nA largura e a altura da área da grade delimitada para .item são, em pixels CSS, respectivamente,",
+        "alternativas": {
+          "A": "200 e 100.",
+          "B": "210 e 105.",
+          "C": "320 e 105.",
+          "D": "210 e 60.",
+          "E": "100 e 105."
+        }
+      },
+      "observacao": "A área solicitada e os gaps delimitam a grandeza a calcular; todos os pares usam a mesma unidade e nenhum recebe tratamento editorial distinto.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-05-0023",
+      "versao": "v01",
+      "sha256Textos": "8830e97f477862c7ec77d8da42f8e7a7da8e5c4112e695f1b15af4ac68b4f20b",
+      "publico": {
+        "id": "BAN-DS-05-0023",
+        "numero": 23,
+        "versao": "v01",
+        "enunciado": "O corpo JSON de uma requisição é validado exclusivamente pelo seguinte Schema Object de um contrato OpenAPI 3.0.3, sem outras restrições:\n\ntype: object\nrequired: [codigo]\nproperties:\n  codigo:\n    type: string\n    nullable: true\n  apelido:\n    type: string\n\nQual corpo atende ao schema?",
+        "alternativas": {
+          "A": "{}",
+          "B": "{\"codigo\": 7}",
+          "C": "{\"codigo\": \"Q\", \"apelido\": null}",
+          "D": "{\"apelido\": \"Lia\"}",
+          "E": "{\"codigo\": null, \"apelido\": \"Lia\"}"
+        }
+      },
+      "observacao": "As alternativas são objetos JSON e o enunciado fornece o schema a aplicar. O maior número de propriedades em algumas opções é conteúdo de validação, não explicação editorial da resposta.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-05-0024",
+      "versao": "v01",
+      "sha256Textos": "c2522b5d1efe33b1058a5ac5a67dbcdd3c2c5dd6b28d2e5a98c6c3d3ea983b73",
+      "publico": {
+        "id": "BAN-DS-05-0024",
+        "numero": 24,
+        "versao": "v01",
+        "enunciado": "Uma equipe avalia exclusivamente o critério de sucesso 2.5.8 — Tamanho do alvo (mínimo), nível AA, da WCAG 2.2. Considere os casos independentes:\n\nI. Um botão de 20 × 20 pixels CSS possui espaçamento tal que o círculo de 24 pixels CSS de diâmetro centrado em seu retângulo delimitador não intersecta outro alvo nem o círculo correspondente a outro alvo pequeno.\nII. Dois botões de 20 × 20 pixels CSS estão tão próximos que os círculos de 24 pixels CSS centrados em seus retângulos se sobrepõem.\nIII. Um link de 18 × 18 pixels CSS está inserido em uma frase de texto corrido.\n\nOs tamanhos são definidos pelo autor; não há controles equivalentes na página nem apresentação essencial ou imposição legal. Além das condições descritas, não se aplica outra exceção. Atendem ao critério, nos aspectos apresentados, APENAS",
+        "alternativas": {
+          "A": "I e III.",
+          "B": "I e II.",
+          "C": "II e III.",
+          "D": "I, II e III.",
+          "E": "III."
+        }
+      },
+      "observacao": "Os casos I–III descrevem situações a julgar e as opções combinam os mesmos rótulos. APENAS incide na combinação, sem destaque seletivo de uma proposição.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-05-0025",
+      "versao": "v01",
+      "sha256Textos": "affcd7b32ca257c10329539517e760352e167f5743aa2127df4d830bd252bf8d",
+      "publico": {
+        "id": "BAN-DS-05-0025",
+        "numero": 25,
+        "versao": "v01",
+        "enunciado": "Em um módulo Vue.js 3 com Composition API, ref e computed são importados do pacote vue. Executa-se, de forma síncrona:\n\nconst quantidade = ref(3);\nconst dobro = computed(() => quantidade.value * 2);\nconst a = dobro.value;\nquantidade.value = 4;\nconst b = dobro.value;\nconst c = dobro.value;\n\nO getter de dobro depende somente de quantidade.value e não produz efeitos colaterais. Não há outras alterações de estado. Os valores de a, b e c, e o comportamento da última leitura, são",
+        "alternativas": {
+          "A": "6, 6 e 6; o valor calculado é fixado quando computed é criado.",
+          "B": "6, 8 e 8; o getter é executado novamente em toda leitura, mesmo sem mudança de dependências.",
+          "C": "6, 8 e 8; a leitura de c reutiliza o resultado calculado na leitura de b.",
+          "D": "6, 6 e 8; o novo valor só fica disponível depois de uma leitura intermediária.",
+          "E": "8, 8 e 8; a alteração da referência atualiza retroativamente o valor guardado em a."
+        }
+      },
+      "observacao": "As cinco opções combinam valores e comportamento de leitura. A condição de getter sem efeito colateral delimita o cenário e não declara a reutilização de c.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-06-0017",
+      "versao": "v01",
+      "sha256Textos": "ed4afd0a1eab35634bc97c28febb019e4aab6972e2645193cb3257ac8c6587e2",
+      "publico": {
+        "id": "BAN-DS-06-0017",
+        "numero": 26,
+        "versao": "v01",
+        "enunciado": "Uma aplicação de câmbio utiliza arquitetura hexagonal. Para a única interação de obtenção de cotação, o núcleo define a porta CotarMoeda, com um contrato estável independente de protocolo. Há dois adaptadores que implementam esse contrato: um acessa um provedor REST e outro fornece cotações fixas em testes.\n\nSerá acrescentado um terceiro adaptador para um provedor SOAP. Ele atenderá ao mesmo contrato, e a composição da aplicação escolherá a implementação a utilizar. Não haverá nova interação nem alteração no contrato do núcleo. Desconsiderando outras funções da aplicação, após essa inclusão, as quantidades de portas de cotação e de implementações de adaptadores descritas serão, respectivamente,",
+        "alternativas": {
+          "A": "1 e 2.",
+          "B": "1 e 3.",
+          "C": "2 e 3.",
+          "D": "3 e 1.",
+          "E": "3 e 3."
+        }
+      },
+      "observacao": "Os pares de quantidades são homogêneos. A estabilidade da porta e a nova implementação são dados do modelo; o estudante ainda precisa contar os papéis distintos, sem correspondência verbal exclusiva com uma opção.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-06-0018",
+      "versao": "v01",
+      "sha256Textos": "f1076f3d9f46730ef51de47b7f7c5c1e8c0ea4b092d615b151024a9722197742",
+      "publico": {
+        "id": "BAN-DS-06-0018",
+        "numero": 27,
+        "versao": "v01",
+        "enunciado": "Um intermediário entrega tarefas de uma única fila FIFO a dois consumidores concorrentes. Em uma execução sem falhas ou reentregas, entrega a tarefa A ao consumidor C1 no instante 0 s e a tarefa B ao consumidor C2 no instante 1 s, nessa ordem.\n\nCada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,",
+        "alternativas": {
+          "A": "A conclui antes de B, pois FIFO estabelece a mesma ordem para a entrega e para a conclusão.",
+          "B": "B somente inicia após a conclusão de A, pois consumidores da mesma fila processam de forma serial.",
+          "C": "C1 e C2 processam cópias de A e B, pois cada consumidor recebe todas as tarefas da fila.",
+          "D": "A é cancelada quando B termina, pois a confirmação de uma tarefa encerra as demais em processamento.",
+          "E": "B conclui antes de A, embora A tenha sido entregue primeiro, pois as tarefas são processadas em paralelo."
+        }
+      },
+      "observacao": "As opções descrevem ordens ou efeitos da concorrência com justificativas. O horário inicial e as durações permitem raciocínio temporal; a alternativa sobre conclusão em paralelo não tem marca de correção.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-06-0019",
+      "versao": "v01",
+      "sha256Textos": "abdc3708b17b090f1e4ec00084fea14fe36bb954ea84801d656aa2aa29ffcadf",
+      "publico": {
+        "id": "BAN-DS-06-0019",
+        "numero": 28,
+        "versao": "v01",
+        "enunciado": "Um cliente utiliza circuit breaker com a seguinte política: no estado fechado, duas falhas consecutivas abrem o circuito; no estado aberto, chamadas comuns são rejeitadas sem acessar o serviço; após 10 s nesse estado, o circuito passa a semiaberto e admite uma chamada de teste. Se essa chamada falhar, o circuito volta a aberto; se tiver sucesso, volta a fechado.\n\nPartindo do estado fechado, ocorrem duas falhas consecutivas. Não há nova chamada durante os 10 s seguintes. Encerrado esse prazo, uma chamada de teste é admitida e falha.\n\nOs estados imediatamente após a segunda falha, após o prazo de 10 s antes da chamada de teste, e após a falha dessa chamada são, respectivamente,",
+        "alternativas": {
+          "A": "fechado, aberto e semiaberto.",
+          "B": "aberto, fechado e semiaberto.",
+          "C": "semiaberto, aberto e fechado.",
+          "D": "aberto, semiaberto e aberto.",
+          "E": "aberto, semiaberto e fechado."
+        }
+      },
+      "observacao": "O enunciado declara uma política para simulação de estados e a sequência de eventos; as cinco opções são trincas com os mesmos termos e exigem acompanhar as transições.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-06-0020",
+      "versao": "v01",
+      "sha256Textos": "e2ee16cde6e57e702363f28ab4608c70cbe30af00797644b006fea83b869396e",
+      "publico": {
+        "id": "BAN-DS-06-0020",
+        "numero": 29,
+        "versao": "v01",
+        "enunciado": "Dentro de um mesmo contexto delimitado, especialistas e desenvolvedores de uma instituição distinguem dois conceitos: reservar recursos, mantendo-os retidos provisoriamente, e liquidar uma operação, efetuando a transferência definitiva. Nas reuniões usam esses termos, mas o código e os testes chamam ambas as ações de processar, exigindo traduções frequentes para explicar qual regra foi implementada.\n\nPara aplicar a linguagem ubíqua de DDD a esse problema, a equipe deve",
+        "alternativas": {
+          "A": "construir em conjunto os significados de reserva e liquidação e expressar essa distinção de modo consistente nas conversas, no modelo, no código e nos testes.",
+          "B": "preservar processar no modelo e no código e concentrar os significados de reserva e liquidação em um glossário utilizado pelos especialistas nas reuniões.",
+          "C": "adotar termos técnicos escolhidos pelos desenvolvedores no modelo e no código, deixando aos especialistas a tradução para os conceitos empregados nas reuniões.",
+          "D": "padronizar reserva e liquidação nas telas e nos documentos, mantendo a distinção entre as regras fora do vocabulário dos testes e do modelo.",
+          "E": "selecionar reserva como nome único para as duas ações no modelo e nos testes, mantendo liquidação apenas como expressão informal utilizada pelos especialistas."
+        }
+      },
+      "observacao": "As alternativas distribuem o vocabulário entre conversas, modelo, código e testes. A opção de consistência compartilhada não se destaca por forma ou vocabulário estranho às demais; o julgamento depende do conceito de linguagem ubíqua.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-07-0013",
+      "versao": "v01",
+      "sha256Textos": "fa708a5b1717c3bc4b48a10cc10e298e825d25ed5ab3ea83b3e82a1d1ef5e21b",
+      "publico": {
+        "id": "BAN-DS-07-0013",
+        "numero": 30,
+        "versao": "v01",
+        "enunciado": "Uma política de pipeline permite publicar somente pacotes assinados pela identidade automatizada de build aprovada e acompanhados de atestação que os vincule ao repositório e ao commit autorizados. Um pacote recebido possui assinatura criptograficamente válida, mas o signatário é uma conta diferente da aprovada. A atestação refere-se a esse pacote e ao commit esperado.\n\nConsiderando os requisitos da política, a decisão adequada é",
+        "alternativas": {
+          "A": "publicar, pois uma assinatura válida dispensa a verificação da identidade de quem assinou.",
+          "B": "publicar, pois a coincidência do commit substitui a exigência quanto ao signatário.",
+          "C": "publicar, pois o pacote assinado passa a herdar a identidade do repositório indicado.",
+          "D": "bloquear, pois a identidade do signatário também precisa satisfazer a política de confiança.",
+          "E": "bloquear, pois assinaturas e atestações são mecanismos incompatíveis no mesmo pacote."
+        }
+      },
+      "observacao": "As opções trazem uma decisão e uma razão em formatos comparáveis. A identidade autorizada é condição da política a aplicar; assinatura e atestação não contêm rótulo da decisão.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-07-0014",
+      "versao": "v01",
+      "sha256Textos": "63d04b12acebdcceaf203abba6d8759143fb187c120115f39c1b1d0aca19380d",
+      "publico": {
+        "id": "BAN-DS-07-0014",
+        "numero": 31,
+        "versao": "v01",
+        "enunciado": "Um container Docker chamado app utiliza o volume nomeado registros, montado em /dados. Uma aplicação gravou um arquivo nesse diretório e concluiu a gravação. O container foi parado e removido, sem remoção do volume. Em seguida, outro container monta registros em /dados. Não houve exclusão de arquivos, limpeza de volumes ou falha de armazenamento.\n\nNessas condições, o arquivo",
+        "alternativas": {
+          "A": "será descartado, pois a remoção do container elimina também todo volume nomeado montado.",
+          "B": "poderá ser encontrado em /dados no novo container, pois o volume foi preservado e reutilizado.",
+          "C": "será incorporado à imagem do novo container, pois volumes modificam as camadas da imagem.",
+          "D": "ficará acessível somente ao container removido, pois o nome do volume não pode ser reutilizado.",
+          "E": "será recriado vazio, pois a montagem de um volume existente reinicializa seus arquivos."
+        }
+      },
+      "observacao": "As cinco opções concluem o que ocorre com o arquivo e expõem uma razão técnica. A preservação do volume é dado necessário para distinguir seu ciclo de vida do container.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-07-0015",
+      "versao": "v01",
+      "sha256Textos": "dd321d8c53feb0443a29fb09bb6e28c70f808dc9990f9f5b29b23792aab651a9",
+      "publico": {
+        "id": "BAN-DS-07-0015",
+        "numero": 32,
+        "versao": "v01",
+        "enunciado": "Uma requisição passa pelos serviços A, B e C. A equipe precisa correlacionar as operações dessa requisição em um trace distribuído, distinguindo a duração de cada operação. A instrumentação adota propagação compatível com W3C Trace Context e cria um span para cada operação local.\n\nPara manter a correlação ao longo dessa cadeia, os serviços devem",
+        "alternativas": {
+          "A": "gerar um trace independente em cada serviço e usar o nome da aplicação como chave comum.",
+          "B": "reutilizar o mesmo identificador de span em todas as operações, descartando a relação entre elas.",
+          "C": "agrupar as operações somente pelo minuto do registro, dispensando o contexto recebido.",
+          "D": "gerar um trace independente por operação e relacioná-los apenas pelo usuário autenticado.",
+          "E": "propagar o identificador do trace e preservar as relações entre os spans das operações."
+        }
+      },
+      "observacao": "Todas as opções propõem um mecanismo de correlação. A palavra trace aparece em várias delas; preservar o identificador não é favorecido apenas por repetição exclusiva.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-08-0009",
+      "versao": "v01",
+      "sha256Textos": "df3595aa72b4f94f9caa1872f350037f989e19896673a4a1a34a08c6e83650b5",
+      "publico": {
+        "id": "BAN-DS-08-0009",
+        "numero": 33,
+        "versao": "v01",
+        "enunciado": "Duas threads executam repetidamente uma atualização não atômica da variável compartilhada total. Cada atualização lê total, soma um e grava o resultado. Um semáforo S será usado exclusivamente por essas threads. As operações wait e post são atômicas; wait só permite prosseguir quando obtém uma unidade disponível. Não há falhas nem caminhos que omitam a liberação.\n\nA configuração que assegura exclusão mútua durante cada atualização é",
+        "alternativas": {
+          "A": "iniciar S em 1; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+          "B": "iniciar S em 2; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+          "C": "iniciar S em 0; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+          "D": "iniciar S em 1; executar post(S) antes de ler total e wait(S) depois de gravá-lo.",
+          "E": "iniciar S em 1; executar wait(S) após ler total e post(S) após calcular a soma."
+        }
+      },
+      "observacao": "A–D têm estrutura quase idêntica e E modifica a região protegida; valores e posições de wait/post são precisamente o objeto do conhecimento avaliado.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-08-0010",
+      "versao": "v01",
+      "sha256Textos": "d5f9a39e95fdf64763e6e5079018376d3311d07d4a080d80237fb0b0a2bb4a3b",
+      "publico": {
+        "id": "BAN-DS-08-0010",
+        "numero": 34,
+        "versao": "v01",
+        "enunciado": "Em um domínio Active Directory com Windows Server 2022, os objetos de computador das estações de uma unidade estão na OU Estacoes. Deseja-se aplicar uma configuração de computador somente a essas estações. Não há herança bloqueada, filtros WMI, restrições de segurança, loopback ou outras GPOs que interfiram.\n\nPara definir o escopo pela localização desses objetos no diretório, o administrador deve",
+        "alternativas": {
+          "A": "vincular a GPO ao grupo de segurança que contém os usuários da unidade.",
+          "B": "vincular a GPO à OU dos usuários e incluir a regra em Configuração do Usuário.",
+          "C": "vincular a GPO à OU Estacoes e incluir a regra em Configuração do Computador.",
+          "D": "vincular a GPO ao domínio e usar o nome da OU como descrição da regra.",
+          "E": "vincular a GPO à conta de um administrador e incluir a regra no perfil desse usuário."
+        }
+      },
+      "observacao": "As cinco opções indicam vínculo/configuração de GPO. A repetição de OU Estacoes em uma opção aponta para os objetos do cenário, mas sua escolha exige saber o escopo de configuração de computador.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-09-0013",
+      "versao": "v01",
+      "sha256Textos": "5f0271301928a7bcea3774ef1f3e7eb180c3982304c75d403f593d3aafc33639",
+      "publico": {
+        "id": "BAN-DS-09-0013",
+        "numero": 35,
+        "versao": "v01",
+        "enunciado": "Um endereço IPv6 foi registrado como\n\n2001:0db8:0000:0000:0034:0000:0000:009a\n\nA representação abaixo que é sintaticamente válida e identifica exatamente esse mesmo endereço é",
+        "alternativas": {
+          "A": "2001:db8::34::9a",
+          "B": "2001:db8:34::9a",
+          "C": "2001:db8::34:0:9a",
+          "D": "2001:db8::34:0:0:9a",
+          "E": "2001:db8:0:0:3400::9a"
+        }
+      },
+      "observacao": "Todos os candidatos são representações IPv6, sem marca ou comentário; diferenças de zeros e dois-pontos são parte essencial da competência sintática.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-09-0014",
+      "versao": "v01",
+      "sha256Textos": "79bebcfbd6f3391ce34efbcca821f87a1311d778615469bb5572402f63d99733",
+      "publico": {
+        "id": "BAN-DS-09-0014",
+        "numero": 36,
+        "versao": "v01",
+        "enunciado": "Um switch possui somente três portas, P1, P2 e P3, todas ativas na mesma VLAN. A tabela MAC está inicialmente vazia. Primeiro chega a P1 um quadro unicast com origem A e destino B. Depois chega a P2 um quadro unicast com origem B e destino A. Não há outros quadros, expiração de entradas, limitações de aprendizagem ou filtros.\n\nAs portas de saída do primeiro e do segundo quadro são, respectivamente,",
+        "alternativas": {
+          "A": "P2; P1 e P3.",
+          "B": "P2 e P3; P1.",
+          "C": "P1, P2 e P3; P1.",
+          "D": "P2 e P3; P1 e P3.",
+          "E": "P3; P2."
+        }
+      },
+      "observacao": "As opções são pares de conjuntos de portas, sem destaque; a tabela inicialmente vazia é dado de aprendizagem e não revela a sequência de encaminhamento.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-09-0015",
+      "versao": "v01",
+      "sha256Textos": "b5c7affde33edea31b9dd8f05e528756b6fb5bb61fee2159289c149965d03b32",
+      "publico": {
+        "id": "BAN-DS-09-0015",
+        "numero": 37,
+        "versao": "v01",
+        "enunciado": "Em uma única área OSPFv2, R1 alcança R4 somente por três caminhos: direto, de custo 12; por R2, com custos 3 e 5; por R3, com custos 6 e 3. Os custos são os da direção de R1 para R4 e já incluem todos os enlaces de cada caminho. Não há rotas externas ou de outros protocolos.\n\nO custo do enlace direto é reduzido de 12 para 8 e ocorre nova convergência. R1 está configurado para instalar até dois próximos saltos OSPF de igual custo. Os próximos saltos instalados para R4 e o custo das rotas são",
+        "alternativas": {
+          "A": "somente R4, custo 8.",
+          "B": "somente R2, custo 8.",
+          "C": "R2 e R3, custo 8.",
+          "D": "R3 e R4, custo 9.",
+          "E": "R2 e R4, custo 8."
+        }
+      },
+      "observacao": "Todos os candidatos informam próximos saltos e custo. A repetição de custo 8 em várias opções impede associação verbal exclusiva com a alteração descrita.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-10-0009",
+      "versao": "v01",
+      "sha256Textos": "89759a0422a06c9e97c6a3245ca9b35683b9232a78a3c0f34939a4c62271267e",
+      "publico": {
+        "id": "BAN-DS-10-0009",
+        "numero": 38,
+        "versao": "v01",
+        "enunciado": "Uma solução de telefonia IP utiliza SIP para estabelecer as chamadas e RTP para transportar o áudio. Em uma captura, há mensagens INVITE e BYE, além de fluxos de pacotes com amostras de voz. Não há encapsulamento da mídia nas mensagens SIP.\n\nNessa solução, a associação correta é",
+        "alternativas": {
+          "A": "SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.",
+          "B": "SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.",
+          "C": "SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.",
+          "D": "SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.",
+          "E": "SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes."
+        }
+      },
+      "observacao": "Pista observável: a frase inicial já diz SIP para estabelecer as chamadas e RTP para transportar o áudio, enquanto a opção A repete SIP sinaliza início/encerramento e RTP transporta áudio. A correspondência pode ser feita sem conhecimento de INVITE, BYE ou dos protocolos; A é favorecida pelo próprio enunciado.",
+      "alternativaFavorecida": "A"
+    },
+    {
+      "id": "BAN-DS-10-0010",
+      "versao": "v01",
+      "sha256Textos": "4c6a061f7bf0168a26dc53199ad46573833014f88611de1210838bca9d152f39",
+      "publico": {
+        "id": "BAN-DS-10-0010",
+        "numero": 39,
+        "versao": "v01",
+        "enunciado": "Um banco disponibiliza o endereço público portal.exemplo. As requisições recebidas nesse endereço chegam a um servidor HTTP, que as encaminha aos servidores internos de aplicação e devolve as respostas aos clientes. Os clientes utilizam a URL do portal e não configuram esse servidor como intermediário de sua navegação em outros sites.\n\nO papel exercido pelo servidor HTTP nesse fluxo é o de",
+        "alternativas": {
+          "A": "proxy direto dos clientes, selecionando qualquer destino externo da navegação.",
+          "B": "servidor DNS recursivo, resolvendo nomes antes de cada resposta HTTP.",
+          "C": "proxy reverso dos serviços internos, recebendo o tráfego destinado ao portal.",
+          "D": "cliente DHCP dos navegadores, distribuindo endereços aos usuários externos.",
+          "E": "agente SNMP das aplicações, convertendo requisições HTTP em consultas à MIB."
+        }
+      },
+      "observacao": "As opções indicam papéis distintos de serviço. A descrição de encaminhamento aos servidores internos constitui o cenário a classificar; não contém o rótulo proxy reverso ou equivalente exclusivo.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-11-0017",
+      "versao": "v01",
+      "sha256Textos": "7184baf5eab2408b0574b3cc00bbab3a0866fb5af0c9c50c9519dc10fea977d3",
+      "publico": {
+        "id": "BAN-DS-11-0017",
+        "numero": 40,
+        "versao": "v01",
+        "enunciado": "Em um sistema RBAC sem hierarquia de papéis, Ana possui somente o papel Analista, e Bruno possui somente o papel Supervisor. O papel Analista contém consultar e exportar; Supervisor contém consultar e aprovar. Não existem permissões diretas, outros papéis ou regras de exceção. Cada nova autorização consulta a configuração vigente, sem cache.\n\nO administrador remove exportar do papel Analista, preservando as demais associações. A consequência para as novas autorizações é",
+        "alternativas": {
+          "A": "Ana mantém exportar por continuar associada ao papel, e Bruno perde aprovar.",
+          "B": "Ana perde consultar e exportar, enquanto Bruno conserva somente aprovar.",
+          "C": "Ana passa a obter exportar de Supervisor, mesmo sem associação a esse papel.",
+          "D": "Ana conserva consultar e perde exportar, enquanto Bruno conserva suas duas permissões.",
+          "E": "Ana perde apenas o nome do papel, mas as duas permissões ficam atribuídas diretamente a ela."
+        }
+      },
+      "observacao": "As opções descrevem efeitos sobre usuários/permissões com estruturas comparáveis. A ausência de hierarquia/cache delimita a aplicação do modelo; não há comentário que dê o conjunto final.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-11-0018",
+      "versao": "v01",
+      "sha256Textos": "19304735256f45e1054d050d4bc8db2a8bb5d11cf33b97e7e93247c3b4770671",
+      "publico": {
+        "id": "BAN-DS-11-0018",
+        "numero": 41,
+        "versao": "v01",
+        "enunciado": "Um arquivo de texto F possui assinatura digital destacada S, calculada sobre seus bytes, sem etapa de normalização. Uma rotina altera quebras de linha de LF para CRLF e produz F2, mantendo a mesma aparência textual. Pelo menos um byte é alterado. A chave pública do signatário foi obtida de modo autenticado; não há comprometimento de chave ou falha criptográfica.\n\nAo verificar F2 com a assinatura original S, espera-se que a verificação",
+        "alternativas": {
+          "A": "falhe, pois a assinatura original se refere à sequência de bytes de F, que foi modificada.",
+          "B": "tenha sucesso, pois a aparência textual equivalente preserva toda assinatura digital.",
+          "C": "tenha sucesso, pois a chave pública transforma automaticamente CRLF novamente em LF.",
+          "D": "falhe, pois a utilização de uma assinatura destacada impede a verificação de arquivos de texto.",
+          "E": "tenha sucesso, pois alterações de quebra de linha são excluídas pelo algoritmo sem configuração."
+        }
+      },
+      "observacao": "Todas as opções trazem sucesso/falha e razão. O byte alterado é dado necessário ao problema; a oposição aparência/bytes é o conceito avaliado e não uma marca extrínseca.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-11-0019",
+      "versao": "v01",
+      "sha256Textos": "fc052c7fd80b1b59da60bf195560b983acf2311338dad8dcf9fa89b56ce776ff",
+      "publico": {
+        "id": "BAN-DS-11-0019",
+        "numero": 42,
+        "versao": "v01",
+        "enunciado": "Uma instituição utiliza segmentação de rede, autenticação multifator e detecção de atividades suspeitas com resposta operacional. Uma credencial válida foi usada indevidamente e uma barreira preventiva não conteve a tentativa. A equipe precisa preservar a estratégia de defesa em profundidade.\n\nA decisão coerente com essa estratégia é",
+        "alternativas": {
+          "A": "retirar a monitoração, pois ela só tem utilidade quando os controles preventivos funcionam.",
+          "B": "concentrar os controles na autenticação, pois a validade da credencial torna dispensável a segmentação.",
+          "C": "substituir as camadas por um único controle, tratando sua aprovação como garantia de proteção integral.",
+          "D": "dispensar a resposta operacional, pois a repetição de controles preventivos substitui a investigação.",
+          "E": "acionar os controles de detecção e resposta e revisar a barreira falha, mantendo camadas complementares."
+        }
+      },
+      "observacao": "As cinco opções são ações de segurança. A proposta de manter camadas deve ser julgada pelo conceito de defesa em profundidade; o vocabulário preventivo/detectivo não associa uma sigla a uma resposta já declarada.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-11-0020",
+      "versao": "v01",
+      "sha256Textos": "b7367be30f3ac7e9f42156728d9d02ac3a840a96c255d5698349d38e5eed3cea",
+      "publico": {
+        "id": "BAN-DS-11-0020",
+        "numero": 43,
+        "versao": "v01",
+        "enunciado": "Um cliente OpenID Connect 1.0 iniciou uma autenticação com nonce N1, guardado na sessão correspondente. Recebeu um ID Token com assinatura, emissor, audiência e prazo válidos, mas com a claim nonce igual a N2, diferente de N1. O servidor de autorização recebeu N1 na requisição; não há outra autenticação pendente nessa sessão.\n\nQuanto à vinculação dessa resposta à autenticação iniciada, o cliente deve",
+        "alternativas": {
+          "A": "aceitar o token, pois a assinatura válida substitui a comparação do nonce.",
+          "B": "rejeitar o token, pois o nonce recebido não corresponde ao enviado nessa autenticação.",
+          "C": "substituir N1 por N2 na sessão e aceitar o token após essa atualização.",
+          "D": "aceitar o token, pois nonce identifica o servidor emissor e pode variar em cada resposta.",
+          "E": "ignorar a claim nonce e usar a audiência como identificador exclusivo dessa tentativa."
+        }
+      },
+      "observacao": "As cinco opções definem ação quanto ao token e justificativa. Os valores N1/N2 são premissas do problema, não exemplos resolvidos da validação de nonce.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-12-0009",
+      "versao": "v01",
+      "sha256Textos": "e763358c02304b5b2b0cf4d2c9ac54b3233ac6c6ce1508587562cf10367852b9",
+      "publico": {
+        "id": "BAN-DS-12-0009",
+        "numero": 44,
+        "versao": "v01",
+        "enunciado": "Em uma aplicação em nuvem, a ação I substitui cada máquina de 2 vCPUs e 4 GiB por uma de 4 vCPUs e 8 GiB, preservando a quantidade de máquinas. A ação II mantém o tamanho de cada máquina e aumenta a quantidade de duas para quatro instâncias. A aplicação admite ambas as configurações; não se pede avaliar custo ou disponibilidade.\n\nAs ações I e II correspondem, respectivamente, a escalabilidade",
+        "alternativas": {
+          "A": "horizontal e vertical.",
+          "B": "horizontal e horizontal.",
+          "C": "vertical e vertical.",
+          "D": "vertical e horizontal.",
+          "E": "híbrida e vertical."
+        }
+      },
+      "observacao": "As opções são pares de modalidades de escala. Os dados distinguem tamanho de instância e quantidade, sem empregar vertical/horizontal no enunciado.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-12-0010",
+      "versao": "v01",
+      "sha256Textos": "7b1efa9a5ac0318c45351c7c5e7fb231ec011364cf690d8f1cd515272e3c1499",
+      "publico": {
+        "id": "BAN-DS-12-0010",
+        "numero": 45,
+        "versao": "v01",
+        "enunciado": "Uma instituição contrata um banco de dados gerenciado. Pelo contrato, o provedor opera a infraestrutura física, o sistema operacional e a manutenção do mecanismo de banco. A instituição define os usuários de sua aplicação e as permissões de consulta e alteração dos dados. Uma equipe propõe conceder acesso amplo a todos os usuários, alegando que o serviço gerenciado transfere ao provedor a responsabilidade pelas permissões da aplicação.\n\nÀ luz da divisão contratual descrita, a instituição deve",
+        "alternativas": {
+          "A": "aceitar a proposta, pois o gerenciamento do mecanismo torna públicas as tabelas da aplicação.",
+          "B": "aceitar a proposta, pois a operação da infraestrutura substitui a política de acesso aos dados.",
+          "C": "definir e revisar as permissões dos usuários, preservando a responsabilidade que lhe foi atribuída.",
+          "D": "transferir a política de negócio ao sistema operacional, pois usuários deixam de existir no banco gerenciado.",
+          "E": "impedir o provedor de manter o mecanismo, pois o gerenciamento de usuários exige operar a infraestrutura física."
+        }
+      },
+      "observacao": "A divisão contratual é a regra dada para julgar uma proposta concreta. Todas as alternativas indicam condutas; a opção que preserva a atribuição não tem marca ou construção singular.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-13-0005",
+      "versao": "v01",
+      "sha256Textos": "b2cf6b8415ae54bfe98738cfb65d59e7866d1972ed49d69d6d4bc435127086ee",
+      "publico": {
+        "id": "BAN-DS-13-0005",
+        "numero": 46,
+        "versao": "v01",
+        "enunciado": "Em um repositório Git, main está selecionada e aponta para o commit C1. O remoto origin possui main apontando para C2, descendente de C1. A referência local origin/main ainda aponta para C1. O refspec de busca é +refs/heads/*:refs/remotes/origin/* e não há hooks ou configurações adicionais que alterem esse comportamento.\n\nApós executar com sucesso apenas git fetch origin, os destinos de main e origin/main são, respectivamente,",
+        "alternativas": {
+          "A": "C1 e C2.",
+          "B": "C2 e C2.",
+          "C": "C2 e C1.",
+          "D": "C1 e C1.",
+          "E": "um novo commit de merge e C2."
+        }
+      },
+      "observacao": "Os pares de commits são homogêneos e E acrescenta a hipótese de merge, uma confusão conceitual do comando. O refspec é informação operacional, sem resultado comentado.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-14-0005",
+      "versao": "v01",
+      "sha256Textos": "7cd83f61cb1a33486331413c81f863d0ebc1dd907aa45c0361f18b8379d6e152",
+      "publico": {
+        "id": "BAN-DS-14-0005",
+        "numero": 47,
+        "versao": "v01",
+        "enunciado": "Considere o pseudocódigo, executado de início a fim sem exceções:\n\n1  total <- 0\n2  se x > 0 então\n3      total <- total + 1\n4  fim-se\n5  se y > 0 então\n6      total <- total + 2\n7  fim-se\n8  retornar total\n\nPara esta medição, as instruções executáveis são somente as linhas 1, 3, 6 e 8. A cobertura de decisões é a fração dos quatro resultados possíveis dos dois se (verdadeiro e falso de cada um) exercitados pelo conjunto de testes. Executa-se somente o teste x=1, y=1.\n\nAs coberturas de instruções e de decisões são, respectivamente,",
+        "alternativas": {
+          "A": "50% e 50%.",
+          "B": "50% e 100%.",
+          "C": "75% e 50%.",
+          "D": "100% e 100%.",
+          "E": "100% e 50%."
+        }
+      },
+      "observacao": "O código e as definições de cobertura delimitam o cálculo; cinco pares percentuais equivalentes na forma não indicam qual caminho foi coberto.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-15-0005",
+      "versao": "v01",
+      "sha256Textos": "e36fd4af5e02d30bf0bccc59a82923960a902fa047716e51af6fdac9bee5659c",
+      "publico": {
+        "id": "BAN-DS-15-0005",
+        "numero": 48,
+        "versao": "v01",
+        "enunciado": "Uma política de governança atribui ao data owner a aprovação das definições de negócio de um domínio de dados e ao data steward a manutenção do glossário e a triagem de problemas de qualidade segundo essas definições. A área de cadastro propõe mudar o significado de cliente ativo. A proposta afeta relatórios de outras áreas e ainda não foi aprovada.\n\nConforme essa distribuição de responsabilidades, o encaminhamento adequado é",
+        "alternativas": {
+          "A": "o steward publicar a nova definição como definitiva e solicitar aprovação apenas se houver reclamação.",
+          "B": "o steward reunir os impactos e submeter a mudança ao owner, atualizando o glossário após a aprovação.",
+          "C": "o owner transferir sua aprovação aos usuários que primeiro consultarem os relatórios afetados.",
+          "D": "o steward alterar somente os relatórios, mantendo a definição antiga no glossário para evitar revisão.",
+          "E": "o owner deixar a definição a cargo de cada área, dispensando a coordenação do domínio compartilhado."
+        }
+      },
+      "observacao": "A política fornece responsabilidades para uma mudança ainda não aprovada. As opções são encaminhamentos possíveis; o fluxo de aprovação exige aplicar a regra ao caso, sem mero rótulo de alternativa exposto.",
+      "alternativaFavorecida": null
+    }
+  ]
+}

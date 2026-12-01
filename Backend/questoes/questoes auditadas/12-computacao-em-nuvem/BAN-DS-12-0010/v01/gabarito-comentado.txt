@@ -1,0 +1,34 @@
+ID: BAN-DS-12-0010
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+O contrato separa a operação da plataforma e a definição dos acessos da aplicação. O gerenciamento pelo provedor não elimina as decisões que permanecem sob controle da instituição. Ela deve administrar as permissões conforme sua política e revisar concessões excessivas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: serviço gerenciado não equivale a publicação irrestrita das tabelas.
+B) Não atende: operar infraestrutura não estabelece quais usuários podem acessar os dados.
+C) Atende: mantém com a instituição a decisão de acesso explicitamente atribuída a ela.
+D) Não atende: usuários e autorizações continuam necessários; o sistema operacional não decide a política de negócio.
+E) Não atende: as duas responsabilidades podem ser separadas conforme o contrato do cenário.
+
+FONTES TÉCNICAS CONSULTADAS
+- AWS — Security in Amazon RDS | https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html | Seções Security of the cloud e Security in the cloud; gestão de acesso aos recursos RDS e ao banco pelo cliente. Base conceitual da responsabilidade compartilhada, delimitada pelo contrato descrito no enunciado. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Banco gerenciado em nuvem: responsabilidade pelo acesso aos dados.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

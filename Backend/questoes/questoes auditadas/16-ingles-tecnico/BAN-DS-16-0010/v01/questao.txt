@@ -1,0 +1,17 @@
+ID: BAN-DS-16-0010
+Versão: v01
+Matéria: Inglês técnico
+Tópico: Inglês técnico: recomendação e obrigação expressas por verbos modais em texto autoral
+
+ENUNCIADO
+Considere o texto técnico autoral em inglês:
+
+Operators must record the release identifier before starting the deployment. They should also add a short note about the expected duration; this note is recommended, but the deployment may proceed without it. If they wish, operators may attach a diagram to the record. The release identifier, however, cannot be omitted.
+
+Segundo as orientações do texto,
+
+A) registrar o identificador é facultativo, e a nota de duração constitui exigência para iniciar a implantação.
+B) anexar um diagrama é obrigatório, e o identificador pode ser incluído depois da implantação.
+C) a nota de duração e o diagrama são exigidos, enquanto o identificador é apenas recomendado.
+D) o identificador é exigido antes da implantação, a nota é recomendada e o diagrama é facultativo.
+E) o identificador e o diagrama são facultativos, e a nota pode substituir o registro da versão.

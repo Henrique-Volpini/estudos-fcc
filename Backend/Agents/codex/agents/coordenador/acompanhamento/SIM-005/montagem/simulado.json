@@ -1,0 +1,2152 @@
+{
+  "schemaVersao": 1,
+  "id": "SIM-005",
+  "titulo": "Banestes - Desenvolvimento de Sistemas - Simulado 05",
+  "descricao": "50 questões autorais de conhecimentos específicos, com gabarito comentado. Distribuição de treino e rodízio de tópicos em relação aos simulados anteriores.",
+  "criadoEm": "2026-12-01T09:25:20-03:00",
+  "questoes": [
+    {
+      "numero": 1,
+      "id": "BAN-DS-01-0017",
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Scrum: refinamento do Product Backlog e planejamento da Sprint",
+      "versao": "v01",
+      "enunciado": "Durante uma Sprint, o Product Owner e os Developers detalham e dividem itens do Product Backlog que poderão ser selecionados no planejamento seguinte. Um integrante propõe interromper essa atividade, alegando que o Scrum Guide 2020 exige realizá-la como evento formal entre duas Sprints.\n\nDe acordo com o Guia, a equipe deve considerar que",
+      "alternativas": {
+        "A": "o refinamento é um evento que sucede a Sprint Review e antecede a Sprint Retrospective.",
+        "B": "o refinamento transfere ao Scrum Master a responsabilidade por selecionar os itens da próxima Sprint.",
+        "C": "o detalhamento durante a Sprint exige cancelar a Sprint atual para preservar a ordenação do backlog.",
+        "D": "o refinamento é uma atividade contínua, e os Developers selecionam itens em discussão com o Product Owner no Sprint Planning.",
+        "E": "o detalhamento substitui o Sprint Planning quando os itens já têm tamanho suficiente para uma Sprint."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inventa uma posição obrigatória para um evento que o Guia não define.",
+        "B": "Não atende: a seleção para a Sprint não passa ao Scrum Master por causa do refinamento.",
+        "C": "Não atende: detalhar itens futuros não exige cancelar a Sprint em andamento.",
+        "D": "Atende: diferencia o detalhamento contínuo da seleção de itens no planejamento.",
+        "E": "Não atende: itens mais precisos continuam sujeitos ao Sprint Planning."
+      },
+      "resolucao": "O refinamento torna itens do Product Backlog mais precisos e pode ocorrer ao longo da Sprint; não é um evento formal adicional entre Sprints. No Sprint Planning, os Developers discutem com o Product Owner e selecionam os itens para a Sprint. Portanto, a atividade descrita pode continuar e não substitui o planejamento.",
+      "fontes": [
+        {
+          "titulo": "Schwaber e Sutherland — The Scrum Guide, novembro de 2020",
+          "url": "https://scrumguides.org/scrum-guide.html",
+          "localizador": "Seções The Sprint, Sprint Planning — Topic Two: What can be Done this Sprint?, e Product Backlog; refinamento contínuo e seleção de itens pelos Developers com o Product Owner. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Cinco afirmações paralelas sobre um mecanismo após contextualização técnica; aplicado à relação entre duas atividades do Scrum. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "id": "BAN-DS-01-0018",
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "UML 2.5: relações include e extend entre casos de uso",
+      "versao": "v01",
+      "enunciado": "Um analista modela casos de uso segundo a UML 2.5. Em Solicitar limite, o comportamento Validar identidade será obrigatoriamente reutilizado. O caso Solicitar limite é completo sem Notificar representante, cujo comportamento será inserido somente quando existir representante cadastrado, em um ponto de extensão definido no caso base.\n\nIndicando cada relação por origem → destino, a modelagem adequada utiliza",
+      "alternativas": {
+        "A": "include: Validar identidade → Solicitar limite; extend: Solicitar limite → Notificar representante.",
+        "B": "include: Solicitar limite → Validar identidade; extend: Notificar representante → Solicitar limite.",
+        "C": "extend: Solicitar limite → Validar identidade; include: Notificar representante → Solicitar limite.",
+        "D": "include: Solicitar limite → Validar identidade; extend: Solicitar limite → Notificar representante.",
+        "E": "extend: Validar identidade → Solicitar limite; include: Solicitar limite → Notificar representante."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: inverte tanto a origem de include quanto a de extend.",
+        "B": "Atende: a inclusão aponta para Validar identidade, e a extensão aponta para o caso base Solicitar limite.",
+        "C": "Não atende: troca os papéis de inclusão e extensão nos dois comportamentos.",
+        "D": "Não atende: a inclusão está adequada, mas a extensão deve partir de Notificar representante.",
+        "E": "Não atende: troca as relações de reutilização obrigatória e de acréscimo condicional."
+      },
+      "resolucao": "O comportamento reutilizado integra o caso que o inclui: include parte de Solicitar limite e aponta para Validar identidade. Já Notificar representante acrescenta comportamento condicional ao caso base completo: extend parte da extensão e aponta para Solicitar limite.",
+      "fontes": [
+        {
+          "titulo": "OMG — Unified Modeling Language 2.5, formal/2015-03-01",
+          "url": "https://www.omg.org/spec/UML/2.5/PDF",
+          "localizador": "Seções 18.1.3.2 Extends e 18.1.3.3 Includes, páginas impressas 638–639, páginas 680–681 do PDF; semântica e direção das relações. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — UML 2.5; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 33; página 8. Cenário de trabalho de analista que exige associar corretamente dois elementos técnicos; aplicado a duas relações e às respectivas direções. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "id": "BAN-DS-01-0019",
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Requisitos não funcionais: critérios mensuráveis de desempenho",
+      "versao": "v01",
+      "enunciado": "O requisito de uma API estabelece: sob a carga de 300 usuários simultâneos e no ambiente de homologação definido no plano, pelo menos 95% das consultas devem terminar em até 2 segundos, medidos do envio ao recebimento da resposta pelo cliente de teste.\n\nEm um ensaio nessas condições, foram concluídas 1.000 consultas: 940 em até 2 segundos, 45 em mais de 2 até 3 segundos e 15 em mais de 3 segundos. Não houve erro ou consulta sem resposta. Com base nesses dados, a avaliação correta é que o requisito",
+      "alternativas": {
+        "A": "foi atendido, pois todas as consultas foram concluídas sem erro de execução.",
+        "B": "foi atendido, pois 98,5% das consultas terminaram em até 3 segundos.",
+        "C": "não pode ser avaliado, pois requisitos de desempenho não admitem critérios numéricos.",
+        "D": "foi atendido, pois somente 1,5% das consultas levaram mais de 3 segundos.",
+        "E": "não foi atendido, pois 94% das consultas terminaram no prazo de 2 segundos."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: ausência de erros não substitui o limite de tempo e de proporção.",
+        "B": "Não atende: usa a proporção no prazo de 3 segundos, diferente do exigido.",
+        "C": "Não atende: desempenho pode ser especificado por condições e limiares verificáveis.",
+        "D": "Não atende: mede a cauda acima de 3 segundos e ignora as 45 consultas que também excederam 2 segundos.",
+        "E": "Atende: compara a proporção relevante de 94% com a meta mínima de 95%."
+      },
+      "resolucao": "O critério verificável combina carga, ambiente, pontos de medição, prazo e proporção mínima. A proporção no prazo é 940/1.000 = 94%, inferior aos 95% exigidos. Concluir sem erros ou em até 3 segundos não satisfaz o limite declarado de 2 segundos.",
+      "fontes": [
+        {
+          "titulo": "NASA — Systems Engineering Handbook, Appendix C: How to Write a Good Requirement",
+          "url": "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/",
+          "localizador": "C.4, Performance e Verifiability/Testability; requisitos de desempenho e critérios verificáveis. Os números, o cenário e os cálculos são autorais. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — engenharia de requisitos; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Dados completos seguidos de alternativas para sua interpretação correta; aplicado a um ensaio e ao critério de desempenho explicitado. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "id": "BAN-DS-01-0020",
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "XP: programação em pares e propriedade coletiva do código",
+      "versao": "v01",
+      "enunciado": "Uma equipe adota Extreme Programming (XP). Dois desenvolvedores trabalham na mesma tarefa e estação, alternando quem escreve o código e quem examina sua direção e implicações. Além disso, qualquer integrante pode corrigir um arquivo necessário à tarefa, observando os testes e as convenções da equipe, mesmo que outro integrante o tenha criado.\n\nAs práticas descritas são, respectivamente,",
+      "alternativas": {
+        "A": "programação em pares e integração contínua.",
+        "B": "revisão posterior de código e propriedade individual.",
+        "C": "programação em pares e propriedade coletiva do código.",
+        "D": "planejamento de iteração e propriedade coletiva do código.",
+        "E": "revisão posterior de código e integração contínua."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: a primeira prática está adequada; a segunda descrição trata de quem pode alterar o código, não da frequência de integração.",
+        "B": "Não atende: o exame ocorre durante o trabalho conjunto e os arquivos não são exclusivos de um autor.",
+        "C": "Atende: associa a colaboração simultânea à programação em pares e a responsabilidade compartilhada à propriedade coletiva.",
+        "D": "Não atende: alternar papéis na implementação não descreve planejamento da iteração.",
+        "E": "Não atende: substitui o trabalho simultâneo por revisão posterior e confunde permissão de mudança com integração."
+      },
+      "resolucao": "O trabalho simultâneo e colaborativo de dois programadores na mesma tarefa, com alternância de papéis, caracteriza programação em pares. A possibilidade de integrantes alterarem o código necessário ao trabalho, sem exclusividade do autor original, caracteriza propriedade coletiva. Testes e convenções continuam a orientar as alterações.",
+      "fontes": [
+        {
+          "titulo": "Agile Alliance — Pair Programming",
+          "url": "https://agilealliance.org/glossary/pair-programming/",
+          "localizador": "What is Pair Programming?; trabalho compartilhado, driver/navigator e alternância de papéis. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Agile Alliance — Collective Ownership",
+          "url": "https://agilealliance.org/glossary/collective-ownership/",
+          "localizador": "What is Collective Ownership?, Expected Benefits e Origins; alteração de arquivos pelos integrantes e papel dos testes/convenções em XP. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 33; página 8. Associação de duas descrições técnicas a dois conceitos, com cinco pares de respostas; aplicado às práticas de XP. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "id": "BAN-DS-02-0013",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "COBIT 2019: fatores de desenho e adaptação do sistema de governança ao contexto da organização",
+      "versao": "v01",
+      "enunciado": "Uma instituição empregava um desenho de governança de informação e tecnologia baseado no COBIT 2019. Após passar a ofertar um serviço digital sujeito a exigências adicionais de conformidade, alterou sua estratégia e o papel da TI no negócio. Um gestor propõe manter as mesmas prioridades e os mesmos níveis-alvo de capacidade porque o modelo de referência continua sendo o COBIT 2019.\n\nEm relação aos fatores de desenho, a orientação adequada é",
+      "alternativas": {
+        "A": "reexaminar o desenho diante do contexto alterado, ajustando prioridades e níveis-alvo conforme os fatores aplicáveis.",
+        "B": "manter as prioridades anteriores e alterar somente os nomes dos objetivos para refletir o novo serviço.",
+        "C": "substituir a análise dos fatores pela adoção de um mesmo nível-alvo para todos os objetivos do modelo.",
+        "D": "transferir a definição das prioridades ao fornecedor, pois requisitos de conformidade ficam fora do desenho.",
+        "E": "preservar o desenho inicial até que seja publicada outra edição do COBIT, independentemente da estratégia."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: aplica a adaptação do desenho às características atuais da instituição.",
+        "B": "Não atende: mudar nomes não reavalia os efeitos da nova estratégia e da conformidade.",
+        "C": "Não atende: um nível uniforme ignora a priorização orientada pelos fatores de desenho.",
+        "D": "Não atende: conformidade influencia o desenho e não transfere a decisão organizacional ao fornecedor.",
+        "E": "Não atende: a revisão do contexto não depende de mudança da edição do COBIT."
+      },
+      "resolucao": "No COBIT 2019, o modelo de referência serve de ponto de partida para um desenho adaptado. Mudanças na estratégia, na função da TI e nas exigências de conformidade justificam reavaliar os fatores de desenho e suas consequências para prioridades e níveis-alvo. Não é necessário aguardar uma edição nova do framework.",
+      "fontes": [
+        {
+          "titulo": "ISACA — Designing Your Organization’s Custom COBIT, 04/03/2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit",
+          "localizador": "Parágrafos sobre contexto, processo iterativo de desenho, fatores e determinação de prioridades e target capability levels. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "ISACA — COBIT Design Factors, 04/02/2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors",
+          "localizador": "Seção COBIT Design Factors: The Solution; princípios Dynamic governance system e Tailored to enterprise needs. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — COBIT 2019; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Cenário técnico seguido de cinco afirmações discriminando uma orientação válida; aplicado à mudança do contexto de governança. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "id": "BAN-DS-02-0014",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "SLA e OLA: cliente interno e responsabilidades de equipes provedoras",
+      "versao": "v01",
+      "enunciado": "A área de negócios de uma instituição é cliente interna de um serviço mantido pela própria área de TI. Um documento registra, entre negócios e TI, as metas do serviço e as responsabilidades das duas partes. Outro documento registra, entre as equipes de aplicações e infraestrutura que compõem a TI provedora, os compromissos operacionais necessários para apoiar a entrega. Não há fornecedor externo nessa relação.\n\nNa gestão de níveis de serviço, esses documentos caracterizam, respectivamente,",
+      "alternativas": {
+        "A": "um OLA e um SLA, pois a área de negócios pertence à mesma instituição.",
+        "B": "dois OLAs, pois um SLA requer cliente situado fora da instituição.",
+        "C": "um SLA e um contrato de apoio, pois toda equipe de infraestrutura atua como fornecedor externo.",
+        "D": "um SLA e um OLA, considerando o papel de cliente da área de negócios e os compromissos internos da TI provedora.",
+        "E": "dois SLAs, pois qualquer compromisso entre equipes constitui acordo direto com o cliente."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inverte o acordo com o cliente e os compromissos internos de suporte.",
+        "B": "Não atende: um cliente interno também pode celebrar SLA com o provedor.",
+        "C": "Não atende: infraestrutura foi apresentada como parte da TI, sem fornecedor externo.",
+        "D": "Atende: distingue a relação cliente–provedor da relação operacional dentro do provedor.",
+        "E": "Não atende: o acordo entre equipes provedoras apoia o SLA, sem se tornar por isso um SLA com o cliente."
+      },
+      "resolucao": "O cliente do serviço pode ser interno. Assim, o compromisso de nível do serviço entre negócios e a TI provedora é um SLA. Já os compromissos entre equipes que apoiam a operação da TI provedora caracterizam um OLA. O papel desempenhado por cada parte, e não apenas sua localização na instituição, distingue os documentos.",
+      "fontes": [
+        {
+          "titulo": "IBM Redbooks — Best Practices for SOA Management, Redpaper REDP-4233, 2007",
+          "url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp4233.pdf",
+          "localizador": "Seção 2.2.1, Relationship of non-functional requirements and SLAs, página impressa 24, página 37 do PDF; cliente interno/externo e função de OLAs. Referência conceitual de SLA/OLA, sem atribuição à ITIL Version 5. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de níveis de serviço (SLAs e OLAs); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 33; página 8. Descrição de duas funções e identificação em pares; aplicado aos documentos de relação com cliente interno e de suporte operacional. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "id": "BAN-DS-02-0015",
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "Melhoria contínua: ciclo PDCA e indicadores de resultado em serviço de TI",
+      "versao": "v01",
+      "enunciado": "Em uma iniciativa de melhoria contínua, a equipe definiu a meta de reduzir a taxa de reabertura de chamados de 12% para, no máximo, 8%, usando a mesma fórmula e a mesma janela mensal de medição. Depois de testar um novo roteiro de atendimento em um piloto, apurou taxa de 6% e compara esse resultado com a meta, antes de decidir pela adoção mais ampla.\n\nNo ciclo PDCA, essa comparação corresponde à etapa",
+      "alternativas": {
+        "A": "Plan, pois medir o piloto define pela primeira vez a oportunidade de mudança.",
+        "B": "Do, pois a comparação equivale à execução do roteiro no atendimento.",
+        "C": "Act, pois confrontar um indicador com a meta já significa padronizar o roteiro.",
+        "D": "Plan, pois qualquer análise de resultado exige reiniciar o planejamento.",
+        "E": "Check, pois examina o resultado do teste diante do objetivo previamente definido."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: a oportunidade e a meta já foram definidas antes do piloto.",
+        "B": "Não atende: o piloto já ocorreu; o trecho focaliza sua avaliação.",
+        "C": "Não atende: a comparação antecede a decisão de padronizar ou ampliar a mudança.",
+        "D": "Não atende: a análise do teste é uma etapa própria, sem reinício automático do planejamento.",
+        "E": "Atende: identifica a verificação do resultado, usando indicador e critério previamente fixados."
+      },
+      "resolucao": "Plan definiu a mudança e a meta; Do correspondeu à realização do piloto. Confrontar o resultado de 6% com a meta de até 8% é Check. A decisão e as ações de adotar, ajustar ou ampliar a mudança pertencem a Act e ainda não foram tomadas no cenário.",
+      "fontes": [
+        {
+          "titulo": "ASQ — What is the Plan-Do-Check-Act (PDCA) Cycle?",
+          "url": "https://asq.org/quality-resources/pdca-cycle",
+          "localizador": "The Plan-do-check-act Procedure, passos Plan, Do, Check e Act; análise dos resultados do teste em Check e ação posterior em Act. Dados do piloto autorais. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — melhoria contínua; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 11 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 48; página 11. Situação de uma analista com ações delimitadas, seguida da identificação da abordagem; aplicado à etapa do PDCA que realiza a comparação indicada. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "id": "BAN-DS-03-0029",
+      "materia": "Programação",
+      "topico": "Python 3: geradores, consumo e avaliação sob demanda",
+      "versao": "v01",
+      "enunciado": "Em Python 3.14, um analista executa o programa abaixo:\n\nvalores = [2, 5, 8]\nfator = 3\ngerador = (n * fator for n in valores)\nprimeiro = next(gerador)\nfator = 4\nrestante = list(gerador)\nprint(primeiro, restante, list(gerador))\n\nA saída produzida é",
+      "alternativas": {
+        "A": "6 [15, 24] []",
+        "B": "6 [20, 32] []",
+        "C": "8 [20, 32] []",
+        "D": "6 [20, 32] [8, 20, 32]",
+        "E": "6 [8, 20, 32] []"
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: congela fator em 3 para os valores ainda não produzidos.",
+        "B": "Atende: considera a avaliação sob demanda e o consumo definitivo do iterador.",
+        "C": "Não atende: aplica fator=4 ao valor já consumido antes da atribuição.",
+        "D": "Não atende: supõe reinício automático do gerador depois de esgotado.",
+        "E": "Não atende: inclui novamente o primeiro elemento que next já consumiu."
+      },
+      "resolucao": "next consome o primeiro valor quando fator vale 3: 2 × 3 = 6. Os itens restantes são calculados após fator receber 4: 5 × 4 = 20 e 8 × 4 = 32. A conversão em lista esgota o gerador; a conversão seguinte resulta em lista vazia. A saída é 6 [20, 32] [].",
+      "fontes": [
+        {
+          "titulo": "Python Software Foundation — Python 3.14 Language Reference, Expressions",
+          "url": "https://docs.python.org/3.14/reference/expressions.html#generator-expressions",
+          "localizador": "Seção 6.2.9 Generator expressions; avaliação sob demanda. A saída foi também conferida pela execução local indicada nas verificações. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento completo no enunciado e cinco representações alternativas de seu resultado; aplicado a saída de programa autoral. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "id": "BAN-DS-03-0030",
+      "materia": "Programação",
+      "topico": "Java: imutabilidade de String e referências",
+      "versao": "v01",
+      "enunciado": "Considere o programa Java 17:\n\npublic class Exemplo {\n    public static void main(String[] args) {\n        String a = \"saldo\";\n        String b = a;\n        a.concat(\"!\");\n        b = b.substring(0, 3);\n        System.out.print(a + \"/\" + b);\n    }\n}\n\nAo executar normalmente esse programa, o texto exibido é",
+      "alternativas": {
+        "A": "saldo!/sal",
+        "B": "sal/sal",
+        "C": "saldo/saldo",
+        "D": "saldo/sal",
+        "E": "saldo!/saldo!"
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: atribui a concat um efeito de alteração do objeto original.",
+        "B": "Não atende: trata a atribuição de substring a b como se também reatribuísse a.",
+        "C": "Não atende: ignora a atribuição do resultado de substring a b.",
+        "D": "Atende: mantém a e altera a referência b para a substring retornada.",
+        "E": "Não atende: supõe concat mutável e ignora a nova atribuição a b."
+      },
+      "resolucao": "String é imutável. concat retorna uma string cujo valor, neste código, é descartado; a continua com \"saldo\". substring(0,3) retorna \"sal\", atribuído somente a b. A concatenação final produz saldo/sal.",
+      "fontes": [
+        {
+          "titulo": "Oracle — Java SE 17 API, java.lang.String",
+          "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html",
+          "localizador": "Descrição da classe: imutabilidade; métodos concat(String) e substring(int beginIndex, int endIndex), com limite final exclusivo. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — variáveis, literais e strings; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento estruturado completo seguido da representação correta de seu efeito; aplicado ao estado de duas referências e à saída do programa. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "id": "BAN-DS-03-0031",
+      "materia": "Programação",
+      "topico": "C#/.NET: snapshot materializado por ToList e enumerações posteriores de consulta LINQ",
+      "versao": "v01",
+      "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\nusing System.Collections.Generic;\nusing System.Linq;\n\nclass Exemplo {\n    static void Main() {\n        var origem = new List<int> { 1, 3, 5 };\n        var consulta = origem.Where(n => n >= 3);\n        var copia = consulta.ToList();\n        origem.Add(7);\n        Console.WriteLine(string.Join(\",\", copia));\n        Console.WriteLine(string.Join(\",\", consulta));\n        origem.Remove(3);\n        Console.WriteLine(string.Join(\",\", consulta));\n    }\n}\n\nNas alternativas, o símbolo / separa as linhas da saída. As três linhas exibidas são, nessa ordem,",
+      "alternativas": {
+        "A": "3,5 / 3,5 / 3,5",
+        "B": "3,5,7 / 3,5,7 / 5,7",
+        "C": "3,5 / 3,5,7 / 5,7",
+        "D": "3,5 / 3,5,7 / 3,5,7",
+        "E": "3,5 / 5,7 / 5,7"
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: trata as enumerações de consulta como se reutilizassem a lista materializada.",
+        "B": "Não atende: inclui 7 na copia, embora ToList tenha sido chamado antes de Add(7).",
+        "C": "Atende: distingue a cópia materializada das duas enumerações posteriores da consulta.",
+        "D": "Não atende: ignora a remoção de 3 antes da última enumeração.",
+        "E": "Não atende: antecipa a remoção de 3 para a enumeração feita antes de Remove(3)."
+      },
+      "resolucao": "ToList materializa 3 e 5 antes de Add(7), e essa lista de inteiros não muda com a origem. A primeira enumeração posterior de consulta encontra 3,5,7. Após Remove(3), a próxima enumeração encontra 5,7. Não há modificação durante uma enumeração: cada alteração termina antes da chamada que a percorre. As barras nas alternativas separam linhas.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Enumerable.ToList<TSource>, .NET 8",
+          "url": "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.tolist?view=net-8.0",
+          "localizador": "Remarks; materialização imediata dos resultados em List<T>. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Microsoft — Deferred execution and lazy evaluation",
+          "url": "https://learn.microsoft.com/en-us/dotnet/standard/linq/deferred-execution-lazy-evaluation",
+          "localizador": "Deferred execution; avaliação quando o resultado é solicitado; aplicado a nova enumeração após alterações anteriores ao percurso. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; arcabouço de desenvolvimento .NET; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Material estruturado no enunciado, com cinco resultados alternativos completos; aplicado à leitura de uma sequência de enumerações. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 11,
+      "id": "BAN-DS-03-0032",
+      "materia": "Programação",
+      "topico": "C: aritmética de ponteiros e diferença dentro do mesmo array",
+      "versao": "v01",
+      "enunciado": "Em C11, considere o programa abaixo. Os valores intermediários cabem nos tipos utilizados e todas as operações com ponteiros permanecem no array declarado.\n\n#include <stdio.h>\n#include <stddef.h>\n\nint main(void) {\n    int v[] = {11, 22, 33, 44, 55};\n    int *p = v + 1;\n    int *q = v + 4;\n    ptrdiff_t d = q - p;\n    p += 2;\n    printf(\"%td %d %d\", d, *p, *(q - 1));\n    return 0;\n}\n\nO texto exibido é",
+      "alternativas": {
+        "A": "3 44 44",
+        "B": "3 33 44",
+        "C": "4 44 55",
+        "D": "3 44 55",
+        "E": "4 33 44"
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: usa diferença em elementos e localiza ambos os acessos no índice 3.",
+        "B": "Não atende: avança p somente um elemento, em vez dos dois indicados por p+=2.",
+        "C": "Não atende: usa distância errada e lê q, em vez de q-1.",
+        "D": "Não atende: os dois primeiros valores estão adequados, mas q-1 acessa 44, não 55.",
+        "E": "Não atende: erra a distância entre índices e o avanço de p."
+      },
+      "resolucao": "p inicia no índice 1 e q no índice 4. A diferença q-p é 3 elementos, guardada em d. Após p+=2, p aponta para o índice 3, cujo valor é 44. q-1 também aponta para o índice 3. A saída é 3 44 44, independentemente do número de bytes ocupado por int.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — C Additive Operators",
+          "url": "https://learn.microsoft.com/en-us/cpp/c-language/c-additive-operators?view=msvc-170",
+          "localizador": "Operadores aditivos de C e remissão a Additive Operators: + and -. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Microsoft — Additive Operators: + and -",
+          "url": "https://learn.microsoft.com/en-us/cpp/cpp/additive-operators-plus-and?view=msvc-170",
+          "localizador": "Pointer addition e Pointer subtraction; avanço por elementos e resultado ptrdiff_t na subtração de ponteiros do mesmo array. Regras comuns ao caso de C analisado; não há uso de recurso exclusivo de C++. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; operadores e precedência; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento delimitado e cinco interpretações completas do resultado; aplicado a valores obtidos por ponteiros no mesmo array. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 12,
+      "id": "BAN-DS-03-0033",
+      "materia": "Programação",
+      "topico": "PHP 8: igualdade, identidade e comparações entre tipos",
+      "versao": "v01",
+      "enunciado": "Em PHP 8.3, considere o programa:\n\n<?php\n$codigo = \"07\";\n$numero = 7;\n$texto = \"7\";\necho ($codigo == $numero ? \"1\" : \"0\"),\n     ($codigo === $numero ? \"1\" : \"0\"),\n     ($codigo === $texto ? \"1\" : \"0\");\n\nO texto exibido é",
+      "alternativas": {
+        "A": "111",
+        "B": "000",
+        "C": "101",
+        "D": "100",
+        "E": "110"
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: transforma igualdade numérica em identidade nas duas últimas comparações.",
+        "B": "Não atende: ignora a igualdade numérica reconhecida pelo primeiro operador.",
+        "C": "Não atende: considera idênticas strings com sequências de caracteres diferentes.",
+        "D": "Atende: distingue a conversão usada em == das exigências de ===.",
+        "E": "Não atende: considera idênticos os valores de tipos string e inteiro na segunda comparação."
+      },
+      "resolucao": "Na comparação ==, a string numérica \"07\" e o inteiro 7 têm igualdade numérica, produzindo 1. === exige também o mesmo tipo: string e inteiro não são idênticos, produzindo 0. Entre duas strings, === preserva seus conteúdos distintos: \"07\" difere de \"7\", produzindo 0. A saída é 100.",
+      "fontes": [
+        {
+          "titulo": "PHP Group — PHP Manual, Comparison Operators",
+          "url": "https://www.php.net/manual/en/language.operators.comparison.php",
+          "localizador": "Tabela Comparison Operators: == Equal e === Identical; regras de comparação de string numérica com número, aplicáveis a PHP 8.3. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; tipos primitivos de dados; operadores e precedência; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento completo seguido da representação compatível com ele; aplicado à sequência de três resultados de comparação. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 13,
+      "id": "BAN-DS-03-0034",
+      "materia": "Programação",
+      "topico": "SOLID: substituição de Liskov e contratos comportamentais",
+      "versao": "v01",
+      "enunciado": "Uma interface de programação define o seguinte contrato para sacar(valor): para qualquer valor positivo que não exceda o saldo disponível, a operação deve concluir normalmente e reduzir o saldo exatamente nesse valor. Não há outras restrições de saque no contrato. Um cliente foi escrito usando apenas essa interface.\n\nConsiderando o princípio de substituição de Liskov, a implementação que viola o contrato ao substituir a interface é a que",
+      "alternativas": {
+        "A": "mantém o mesmo saldo final e registra a operação em uma estrutura interna de auditoria.",
+        "B": "utiliza outro algoritmo de verificação e aceita todos os valores admitidos no contrato.",
+        "C": "armazena o saldo em outra representação e preserva os resultados observáveis prometidos.",
+        "D": "acrescenta outro método e mantém o comportamento contratado de sacar(valor).",
+        "E": "recusa com exceção todo saque inferior a 100, mesmo havendo saldo suficiente para ele."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: o registro interno não rompe o saldo final nem a conclusão normal prometidos.",
+        "B": "Não atende: um algoritmo diferente pode preservar o conjunto de chamadas válidas.",
+        "C": "Não atende: representação interna diferente é compatível se o contrato observável permanece válido.",
+        "D": "Não atende: acrescentar método não invalida, por si só, o comportamento da operação existente.",
+        "E": "Atende: a restrição mínima fortalece a precondição e rejeita chamadas que o cliente pode legitimamente fazer."
+      },
+      "resolucao": "O cliente pode solicitar qualquer valor positivo até o saldo, inclusive 20. Recusar esse valor por exigir mínimo de 100 acrescenta uma precondição ausente e invalida uma chamada permitida pelo contrato. Mudar algoritmo, representação ou acrescentar operações não constitui por si só essa violação quando o comportamento contratado é preservado.",
+      "fontes": [
+        {
+          "titulo": "Barbara Liskov e Jeannette Wing — A Behavioral Notion of Subtyping, ACM TOPLAS 16(6), 1994",
+          "url": "https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf",
+          "localizador": "Seção 5.2.1, páginas impressas 1822–1823, páginas 12–13 do PDF; pre-condition rule, post-condition rule e preservação do comportamento dos métodos. Contrato e exemplo autorais. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — princípios de orientação a objetos e princípios SOLID; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Cinco afirmações alternativas sobre as condições de uso de um mecanismo; aplicado a um contrato comportamental explicitado. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 14,
+      "id": "BAN-DS-03-0035",
+      "materia": "Programação",
+      "topico": "GitFlow: hotfix e integração entre ramos de manutenção e desenvolvimento",
+      "versao": "v01",
+      "enunciado": "Uma equipe utiliza o GitFlow descrito por Vincent Driessen, com os ramos permanentes master e develop. master contém a versão em produção; develop contém funcionalidades ainda não liberadas. É necessário corrigir um defeito urgente da produção sem incluir essas funcionalidades. Não existe ramo release em andamento e a correção também deve integrar o próximo desenvolvimento.\n\nO fluxo adequado para o ramo hotfix é",
+      "alternativas": {
+        "A": "originar em develop e reintegrar somente em master, deixando develop com a correção original.",
+        "B": "originar em master e reintegrar em master e develop após concluir a correção.",
+        "C": "originar em develop e reintegrar em master e develop, levando as funcionalidades pendentes à produção.",
+        "D": "originar em master e reintegrar somente em develop, mantendo master sem novo commit.",
+        "E": "originar em master e reintegrar somente em master, descartando a correção no desenvolvimento."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: partir de develop usa a linha com funcionalidades ainda não liberadas.",
+        "B": "Atende: isola a correção da produção e a mantém nas duas linhas permanentes necessárias.",
+        "C": "Não atende: explicita a inclusão das funcionalidades que deveriam ficar fora da liberação.",
+        "D": "Não atende: sem reintegração a master, a linha de produção fica sem a correção.",
+        "E": "Não atende: omite a propagação da correção ao desenvolvimento, exigida no cenário."
+      },
+      "resolucao": "No cenário sem release ativo, o hotfix parte de master para trabalhar sobre a versão de produção. A correção concluída retorna a master e também a develop, preservando-a no desenvolvimento futuro. Partir de develop arriscaria incluir as funcionalidades que o enunciado exige manter fora da liberação urgente.",
+      "fontes": [
+        {
+          "titulo": "Vincent Driessen — A successful Git branching model, 05/01/2010",
+          "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+          "localizador": "Seções Hotfix branches, Creating the hotfix branch e Finishing a hotfix branch; origem em master, integração em master/develop e exceção para release ativo, explicitamente ausente no cenário. A nota de 2020 do autor delimita a aplicabilidade do modelo, sem torná-lo obrigatório para todo projeto. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — fluxos de trabalho colaborativos (GitFlow, pull requests e code review); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Condições de configuração expostas no enunciado e escolha de uma afirmação operacional; aplicado a uma necessidade de manutenção com ramos delimitados. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ]
+    },
+    {
+      "numero": 15,
+      "id": "BAN-DS-04-0025",
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: ausência de correspondência com NOT IN e NOT EXISTS diante de NULL",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, as tabelas candidato(id integer PRIMARY KEY) e impedimento(id integer) contêm somente os seguintes dados:\n\ncandidato.id: 10, 20, 30\nimpedimento.id: 20, NULL\n\nExecutam-se, separadamente:\n\n-- Consulta I\nSELECT c.id FROM candidato AS c\nWHERE c.id NOT IN (SELECT i.id FROM impedimento AS i)\nORDER BY c.id;\n\n-- Consulta II\nSELECT c.id FROM candidato AS c\nWHERE NOT EXISTS (\n  SELECT 1 FROM impedimento AS i WHERE i.id = c.id\n)\nORDER BY c.id;\n\nOs IDs retornados pelas consultas I e II são, respectivamente,",
+      "alternativas": {
+        "A": "10 e 30; 10 e 30.",
+        "B": "10 e 30; nenhum ID.",
+        "C": "nenhum ID; 10 e 30.",
+        "D": "10; 30.",
+        "E": "nenhum ID; 10, 20 e 30."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: para 10 e 30, a presença do nulo torna NOT IN desconhecido; essas linhas não passam pelo WHERE da consulta I.",
+        "B": "Não atende: inverte os resultados; NOT EXISTS encontra ausência de correspondência para 10 e 30.",
+        "C": "Atende: I não seleciona linhas; em II, apenas 20 possui uma linha com igualdade verdadeira na subconsulta.",
+        "D": "Não atende: 10 e 30 têm o mesmo comportamento em cada consulta; nenhum deles encontra igualdade com o valor 20.",
+        "E": "Não atende: a subconsulta de II encontra o impedimento de ID 20, e NOT EXISTS o exclui."
+      },
+      "resolucao": "Em I, o teste para 20 é falso. Para 10 e 30, a comparação com 20 é diferente, mas a comparação com NULL é desconhecida; NOT IN não se torna verdadeiro. O WHERE conserva apenas condições verdadeiras, portanto I não retorna linhas. Em II, a igualdade i.id = c.id é verdadeira somente para o candidato 20. Para 10 e 30 não há linha correspondente, logo NOT EXISTS é verdadeiro e ambos são retornados.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Subquery Expressions",
+          "url": "https://www.postgresql.org/docs/15/functions-subquery.html",
+          "localizador": "Seções 9.23.1 EXISTS e 9.23.3 NOT IN: existência de linhas e resultado desconhecido causado por NULL. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 16,
+      "id": "BAN-DS-04-0026",
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: diferença para a linha anterior com LAG e valor padrão",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, a tabela movimento(id integer PRIMARY KEY, grupo text, valor integer) contém apenas:\n\nid | grupo | valor\n1  | A     | 100\n2  | B     | 200\n3  | A     | 140\n4  | A     | 130\n5  | B     | 170\n\nExecuta-se:\n\nSELECT id,\n       valor - LAG(valor, 1, 0) OVER (\n         PARTITION BY grupo ORDER BY id\n       ) AS variacao\nFROM movimento\nORDER BY id;\n\nA sequência de valores de variacao, na ordem de apresentação, é",
+      "alternativas": {
+        "A": "0, 0, 40, -10 e -30.",
+        "B": "100, 100, -60, -10 e 40.",
+        "C": "100, 200, 140, 130 e 170.",
+        "D": "40, -30, -10, 130 e 170.",
+        "E": "100, 200, 40, -10 e -30."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: nas primeiras linhas de cada grupo, LAG retorna o padrão 0; subtrair 0 preserva 100 e 200.",
+        "B": "Não atende: compara linhas consecutivas globais, desconsiderando PARTITION BY grupo.",
+        "C": "Não atende: conserva o valor original também onde há linha anterior; para o ID 3, por exemplo, a diferença é 40.",
+        "D": "Não atende: usa os valores da linha seguinte para algumas diferenças, mas LAG acessa a anterior.",
+        "E": "Atende: as diferenças de A são 100, 40 e -10; as de B são 200 e -30, intercaladas pelo ID externo."
+      },
+      "resolucao": "A partição A possui valores 100, 140 e 130; seus predecessores são 0, 100 e 140. As diferenças são 100, 40 e -10. A partição B possui 200 e 170, com predecessores 0 e 200, produzindo 200 e -30. O ORDER BY externo apresenta as linhas pelos IDs de 1 a 5. O valor padrão é utilizado por falta de predecessor, não substitui o valor atual.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Window Functions",
+          "url": "https://www.postgresql.org/docs/15/functions-window.html",
+          "localizador": "Tabela 9.63, função lag(value, offset, default); separação por partição e ordenação da janela. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 17,
+      "id": "BAN-DS-04-0027",
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: unicidade composta com NULLS NOT DISTINCT",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, cria-se e preenche-se a tabela:\n\nCREATE TABLE identificacao (\n  id integer PRIMARY KEY,\n  sistema text NOT NULL,\n  apelido text,\n  UNIQUE NULLS NOT DISTINCT (sistema, apelido)\n);\nINSERT INTO identificacao VALUES (1, 'X', NULL), (2, 'Y', 'ana');\n\nCada inserção abaixo é avaliada isoladamente sobre esse estado inicial. Não existem outras restrições nem gatilhos. A inserção aceita é",
+      "alternativas": {
+        "A": "INSERT INTO identificacao VALUES (3, 'Y', NULL);",
+        "B": "INSERT INTO identificacao VALUES (3, 'X', NULL);",
+        "C": "INSERT INTO identificacao VALUES (3, 'Y', 'ana');",
+        "D": "INSERT INTO identificacao VALUES (1, 'Z', 'bia');",
+        "E": "INSERT INTO identificacao VALUES (3, NULL, 'bia');"
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: o par (Y, NULL) ainda não existe; a chave 3 é nova e sistema não é nulo.",
+        "B": "Não atende: (X, NULL) repete o par da linha 1, pois os nulos são tratados como não distintos nessa restrição.",
+        "C": "Não atende: o par (Y, ana) já está presente na linha 2 e viola a unicidade composta.",
+        "D": "Não atende: a chave primária id = 1 já existe, embora o par de sistema e apelido fosse novo.",
+        "E": "Não atende: sistema = NULL viola NOT NULL, independentemente da unicidade do par."
+      },
+      "resolucao": "A restrição compara o conjunto das duas colunas: apelido nulo não é proibido, mas passa a participar da detecção de pares repetidos. A linha (X, NULL) já existe, enquanto (Y, NULL) é um par novo. Também devem ser atendidas a chave primária de id e a obrigatoriedade de sistema. Assim, somente a inserção de (3, Y, NULL) atende a todas as restrições.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Constraints",
+          "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+          "localizador": "Seção 5.4.3 Unique Constraints: unicidade de grupos de colunas e cláusula NULLS NOT DISTINCT; seções 5.4.2 e 5.4.4: NOT NULL e chave primária. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: PostgreSQL versões 14 e 15; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 18,
+      "id": "BAN-DS-04-0028",
+      "materia": "Banco de Dados",
+      "topico": "PL/pgSQL: SELECT INTO sem STRICT, ausência de linha e FOUND",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, a tabela tarifa(id integer PRIMARY KEY, valor integer) contém somente (1, 12) e (2, 18). Executa-se o bloco PL/pgSQL:\n\nDO $$\nDECLARE\n  v_valor integer := 99;\nBEGIN\n  SELECT valor INTO v_valor FROM tarifa WHERE id = 9;\n  RAISE NOTICE 'valor=%, found=%', v_valor, FOUND;\nEND;\n$$;\n\nImediatamente antes do RAISE NOTICE, os valores de v_valor e FOUND são, respectivamente,",
+      "alternativas": {
+        "A": "99 e true.",
+        "B": "99 e false.",
+        "C": "NULL e true.",
+        "D": "NULL e false.",
+        "E": "indefinidos, pois o SELECT lança NO_DATA_FOUND."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: a ausência de linha não preserva o valor inicial e não torna FOUND verdadeiro.",
+        "B": "Não atende: FOUND é falso, mas o destino recebe NULL em vez de conservar 99.",
+        "C": "Não atende: o destino é nulo, porém FOUND somente seria verdadeiro se uma linha fosse obtida.",
+        "D": "Atende: sem STRICT e sem linha retornada, o destino recebe NULL e FOUND fica falso.",
+        "E": "Não atende: nesse SELECT INTO sem STRICT, a ausência de linhas não lança NO_DATA_FOUND."
+      },
+      "resolucao": "A busca não encontra id = 9. O SELECT INTO sem STRICT atribui nulos ao destino quando não há linha, e define FOUND como falso. A inicialização com 99 não serve como valor substituto para uma consulta vazia. A execução alcança o RAISE NOTICE; a alternativa trata dos valores internos, sem depender da representação textual usada para imprimir NULL.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — PL/pgSQL Basic Statements",
+          "url": "https://www.postgresql.org/docs/15/plpgsql-statements.html",
+          "localizador": "Seção 43.5.3 Executing a Command with a Single-Row Result, parágrafo If STRICT is not specified; seção 43.5.5 Obtaining the Result Status, SELECT INTO e FOUND. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 19,
+      "id": "BAN-DS-04-0029",
+      "materia": "Banco de Dados",
+      "topico": "Oracle 19c PL/SQL: transferência de valores pelos modos IN e IN OUT",
+      "versao": "v01",
+      "enunciado": "No Oracle Database 19c, com DBMS_OUTPUT habilitado e sem erros, executa-se:\n\nDECLARE\n  v_delta NUMBER := 3;\n  v_total NUMBER := 10;\n  PROCEDURE somar(p_delta IN NUMBER, p_total IN OUT NUMBER) IS\n  BEGIN\n    p_total := p_total + p_delta;\n  END;\nBEGIN\n  somar(v_delta, v_total);\n  v_delta := v_delta + 2;\n  somar(v_delta, v_total);\n  DBMS_OUTPUT.PUT_LINE(v_delta || ',' || v_total);\nEND;\n\nOs valores numéricos finais de v_delta e v_total são, respectivamente,",
+      "alternativas": {
+        "A": "3 e 18.",
+        "B": "5 e 18.",
+        "C": "5 e 15.",
+        "D": "5 e 10.",
+        "E": "3 e 13."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: a atribuição v_delta := v_delta + 2 altera a variável do bloco de 3 para 5.",
+        "B": "Atende: a primeira chamada eleva o total a 13; após o incremento local de delta para 5, a segunda o eleva a 18.",
+        "C": "Não atende: 15 considera somente a segunda parcela sobre o total inicial; a primeira chamada já devolveu 13.",
+        "D": "Não atende: IN OUT devolve ao argumento o valor atualizado; o total não permanece em 10.",
+        "E": "Não atende: ignora a atualização de v_delta e a segunda chamada da procedure."
+      },
+      "resolucao": "IN recebe o valor de v_delta em cada chamada. IN OUT recebe o total corrente e o devolve atualizado ao término normal. Primeiro: 10 + 3 = 13. A atribuição do bloco altera delta para 5. Na segunda chamada: 13 + 5 = 18. Os argumentos são variáveis distintas; não há aliasing, NOCOPY ou término por exceção que exija outra hipótese.",
+      "fontes": [
+        {
+          "titulo": "Oracle Database 19c — Subprogram Parameters",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/subprogram-parameters.html",
+          "localizador": "Subprogram Parameter Modes, tabelas 8-1 e 8-2: IN recebe valor; IN OUT recebe valor inicial e devolve valor atualizado; nota sobre término normal. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 20,
+      "id": "BAN-DS-04-0030",
+      "materia": "Banco de Dados",
+      "topico": "Modelagem dimensional: saldo como medida semi-aditiva no tempo",
+      "versao": "v01",
+      "enunciado": "Uma tabela fato de posição diária possui o grão de uma linha por conta e data, sem duplicidades. As duas únicas contas pertencem à mesma carteira, e a medida saldo_final representa o saldo de encerramento do dia:\n\nconta | data       | saldo_final\nA     | 2026-10-05 | 100\nB     | 2026-10-05 | 200\nA     | 2026-10-06 | 120\nB     | 2026-10-06 | 230\n\nDeseja-se o saldo total da carteira no encerramento de 6 de outubro, sem calcular saldo médio ou movimentação. Considerando a aditividade dessa medida, a interpretação adequada é",
+      "alternativas": {
+        "A": "650, pois o saldo final é aditivo em todas as dimensões e as quatro linhas devem participar da soma.",
+        "B": "325, pois o saldo da carteira é a média da soma das posições dos dois dias.",
+        "C": "350, pois somam-se as contas na data desejada, sem acumular suas posições ao longo dos dias.",
+        "D": "50, pois o saldo da carteira corresponde à diferença entre os totais das duas datas.",
+        "E": "175, pois o saldo não pode ser somado entre contas e deve ser obtido pela média das posições do dia."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: 650 soma posições de dias diferentes, contando os saldos de encerramento mais de uma vez no tempo.",
+        "B": "Não atende: 325 é a média dos totais diários 300 e 350, mas não se pediu saldo médio.",
+        "C": "Atende: na data de 6 de outubro, 120 + 230 = 350; a soma entre contas é válida nessa posição temporal.",
+        "D": "Não atende: 50 representa a variação do total, não o saldo de encerramento solicitado.",
+        "E": "Não atende: 175 é a média entre contas; os saldos das duas contas podem ser somados na mesma data."
+      },
+      "resolucao": "As linhas são posições, não fluxos. Para a data solicitada, o total é 120 + 230 = 350. Esse saldo é semi-aditivo: pode ser somado entre contas na mesma data, mas sua soma ao longo dos dias não representa o saldo de encerramento. As outras operações propostas respondem a perguntas diferentes ou acumulam posições indevidamente.",
+      "fontes": [
+        {
+          "titulo": "Kimball Group — Additive, Semi-Additive, and Non-Additive Facts",
+          "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
+          "localizador": "Parágrafo que classifica saldos como medidas semi-aditivas, com restrição de soma na dimensão tempo. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: conceitos de modelagem dimensional (fatos, dimensões, métricas, esquemas estrela e floco de neve); Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 21,
+      "id": "BAN-DS-05-0021",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "JavaScript: captura de vínculos por iteração em laço com let",
+      "versao": "v01",
+      "enunciado": "Em JavaScript conforme ECMAScript 2023, executa-se integralmente o código síncrono abaixo, sem outras alterações nos dados:\n\nconst funcoes = [];\nfor (let i = 1; i <= 3; i++) {\n  funcoes.push(() => i * 2);\n}\nconst a = funcoes[0]();\nconst b = funcoes[2]();\n\nOs valores de a e b são, respectivamente,",
+      "alternativas": {
+        "A": "2 e 8.",
+        "B": "6 e 6.",
+        "C": "8 e 8.",
+        "D": "2 e 6.",
+        "E": "1 e 3."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: a terceira função conserva o vínculo da iteração com i = 3, não o valor 4 após o laço.",
+        "B": "Não atende: as funções não compartilham um único vínculo de i com valor final 3.",
+        "C": "Não atende: esse resultado corresponderia ao uso de um vínculo compartilhado final com i = 4; o let do laço cria vínculos por iteração.",
+        "D": "Atende: a primeira função usa i = 1 e a terceira usa i = 3; multiplicadas por 2, produzem 2 e 6.",
+        "E": "Não atende: 1 e 3 são os valores capturados de i, mas cada função retorna o dobro deles."
+      },
+      "resolucao": "A declaração let no cabeçalho desse for produz um vínculo de i próprio para cada iteração. As funções guardadas referenciam os vínculos de 1, 2 e 3. Ao chamá-las depois do laço, a primeira calcula 1 × 2 e a terceira calcula 3 × 2. Não há agendamento assíncrono nem mutação posterior dos vínculos capturados.",
+      "fontes": [
+        {
+          "titulo": "ECMA International — ECMAScript 2023, 14ª edição",
+          "url": "https://262.ecma-international.org/14.0/#sec-createperiterationenvironment",
+          "localizador": "Seções 14.7.4.2 ForLoopEvaluation, 14.7.4.3 ForBodyEvaluation e 14.7.4.4 CreatePerIterationEnvironment: vínculos lexicais por iteração. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 22,
+      "id": "BAN-DS-05-0022",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "CSS Grid: dimensões de área entre linhas explícitas e espaçamentos",
+      "versao": "v01",
+      "enunciado": "Uma página utiliza CSS Grid Layout Level 1. O contêiner .painel tem escrita horizontal da esquerda para a direita, sem bordas ou preenchimento. Não há outras regras de estilo que alterem a grade. Seu único item é .item:\n\n.painel {\n  display: grid;\n  grid-template-columns: 100px 100px 100px;\n  grid-template-rows: 40px 60px;\n  column-gap: 10px;\n  row-gap: 5px;\n}\n.item {\n  grid-column: 2 / 4;\n  grid-row: 1 / 3;\n}\n\nA largura e a altura da área da grade delimitada para .item são, em pixels CSS, respectivamente,",
+      "alternativas": {
+        "A": "200 e 100.",
+        "B": "210 e 105.",
+        "C": "320 e 105.",
+        "D": "210 e 60.",
+        "E": "100 e 105."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: soma as trilhas, mas omite o espaçamento de 10 entre colunas e de 5 entre linhas abrangidas.",
+        "B": "Atende: a área abrange duas colunas de 100 com um intervalo de 10 e duas linhas de 40 e 60 com um intervalo de 5.",
+        "C": "Não atende: 320 é a largura das três colunas e dos dois intervalos; a área começa na linha de coluna 2.",
+        "D": "Não atende: a área vai da linha de grade 1 à 3 e abrange as duas trilhas de linhas, não somente a segunda.",
+        "E": "Não atende: entre as linhas de coluna 2 e 4 existem duas trilhas, e não apenas uma."
+      },
+      "resolucao": "As linhas de coluna 2 e 4 delimitam a segunda e a terceira colunas: 100 + 10 + 100 = 210. As linhas de grade 1 e 3 delimitam a primeira e a segunda trilhas de linhas: 40 + 5 + 60 = 105. Os números do posicionamento identificam linhas delimitadoras, não quantidades de colunas ou de linhas a ocupar.",
+      "fontes": [
+        {
+          "titulo": "W3C — CSS Grid Layout Module Level 1",
+          "url": "https://www.w3.org/TR/css-grid-1/#line-placement",
+          "localizador": "Seções 8.3 Line-based Placement e 8.4 Placement Shorthands: grid-column e grid-row; seção 10.1 Gutters: inclusão dos espaçamentos entre trilhas. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Leitura editorial em 2026-12-01. Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 23,
+      "id": "BAN-DS-05-0023",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "OpenAPI 3.0.3: presença obrigatória de propriedade que aceita valor nulo",
+      "versao": "v01",
+      "enunciado": "O corpo JSON de uma requisição é validado exclusivamente pelo seguinte Schema Object de um contrato OpenAPI 3.0.3, sem outras restrições:\n\ntype: object\nrequired: [codigo]\nproperties:\n  codigo:\n    type: string\n    nullable: true\n  apelido:\n    type: string\n\nQual corpo atende ao schema?",
+      "alternativas": {
+        "A": "{}",
+        "B": "{\"codigo\": 7}",
+        "C": "{\"codigo\": \"Q\", \"apelido\": null}",
+        "D": "{\"apelido\": \"Lia\"}",
+        "E": "{\"codigo\": null, \"apelido\": \"Lia\"}"
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: required exige que a propriedade codigo esteja presente, mesmo podendo conter valor nulo.",
+        "B": "Não atende: codigo admite string ou null; o número 7 não pertence a esses tipos.",
+        "C": "Não atende: codigo é válido, mas apelido, quando presente, deve ser string e não foi declarado nullable.",
+        "D": "Não atende: apelido é string válida, porém a propriedade obrigatória codigo foi omitida.",
+        "E": "Atende: codigo está presente com null autorizado por nullable; apelido contém uma string."
+      },
+      "resolucao": "required e nullable tratam de condições diferentes. required: [codigo] exige a presença da propriedade. type: string junto com nullable: true admite que seu valor seja string ou null. Já apelido é opcional, mas seu schema não permite null quando a propriedade aparece. O último corpo atende cumulativamente a essas condições.",
+      "fontes": [
+        {
+          "titulo": "OpenAPI Initiative — OpenAPI Specification 3.0.3",
+          "url": "https://spec.openapis.org/oas/v3.0.3#schema-object",
+          "localizador": "Seções 4.7.24.1 Properties: required segue JSON Schema; 4.7.24.2 Fixed Fields, nullable: true adiciona null ao tipo explicitamente definido. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "JSON Schema — Validation, draft-04",
+          "url": "https://json-schema.org/draft-04/json-schema-validation",
+          "localizador": "Seção 5.4.3 required: presença dos nomes de propriedades na instância de objeto; regra incorporada pelo Schema Object do OpenAPI. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: contratos de API (OpenAPI/Swagger); Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 24,
+      "id": "BAN-DS-05-0024",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "WCAG 2.2: aplicação das exceções de espaçamento e de alvo em linha no critério 2.5.8",
+      "versao": "v01",
+      "enunciado": "Uma equipe avalia exclusivamente o critério de sucesso 2.5.8 — Tamanho do alvo (mínimo), nível AA, da WCAG 2.2. Considere os casos independentes:\n\nI. Um botão de 20 × 20 pixels CSS possui espaçamento tal que o círculo de 24 pixels CSS de diâmetro centrado em seu retângulo delimitador não intersecta outro alvo nem o círculo correspondente a outro alvo pequeno.\nII. Dois botões de 20 × 20 pixels CSS estão tão próximos que os círculos de 24 pixels CSS centrados em seus retângulos se sobrepõem.\nIII. Um link de 18 × 18 pixels CSS está inserido em uma frase de texto corrido.\n\nOs tamanhos são definidos pelo autor; não há controles equivalentes na página nem apresentação essencial ou imposição legal. Além das condições descritas, não se aplica outra exceção. Atendem ao critério, nos aspectos apresentados, APENAS",
+      "alternativas": {
+        "A": "I e III.",
+        "B": "I e II.",
+        "C": "II e III.",
+        "D": "I, II e III.",
+        "E": "III."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: I satisfaz a exceção de espaçamento, e III é um alvo em linha no texto; II não dispõe de exceção aplicável.",
+        "B": "Não atende: II possui alvos menores que 24 × 24 sem o espaçamento exigido; III foi indevidamente excluído.",
+        "C": "Não atende: II falha na condição de espaçamento, enquanto I a atende.",
+        "D": "Não atende: inclui II, embora os círculos se sobreponham e não exista outra exceção aplicável.",
+        "E": "Não atende: III é admitido, mas I também satisfaz o critério pela exceção de espaçamento."
+      },
+      "resolucao": "O critério usa como referência 24 × 24 pixels CSS e prevê exceções. I atende ao espaçamento exigido para alvos menores. II não atende ao tamanho e perde a exceção de espaçamento devido à sobreposição; o enunciado exclui outras exceções. III é admitido por estar inserido em uma frase. Portanto, somente I e III atendem nos aspectos avaliados; isso não certifica a página em todos os critérios de acessibilidade.",
+      "fontes": [
+        {
+          "titulo": "W3C — Web Content Accessibility Guidelines 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/#target-size-minimum",
+          "localizador": "Critério 2.5.8 Target Size (Minimum), nível AA: tamanho de 24 × 24 pixels CSS e exceções Spacing e Inline. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "W3C WAI — Understanding SC 2.5.8 Target Size (Minimum)",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+          "localizador": "Success Criterion, Spacing e Inline; documento explicativo oficial sobre os círculos centrados nos retângulos delimitadores. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 9 ===, questão 38. Leitura editorial em 2026-12-01. Itens numerados apresentados no enunciado e comando de seleção do conjunto que atende ao critério; alternativas com combinações dos itens."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 25,
+      "id": "BAN-DS-05-0025",
+      "materia": "Desenvolvimento de aplicações web e mobile",
+      "topico": "Vue.js 3: invalidação e reutilização do resultado de computed",
+      "versao": "v01",
+      "enunciado": "Em um módulo Vue.js 3 com Composition API, ref e computed são importados do pacote vue. Executa-se, de forma síncrona:\n\nconst quantidade = ref(3);\nconst dobro = computed(() => quantidade.value * 2);\nconst a = dobro.value;\nquantidade.value = 4;\nconst b = dobro.value;\nconst c = dobro.value;\n\nO getter de dobro depende somente de quantidade.value e não produz efeitos colaterais. Não há outras alterações de estado. Os valores de a, b e c, e o comportamento da última leitura, são",
+      "alternativas": {
+        "A": "6, 6 e 6; o valor calculado é fixado quando computed é criado.",
+        "B": "6, 8 e 8; o getter é executado novamente em toda leitura, mesmo sem mudança de dependências.",
+        "C": "6, 8 e 8; a leitura de c reutiliza o resultado calculado na leitura de b.",
+        "D": "6, 6 e 8; o novo valor só fica disponível depois de uma leitura intermediária.",
+        "E": "8, 8 e 8; a alteração da referência atualiza retroativamente o valor guardado em a."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: quantidade é dependência reativa; sua alteração invalida o resultado calculado anteriormente.",
+        "B": "Não atende: os valores estão certos, mas computed reutiliza o resultado enquanto as dependências reativas não mudam.",
+        "C": "Atende: a primeira leitura resulta em 6; após a mudança, a leitura seguinte calcula 8, reutilizado na última leitura.",
+        "D": "Não atende: a leitura de b já observa a dependência alterada e obtém 8; não existe essa leitura de atraso.",
+        "E": "Não atende: a guarda o número 6 obtido antes da mudança; ele não é uma referência computada que passe a valer 8."
+      },
+      "resolucao": "A primeira leitura de dobro.value usa quantidade = 3 e produz 6. A atribuição de 4 invalida o valor em cache. A leitura de b calcula 8, e a de c reaproveita esse resultado porque a dependência permanece igual. a, b e c guardam os valores numéricos das leituras, não o próprio computed ref.",
+      "fontes": [
+        {
+          "titulo": "Vue.js — Computed Properties, documentação Vue 3",
+          "url": "https://vuejs.org/guide/essentials/computed.html",
+          "localizador": "Basic Example: computed ref e acesso por .value; Computed Caching vs. Methods: cache segundo dependências reativas e reavaliação após mudança. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 26,
+      "id": "BAN-DS-06-0017",
+      "materia": "Arquitetura de sistemas",
+      "topico": "Arquitetura hexagonal: múltiplos adaptadores concretos para uma mesma porta",
+      "versao": "v01",
+      "enunciado": "Uma aplicação de câmbio utiliza arquitetura hexagonal. Para a única interação de obtenção de cotação, o núcleo define a porta CotarMoeda, com um contrato estável independente de protocolo. Há dois adaptadores que implementam esse contrato: um acessa um provedor REST e outro fornece cotações fixas em testes.\n\nSerá acrescentado um terceiro adaptador para um provedor SOAP. Ele atenderá ao mesmo contrato, e a composição da aplicação escolherá a implementação a utilizar. Não haverá nova interação nem alteração no contrato do núcleo. Desconsiderando outras funções da aplicação, após essa inclusão, as quantidades de portas de cotação e de implementações de adaptadores descritas serão, respectivamente,",
+      "alternativas": {
+        "A": "1 e 2.",
+        "B": "1 e 3.",
+        "C": "2 e 3.",
+        "D": "3 e 1.",
+        "E": "3 e 3."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: a porta continua única, mas o adaptador SOAP se soma aos dois adaptadores existentes.",
+        "B": "Atende: os três adaptadores atendem ao mesmo contrato de cotação, representado por uma única porta.",
+        "C": "Não atende: a adição de uma tecnologia externa não exige outra porta quando a finalidade e o contrato são os mesmos.",
+        "D": "Não atende: inverte os papéis; REST, teste e SOAP são três implementações externas do contrato único.",
+        "E": "Não atende: confunde quantidade de adaptadores com quantidade de portas; uma porta pode possuir implementações alternativas."
+      },
+      "resolucao": "Uma porta representa o contrato de uma interação com determinada finalidade. Um adaptador concretiza esse contrato para uma tecnologia ou situação externa. Como CotarMoeda permanece o único contrato e já admite duas implementações, o adaptador SOAP é a terceira implementação da mesma porta. O desenho não impõe uma correspondência de uma porta para cada protocolo nem uma quantidade fixa de seis portas.",
+      "fontes": [
+        {
+          "titulo": "Alistair Cockburn — Hexagonal architecture, artigo original de 2005",
+          "url": "https://alistair.cockburn.us/hexagonal-architecture",
+          "localizador": "Nature of the Solution: protocolo da porta definido pela finalidade da conversa e vários adaptadores que atendem à mesma porta; exemplos de interface, testes e persistência. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Leitura editorial em 2026-12-01. Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 27,
+      "id": "BAN-DS-06-0018",
+      "materia": "Arquitetura de sistemas",
+      "topico": "Mensageria: consumidores concorrentes e ordem de conclusão das tarefas",
+      "versao": "v01",
+      "enunciado": "Um intermediário entrega tarefas de uma única fila FIFO a dois consumidores concorrentes. Em uma execução sem falhas ou reentregas, entrega a tarefa A ao consumidor C1 no instante 0 s e a tarefa B ao consumidor C2 no instante 1 s, nessa ordem.\n\nCada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,",
+      "alternativas": {
+        "A": "A conclui antes de B, pois FIFO estabelece a mesma ordem para a entrega e para a conclusão.",
+        "B": "B somente inicia após a conclusão de A, pois consumidores da mesma fila processam de forma serial.",
+        "C": "C1 e C2 processam cópias de A e B, pois cada consumidor recebe todas as tarefas da fila.",
+        "D": "A é cancelada quando B termina, pois a confirmação de uma tarefa encerra as demais em processamento.",
+        "E": "B conclui antes de A, embora A tenha sido entregue primeiro, pois as tarefas são processadas em paralelo."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: FIFO organiza a entrega; os tempos e o paralelismo definidos não preservam a ordem de término.",
+        "B": "Não atende: C2 inicia B em 1 s, por determinação expressa, sem aguardar C1.",
+        "C": "Não atende: consumidores concorrentes dividem as tarefas; o cenário entrega A a C1 e B a C2, sem copiar ambas para cada um.",
+        "D": "Não atende: o término de B não cancela a tarefa distinta que C1 está processando.",
+        "E": "Atende: B termina em 1 + 2 = 3 s; A termina em 0 + 8 = 8 s, apesar da ordem de entrega A, B."
+      },
+      "resolucao": "A conclusão de A ocorre em 8 s. B é entregue depois, mas conclui em 3 s. A ordem de retirada ou entrega de uma fila não estabelece, por si só, a ordem de conclusão quando consumidores trabalham em paralelo e as tarefas têm durações diferentes. A afirmação limita-se à execução descrita, que exclui falhas e reentregas.",
+      "fontes": [
+        {
+          "titulo": "RabbitMQ — Work Queues, tutorial oficial",
+          "url": "https://www.rabbitmq.com/tutorials/tutorial-two-python",
+          "localizador": "What This Tutorial Focuses On e Round-robin dispatching: tarefas compartilhadas entre múltiplos trabalhadores e paralelização. Tempos de execução são dados autorais do enunciado. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "RabbitMQ — Queues, documentação oficial",
+          "url": "https://www.rabbitmq.com/docs/queues#message-ordering",
+          "localizador": "Message Ordering: ordem FIFO de enfileiramento e entrega; distinção das condições com consumidores ativos e reentregas. O cenário fixa as entregas e exclui reentregas. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 28,
+      "id": "BAN-DS-06-0019",
+      "materia": "Arquitetura de sistemas",
+      "topico": "Circuit breaker: transições após falha, prazo de abertura e tentativa de recuperação",
+      "versao": "v01",
+      "enunciado": "Um cliente utiliza circuit breaker com a seguinte política: no estado fechado, duas falhas consecutivas abrem o circuito; no estado aberto, chamadas comuns são rejeitadas sem acessar o serviço; após 10 s nesse estado, o circuito passa a semiaberto e admite uma chamada de teste. Se essa chamada falhar, o circuito volta a aberto; se tiver sucesso, volta a fechado.\n\nPartindo do estado fechado, ocorrem duas falhas consecutivas. Não há nova chamada durante os 10 s seguintes. Encerrado esse prazo, uma chamada de teste é admitida e falha.\n\nOs estados imediatamente após a segunda falha, após o prazo de 10 s antes da chamada de teste, e após a falha dessa chamada são, respectivamente,",
+      "alternativas": {
+        "A": "fechado, aberto e semiaberto.",
+        "B": "aberto, fechado e semiaberto.",
+        "C": "semiaberto, aberto e fechado.",
+        "D": "aberto, semiaberto e aberto.",
+        "E": "aberto, semiaberto e fechado."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: o limiar de duas falhas já abre o circuito, e a tentativa de recuperação só aparece após o prazo.",
+        "B": "Não atende: o prazo permite uma tentativa em semiaberto; ele não demonstra recuperação para fechar o circuito.",
+        "C": "Não atende: semiaberto não é o estado alcançado ao atingir o limiar inicial de falhas.",
+        "D": "Atende: o limiar abre o circuito; o prazo leva ao semiaberto; a falha da chamada de teste o abre novamente.",
+        "E": "Não atende: a última transição seria para fechado se a chamada de teste tivesse sucesso; ela falhou."
+      },
+      "resolucao": "As duas falhas acionam o limiar e colocam o circuito em aberto. O prazo de abertura termina sem provar a recuperação do serviço, por isso se permite apenas a chamada de teste no estado semiaberto. A falha dessa chamada restabelece o estado aberto e o período de proteção. Os valores de limiar e prazo são a política explícita da questão, e não constantes universais do padrão.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Circuit Breaker pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+          "localizador": "Solution, Closed, Open e Half-Open: bloqueio temporário, admissão limitada de teste e retorno ao estado aberto se a tentativa falha. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 29,
+      "id": "BAN-DS-06-0020",
+      "materia": "Arquitetura de sistemas",
+      "topico": "DDD: linguagem ubíqua compartilhada entre conversas, modelo e código",
+      "versao": "v01",
+      "enunciado": "Dentro de um mesmo contexto delimitado, especialistas e desenvolvedores de uma instituição distinguem dois conceitos: reservar recursos, mantendo-os retidos provisoriamente, e liquidar uma operação, efetuando a transferência definitiva. Nas reuniões usam esses termos, mas o código e os testes chamam ambas as ações de processar, exigindo traduções frequentes para explicar qual regra foi implementada.\n\nPara aplicar a linguagem ubíqua de DDD a esse problema, a equipe deve",
+      "alternativas": {
+        "A": "construir em conjunto os significados de reserva e liquidação e expressar essa distinção de modo consistente nas conversas, no modelo, no código e nos testes.",
+        "B": "preservar processar no modelo e no código e concentrar os significados de reserva e liquidação em um glossário utilizado pelos especialistas nas reuniões.",
+        "C": "adotar termos técnicos escolhidos pelos desenvolvedores no modelo e no código, deixando aos especialistas a tradução para os conceitos empregados nas reuniões.",
+        "D": "padronizar reserva e liquidação nas telas e nos documentos, mantendo a distinção entre as regras fora do vocabulário dos testes e do modelo.",
+        "E": "selecionar reserva como nome único para as duas ações no modelo e nos testes, mantendo liquidação apenas como expressão informal utilizada pelos especialistas."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: a linguagem é compartilhada por especialistas e desenvolvedores e conecta o entendimento dos conceitos à representação no software.",
+        "B": "Não atende: mantém a tradução entre a linguagem das conversas e a do modelo e do código, justamente o problema descrito.",
+        "C": "Não atende: estabelece uma linguagem técnica separada para os desenvolvedores, em vez de uma linguagem construída e usada pela equipe.",
+        "D": "Não atende: a linguagem fica restrita à apresentação e à documentação, sem alcançar o modelo e os testes que representam as regras.",
+        "E": "Não atende: apaga do vocabulário do modelo uma distinção de domínio relevante que a equipe já identificou."
+      },
+      "resolucao": "Linguagem ubíqua é desenvolvida conjuntamente e deve representar os conceitos do domínio de forma coerente no contexto delimitado. O problema é a distância entre os termos compartilhados nas conversas e a representação genérica no software. A distinção entre reservar e liquidar precisa integrar o modelo e suas expressões em código e testes, com significados acordados. Um glossário isolado ou a imposição de termos de apenas um grupo mantém a tradução e não resolve a divergência descrita.",
+      "fontes": [
+        {
+          "titulo": "Vaughn Vernon — Getting Started with Domain-Driven Design, How To Do DDD",
+          "url": "https://www.informit.com/articles/article.aspx?p=1944876&seqNum=3",
+          "localizador": "Ubiquitous Language: linguagem desenvolvida conjuntamente por especialistas e desenvolvedores; Table 1.5 e discussão sobre expressar os conceitos de domínio no código. Artigo do autor publicado pela editora InformIT em 9/11/2012. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo."
+        }
+      ]
+    },
+    {
+      "numero": 30,
+      "id": "BAN-DS-07-0013",
+      "materia": "DevOps e DevSecOps",
+      "topico": "DevSecOps: verificação da identidade do produtor e da origem atestada do artefato",
+      "versao": "v01",
+      "enunciado": "Uma política de pipeline permite publicar somente pacotes assinados pela identidade automatizada de build aprovada e acompanhados de atestação que os vincule ao repositório e ao commit autorizados. Um pacote recebido possui assinatura criptograficamente válida, mas o signatário é uma conta diferente da aprovada. A atestação refere-se a esse pacote e ao commit esperado.\n\nConsiderando os requisitos da política, a decisão adequada é",
+      "alternativas": {
+        "A": "publicar, pois uma assinatura válida dispensa a verificação da identidade de quem assinou.",
+        "B": "publicar, pois a coincidência do commit substitui a exigência quanto ao signatário.",
+        "C": "publicar, pois o pacote assinado passa a herdar a identidade do repositório indicado.",
+        "D": "bloquear, pois a identidade do signatário também precisa satisfazer a política de confiança.",
+        "E": "bloquear, pois assinaturas e atestações são mecanismos incompatíveis no mesmo pacote."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: validade criptográfica e autorização do signatário são verificações distintas.",
+        "B": "Não atende: o commit esperado não elimina a exigência adicional de identidade aprovada.",
+        "C": "Não atende: a indicação do repositório não transforma a identidade de quem assinou.",
+        "D": "Atende: aplica a exigência de identidade que permaneceu insatisfeita no cenário.",
+        "E": "Não atende: os dois mecanismos podem ser usados em conjunto; o defeito é a identidade."
+      },
+      "resolucao": "A política exige conjuntamente a identidade aprovada e o vínculo de origem. A validade criptográfica não autoriza uma identidade diferente. O commit esperado satisfaz apenas parte das condições; a publicação deve permanecer bloqueada até o requisito de confiança ser atendido.",
+      "fontes": [
+        {
+          "titulo": "Sigstore — Verifying Signatures",
+          "url": "https://docs.sigstore.dev/cosign/verifying/verify/",
+          "localizador": "Seções Keyless verification using OpenID Connect e Verify attestation: checagem da identidade e do emissor esperados e verificação de atestações. Exemplo documental de verificação de origem no pipeline, sem exigir conhecimento do produto no enunciado. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 31,
+      "id": "BAN-DS-07-0014",
+      "materia": "DevOps e DevSecOps",
+      "topico": "Docker: reutilização de volume nomeado após remoção do container",
+      "versao": "v01",
+      "enunciado": "Um container Docker chamado app utiliza o volume nomeado registros, montado em /dados. Uma aplicação gravou um arquivo nesse diretório e concluiu a gravação. O container foi parado e removido, sem remoção do volume. Em seguida, outro container monta registros em /dados. Não houve exclusão de arquivos, limpeza de volumes ou falha de armazenamento.\n\nNessas condições, o arquivo",
+      "alternativas": {
+        "A": "será descartado, pois a remoção do container elimina também todo volume nomeado montado.",
+        "B": "poderá ser encontrado em /dados no novo container, pois o volume foi preservado e reutilizado.",
+        "C": "será incorporado à imagem do novo container, pois volumes modificam as camadas da imagem.",
+        "D": "ficará acessível somente ao container removido, pois o nome do volume não pode ser reutilizado.",
+        "E": "será recriado vazio, pois a montagem de um volume existente reinicializa seus arquivos."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: o volume foi preservado expressamente; não integra a camada gravável removida.",
+        "B": "Atende: a nova montagem dá acesso ao conteúdo mantido no volume registros.",
+        "C": "Não atende: gravar no volume não acrescenta o arquivo às camadas da imagem.",
+        "D": "Não atende: volumes nomeados podem ser montados por outros containers.",
+        "E": "Não atende: montar um volume existente não determina truncar os arquivos nele gravados."
+      },
+      "resolucao": "A remoção do container elimina sua camada gravável, mas o cenário preserva o volume nomeado. A nova montagem usa os mesmos dados persistentes; ela não reconstrói o arquivo, não modifica a imagem e não reinicializa o volume.",
+      "fontes": [
+        {
+          "titulo": "Docker Engine — Volumes",
+          "url": "https://docs.docker.com/engine/storage/volumes/",
+          "localizador": "Seções A volume's lifecycle e Named and anonymous volumes: conteúdo do volume fora do ciclo de vida de um container; persistência após remoção do container e reutilização do volume nomeado. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 32,
+      "id": "BAN-DS-07-0015",
+      "materia": "DevOps e DevSecOps",
+      "topico": "Observabilidade: propagação de trace e distinção dos spans de uma requisição",
+      "versao": "v01",
+      "enunciado": "Uma requisição passa pelos serviços A, B e C. A equipe precisa correlacionar as operações dessa requisição em um trace distribuído, distinguindo a duração de cada operação. A instrumentação adota propagação compatível com W3C Trace Context e cria um span para cada operação local.\n\nPara manter a correlação ao longo dessa cadeia, os serviços devem",
+      "alternativas": {
+        "A": "gerar um trace independente em cada serviço e usar o nome da aplicação como chave comum.",
+        "B": "reutilizar o mesmo identificador de span em todas as operações, descartando a relação entre elas.",
+        "C": "agrupar as operações somente pelo minuto do registro, dispensando o contexto recebido.",
+        "D": "gerar um trace independente por operação e relacioná-los apenas pelo usuário autenticado.",
+        "E": "propagar o identificador do trace e preservar as relações entre os spans das operações."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: o nome é compartilhado por muitas requisições e os traces ficariam separados.",
+        "B": "Não atende: operações distintas precisam manter sua identidade e relação no trace.",
+        "C": "Não atende: diferentes requisições podem ocorrer no mesmo minuto.",
+        "D": "Não atende: um usuário pode realizar várias requisições e isso não preserva a cadeia do trace.",
+        "E": "Atende: mantém a correlação da requisição e a distinção entre suas operações."
+      },
+      "resolucao": "O identificador do trace correlaciona a execução distribuída. Spans representam operações distintas e mantêm relações de causalidade pelo contexto propagado. Nomes, usuários ou horários não identificam de forma suficiente essa requisição específica.",
+      "fontes": [
+        {
+          "titulo": "W3C — Trace Context, Recommendation de 23/11/2021",
+          "url": "https://www.w3.org/TR/trace-context/",
+          "localizador": "Seções 3.2.2.3 trace-id e 3.2.2.4 parent-id: identificação do trace completo e da requisição/span conhecido pelo chamador. Aplicação conceitual à propagação, sem exigir formato hexadecimal. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 33,
+      "id": "BAN-DS-08-0009",
+      "materia": "Sistemas Operacionais",
+      "topico": "Sincronização: exclusão mútua com semáforo compartilhado",
+      "versao": "v01",
+      "enunciado": "Duas threads executam repetidamente uma atualização não atômica da variável compartilhada total. Cada atualização lê total, soma um e grava o resultado. Um semáforo S será usado exclusivamente por essas threads. As operações wait e post são atômicas; wait só permite prosseguir quando obtém uma unidade disponível. Não há falhas nem caminhos que omitam a liberação.\n\nA configuração que assegura exclusão mútua durante cada atualização é",
+      "alternativas": {
+        "A": "iniciar S em 1; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+        "B": "iniciar S em 2; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+        "C": "iniciar S em 0; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+        "D": "iniciar S em 1; executar post(S) antes de ler total e wait(S) depois de gravá-lo.",
+        "E": "iniciar S em 1; executar wait(S) após ler total e post(S) após calcular a soma."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: uma única permissão protege leitura, soma e escrita em conjunto.",
+        "B": "Não atende: duas permissões permitem que ambas as threads executem a atualização ao mesmo tempo.",
+        "C": "Não atende: ambas aguardariam uma permissão que ninguém chega a liberar.",
+        "D": "Não atende: o post anterior à entrada aumenta a disponibilidade em vez de adquirir exclusão.",
+        "E": "Não atende: a leitura e a gravação ficam fora da proteção completa, permitindo perda de atualização."
+      },
+      "resolucao": "Uma unidade inicial permite a entrada de uma thread. A aquisição antes da leitura e a liberação após a escrita abrangem toda a operação composta. Inicializar em 2 permite concorrência; iniciar em 0 bloqueia ambas. Inverter ou encurtar a região protegida não garante exclusão na atualização inteira.",
+      "fontes": [
+        {
+          "titulo": "Arpaci-Dusseau e Arpaci-Dusseau — Operating Systems: Three Easy Pieces, Semaphores",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+          "localizador": "Capítulo 31, seção 31.2 Binary Semaphores (Locks), páginas 3–4 do capítulo/PDF: inicialização em 1 e operações wait/post envolvendo a seção crítica. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 10 ===, questão 43; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 34,
+      "id": "BAN-DS-08-0010",
+      "materia": "Sistemas Operacionais",
+      "topico": "Active Directory: vínculo de GPO à OU de computadores",
+      "versao": "v01",
+      "enunciado": "Em um domínio Active Directory com Windows Server 2022, os objetos de computador das estações de uma unidade estão na OU Estacoes. Deseja-se aplicar uma configuração de computador somente a essas estações. Não há herança bloqueada, filtros WMI, restrições de segurança, loopback ou outras GPOs que interfiram.\n\nPara definir o escopo pela localização desses objetos no diretório, o administrador deve",
+      "alternativas": {
+        "A": "vincular a GPO ao grupo de segurança que contém os usuários da unidade.",
+        "B": "vincular a GPO à OU dos usuários e incluir a regra em Configuração do Usuário.",
+        "C": "vincular a GPO à OU Estacoes e incluir a regra em Configuração do Computador.",
+        "D": "vincular a GPO ao domínio e usar o nome da OU como descrição da regra.",
+        "E": "vincular a GPO à conta de um administrador e incluir a regra no perfil desse usuário."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: um grupo pode participar de filtragem de segurança, mas não é local de vínculo de GPO.",
+        "B": "Não atende: troca o objeto de computador pelo usuário e usa a categoria errada para a configuração solicitada.",
+        "C": "Atende: combina o contêiner dos computadores com a categoria de configuração correspondente.",
+        "D": "Não atende: o vínculo ao domínio tem outro escopo; a descrição não o restringe à OU.",
+        "E": "Não atende: a conta individual não é local de vínculo e não define o escopo dos computadores."
+      },
+      "resolucao": "A localização relevante é a dos objetos de computador. O vínculo à OU Estacoes delimita o escopo pretendido, e a regra pertence à parte Configuração do Computador. Grupos e contas individuais não são locais de vínculo de GPO; uma descrição não restringe um vínculo ao domínio.",
+      "fontes": [
+        {
+          "titulo": "Microsoft Learn — Group Policy overview for Windows Server",
+          "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview",
+          "localizador": "Seção What is a Group Policy: configurações de usuário e computador; vínculo de GPO a sites, domínios e unidades organizacionais. A página inclui Windows Server 2019/2022 no campo Applies to. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 35,
+      "id": "BAN-DS-09-0013",
+      "materia": "Redes de computadores",
+      "topico": "IPv6: equivalência de representação textual com compressão de zeros",
+      "versao": "v01",
+      "enunciado": "Um endereço IPv6 foi registrado como\n\n2001:0db8:0000:0000:0034:0000:0000:009a\n\nA representação abaixo que é sintaticamente válida e identifica exatamente esse mesmo endereço é",
+      "alternativas": {
+        "A": "2001:db8::34::9a",
+        "B": "2001:db8:34::9a",
+        "C": "2001:db8::34:0:9a",
+        "D": "2001:db8::34:0:0:9a",
+        "E": "2001:db8:0:0:3400::9a"
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: duas ocorrências de :: tornam a representação inválida.",
+        "B": "Não atende: coloca o grupo 34 na terceira posição, diferente da quinta posição original.",
+        "C": "Não atende: com cinco grupos explícitos, :: insere três zeros e desloca 34 para a sexta posição.",
+        "D": "Atende: a expansão dos dois grupos omitidos reproduz todos os oito grupos originais.",
+        "E": "Não atende: 3400 representa valor diferente de 0034; zeros à direita não podem ser descartados."
+      },
+      "resolucao": "Em 2001:db8::34:0:0:9a há seis grupos explícitos; :: representa os dois grupos de zeros que faltam. A expansão produz 2001:0db8:0000:0000:0034:0000:0000:009a. Zeros à esquerda podem ser omitidos, mas a posição e o valor dos grupos devem ser preservados.",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 4291, IP Version 6 Addressing Architecture",
+          "url": "https://www.rfc-editor.org/rfc/rfc4291.html",
+          "localizador": "Seção 2.2, página 4: omissão de zeros à esquerda nos grupos e ocorrência única de :: para comprimir grupos contíguos de 16 bits iguais a zero. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 36,
+      "id": "BAN-DS-09-0014",
+      "materia": "Redes de computadores",
+      "topico": "Ethernet: aprendizagem por MAC de origem e flooding de destino desconhecido",
+      "versao": "v01",
+      "enunciado": "Um switch possui somente três portas, P1, P2 e P3, todas ativas na mesma VLAN. A tabela MAC está inicialmente vazia. Primeiro chega a P1 um quadro unicast com origem A e destino B. Depois chega a P2 um quadro unicast com origem B e destino A. Não há outros quadros, expiração de entradas, limitações de aprendizagem ou filtros.\n\nAs portas de saída do primeiro e do segundo quadro são, respectivamente,",
+      "alternativas": {
+        "A": "P2; P1 e P3.",
+        "B": "P2 e P3; P1.",
+        "C": "P1, P2 e P3; P1.",
+        "D": "P2 e P3; P1 e P3.",
+        "E": "P3; P2."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: B era desconhecido no primeiro quadro, e A já era conhecido no segundo.",
+        "B": "Atende: aplica flooding inicialmente e encaminhamento seletivo após aprender A.",
+        "C": "Não atende: o primeiro quadro não deve voltar à própria porta de entrada P1.",
+        "D": "Não atende: o segundo quadro tem destino A conhecido e não exige cópia para P3.",
+        "E": "Não atende: não há fundamento para selecionar apenas P3 inicialmente ou devolver o segundo a P2."
+      },
+      "resolucao": "No primeiro quadro, o switch aprende A em P1, mas ainda não conhece B: envia às demais portas da VLAN, P2 e P3. No segundo, aprende B em P2 e já conhece A em P1: encaminha somente a P1. A aprendizagem usa o endereço de origem; a decisão de saída considera o destino.",
+      "fontes": [
+        {
+          "titulo": "Cisco — Unicast Flooding in Switched Campus Networks, documento 23563",
+          "url": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6000-series-switches/23563-143.html",
+          "localizador": "Seções Problem Definition e Cause 1: Asymmetric Routing: encaminhamento por MAC de destino na VLAN, flooding de destino desconhecido e aprendizagem de MAC de origem. Consulta complementada pelo exemplo de switch aprendendo S1 no mesmo documento. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 37,
+      "id": "BAN-DS-09-0015",
+      "materia": "Redes de computadores",
+      "topico": "OSPFv2: caminhos intra-área de igual custo após alteração de enlace",
+      "versao": "v01",
+      "enunciado": "Em uma única área OSPFv2, R1 alcança R4 somente por três caminhos: direto, de custo 12; por R2, com custos 3 e 5; por R3, com custos 6 e 3. Os custos são os da direção de R1 para R4 e já incluem todos os enlaces de cada caminho. Não há rotas externas ou de outros protocolos.\n\nO custo do enlace direto é reduzido de 12 para 8 e ocorre nova convergência. R1 está configurado para instalar até dois próximos saltos OSPF de igual custo. Os próximos saltos instalados para R4 e o custo das rotas são",
+      "alternativas": {
+        "A": "somente R4, custo 8.",
+        "B": "somente R2, custo 8.",
+        "C": "R2 e R3, custo 8.",
+        "D": "R3 e R4, custo 9.",
+        "E": "R2 e R4, custo 8."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: omite o caminho por R2, que também custa 8 e cabe no limite de dois caminhos.",
+        "B": "Não atende: omite o enlace direto, cujo novo custo é 8.",
+        "C": "Não atende: o caminho por R3 custa 9, superior ao mínimo.",
+        "D": "Não atende: mistura o caminho de custo 9 com o direto, que custa 8.",
+        "E": "Atende: conserva os dois próximos saltos cujo custo acumulado mínimo é 8."
+      },
+      "resolucao": "Antes da mudança, o caminho por R2 soma 3+5=8 e o por R3 soma 6+3=9. Após a redução, o direto também custa 8. Portanto R2 e R4 são os dois próximos saltos de menor custo. A quantidade de saltos não desfaz o empate em custo OSPF nesse cenário.",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 2328, OSPF Version 2",
+          "url": "https://www.rfc-editor.org/rfc/rfc2328.html",
+          "localizador": "Seções 2.4 Equal-cost multipath, página 26, e 16.1 Calculating the shortest-path tree, definição de Distance from root: custo acumulado e conservação de múltiplos próximos saltos de mesmo custo. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 38,
+      "id": "BAN-DS-10-0009",
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "VoIP: distinção entre sinalização SIP e mídia RTP",
+      "versao": "v02",
+      "enunciado": "Uma equipe analisa uma captura de tráfego de uma chamada de telefonia IP. Foram identificados os protocolos SIP e RTP, mensagens INVITE e BYE e um fluxo contínuo de pacotes com amostras de voz. A equipe precisa distinguir as funções dos protocolos nessa comunicação.\n\nA descrição correta dessas funções é",
+      "alternativas": {
+        "A": "SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.",
+        "B": "SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.",
+        "C": "SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.",
+        "D": "SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.",
+        "E": "SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: atribui a sinalização de sessão ao SIP e o transporte da mídia ao RTP.",
+        "B": "Não atende: inverte as funções de sinalização e transporte de mídia.",
+        "C": "Não atende: RTP transporta mídia; IP não define conteúdo obrigatório de voz.",
+        "D": "Não atende: troca a função do SIP e atribui reserva de recursos ao RTP.",
+        "E": "Não atende: SIP não é reserva de enlace e RTP não fornece as garantias enunciadas."
+      },
+      "resolucao": "SIP realiza a sinalização da sessão; INVITE e BYE são mensagens desse protocolo. RTP transporta a mídia em tempo real. RTP não fornece, isoladamente, reserva de recursos, garantia de entrega ou atraso constante; tais garantias não decorrem da adoção desses dois protocolos.",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 3261, SIP: Session Initiation Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc3261.html",
+          "localizador": "Abstract e seção 2 Overview of SIP Functionality: sinalização para criar, modificar e encerrar sessões, incluindo telefonia IP. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "IETF — RFC 3550, RTP: A Transport Protocol for Real-Time Applications",
+          "url": "https://www.rfc-editor.org/rfc/rfc3550.html",
+          "localizador": "Abstract e seção 1 Introduction: funções de transporte de áudio/vídeo em tempo real e ausência de garantia de qualidade de serviço pelo RTP isoladamente. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 39,
+      "id": "BAN-DS-10-0010",
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "Web Proxy: identificação do papel reverso diante dos servidores de aplicação",
+      "versao": "v01",
+      "enunciado": "Um banco disponibiliza o endereço público portal.exemplo. As requisições recebidas nesse endereço chegam a um servidor HTTP, que as encaminha aos servidores internos de aplicação e devolve as respostas aos clientes. Os clientes utilizam a URL do portal e não configuram esse servidor como intermediário de sua navegação em outros sites.\n\nO papel exercido pelo servidor HTTP nesse fluxo é o de",
+      "alternativas": {
+        "A": "proxy direto dos clientes, selecionando qualquer destino externo da navegação.",
+        "B": "servidor DNS recursivo, resolvendo nomes antes de cada resposta HTTP.",
+        "C": "proxy reverso dos serviços internos, recebendo o tráfego destinado ao portal.",
+        "D": "cliente DHCP dos navegadores, distribuindo endereços aos usuários externos.",
+        "E": "agente SNMP das aplicações, convertendo requisições HTTP em consultas à MIB."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: o cenário publica um serviço e não descreve navegação dos clientes por proxy direto.",
+        "B": "Não atende: resolver nomes não é a atividade HTTP de intermediação dos backends descrita.",
+        "C": "Atende: identifica a representação dos serviços internos diante dos clientes externos.",
+        "D": "Não atende: o fluxo não distribui parâmetros de rede nem executa DHCP.",
+        "E": "Não atende: as requisições são encaminhadas às aplicações, sem conversão para SNMP."
+      },
+      "resolucao": "O intermediário representa o serviço publicado: recebe tráfego destinado ao portal, consulta backends e responde ao cliente. Esse é o fluxo de proxy reverso. No proxy direto, o intermediário atua para clientes que o usam para alcançar outros destinos.",
+      "fontes": [
+        {
+          "titulo": "Apache HTTP Server 2.4 — Reverse Proxy Guide",
+          "url": "https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html",
+          "localizador": "Introdução e seção Simple reverse proxying: recepção de requisições dos clientes, encaminhamento a backends e devolução da resposta pelo proxy reverso. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 40,
+      "id": "BAN-DS-11-0017",
+      "materia": "Segurança da Informação",
+      "topico": "RBAC: remoção central de permissão e autorizações futuras",
+      "versao": "v01",
+      "enunciado": "Em um sistema RBAC sem hierarquia de papéis, Ana possui somente o papel Analista, e Bruno possui somente o papel Supervisor. O papel Analista contém consultar e exportar; Supervisor contém consultar e aprovar. Não existem permissões diretas, outros papéis ou regras de exceção. Cada nova autorização consulta a configuração vigente, sem cache.\n\nO administrador remove exportar do papel Analista, preservando as demais associações. A consequência para as novas autorizações é",
+      "alternativas": {
+        "A": "Ana mantém exportar por continuar associada ao papel, e Bruno perde aprovar.",
+        "B": "Ana perde consultar e exportar, enquanto Bruno conserva somente aprovar.",
+        "C": "Ana passa a obter exportar de Supervisor, mesmo sem associação a esse papel.",
+        "D": "Ana conserva consultar e perde exportar, enquanto Bruno conserva suas duas permissões.",
+        "E": "Ana perde apenas o nome do papel, mas as duas permissões ficam atribuídas diretamente a ela."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: a associação ao papel não preserva uma permissão removida, e Supervisor não foi alterado.",
+        "B": "Não atende: consultar permanece em Analista e em Supervisor.",
+        "C": "Não atende: Ana não possui Supervisor, e esse papel nem contém exportar.",
+        "D": "Atende: aplica a alteração ao papel afetado e preserva as associações restantes.",
+        "E": "Não atende: remover uma permissão do papel não converte permissões em atribuições diretas."
+      },
+      "resolucao": "Permissões são obtidas pelos papéis atribuídos. A remoção altera o conjunto de Analista para {consultar}; Supervisor não é modificado. Nas novas verificações, sem cache, Ana não obtém exportar e Bruno continua obtendo consultar e aprovar.",
+      "fontes": [
+        {
+          "titulo": "NIST CSRC — Role Based Access Control, FAQs",
+          "url": "https://csrc.nist.gov/projects/role-based-access-control/faqs",
+          "localizador": "General, What Is Role Based Access Control? e Core RBAC: relações usuário-papel e permissão-papel e ativação de papel. Cálculo dos conjuntos e efeito da remoção são derivados analiticamente das condições explícitas da questão. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 41,
+      "id": "BAN-DS-11-0018",
+      "materia": "Segurança da Informação",
+      "topico": "Assinatura digital: verificação sobre a sequência de bytes assinada",
+      "versao": "v01",
+      "enunciado": "Um arquivo de texto F possui assinatura digital destacada S, calculada sobre seus bytes, sem etapa de normalização. Uma rotina altera quebras de linha de LF para CRLF e produz F2, mantendo a mesma aparência textual. Pelo menos um byte é alterado. A chave pública do signatário foi obtida de modo autenticado; não há comprometimento de chave ou falha criptográfica.\n\nAo verificar F2 com a assinatura original S, espera-se que a verificação",
+      "alternativas": {
+        "A": "falhe, pois a assinatura original se refere à sequência de bytes de F, que foi modificada.",
+        "B": "tenha sucesso, pois a aparência textual equivalente preserva toda assinatura digital.",
+        "C": "tenha sucesso, pois a chave pública transforma automaticamente CRLF novamente em LF.",
+        "D": "falhe, pois a utilização de uma assinatura destacada impede a verificação de arquivos de texto.",
+        "E": "tenha sucesso, pois alterações de quebra de linha são excluídas pelo algoritmo sem configuração."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: reconhece que a alteração da entrada rompe a verificação da assinatura original.",
+        "B": "Não atende: equivalência visual não implica igualdade dos bytes assinados.",
+        "C": "Não atende: a chave pública participa da verificação criptográfica, não dessa conversão textual.",
+        "D": "Não atende: o armazenamento destacado não impede assinar e verificar texto.",
+        "E": "Não atende: o enunciado exclui normalização; não há dispensa automática desses bytes."
+      },
+      "resolucao": "A entrada autenticada são os bytes de F, não sua apresentação visual. O cenário exclui normalização e declara alteração de bytes; S não deve validar F2. Uma assinatura destacada é válida como forma de armazenamento, mas precisa ser verificada contra o conteúdo correspondente.",
+      "fontes": [
+        {
+          "titulo": "NIST — FIPS 186-5, Digital Signature Standard (DSS)",
+          "url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+          "localizador": "Abstract: detecção de alterações não autorizadas e autenticação da identidade do signatário. Uso conceitual de assinatura; não cobra algoritmo específico ou requisito normativo fora do edital. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 42,
+      "id": "BAN-DS-11-0019",
+      "materia": "Segurança da Informação",
+      "topico": "Defesa em profundidade: resposta ao fracasso de uma barreira preventiva",
+      "versao": "v01",
+      "enunciado": "Uma instituição utiliza segmentação de rede, autenticação multifator e detecção de atividades suspeitas com resposta operacional. Uma credencial válida foi usada indevidamente e uma barreira preventiva não conteve a tentativa. A equipe precisa preservar a estratégia de defesa em profundidade.\n\nA decisão coerente com essa estratégia é",
+      "alternativas": {
+        "A": "retirar a monitoração, pois ela só tem utilidade quando os controles preventivos funcionam.",
+        "B": "concentrar os controles na autenticação, pois a validade da credencial torna dispensável a segmentação.",
+        "C": "substituir as camadas por um único controle, tratando sua aprovação como garantia de proteção integral.",
+        "D": "dispensar a resposta operacional, pois a repetição de controles preventivos substitui a investigação.",
+        "E": "acionar os controles de detecção e resposta e revisar a barreira falha, mantendo camadas complementares."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: a monitoração é especialmente útil para identificar atividades que superaram a prevenção.",
+        "B": "Não atende: concentra a proteção e descarta uma camada que pode limitar o alcance da atividade.",
+        "C": "Não atende: uma barreira única não preserva a proteção por camadas complementares.",
+        "D": "Não atende: repetir prevenção não executa as atividades de investigação e resposta.",
+        "E": "Atende: mantém a complementaridade e usa o incidente para melhorar o controle que falhou."
+      },
+      "resolucao": "Defesa em profundidade combina barreiras para que a falha de uma delas não esgote a proteção. Detecção e resposta continuam relevantes após uma prevenção falhar; a análise também deve orientar a correção da barreira. A simples presença de uma credencial válida não elimina os demais controles.",
+      "fontes": [
+        {
+          "titulo": "NIST CSRC Glossary — defense-in-depth",
+          "url": "https://csrc.nist.gov/glossary/term/defense_in_depth",
+          "localizador": "Definitions, especialmente entradas de NIST SP 800-53 Rev. 5 e NISTIR 8183: barreiras em várias camadas e tecnologias heterogêneas para tratar ataques que ultrapassem um controle. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 43,
+      "id": "BAN-DS-11-0020",
+      "materia": "Segurança da Informação",
+      "topico": "OpenID Connect: validação do nonce vinculado à requisição de autenticação",
+      "versao": "v01",
+      "enunciado": "Um cliente OpenID Connect 1.0 iniciou uma autenticação com nonce N1, guardado na sessão correspondente. Recebeu um ID Token com assinatura, emissor, audiência e prazo válidos, mas com a claim nonce igual a N2, diferente de N1. O servidor de autorização recebeu N1 na requisição; não há outra autenticação pendente nessa sessão.\n\nQuanto à vinculação dessa resposta à autenticação iniciada, o cliente deve",
+      "alternativas": {
+        "A": "aceitar o token, pois a assinatura válida substitui a comparação do nonce.",
+        "B": "rejeitar o token, pois o nonce recebido não corresponde ao enviado nessa autenticação.",
+        "C": "substituir N1 por N2 na sessão e aceitar o token após essa atualização.",
+        "D": "aceitar o token, pois nonce identifica o servidor emissor e pode variar em cada resposta.",
+        "E": "ignorar a claim nonce e usar a audiência como identificador exclusivo dessa tentativa."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: verificar a assinatura não demonstra correspondência com o nonce da sessão.",
+        "B": "Atende: rejeita a resposta cujo vínculo com a tentativa iniciada não foi confirmado.",
+        "C": "Não atende: ajustar o valor esperado ao recebido elimina a finalidade da comparação.",
+        "D": "Não atende: a identidade do emissor é tratada por iss, não por um nonce livremente substituível.",
+        "E": "Não atende: a audiência identifica o destinatário do token e pode se repetir em muitas tentativas."
+      },
+      "resolucao": "Quando nonce foi enviado na requisição, o valor no ID Token deve coincidir com ele. Essa comparação vincula a resposta à tentativa de autenticação e ajuda a mitigar replay. As outras validações aprovadas não dispensam a verificação que falhou; mudar o valor esperado a partir da resposta a inutilizaria.",
+      "fontes": [
+        {
+          "titulo": "OpenID Foundation — OpenID Connect Core 1.0, errata set 2",
+          "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+          "localizador": "Seção 2 ID Token, claim nonce, e seção 3.1.3.7 ID Token Validation, item 11: nonce recebido precisa coincidir com o enviado na requisição de autenticação; mitiga replay. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 44,
+      "id": "BAN-DS-12-0009",
+      "materia": "Computação em nuvem",
+      "topico": "Nuvem: classificação de alterações verticais e horizontais de capacidade",
+      "versao": "v01",
+      "enunciado": "Em uma aplicação em nuvem, a ação I substitui cada máquina de 2 vCPUs e 4 GiB por uma de 4 vCPUs e 8 GiB, preservando a quantidade de máquinas. A ação II mantém o tamanho de cada máquina e aumenta a quantidade de duas para quatro instâncias. A aplicação admite ambas as configurações; não se pede avaliar custo ou disponibilidade.\n\nAs ações I e II correspondem, respectivamente, a escalabilidade",
+      "alternativas": {
+        "A": "horizontal e vertical.",
+        "B": "horizontal e horizontal.",
+        "C": "vertical e vertical.",
+        "D": "vertical e horizontal.",
+        "E": "híbrida e vertical."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inverte as duas formas de ampliação descritas.",
+        "B": "Não atende: I não altera a quantidade de instâncias.",
+        "C": "Não atende: II não altera o tamanho individual dos recursos.",
+        "D": "Atende: distingue capacidade por instância de quantidade de instâncias.",
+        "E": "Não atende: I descreve apenas aumento vertical; II descreve aumento horizontal."
+      },
+      "resolucao": "I amplia a capacidade de cada recurso, caracterizando escalabilidade vertical. II amplia a quantidade de instâncias de mesmo tamanho, caracterizando escalabilidade horizontal. A classificação decorre do recurso alterado, não da duplicação numérica dos totais.",
+      "fontes": [
+        {
+          "titulo": "Microsoft Learn — Azure Architecture Center, Autoscaling",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling",
+          "localizador": "Introdução: escalabilidade vertical altera a capacidade do recurso; horizontal altera a quantidade de instâncias. O exemplo usa recursos e condições próprios e não exige produto Azure. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 45,
+      "id": "BAN-DS-12-0010",
+      "materia": "Computação em nuvem",
+      "topico": "Banco gerenciado em nuvem: responsabilidade pelo acesso aos dados",
+      "versao": "v01",
+      "enunciado": "Uma instituição contrata um banco de dados gerenciado. Pelo contrato, o provedor opera a infraestrutura física, o sistema operacional e a manutenção do mecanismo de banco. A instituição define os usuários de sua aplicação e as permissões de consulta e alteração dos dados. Uma equipe propõe conceder acesso amplo a todos os usuários, alegando que o serviço gerenciado transfere ao provedor a responsabilidade pelas permissões da aplicação.\n\nÀ luz da divisão contratual descrita, a instituição deve",
+      "alternativas": {
+        "A": "aceitar a proposta, pois o gerenciamento do mecanismo torna públicas as tabelas da aplicação.",
+        "B": "aceitar a proposta, pois a operação da infraestrutura substitui a política de acesso aos dados.",
+        "C": "definir e revisar as permissões dos usuários, preservando a responsabilidade que lhe foi atribuída.",
+        "D": "transferir a política de negócio ao sistema operacional, pois usuários deixam de existir no banco gerenciado.",
+        "E": "impedir o provedor de manter o mecanismo, pois o gerenciamento de usuários exige operar a infraestrutura física."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: serviço gerenciado não equivale a publicação irrestrita das tabelas.",
+        "B": "Não atende: operar infraestrutura não estabelece quais usuários podem acessar os dados.",
+        "C": "Atende: mantém com a instituição a decisão de acesso explicitamente atribuída a ela.",
+        "D": "Não atende: usuários e autorizações continuam necessários; o sistema operacional não decide a política de negócio.",
+        "E": "Não atende: as duas responsabilidades podem ser separadas conforme o contrato do cenário."
+      },
+      "resolucao": "O contrato separa a operação da plataforma e a definição dos acessos da aplicação. O gerenciamento pelo provedor não elimina as decisões que permanecem sob controle da instituição. Ela deve administrar as permissões conforme sua política e revisar concessões excessivas.",
+      "fontes": [
+        {
+          "titulo": "AWS — Security in Amazon RDS",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html",
+          "localizador": "Seções Security of the cloud e Security in the cloud; gestão de acesso aos recursos RDS e ao banco pelo cliente. Base conceitual da responsabilidade compartilhada, delimitada pelo contrato descrito no enunciado. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 46,
+      "id": "BAN-DS-13-0005",
+      "materia": "Git, Kubernetes, Rancher, deploy e CI/CD",
+      "topico": "Git: efeito de fetch sobre referência remota e branch local",
+      "versao": "v01",
+      "enunciado": "Em um repositório Git, main está selecionada e aponta para o commit C1. O remoto origin possui main apontando para C2, descendente de C1. A referência local origin/main ainda aponta para C1. O refspec de busca é +refs/heads/*:refs/remotes/origin/* e não há hooks ou configurações adicionais que alterem esse comportamento.\n\nApós executar com sucesso apenas git fetch origin, os destinos de main e origin/main são, respectivamente,",
+      "alternativas": {
+        "A": "C1 e C2.",
+        "B": "C2 e C2.",
+        "C": "C2 e C1.",
+        "D": "C1 e C1.",
+        "E": "um novo commit de merge e C2."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: atualiza a referência de acompanhamento sem integrar a mudança à branch local.",
+        "B": "Não atende: pressupõe avanço de main que fetch, isoladamente, não realiza.",
+        "C": "Não atende: inverte a referência atualizada e a que permanece inalterada.",
+        "D": "Não atende: ignora a atualização prevista pelo refspec e pela execução bem-sucedida.",
+        "E": "Não atende: buscar objetos e referências não cria um commit de merge."
+      },
+      "resolucao": "O fetch obtém os objetos e atualiza as referências de acompanhamento de acordo com o refspec. Assim, origin/main passa a C2. Ele não executa merge ou rebase na main selecionada, que permanece em C1; tampouco cria um commit de integração.",
+      "fontes": [
+        {
+          "titulo": "Git — git-fetch Documentation",
+          "url": "https://git-scm.com/docs/git-fetch",
+          "localizador": "Seções DESCRIPTION, CONFIGURED REMOTE-TRACKING BRANCHES e descrição de refspec: transferência de objetos e atualização das referências de acompanhamento segundo o refspec configurado, sem merge na branch de trabalho. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 10 ===, questão 43; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Git, Kubernetes, Rancher, deploy e CI/CD. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 47,
+      "id": "BAN-DS-14-0005",
+      "materia": "Levantamento de requisitos, testes, integração e documentação técnica",
+      "topico": "Testes: instruções executadas e resultados das decisões cobertos",
+      "versao": "v01",
+      "enunciado": "Considere o pseudocódigo, executado de início a fim sem exceções:\n\n1  total <- 0\n2  se x > 0 então\n3      total <- total + 1\n4  fim-se\n5  se y > 0 então\n6      total <- total + 2\n7  fim-se\n8  retornar total\n\nPara esta medição, as instruções executáveis são somente as linhas 1, 3, 6 e 8. A cobertura de decisões é a fração dos quatro resultados possíveis dos dois se (verdadeiro e falso de cada um) exercitados pelo conjunto de testes. Executa-se somente o teste x=1, y=1.\n\nAs coberturas de instruções e de decisões são, respectivamente,",
+      "alternativas": {
+        "A": "50% e 50%.",
+        "B": "50% e 100%.",
+        "C": "75% e 50%.",
+        "D": "100% e 100%.",
+        "E": "100% e 50%."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: todas as quatro instruções indicadas são executadas, não apenas metade.",
+        "B": "Não atende: inverte a situação das instruções e dos resultados das decisões.",
+        "C": "Não atende: não há uma das quatro instruções definida como não executada.",
+        "D": "Não atende: os resultados falsos de ambos os se não foram exercitados.",
+        "E": "Atende: conta quatro instruções e dois dos quatro resultados das decisões."
+      },
+      "resolucao": "O teste executa as linhas 1, 3, 6 e 8: 4/4=100% das instruções definidas. Ele exercita o resultado verdadeiro de cada decisão, mas nenhum resultado falso: 2/4=50%. Isso ilustra que executar todas as instruções não implica exercitar os dois resultados de todas as decisões.",
+      "fontes": [
+        {
+          "titulo": "ISTQB — CTFL Syllabus v4.0.1",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+          "localizador": "Seções 4.3.1 Statement Testing and Statement Coverage, página 42 impressa, e 4.3.2 Branch Testing and Branch Coverage, página 43 impressa (páginas 42–43 do PDF): cobertura das instruções e dos ramos. O enunciado define os denominadores explicitamente e usa cobertura dos resultados das decisões. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 10 ===, questão 43; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Levantamento de requisitos, testes, integração e documentação técnica. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 48,
+      "id": "BAN-DS-15-0005",
+      "materia": "Governança de dados, autenticação e controle de acesso",
+      "topico": "Governança de dados: decisão do owner e execução operacional pelo steward",
+      "versao": "v01",
+      "enunciado": "Uma política de governança atribui ao data owner a aprovação das definições de negócio de um domínio de dados e ao data steward a manutenção do glossário e a triagem de problemas de qualidade segundo essas definições. A área de cadastro propõe mudar o significado de cliente ativo. A proposta afeta relatórios de outras áreas e ainda não foi aprovada.\n\nConforme essa distribuição de responsabilidades, o encaminhamento adequado é",
+      "alternativas": {
+        "A": "o steward publicar a nova definição como definitiva e solicitar aprovação apenas se houver reclamação.",
+        "B": "o steward reunir os impactos e submeter a mudança ao owner, atualizando o glossário após a aprovação.",
+        "C": "o owner transferir sua aprovação aos usuários que primeiro consultarem os relatórios afetados.",
+        "D": "o steward alterar somente os relatórios, mantendo a definição antiga no glossário para evitar revisão.",
+        "E": "o owner deixar a definição a cargo de cada área, dispensando a coordenação do domínio compartilhado."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: antecipa uma decisão cuja aprovação pertence ao owner.",
+        "B": "Atende: organiza a análise operacional, respeita a alçada decisória e mantém o glossário coerente.",
+        "C": "Não atende: os primeiros usuários dos relatórios não receberam a responsabilidade de aprovação.",
+        "D": "Não atende: preserva divergência deliberada entre a definição documentada e os relatórios.",
+        "E": "Não atende: elimina a coordenação de um domínio cujo significado afeta várias áreas."
+      },
+      "resolucao": "A mudança é uma decisão de significado de negócio reservada ao owner. O steward prepara o encaminhamento e mantém a documentação conforme a decisão aprovada. Publicar antes da aprovação, manter documentação divergente ou fragmentar uma definição compartilhada contraria as atribuições dadas.",
+      "fontes": [
+        {
+          "titulo": "UK Government Digital Service — Data ownership model",
+          "url": "https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model",
+          "localizador": "Seção 6, subtítulos Data owners e Data stewards: responsabilidades decisórias do owner e atividades operacionais de governança do steward. Referência conceitual; a política local é dada na questão e não se importa legislação estrangeira. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ]
+    },
+    {
+      "numero": 49,
+      "id": "BAN-DS-16-0009",
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: finalidade expressa por so that em texto autoral sobre implantação",
+      "versao": "v01",
+      "enunciado": "Considere o texto técnico autoral em inglês:\n\nBefore deploying the new release, the team stores the previous package in a separate repository so that the on-call engineer can restore it if the new version fails. The package is kept for seven days. The procedure does not replace the tests that must run before deployment.\n\nNo texto, a finalidade de armazenar o pacote anterior é",
+      "alternativas": {
+        "A": "permitir que o engenheiro de plantão restaure a versão anterior em caso de falha da nova.",
+        "B": "permitir que a equipe deixe de executar os testes anteriores à implantação.",
+        "C": "impedir que a nova versão seja implantada enquanto o pacote estiver armazenado.",
+        "D": "manter a nova versão em teste durante sete dias antes de disponibilizá-la.",
+        "E": "transferir ao repositório a responsabilidade de corrigir as falhas da nova versão."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: preserva o objetivo expresso em so that e a condição if the new version fails.",
+        "B": "Não atende: contradiz does not replace the tests.",
+        "C": "Não atende: o armazenamento ocorre antes da implantação e não é apresentado como impedimento.",
+        "D": "Não atende: os sete dias se referem à guarda do pacote, não a um período de teste da nova versão.",
+        "E": "Não atende: restore significa restaurar; o texto não atribui ao repositório a correção de código."
+      },
+      "resolucao": "A oração introduzida por so that apresenta a finalidade de guardar o pacote: dar ao engenheiro de plantão a possibilidade de restaurá-lo se a nova versão falhar. O prazo de sete dias se refere à guarda. A última frase afirma que os testes anteriores à implantação continuam necessários.",
+      "fontes": [
+        {
+          "titulo": "BBC Learning English — Grammar Challenge: To, for, so that, 2007",
+          "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_37_to_for_sothat.pdf",
+          "localizador": "Catherine’s Grammar Explanation, páginas 1–2: so that seguido de sujeito e verbo para expressar finalidade. Texto técnico inteiramente autoral. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 7ª Região — 2009 — referência editorial",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg. Questão Q128173, identificador do acervo; numeração original não obtida; página paginação original não obtida. Texto em inglês e comando em português que pede uma informação apoiada na passagem, com cinco interpretações alternativas; aqui se avalia a finalidade expressa por so that. Consulta efetiva em 2026-12-01."
+        }
+      ]
+    },
+    {
+      "numero": 50,
+      "id": "BAN-DS-16-0010",
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: recomendação e obrigação expressas por verbos modais em texto autoral",
+      "versao": "v01",
+      "enunciado": "Considere o texto técnico autoral em inglês:\n\nOperators must record the release identifier before starting the deployment. They should also add a short note about the expected duration; this note is recommended, but the deployment may proceed without it. If they wish, operators may attach a diagram to the record. The release identifier, however, cannot be omitted.\n\nSegundo as orientações do texto,",
+      "alternativas": {
+        "A": "registrar o identificador é facultativo, e a nota de duração constitui exigência para iniciar a implantação.",
+        "B": "anexar um diagrama é obrigatório, e o identificador pode ser incluído depois da implantação.",
+        "C": "a nota de duração e o diagrama são exigidos, enquanto o identificador é apenas recomendado.",
+        "D": "o identificador é exigido antes da implantação, a nota é recomendada e o diagrama é facultativo.",
+        "E": "o identificador e o diagrama são facultativos, e a nota pode substituir o registro da versão."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inverte a obrigatoriedade do identificador e a recomendação da nota.",
+        "B": "Não atende: may não exige o diagrama e before não permite adiar o identificador.",
+        "C": "Não atende: transforma recomendações/permissões em exigências e enfraquece must.",
+        "D": "Atende: preserva o momento obrigatório, a recomendação e a faculdade indicados.",
+        "E": "Não atende: o texto proíbe omitir o identificador e não autoriza substituí-lo pela nota."
+      },
+      "resolucao": "Must record e cannot be omitted tornam o identificador obrigatório, antes da implantação. Should expressa a recomendação sobre a nota, esclarecida pela possibilidade de prosseguir sem ela. May attach e if they wish permitem o diagrama sem obrigá-lo. A alternativa D conserva essas três relações.",
+      "fontes": [
+        {
+          "titulo": "British Council — Suggestions and obligations",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations",
+          "localizador": "Suggestions e Obligations; should para conselho e must para obrigação. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "British Council — Modals: permission and obligation",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+          "localizador": "Permission — can e may; Obligation — must. As permissões e recomendações também são explicitadas no texto autoral. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 7ª Região — 2009 — referência editorial",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg. Questão Q128174, identificador do acervo; numeração original não obtida; página paginação original não obtida. Comando Segundo o texto e cinco paráfrases em português para verificar informações da passagem inglesa; aqui se comparam obrigação, recomendação e permissão em contexto técnico. Consulta efetiva em 2026-12-01."
+        }
+      ]
+    }
+  ]
+}

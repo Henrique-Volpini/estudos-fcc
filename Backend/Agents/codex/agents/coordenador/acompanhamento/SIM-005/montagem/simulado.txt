@@ -1,0 +1,738 @@
+Banestes - Desenvolvimento de Sistemas - Simulado 05
+Conhecimentos específicos — 50 questões
+Instruções: selecione uma única alternativa, de A a E, em cada questão. O gabarito comentado está em arquivo separado.
+
+QUESTÃO 01
+Durante uma Sprint, o Product Owner e os Developers detalham e dividem itens do Product Backlog que poderão ser selecionados no planejamento seguinte. Um integrante propõe interromper essa atividade, alegando que o Scrum Guide 2020 exige realizá-la como evento formal entre duas Sprints.
+
+De acordo com o Guia, a equipe deve considerar que
+
+A) o refinamento é um evento que sucede a Sprint Review e antecede a Sprint Retrospective.
+B) o refinamento transfere ao Scrum Master a responsabilidade por selecionar os itens da próxima Sprint.
+C) o detalhamento durante a Sprint exige cancelar a Sprint atual para preservar a ordenação do backlog.
+D) o refinamento é uma atividade contínua, e os Developers selecionam itens em discussão com o Product Owner no Sprint Planning.
+E) o detalhamento substitui o Sprint Planning quando os itens já têm tamanho suficiente para uma Sprint.
+
+QUESTÃO 02
+Um analista modela casos de uso segundo a UML 2.5. Em Solicitar limite, o comportamento Validar identidade será obrigatoriamente reutilizado. O caso Solicitar limite é completo sem Notificar representante, cujo comportamento será inserido somente quando existir representante cadastrado, em um ponto de extensão definido no caso base.
+
+Indicando cada relação por origem → destino, a modelagem adequada utiliza
+
+A) include: Validar identidade → Solicitar limite; extend: Solicitar limite → Notificar representante.
+B) include: Solicitar limite → Validar identidade; extend: Notificar representante → Solicitar limite.
+C) extend: Solicitar limite → Validar identidade; include: Notificar representante → Solicitar limite.
+D) include: Solicitar limite → Validar identidade; extend: Solicitar limite → Notificar representante.
+E) extend: Validar identidade → Solicitar limite; include: Solicitar limite → Notificar representante.
+
+QUESTÃO 03
+O requisito de uma API estabelece: sob a carga de 300 usuários simultâneos e no ambiente de homologação definido no plano, pelo menos 95% das consultas devem terminar em até 2 segundos, medidos do envio ao recebimento da resposta pelo cliente de teste.
+
+Em um ensaio nessas condições, foram concluídas 1.000 consultas: 940 em até 2 segundos, 45 em mais de 2 até 3 segundos e 15 em mais de 3 segundos. Não houve erro ou consulta sem resposta. Com base nesses dados, a avaliação correta é que o requisito
+
+A) foi atendido, pois todas as consultas foram concluídas sem erro de execução.
+B) foi atendido, pois 98,5% das consultas terminaram em até 3 segundos.
+C) não pode ser avaliado, pois requisitos de desempenho não admitem critérios numéricos.
+D) foi atendido, pois somente 1,5% das consultas levaram mais de 3 segundos.
+E) não foi atendido, pois 94% das consultas terminaram no prazo de 2 segundos.
+
+QUESTÃO 04
+Uma equipe adota Extreme Programming (XP). Dois desenvolvedores trabalham na mesma tarefa e estação, alternando quem escreve o código e quem examina sua direção e implicações. Além disso, qualquer integrante pode corrigir um arquivo necessário à tarefa, observando os testes e as convenções da equipe, mesmo que outro integrante o tenha criado.
+
+As práticas descritas são, respectivamente,
+
+A) programação em pares e integração contínua.
+B) revisão posterior de código e propriedade individual.
+C) programação em pares e propriedade coletiva do código.
+D) planejamento de iteração e propriedade coletiva do código.
+E) revisão posterior de código e integração contínua.
+
+QUESTÃO 05
+Uma instituição empregava um desenho de governança de informação e tecnologia baseado no COBIT 2019. Após passar a ofertar um serviço digital sujeito a exigências adicionais de conformidade, alterou sua estratégia e o papel da TI no negócio. Um gestor propõe manter as mesmas prioridades e os mesmos níveis-alvo de capacidade porque o modelo de referência continua sendo o COBIT 2019.
+
+Em relação aos fatores de desenho, a orientação adequada é
+
+A) reexaminar o desenho diante do contexto alterado, ajustando prioridades e níveis-alvo conforme os fatores aplicáveis.
+B) manter as prioridades anteriores e alterar somente os nomes dos objetivos para refletir o novo serviço.
+C) substituir a análise dos fatores pela adoção de um mesmo nível-alvo para todos os objetivos do modelo.
+D) transferir a definição das prioridades ao fornecedor, pois requisitos de conformidade ficam fora do desenho.
+E) preservar o desenho inicial até que seja publicada outra edição do COBIT, independentemente da estratégia.
+
+QUESTÃO 06
+A área de negócios de uma instituição é cliente interna de um serviço mantido pela própria área de TI. Um documento registra, entre negócios e TI, as metas do serviço e as responsabilidades das duas partes. Outro documento registra, entre as equipes de aplicações e infraestrutura que compõem a TI provedora, os compromissos operacionais necessários para apoiar a entrega. Não há fornecedor externo nessa relação.
+
+Na gestão de níveis de serviço, esses documentos caracterizam, respectivamente,
+
+A) um OLA e um SLA, pois a área de negócios pertence à mesma instituição.
+B) dois OLAs, pois um SLA requer cliente situado fora da instituição.
+C) um SLA e um contrato de apoio, pois toda equipe de infraestrutura atua como fornecedor externo.
+D) um SLA e um OLA, considerando o papel de cliente da área de negócios e os compromissos internos da TI provedora.
+E) dois SLAs, pois qualquer compromisso entre equipes constitui acordo direto com o cliente.
+
+QUESTÃO 07
+Em uma iniciativa de melhoria contínua, a equipe definiu a meta de reduzir a taxa de reabertura de chamados de 12% para, no máximo, 8%, usando a mesma fórmula e a mesma janela mensal de medição. Depois de testar um novo roteiro de atendimento em um piloto, apurou taxa de 6% e compara esse resultado com a meta, antes de decidir pela adoção mais ampla.
+
+No ciclo PDCA, essa comparação corresponde à etapa
+
+A) Plan, pois medir o piloto define pela primeira vez a oportunidade de mudança.
+B) Do, pois a comparação equivale à execução do roteiro no atendimento.
+C) Act, pois confrontar um indicador com a meta já significa padronizar o roteiro.
+D) Plan, pois qualquer análise de resultado exige reiniciar o planejamento.
+E) Check, pois examina o resultado do teste diante do objetivo previamente definido.
+
+QUESTÃO 08
+Em Python 3.14, um analista executa o programa abaixo:
+
+valores = [2, 5, 8]
+fator = 3
+gerador = (n * fator for n in valores)
+primeiro = next(gerador)
+fator = 4
+restante = list(gerador)
+print(primeiro, restante, list(gerador))
+
+A saída produzida é
+
+A) 6 [15, 24] []
+B) 6 [20, 32] []
+C) 8 [20, 32] []
+D) 6 [20, 32] [8, 20, 32]
+E) 6 [8, 20, 32] []
+
+QUESTÃO 09
+Considere o programa Java 17:
+
+public class Exemplo {
+    public static void main(String[] args) {
+        String a = "saldo";
+        String b = a;
+        a.concat("!");
+        b = b.substring(0, 3);
+        System.out.print(a + "/" + b);
+    }
+}
+
+Ao executar normalmente esse programa, o texto exibido é
+
+A) saldo!/sal
+B) sal/sal
+C) saldo/saldo
+D) saldo/sal
+E) saldo!/saldo!
+
+QUESTÃO 10
+Em C# 12 com .NET 8, considere o programa:
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+class Exemplo {
+    static void Main() {
+        var origem = new List<int> { 1, 3, 5 };
+        var consulta = origem.Where(n => n >= 3);
+        var copia = consulta.ToList();
+        origem.Add(7);
+        Console.WriteLine(string.Join(",", copia));
+        Console.WriteLine(string.Join(",", consulta));
+        origem.Remove(3);
+        Console.WriteLine(string.Join(",", consulta));
+    }
+}
+
+Nas alternativas, o símbolo / separa as linhas da saída. As três linhas exibidas são, nessa ordem,
+
+A) 3,5 / 3,5 / 3,5
+B) 3,5,7 / 3,5,7 / 5,7
+C) 3,5 / 3,5,7 / 5,7
+D) 3,5 / 3,5,7 / 3,5,7
+E) 3,5 / 5,7 / 5,7
+
+QUESTÃO 11
+Em C11, considere o programa abaixo. Os valores intermediários cabem nos tipos utilizados e todas as operações com ponteiros permanecem no array declarado.
+
+#include <stdio.h>
+#include <stddef.h>
+
+int main(void) {
+    int v[] = {11, 22, 33, 44, 55};
+    int *p = v + 1;
+    int *q = v + 4;
+    ptrdiff_t d = q - p;
+    p += 2;
+    printf("%td %d %d", d, *p, *(q - 1));
+    return 0;
+}
+
+O texto exibido é
+
+A) 3 44 44
+B) 3 33 44
+C) 4 44 55
+D) 3 44 55
+E) 4 33 44
+
+QUESTÃO 12
+Em PHP 8.3, considere o programa:
+
+<?php
+$codigo = "07";
+$numero = 7;
+$texto = "7";
+echo ($codigo == $numero ? "1" : "0"),
+     ($codigo === $numero ? "1" : "0"),
+     ($codigo === $texto ? "1" : "0");
+
+O texto exibido é
+
+A) 111
+B) 000
+C) 101
+D) 100
+E) 110
+
+QUESTÃO 13
+Uma interface de programação define o seguinte contrato para sacar(valor): para qualquer valor positivo que não exceda o saldo disponível, a operação deve concluir normalmente e reduzir o saldo exatamente nesse valor. Não há outras restrições de saque no contrato. Um cliente foi escrito usando apenas essa interface.
+
+Considerando o princípio de substituição de Liskov, a implementação que viola o contrato ao substituir a interface é a que
+
+A) mantém o mesmo saldo final e registra a operação em uma estrutura interna de auditoria.
+B) utiliza outro algoritmo de verificação e aceita todos os valores admitidos no contrato.
+C) armazena o saldo em outra representação e preserva os resultados observáveis prometidos.
+D) acrescenta outro método e mantém o comportamento contratado de sacar(valor).
+E) recusa com exceção todo saque inferior a 100, mesmo havendo saldo suficiente para ele.
+
+QUESTÃO 14
+Uma equipe utiliza o GitFlow descrito por Vincent Driessen, com os ramos permanentes master e develop. master contém a versão em produção; develop contém funcionalidades ainda não liberadas. É necessário corrigir um defeito urgente da produção sem incluir essas funcionalidades. Não existe ramo release em andamento e a correção também deve integrar o próximo desenvolvimento.
+
+O fluxo adequado para o ramo hotfix é
+
+A) originar em develop e reintegrar somente em master, deixando develop com a correção original.
+B) originar em master e reintegrar em master e develop após concluir a correção.
+C) originar em develop e reintegrar em master e develop, levando as funcionalidades pendentes à produção.
+D) originar em master e reintegrar somente em develop, mantendo master sem novo commit.
+E) originar em master e reintegrar somente em master, descartando a correção no desenvolvimento.
+
+QUESTÃO 15
+No PostgreSQL 15, as tabelas candidato(id integer PRIMARY KEY) e impedimento(id integer) contêm somente os seguintes dados:
+
+candidato.id: 10, 20, 30
+impedimento.id: 20, NULL
+
+Executam-se, separadamente:
+
+-- Consulta I
+SELECT c.id FROM candidato AS c
+WHERE c.id NOT IN (SELECT i.id FROM impedimento AS i)
+ORDER BY c.id;
+
+-- Consulta II
+SELECT c.id FROM candidato AS c
+WHERE NOT EXISTS (
+  SELECT 1 FROM impedimento AS i WHERE i.id = c.id
+)
+ORDER BY c.id;
+
+Os IDs retornados pelas consultas I e II são, respectivamente,
+
+A) 10 e 30; 10 e 30.
+B) 10 e 30; nenhum ID.
+C) nenhum ID; 10 e 30.
+D) 10; 30.
+E) nenhum ID; 10, 20 e 30.
+
+QUESTÃO 16
+No PostgreSQL 15, a tabela movimento(id integer PRIMARY KEY, grupo text, valor integer) contém apenas:
+
+id | grupo | valor
+1  | A     | 100
+2  | B     | 200
+3  | A     | 140
+4  | A     | 130
+5  | B     | 170
+
+Executa-se:
+
+SELECT id,
+       valor - LAG(valor, 1, 0) OVER (
+         PARTITION BY grupo ORDER BY id
+       ) AS variacao
+FROM movimento
+ORDER BY id;
+
+A sequência de valores de variacao, na ordem de apresentação, é
+
+A) 0, 0, 40, -10 e -30.
+B) 100, 100, -60, -10 e 40.
+C) 100, 200, 140, 130 e 170.
+D) 40, -30, -10, 130 e 170.
+E) 100, 200, 40, -10 e -30.
+
+QUESTÃO 17
+No PostgreSQL 15, cria-se e preenche-se a tabela:
+
+CREATE TABLE identificacao (
+  id integer PRIMARY KEY,
+  sistema text NOT NULL,
+  apelido text,
+  UNIQUE NULLS NOT DISTINCT (sistema, apelido)
+);
+INSERT INTO identificacao VALUES (1, 'X', NULL), (2, 'Y', 'ana');
+
+Cada inserção abaixo é avaliada isoladamente sobre esse estado inicial. Não existem outras restrições nem gatilhos. A inserção aceita é
+
+A) INSERT INTO identificacao VALUES (3, 'Y', NULL);
+B) INSERT INTO identificacao VALUES (3, 'X', NULL);
+C) INSERT INTO identificacao VALUES (3, 'Y', 'ana');
+D) INSERT INTO identificacao VALUES (1, 'Z', 'bia');
+E) INSERT INTO identificacao VALUES (3, NULL, 'bia');
+
+QUESTÃO 18
+No PostgreSQL 15, a tabela tarifa(id integer PRIMARY KEY, valor integer) contém somente (1, 12) e (2, 18). Executa-se o bloco PL/pgSQL:
+
+DO $$
+DECLARE
+  v_valor integer := 99;
+BEGIN
+  SELECT valor INTO v_valor FROM tarifa WHERE id = 9;
+  RAISE NOTICE 'valor=%, found=%', v_valor, FOUND;
+END;
+$$;
+
+Imediatamente antes do RAISE NOTICE, os valores de v_valor e FOUND são, respectivamente,
+
+A) 99 e true.
+B) 99 e false.
+C) NULL e true.
+D) NULL e false.
+E) indefinidos, pois o SELECT lança NO_DATA_FOUND.
+
+QUESTÃO 19
+No Oracle Database 19c, com DBMS_OUTPUT habilitado e sem erros, executa-se:
+
+DECLARE
+  v_delta NUMBER := 3;
+  v_total NUMBER := 10;
+  PROCEDURE somar(p_delta IN NUMBER, p_total IN OUT NUMBER) IS
+  BEGIN
+    p_total := p_total + p_delta;
+  END;
+BEGIN
+  somar(v_delta, v_total);
+  v_delta := v_delta + 2;
+  somar(v_delta, v_total);
+  DBMS_OUTPUT.PUT_LINE(v_delta || ',' || v_total);
+END;
+
+Os valores numéricos finais de v_delta e v_total são, respectivamente,
+
+A) 3 e 18.
+B) 5 e 18.
+C) 5 e 15.
+D) 5 e 10.
+E) 3 e 13.
+
+QUESTÃO 20
+Uma tabela fato de posição diária possui o grão de uma linha por conta e data, sem duplicidades. As duas únicas contas pertencem à mesma carteira, e a medida saldo_final representa o saldo de encerramento do dia:
+
+conta | data       | saldo_final
+A     | 2026-10-05 | 100
+B     | 2026-10-05 | 200
+A     | 2026-10-06 | 120
+B     | 2026-10-06 | 230
+
+Deseja-se o saldo total da carteira no encerramento de 6 de outubro, sem calcular saldo médio ou movimentação. Considerando a aditividade dessa medida, a interpretação adequada é
+
+A) 650, pois o saldo final é aditivo em todas as dimensões e as quatro linhas devem participar da soma.
+B) 325, pois o saldo da carteira é a média da soma das posições dos dois dias.
+C) 350, pois somam-se as contas na data desejada, sem acumular suas posições ao longo dos dias.
+D) 50, pois o saldo da carteira corresponde à diferença entre os totais das duas datas.
+E) 175, pois o saldo não pode ser somado entre contas e deve ser obtido pela média das posições do dia.
+
+QUESTÃO 21
+Em JavaScript conforme ECMAScript 2023, executa-se integralmente o código síncrono abaixo, sem outras alterações nos dados:
+
+const funcoes = [];
+for (let i = 1; i <= 3; i++) {
+  funcoes.push(() => i * 2);
+}
+const a = funcoes[0]();
+const b = funcoes[2]();
+
+Os valores de a e b são, respectivamente,
+
+A) 2 e 8.
+B) 6 e 6.
+C) 8 e 8.
+D) 2 e 6.
+E) 1 e 3.
+
+QUESTÃO 22
+Uma página utiliza CSS Grid Layout Level 1. O contêiner .painel tem escrita horizontal da esquerda para a direita, sem bordas ou preenchimento. Não há outras regras de estilo que alterem a grade. Seu único item é .item:
+
+.painel {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows: 40px 60px;
+  column-gap: 10px;
+  row-gap: 5px;
+}
+.item {
+  grid-column: 2 / 4;
+  grid-row: 1 / 3;
+}
+
+A largura e a altura da área da grade delimitada para .item são, em pixels CSS, respectivamente,
+
+A) 200 e 100.
+B) 210 e 105.
+C) 320 e 105.
+D) 210 e 60.
+E) 100 e 105.
+
+QUESTÃO 23
+O corpo JSON de uma requisição é validado exclusivamente pelo seguinte Schema Object de um contrato OpenAPI 3.0.3, sem outras restrições:
+
+type: object
+required: [codigo]
+properties:
+  codigo:
+    type: string
+    nullable: true
+  apelido:
+    type: string
+
+Qual corpo atende ao schema?
+
+A) {}
+B) {"codigo": 7}
+C) {"codigo": "Q", "apelido": null}
+D) {"apelido": "Lia"}
+E) {"codigo": null, "apelido": "Lia"}
+
+QUESTÃO 24
+Uma equipe avalia exclusivamente o critério de sucesso 2.5.8 — Tamanho do alvo (mínimo), nível AA, da WCAG 2.2. Considere os casos independentes:
+
+I. Um botão de 20 × 20 pixels CSS possui espaçamento tal que o círculo de 24 pixels CSS de diâmetro centrado em seu retângulo delimitador não intersecta outro alvo nem o círculo correspondente a outro alvo pequeno.
+II. Dois botões de 20 × 20 pixels CSS estão tão próximos que os círculos de 24 pixels CSS centrados em seus retângulos se sobrepõem.
+III. Um link de 18 × 18 pixels CSS está inserido em uma frase de texto corrido.
+
+Os tamanhos são definidos pelo autor; não há controles equivalentes na página nem apresentação essencial ou imposição legal. Além das condições descritas, não se aplica outra exceção. Atendem ao critério, nos aspectos apresentados, APENAS
+
+A) I e III.
+B) I e II.
+C) II e III.
+D) I, II e III.
+E) III.
+
+QUESTÃO 25
+Em um módulo Vue.js 3 com Composition API, ref e computed são importados do pacote vue. Executa-se, de forma síncrona:
+
+const quantidade = ref(3);
+const dobro = computed(() => quantidade.value * 2);
+const a = dobro.value;
+quantidade.value = 4;
+const b = dobro.value;
+const c = dobro.value;
+
+O getter de dobro depende somente de quantidade.value e não produz efeitos colaterais. Não há outras alterações de estado. Os valores de a, b e c, e o comportamento da última leitura, são
+
+A) 6, 6 e 6; o valor calculado é fixado quando computed é criado.
+B) 6, 8 e 8; o getter é executado novamente em toda leitura, mesmo sem mudança de dependências.
+C) 6, 8 e 8; a leitura de c reutiliza o resultado calculado na leitura de b.
+D) 6, 6 e 8; o novo valor só fica disponível depois de uma leitura intermediária.
+E) 8, 8 e 8; a alteração da referência atualiza retroativamente o valor guardado em a.
+
+QUESTÃO 26
+Uma aplicação de câmbio utiliza arquitetura hexagonal. Para a única interação de obtenção de cotação, o núcleo define a porta CotarMoeda, com um contrato estável independente de protocolo. Há dois adaptadores que implementam esse contrato: um acessa um provedor REST e outro fornece cotações fixas em testes.
+
+Será acrescentado um terceiro adaptador para um provedor SOAP. Ele atenderá ao mesmo contrato, e a composição da aplicação escolherá a implementação a utilizar. Não haverá nova interação nem alteração no contrato do núcleo. Desconsiderando outras funções da aplicação, após essa inclusão, as quantidades de portas de cotação e de implementações de adaptadores descritas serão, respectivamente,
+
+A) 1 e 2.
+B) 1 e 3.
+C) 2 e 3.
+D) 3 e 1.
+E) 3 e 3.
+
+QUESTÃO 27
+Um intermediário entrega tarefas de uma única fila FIFO a dois consumidores concorrentes. Em uma execução sem falhas ou reentregas, entrega a tarefa A ao consumidor C1 no instante 0 s e a tarefa B ao consumidor C2 no instante 1 s, nessa ordem.
+
+Cada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,
+
+A) A conclui antes de B, pois FIFO estabelece a mesma ordem para a entrega e para a conclusão.
+B) B somente inicia após a conclusão de A, pois consumidores da mesma fila processam de forma serial.
+C) C1 e C2 processam cópias de A e B, pois cada consumidor recebe todas as tarefas da fila.
+D) A é cancelada quando B termina, pois a confirmação de uma tarefa encerra as demais em processamento.
+E) B conclui antes de A, embora A tenha sido entregue primeiro, pois as tarefas são processadas em paralelo.
+
+QUESTÃO 28
+Um cliente utiliza circuit breaker com a seguinte política: no estado fechado, duas falhas consecutivas abrem o circuito; no estado aberto, chamadas comuns são rejeitadas sem acessar o serviço; após 10 s nesse estado, o circuito passa a semiaberto e admite uma chamada de teste. Se essa chamada falhar, o circuito volta a aberto; se tiver sucesso, volta a fechado.
+
+Partindo do estado fechado, ocorrem duas falhas consecutivas. Não há nova chamada durante os 10 s seguintes. Encerrado esse prazo, uma chamada de teste é admitida e falha.
+
+Os estados imediatamente após a segunda falha, após o prazo de 10 s antes da chamada de teste, e após a falha dessa chamada são, respectivamente,
+
+A) fechado, aberto e semiaberto.
+B) aberto, fechado e semiaberto.
+C) semiaberto, aberto e fechado.
+D) aberto, semiaberto e aberto.
+E) aberto, semiaberto e fechado.
+
+QUESTÃO 29
+Dentro de um mesmo contexto delimitado, especialistas e desenvolvedores de uma instituição distinguem dois conceitos: reservar recursos, mantendo-os retidos provisoriamente, e liquidar uma operação, efetuando a transferência definitiva. Nas reuniões usam esses termos, mas o código e os testes chamam ambas as ações de processar, exigindo traduções frequentes para explicar qual regra foi implementada.
+
+Para aplicar a linguagem ubíqua de DDD a esse problema, a equipe deve
+
+A) construir em conjunto os significados de reserva e liquidação e expressar essa distinção de modo consistente nas conversas, no modelo, no código e nos testes.
+B) preservar processar no modelo e no código e concentrar os significados de reserva e liquidação em um glossário utilizado pelos especialistas nas reuniões.
+C) adotar termos técnicos escolhidos pelos desenvolvedores no modelo e no código, deixando aos especialistas a tradução para os conceitos empregados nas reuniões.
+D) padronizar reserva e liquidação nas telas e nos documentos, mantendo a distinção entre as regras fora do vocabulário dos testes e do modelo.
+E) selecionar reserva como nome único para as duas ações no modelo e nos testes, mantendo liquidação apenas como expressão informal utilizada pelos especialistas.
+
+QUESTÃO 30
+Uma política de pipeline permite publicar somente pacotes assinados pela identidade automatizada de build aprovada e acompanhados de atestação que os vincule ao repositório e ao commit autorizados. Um pacote recebido possui assinatura criptograficamente válida, mas o signatário é uma conta diferente da aprovada. A atestação refere-se a esse pacote e ao commit esperado.
+
+Considerando os requisitos da política, a decisão adequada é
+
+A) publicar, pois uma assinatura válida dispensa a verificação da identidade de quem assinou.
+B) publicar, pois a coincidência do commit substitui a exigência quanto ao signatário.
+C) publicar, pois o pacote assinado passa a herdar a identidade do repositório indicado.
+D) bloquear, pois a identidade do signatário também precisa satisfazer a política de confiança.
+E) bloquear, pois assinaturas e atestações são mecanismos incompatíveis no mesmo pacote.
+
+QUESTÃO 31
+Um container Docker chamado app utiliza o volume nomeado registros, montado em /dados. Uma aplicação gravou um arquivo nesse diretório e concluiu a gravação. O container foi parado e removido, sem remoção do volume. Em seguida, outro container monta registros em /dados. Não houve exclusão de arquivos, limpeza de volumes ou falha de armazenamento.
+
+Nessas condições, o arquivo
+
+A) será descartado, pois a remoção do container elimina também todo volume nomeado montado.
+B) poderá ser encontrado em /dados no novo container, pois o volume foi preservado e reutilizado.
+C) será incorporado à imagem do novo container, pois volumes modificam as camadas da imagem.
+D) ficará acessível somente ao container removido, pois o nome do volume não pode ser reutilizado.
+E) será recriado vazio, pois a montagem de um volume existente reinicializa seus arquivos.
+
+QUESTÃO 32
+Uma requisição passa pelos serviços A, B e C. A equipe precisa correlacionar as operações dessa requisição em um trace distribuído, distinguindo a duração de cada operação. A instrumentação adota propagação compatível com W3C Trace Context e cria um span para cada operação local.
+
+Para manter a correlação ao longo dessa cadeia, os serviços devem
+
+A) gerar um trace independente em cada serviço e usar o nome da aplicação como chave comum.
+B) reutilizar o mesmo identificador de span em todas as operações, descartando a relação entre elas.
+C) agrupar as operações somente pelo minuto do registro, dispensando o contexto recebido.
+D) gerar um trace independente por operação e relacioná-los apenas pelo usuário autenticado.
+E) propagar o identificador do trace e preservar as relações entre os spans das operações.
+
+QUESTÃO 33
+Duas threads executam repetidamente uma atualização não atômica da variável compartilhada total. Cada atualização lê total, soma um e grava o resultado. Um semáforo S será usado exclusivamente por essas threads. As operações wait e post são atômicas; wait só permite prosseguir quando obtém uma unidade disponível. Não há falhas nem caminhos que omitam a liberação.
+
+A configuração que assegura exclusão mútua durante cada atualização é
+
+A) iniciar S em 1; executar wait(S) antes de ler total e post(S) depois de gravá-lo.
+B) iniciar S em 2; executar wait(S) antes de ler total e post(S) depois de gravá-lo.
+C) iniciar S em 0; executar wait(S) antes de ler total e post(S) depois de gravá-lo.
+D) iniciar S em 1; executar post(S) antes de ler total e wait(S) depois de gravá-lo.
+E) iniciar S em 1; executar wait(S) após ler total e post(S) após calcular a soma.
+
+QUESTÃO 34
+Em um domínio Active Directory com Windows Server 2022, os objetos de computador das estações de uma unidade estão na OU Estacoes. Deseja-se aplicar uma configuração de computador somente a essas estações. Não há herança bloqueada, filtros WMI, restrições de segurança, loopback ou outras GPOs que interfiram.
+
+Para definir o escopo pela localização desses objetos no diretório, o administrador deve
+
+A) vincular a GPO ao grupo de segurança que contém os usuários da unidade.
+B) vincular a GPO à OU dos usuários e incluir a regra em Configuração do Usuário.
+C) vincular a GPO à OU Estacoes e incluir a regra em Configuração do Computador.
+D) vincular a GPO ao domínio e usar o nome da OU como descrição da regra.
+E) vincular a GPO à conta de um administrador e incluir a regra no perfil desse usuário.
+
+QUESTÃO 35
+Um endereço IPv6 foi registrado como
+
+2001:0db8:0000:0000:0034:0000:0000:009a
+
+A representação abaixo que é sintaticamente válida e identifica exatamente esse mesmo endereço é
+
+A) 2001:db8::34::9a
+B) 2001:db8:34::9a
+C) 2001:db8::34:0:9a
+D) 2001:db8::34:0:0:9a
+E) 2001:db8:0:0:3400::9a
+
+QUESTÃO 36
+Um switch possui somente três portas, P1, P2 e P3, todas ativas na mesma VLAN. A tabela MAC está inicialmente vazia. Primeiro chega a P1 um quadro unicast com origem A e destino B. Depois chega a P2 um quadro unicast com origem B e destino A. Não há outros quadros, expiração de entradas, limitações de aprendizagem ou filtros.
+
+As portas de saída do primeiro e do segundo quadro são, respectivamente,
+
+A) P2; P1 e P3.
+B) P2 e P3; P1.
+C) P1, P2 e P3; P1.
+D) P2 e P3; P1 e P3.
+E) P3; P2.
+
+QUESTÃO 37
+Em uma única área OSPFv2, R1 alcança R4 somente por três caminhos: direto, de custo 12; por R2, com custos 3 e 5; por R3, com custos 6 e 3. Os custos são os da direção de R1 para R4 e já incluem todos os enlaces de cada caminho. Não há rotas externas ou de outros protocolos.
+
+O custo do enlace direto é reduzido de 12 para 8 e ocorre nova convergência. R1 está configurado para instalar até dois próximos saltos OSPF de igual custo. Os próximos saltos instalados para R4 e o custo das rotas são
+
+A) somente R4, custo 8.
+B) somente R2, custo 8.
+C) R2 e R3, custo 8.
+D) R3 e R4, custo 9.
+E) R2 e R4, custo 8.
+
+QUESTÃO 38
+Uma equipe analisa uma captura de tráfego de uma chamada de telefonia IP. Foram identificados os protocolos SIP e RTP, mensagens INVITE e BYE e um fluxo contínuo de pacotes com amostras de voz. A equipe precisa distinguir as funções dos protocolos nessa comunicação.
+
+A descrição correta dessas funções é
+
+A) SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.
+B) SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.
+C) SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.
+D) SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.
+E) SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes.
+
+QUESTÃO 39
+Um banco disponibiliza o endereço público portal.exemplo. As requisições recebidas nesse endereço chegam a um servidor HTTP, que as encaminha aos servidores internos de aplicação e devolve as respostas aos clientes. Os clientes utilizam a URL do portal e não configuram esse servidor como intermediário de sua navegação em outros sites.
+
+O papel exercido pelo servidor HTTP nesse fluxo é o de
+
+A) proxy direto dos clientes, selecionando qualquer destino externo da navegação.
+B) servidor DNS recursivo, resolvendo nomes antes de cada resposta HTTP.
+C) proxy reverso dos serviços internos, recebendo o tráfego destinado ao portal.
+D) cliente DHCP dos navegadores, distribuindo endereços aos usuários externos.
+E) agente SNMP das aplicações, convertendo requisições HTTP em consultas à MIB.
+
+QUESTÃO 40
+Em um sistema RBAC sem hierarquia de papéis, Ana possui somente o papel Analista, e Bruno possui somente o papel Supervisor. O papel Analista contém consultar e exportar; Supervisor contém consultar e aprovar. Não existem permissões diretas, outros papéis ou regras de exceção. Cada nova autorização consulta a configuração vigente, sem cache.
+
+O administrador remove exportar do papel Analista, preservando as demais associações. A consequência para as novas autorizações é
+
+A) Ana mantém exportar por continuar associada ao papel, e Bruno perde aprovar.
+B) Ana perde consultar e exportar, enquanto Bruno conserva somente aprovar.
+C) Ana passa a obter exportar de Supervisor, mesmo sem associação a esse papel.
+D) Ana conserva consultar e perde exportar, enquanto Bruno conserva suas duas permissões.
+E) Ana perde apenas o nome do papel, mas as duas permissões ficam atribuídas diretamente a ela.
+
+QUESTÃO 41
+Um arquivo de texto F possui assinatura digital destacada S, calculada sobre seus bytes, sem etapa de normalização. Uma rotina altera quebras de linha de LF para CRLF e produz F2, mantendo a mesma aparência textual. Pelo menos um byte é alterado. A chave pública do signatário foi obtida de modo autenticado; não há comprometimento de chave ou falha criptográfica.
+
+Ao verificar F2 com a assinatura original S, espera-se que a verificação
+
+A) falhe, pois a assinatura original se refere à sequência de bytes de F, que foi modificada.
+B) tenha sucesso, pois a aparência textual equivalente preserva toda assinatura digital.
+C) tenha sucesso, pois a chave pública transforma automaticamente CRLF novamente em LF.
+D) falhe, pois a utilização de uma assinatura destacada impede a verificação de arquivos de texto.
+E) tenha sucesso, pois alterações de quebra de linha são excluídas pelo algoritmo sem configuração.
+
+QUESTÃO 42
+Uma instituição utiliza segmentação de rede, autenticação multifator e detecção de atividades suspeitas com resposta operacional. Uma credencial válida foi usada indevidamente e uma barreira preventiva não conteve a tentativa. A equipe precisa preservar a estratégia de defesa em profundidade.
+
+A decisão coerente com essa estratégia é
+
+A) retirar a monitoração, pois ela só tem utilidade quando os controles preventivos funcionam.
+B) concentrar os controles na autenticação, pois a validade da credencial torna dispensável a segmentação.
+C) substituir as camadas por um único controle, tratando sua aprovação como garantia de proteção integral.
+D) dispensar a resposta operacional, pois a repetição de controles preventivos substitui a investigação.
+E) acionar os controles de detecção e resposta e revisar a barreira falha, mantendo camadas complementares.
+
+QUESTÃO 43
+Um cliente OpenID Connect 1.0 iniciou uma autenticação com nonce N1, guardado na sessão correspondente. Recebeu um ID Token com assinatura, emissor, audiência e prazo válidos, mas com a claim nonce igual a N2, diferente de N1. O servidor de autorização recebeu N1 na requisição; não há outra autenticação pendente nessa sessão.
+
+Quanto à vinculação dessa resposta à autenticação iniciada, o cliente deve
+
+A) aceitar o token, pois a assinatura válida substitui a comparação do nonce.
+B) rejeitar o token, pois o nonce recebido não corresponde ao enviado nessa autenticação.
+C) substituir N1 por N2 na sessão e aceitar o token após essa atualização.
+D) aceitar o token, pois nonce identifica o servidor emissor e pode variar em cada resposta.
+E) ignorar a claim nonce e usar a audiência como identificador exclusivo dessa tentativa.
+
+QUESTÃO 44
+Em uma aplicação em nuvem, a ação I substitui cada máquina de 2 vCPUs e 4 GiB por uma de 4 vCPUs e 8 GiB, preservando a quantidade de máquinas. A ação II mantém o tamanho de cada máquina e aumenta a quantidade de duas para quatro instâncias. A aplicação admite ambas as configurações; não se pede avaliar custo ou disponibilidade.
+
+As ações I e II correspondem, respectivamente, a escalabilidade
+
+A) horizontal e vertical.
+B) horizontal e horizontal.
+C) vertical e vertical.
+D) vertical e horizontal.
+E) híbrida e vertical.
+
+QUESTÃO 45
+Uma instituição contrata um banco de dados gerenciado. Pelo contrato, o provedor opera a infraestrutura física, o sistema operacional e a manutenção do mecanismo de banco. A instituição define os usuários de sua aplicação e as permissões de consulta e alteração dos dados. Uma equipe propõe conceder acesso amplo a todos os usuários, alegando que o serviço gerenciado transfere ao provedor a responsabilidade pelas permissões da aplicação.
+
+À luz da divisão contratual descrita, a instituição deve
+
+A) aceitar a proposta, pois o gerenciamento do mecanismo torna públicas as tabelas da aplicação.
+B) aceitar a proposta, pois a operação da infraestrutura substitui a política de acesso aos dados.
+C) definir e revisar as permissões dos usuários, preservando a responsabilidade que lhe foi atribuída.
+D) transferir a política de negócio ao sistema operacional, pois usuários deixam de existir no banco gerenciado.
+E) impedir o provedor de manter o mecanismo, pois o gerenciamento de usuários exige operar a infraestrutura física.
+
+QUESTÃO 46
+Em um repositório Git, main está selecionada e aponta para o commit C1. O remoto origin possui main apontando para C2, descendente de C1. A referência local origin/main ainda aponta para C1. O refspec de busca é +refs/heads/*:refs/remotes/origin/* e não há hooks ou configurações adicionais que alterem esse comportamento.
+
+Após executar com sucesso apenas git fetch origin, os destinos de main e origin/main são, respectivamente,
+
+A) C1 e C2.
+B) C2 e C2.
+C) C2 e C1.
+D) C1 e C1.
+E) um novo commit de merge e C2.
+
+QUESTÃO 47
+Considere o pseudocódigo, executado de início a fim sem exceções:
+
+1  total <- 0
+2  se x > 0 então
+3      total <- total + 1
+4  fim-se
+5  se y > 0 então
+6      total <- total + 2
+7  fim-se
+8  retornar total
+
+Para esta medição, as instruções executáveis são somente as linhas 1, 3, 6 e 8. A cobertura de decisões é a fração dos quatro resultados possíveis dos dois se (verdadeiro e falso de cada um) exercitados pelo conjunto de testes. Executa-se somente o teste x=1, y=1.
+
+As coberturas de instruções e de decisões são, respectivamente,
+
+A) 50% e 50%.
+B) 50% e 100%.
+C) 75% e 50%.
+D) 100% e 100%.
+E) 100% e 50%.
+
+QUESTÃO 48
+Uma política de governança atribui ao data owner a aprovação das definições de negócio de um domínio de dados e ao data steward a manutenção do glossário e a triagem de problemas de qualidade segundo essas definições. A área de cadastro propõe mudar o significado de cliente ativo. A proposta afeta relatórios de outras áreas e ainda não foi aprovada.
+
+Conforme essa distribuição de responsabilidades, o encaminhamento adequado é
+
+A) o steward publicar a nova definição como definitiva e solicitar aprovação apenas se houver reclamação.
+B) o steward reunir os impactos e submeter a mudança ao owner, atualizando o glossário após a aprovação.
+C) o owner transferir sua aprovação aos usuários que primeiro consultarem os relatórios afetados.
+D) o steward alterar somente os relatórios, mantendo a definição antiga no glossário para evitar revisão.
+E) o owner deixar a definição a cargo de cada área, dispensando a coordenação do domínio compartilhado.
+
+QUESTÃO 49
+Considere o texto técnico autoral em inglês:
+
+Before deploying the new release, the team stores the previous package in a separate repository so that the on-call engineer can restore it if the new version fails. The package is kept for seven days. The procedure does not replace the tests that must run before deployment.
+
+No texto, a finalidade de armazenar o pacote anterior é
+
+A) permitir que o engenheiro de plantão restaure a versão anterior em caso de falha da nova.
+B) permitir que a equipe deixe de executar os testes anteriores à implantação.
+C) impedir que a nova versão seja implantada enquanto o pacote estiver armazenado.
+D) manter a nova versão em teste durante sete dias antes de disponibilizá-la.
+E) transferir ao repositório a responsabilidade de corrigir as falhas da nova versão.
+
+QUESTÃO 50
+Considere o texto técnico autoral em inglês:
+
+Operators must record the release identifier before starting the deployment. They should also add a short note about the expected duration; this note is recommended, but the deployment may proceed without it. If they wish, operators may attach a diagram to the record. The release identifier, however, cannot be omitted.
+
+Segundo as orientações do texto,
+
+A) registrar o identificador é facultativo, e a nota de duração constitui exigência para iniciar a implantação.
+B) anexar um diagrama é obrigatório, e o identificador pode ser incluído depois da implantação.
+C) a nota de duração e o diagrama são exigidos, enquanto o identificador é apenas recomendado.
+D) o identificador é exigido antes da implantação, a nota é recomendada e o diagrama é facultativo.
+E) o identificador e o diagrama são facultativos, e a nota pode substituir o registro da versão.
+

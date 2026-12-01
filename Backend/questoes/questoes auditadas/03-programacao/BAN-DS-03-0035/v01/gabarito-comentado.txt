@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0035
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Selecionar origem e destinos do hotfix no GitFlow sem ramo release ativo.
+
+RESOLUÇÃO
+No cenário sem release ativo, o hotfix parte de master para trabalhar sobre a versão de produção. A correção concluída retorna a master e também a develop, preservando-a no desenvolvimento futuro. Partir de develop arriscaria incluir as funcionalidades que o enunciado exige manter fora da liberação urgente.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: partir de develop usa a linha com funcionalidades ainda não liberadas.
+B) Atende: isola a correção da produção e a mantém nas duas linhas permanentes necessárias.
+C) Não atende: explicita a inclusão das funcionalidades que deveriam ficar fora da liberação.
+D) Não atende: sem reintegração a master, a linha de produção fica sem a correção.
+E) Não atende: omite a propagação da correção ao desenvolvimento, exigida no cenário.
+
+FONTES TÉCNICAS CONSULTADAS
+- Vincent Driessen — A successful Git branching model, 05/01/2010 | https://nvie.com/posts/a-successful-git-branching-model/ | Seções Hotfix branches, Creating the hotfix branch e Finishing a hotfix branch; origem em master, integração em master/develop e exceção para release ativo, explicitamente ausente no cenário. A nota de 2020 do autor delimita a aplicabilidade do modelo, sem torná-lo obrigatório para todo projeto. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — fluxos de trabalho colaborativos (GitFlow, pull requests e code review); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Condições de configuração expostas no enunciado e escolha de uma afirmação operacional; aplicado a uma necessidade de manutenção com ramos delimitados.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

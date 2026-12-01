@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0018
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: Assinatura digital: verificação sobre a sequência de bytes assinada
+
+ENUNCIADO
+Um arquivo de texto F possui assinatura digital destacada S, calculada sobre seus bytes, sem etapa de normalização. Uma rotina altera quebras de linha de LF para CRLF e produz F2, mantendo a mesma aparência textual. Pelo menos um byte é alterado. A chave pública do signatário foi obtida de modo autenticado; não há comprometimento de chave ou falha criptográfica.
+
+Ao verificar F2 com a assinatura original S, espera-se que a verificação
+
+A) falhe, pois a assinatura original se refere à sequência de bytes de F, que foi modificada.
+B) tenha sucesso, pois a aparência textual equivalente preserva toda assinatura digital.
+C) tenha sucesso, pois a chave pública transforma automaticamente CRLF novamente em LF.
+D) falhe, pois a utilização de uma assinatura destacada impede a verificação de arquivos de texto.
+E) tenha sucesso, pois alterações de quebra de linha são excluídas pelo algoritmo sem configuração.

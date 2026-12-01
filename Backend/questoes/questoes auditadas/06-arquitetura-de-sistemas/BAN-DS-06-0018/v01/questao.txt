@@ -1,0 +1,15 @@
+ID: BAN-DS-06-0018
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Mensageria: consumidores concorrentes e ordem de conclusão das tarefas
+
+ENUNCIADO
+Um intermediário entrega tarefas de uma única fila FIFO a dois consumidores concorrentes. Em uma execução sem falhas ou reentregas, entrega a tarefa A ao consumidor C1 no instante 0 s e a tarefa B ao consumidor C2 no instante 1 s, nessa ordem.
+
+Cada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,
+
+A) A conclui antes de B, pois FIFO estabelece a mesma ordem para a entrega e para a conclusão.
+B) B somente inicia após a conclusão de A, pois consumidores da mesma fila processam de forma serial.
+C) C1 e C2 processam cópias de A e B, pois cada consumidor recebe todas as tarefas da fila.
+D) A é cancelada quando B termina, pois a confirmação de uma tarefa encerra as demais em processamento.
+E) B conclui antes de A, embora A tenha sido entregue primeiro, pois as tarefas são processadas em paralelo.

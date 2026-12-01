@@ -1,0 +1,192 @@
+{
+  "elaborador": "07",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-07-0013",
+      "numero": 30,
+      "materia": "DevOps e DevSecOps",
+      "topico": "DevSecOps: verificação da identidade do produtor e da origem atestada do artefato",
+      "versao": "v01",
+      "enunciado": "Uma política de pipeline permite publicar somente pacotes assinados pela identidade automatizada de build aprovada e acompanhados de atestação que os vincule ao repositório e ao commit autorizados. Um pacote recebido possui assinatura criptograficamente válida, mas o signatário é uma conta diferente da aprovada. A atestação refere-se a esse pacote e ao commit esperado.\n\nConsiderando os requisitos da política, a decisão adequada é",
+      "alternativas": {
+        "A": "publicar, pois uma assinatura válida dispensa a verificação da identidade de quem assinou.",
+        "B": "publicar, pois a coincidência do commit substitui a exigência quanto ao signatário.",
+        "C": "publicar, pois o pacote assinado passa a herdar a identidade do repositório indicado.",
+        "D": "bloquear, pois a identidade do signatário também precisa satisfazer a política de confiança.",
+        "E": "bloquear, pois assinaturas e atestações são mecanismos incompatíveis no mesmo pacote."
+      },
+      "gabarito": "D",
+      "resolucao": "A política exige conjuntamente a identidade aprovada e o vínculo de origem. A validade criptográfica não autoriza uma identidade diferente. O commit esperado satisfaz apenas parte das condições; a publicação deve permanecer bloqueada até o requisito de confiança ser atendido.",
+      "justificativas": {
+        "A": "Não atende: validade criptográfica e autorização do signatário são verificações distintas.",
+        "B": "Não atende: o commit esperado não elimina a exigência adicional de identidade aprovada.",
+        "C": "Não atende: a indicação do repositório não transforma a identidade de quem assinou.",
+        "D": "Atende: aplica a exigência de identidade que permaneceu insatisfeita no cenário.",
+        "E": "Não atende: os dois mecanismos podem ser usados em conjunto; o defeito é a identidade."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Sigstore — Verifying Signatures",
+          "url": "https://docs.sigstore.dev/cosign/verifying/verify/",
+          "localizador": "Seções Keyless verification using OpenID Connect e Verify attestation: checagem da identidade e do emissor esperados e verificação de atestações. Exemplo documental de verificação de origem no pipeline, sem exigir conhecimento do produto no enunciado. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico DevSecOps: verificação da identidade do produtor e da origem atestada do artefato.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-07-0014",
+      "numero": 31,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Docker: reutilização de volume nomeado após remoção do container",
+      "versao": "v01",
+      "enunciado": "Um container Docker chamado app utiliza o volume nomeado registros, montado em /dados. Uma aplicação gravou um arquivo nesse diretório e concluiu a gravação. O container foi parado e removido, sem remoção do volume. Em seguida, outro container monta registros em /dados. Não houve exclusão de arquivos, limpeza de volumes ou falha de armazenamento.\n\nNessas condições, o arquivo",
+      "alternativas": {
+        "A": "será descartado, pois a remoção do container elimina também todo volume nomeado montado.",
+        "B": "poderá ser encontrado em /dados no novo container, pois o volume foi preservado e reutilizado.",
+        "C": "será incorporado à imagem do novo container, pois volumes modificam as camadas da imagem.",
+        "D": "ficará acessível somente ao container removido, pois o nome do volume não pode ser reutilizado.",
+        "E": "será recriado vazio, pois a montagem de um volume existente reinicializa seus arquivos."
+      },
+      "gabarito": "B",
+      "resolucao": "A remoção do container elimina sua camada gravável, mas o cenário preserva o volume nomeado. A nova montagem usa os mesmos dados persistentes; ela não reconstrói o arquivo, não modifica a imagem e não reinicializa o volume.",
+      "justificativas": {
+        "A": "Não atende: o volume foi preservado expressamente; não integra a camada gravável removida.",
+        "B": "Atende: a nova montagem dá acesso ao conteúdo mantido no volume registros.",
+        "C": "Não atende: gravar no volume não acrescenta o arquivo às camadas da imagem.",
+        "D": "Não atende: volumes nomeados podem ser montados por outros containers.",
+        "E": "Não atende: montar um volume existente não determina truncar os arquivos nele gravados."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Docker Engine — Volumes",
+          "url": "https://docs.docker.com/engine/storage/volumes/",
+          "localizador": "Seções A volume's lifecycle e Named and anonymous volumes: conteúdo do volume fora do ciclo de vida de um container; persistência após remoção do container e reutilização do volume nomeado. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Docker: reutilização de volume nomeado após remoção do container.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-07-0015",
+      "numero": 32,
+      "materia": "DevOps e DevSecOps",
+      "topico": "Observabilidade: propagação de trace e distinção dos spans de uma requisição",
+      "versao": "v01",
+      "enunciado": "Uma requisição passa pelos serviços A, B e C. A equipe precisa correlacionar as operações dessa requisição em um trace distribuído, distinguindo a duração de cada operação. A instrumentação adota propagação compatível com W3C Trace Context e cria um span para cada operação local.\n\nPara manter a correlação ao longo dessa cadeia, os serviços devem",
+      "alternativas": {
+        "A": "gerar um trace independente em cada serviço e usar o nome da aplicação como chave comum.",
+        "B": "reutilizar o mesmo identificador de span em todas as operações, descartando a relação entre elas.",
+        "C": "agrupar as operações somente pelo minuto do registro, dispensando o contexto recebido.",
+        "D": "gerar um trace independente por operação e relacioná-los apenas pelo usuário autenticado.",
+        "E": "propagar o identificador do trace e preservar as relações entre os spans das operações."
+      },
+      "gabarito": "E",
+      "resolucao": "O identificador do trace correlaciona a execução distribuída. Spans representam operações distintas e mantêm relações de causalidade pelo contexto propagado. Nomes, usuários ou horários não identificam de forma suficiente essa requisição específica.",
+      "justificativas": {
+        "A": "Não atende: o nome é compartilhado por muitas requisições e os traces ficariam separados.",
+        "B": "Não atende: operações distintas precisam manter sua identidade e relação no trace.",
+        "C": "Não atende: diferentes requisições podem ocorrer no mesmo minuto.",
+        "D": "Não atende: um usuário pode realizar várias requisições e isso não preserva a cadeia do trace.",
+        "E": "Atende: mantém a correlação da requisição e a distinção entre suas operações."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "W3C — Trace Context, Recommendation de 23/11/2021",
+          "url": "https://www.w3.org/TR/trace-context/",
+          "localizador": "Seções 3.2.2.3 trace-id e 3.2.2.4 parent-id: identificação do trace completo e da requisição/span conhecido pelo chamador. Aplicação conceitual à propagação, sem exigir formato hexadecimal. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco DevOps e DevSecOps. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Observabilidade: propagação de trace e distinção dos spans de uma requisição.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

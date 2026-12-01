@@ -1,0 +1,34 @@
+ID: BAN-DS-06-0018
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A conclusão de A ocorre em 8 s. B é entregue depois, mas conclui em 3 s. A ordem de retirada ou entrega de uma fila não estabelece, por si só, a ordem de conclusão quando consumidores trabalham em paralelo e as tarefas têm durações diferentes. A afirmação limita-se à execução descrita, que exclui falhas e reentregas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: FIFO organiza a entrega; os tempos e o paralelismo definidos não preservam a ordem de término.
+B) Não atende: C2 inicia B em 1 s, por determinação expressa, sem aguardar C1.
+C) Não atende: consumidores concorrentes dividem as tarefas; o cenário entrega A a C1 e B a C2, sem copiar ambas para cada um.
+D) Não atende: o término de B não cancela a tarefa distinta que C1 está processando.
+E) Atende: B termina em 1 + 2 = 3 s; A termina em 0 + 8 = 8 s, apesar da ordem de entrega A, B.
+
+FONTES TÉCNICAS CONSULTADAS
+- RabbitMQ — Work Queues, tutorial oficial | https://www.rabbitmq.com/tutorials/tutorial-two-python | What This Tutorial Focuses On e Round-robin dispatching: tarefas compartilhadas entre múltiplos trabalhadores e paralelização. Tempos de execução são dados autorais do enunciado. Consulta efetiva em 2026-12-01.
+- RabbitMQ — Queues, documentação oficial | https://www.rabbitmq.com/docs/queues#message-ordering | Message Ordering: ordem FIFO de enfileiramento e entrega; distinção das condições com consumidores ativos e reentregas. O cenário fixa as entregas e exclui reentregas. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

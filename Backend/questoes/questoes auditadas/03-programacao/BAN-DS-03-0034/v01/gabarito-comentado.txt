@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0034
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: Reconhecer fortalecimento indevido de precondição em implementação substituível.
+
+RESOLUÇÃO
+O cliente pode solicitar qualquer valor positivo até o saldo, inclusive 20. Recusar esse valor por exigir mínimo de 100 acrescenta uma precondição ausente e invalida uma chamada permitida pelo contrato. Mudar algoritmo, representação ou acrescentar operações não constitui por si só essa violação quando o comportamento contratado é preservado.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: o registro interno não rompe o saldo final nem a conclusão normal prometidos.
+B) Não atende: um algoritmo diferente pode preservar o conjunto de chamadas válidas.
+C) Não atende: representação interna diferente é compatível se o contrato observável permanece válido.
+D) Não atende: acrescentar método não invalida, por si só, o comportamento da operação existente.
+E) Atende: a restrição mínima fortalece a precondição e rejeita chamadas que o cliente pode legitimamente fazer.
+
+FONTES TÉCNICAS CONSULTADAS
+- Barbara Liskov e Jeannette Wing — A Behavioral Notion of Subtyping, ACM TOPLAS 16(6), 1994 | https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf | Seção 5.2.1, páginas impressas 1822–1823, páginas 12–13 do PDF; pre-condition rule, post-condition rule e preservação do comportamento dos métodos. Contrato e exemplo autorais. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — princípios de orientação a objetos e princípios SOLID; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cinco afirmações alternativas sobre as condições de uso de um mecanismo; aplicado a um contrato comportamental explicitado.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

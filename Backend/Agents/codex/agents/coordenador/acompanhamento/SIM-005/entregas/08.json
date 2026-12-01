@@ -1,0 +1,130 @@
+{
+  "elaborador": "08",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-08-0009",
+      "numero": 33,
+      "materia": "Sistemas Operacionais",
+      "topico": "Sincronização: exclusão mútua com semáforo compartilhado",
+      "versao": "v01",
+      "enunciado": "Duas threads executam repetidamente uma atualização não atômica da variável compartilhada total. Cada atualização lê total, soma um e grava o resultado. Um semáforo S será usado exclusivamente por essas threads. As operações wait e post são atômicas; wait só permite prosseguir quando obtém uma unidade disponível. Não há falhas nem caminhos que omitam a liberação.\n\nA configuração que assegura exclusão mútua durante cada atualização é",
+      "alternativas": {
+        "A": "iniciar S em 1; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+        "B": "iniciar S em 2; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+        "C": "iniciar S em 0; executar wait(S) antes de ler total e post(S) depois de gravá-lo.",
+        "D": "iniciar S em 1; executar post(S) antes de ler total e wait(S) depois de gravá-lo.",
+        "E": "iniciar S em 1; executar wait(S) após ler total e post(S) após calcular a soma."
+      },
+      "gabarito": "A",
+      "resolucao": "Uma unidade inicial permite a entrada de uma thread. A aquisição antes da leitura e a liberação após a escrita abrangem toda a operação composta. Inicializar em 2 permite concorrência; iniciar em 0 bloqueia ambas. Inverter ou encurtar a região protegida não garante exclusão na atualização inteira.",
+      "justificativas": {
+        "A": "Atende: uma única permissão protege leitura, soma e escrita em conjunto.",
+        "B": "Não atende: duas permissões permitem que ambas as threads executem a atualização ao mesmo tempo.",
+        "C": "Não atende: ambas aguardariam uma permissão que ninguém chega a liberar.",
+        "D": "Não atende: o post anterior à entrada aumenta a disponibilidade em vez de adquirir exclusão.",
+        "E": "Não atende: a leitura e a gravação ficam fora da proteção completa, permitindo perda de atualização."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Arpaci-Dusseau e Arpaci-Dusseau — Operating Systems: Three Easy Pieces, Semaphores",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf",
+          "localizador": "Capítulo 31, seção 31.2 Binary Semaphores (Locks), páginas 3–4 do capítulo/PDF: inicialização em 1 e operações wait/post envolvendo a seção crítica. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 10 ===, questão 43; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada. Dados e alternativas autorais aplicam essa construção ao tópico Sincronização: exclusão mútua com semáforo compartilhado.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-08-0010",
+      "numero": 34,
+      "materia": "Sistemas Operacionais",
+      "topico": "Active Directory: vínculo de GPO à OU de computadores",
+      "versao": "v01",
+      "enunciado": "Em um domínio Active Directory com Windows Server 2022, os objetos de computador das estações de uma unidade estão na OU Estacoes. Deseja-se aplicar uma configuração de computador somente a essas estações. Não há herança bloqueada, filtros WMI, restrições de segurança, loopback ou outras GPOs que interfiram.\n\nPara definir o escopo pela localização desses objetos no diretório, o administrador deve",
+      "alternativas": {
+        "A": "vincular a GPO ao grupo de segurança que contém os usuários da unidade.",
+        "B": "vincular a GPO à OU dos usuários e incluir a regra em Configuração do Usuário.",
+        "C": "vincular a GPO à OU Estacoes e incluir a regra em Configuração do Computador.",
+        "D": "vincular a GPO ao domínio e usar o nome da OU como descrição da regra.",
+        "E": "vincular a GPO à conta de um administrador e incluir a regra no perfil desse usuário."
+      },
+      "gabarito": "C",
+      "resolucao": "A localização relevante é a dos objetos de computador. O vínculo à OU Estacoes delimita o escopo pretendido, e a regra pertence à parte Configuração do Computador. Grupos e contas individuais não são locais de vínculo de GPO; uma descrição não restringe um vínculo ao domínio.",
+      "justificativas": {
+        "A": "Não atende: um grupo pode participar de filtragem de segurança, mas não é local de vínculo de GPO.",
+        "B": "Não atende: troca o objeto de computador pelo usuário e usa a categoria errada para a configuração solicitada.",
+        "C": "Atende: combina o contêiner dos computadores com a categoria de configuração correspondente.",
+        "D": "Não atende: o vínculo ao domínio tem outro escopo; a descrição não o restringe à OU.",
+        "E": "Não atende: a conta individual não é local de vínculo e não define o escopo dos computadores."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Microsoft Learn — Group Policy overview for Windows Server",
+          "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview",
+          "localizador": "Seção What is a Group Policy: configurações de usuário e computador; vínculo de GPO a sites, domínios e unidades organizacionais. A página inclui Windows Server 2019/2022 no campo Applies to. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Active Directory: vínculo de GPO à OU de computadores.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

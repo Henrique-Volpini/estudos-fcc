@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-01-0017",
+    "numero": 1,
+    "versao": "v01",
+    "enunciado": "Durante uma Sprint, o Product Owner e os Developers detalham e dividem itens do Product Backlog que poderão ser selecionados no planejamento seguinte. Um integrante propõe interromper essa atividade, alegando que o Scrum Guide 2020 exige realizá-la como evento formal entre duas Sprints.\n\nDe acordo com o Guia, a equipe deve considerar que",
+    "alternativas": {
+      "A": "o refinamento é um evento que sucede a Sprint Review e antecede a Sprint Retrospective.",
+      "B": "o refinamento transfere ao Scrum Master a responsabilidade por selecionar os itens da próxima Sprint.",
+      "C": "o detalhamento durante a Sprint exige cancelar a Sprint atual para preservar a ordenação do backlog.",
+      "D": "o refinamento é uma atividade contínua, e os Developers selecionam itens em discussão com o Product Owner no Sprint Planning.",
+      "E": "o detalhamento substitui o Sprint Planning quando os itens já têm tamanho suficiente para uma Sprint."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0018",
+    "numero": 2,
+    "versao": "v01",
+    "enunciado": "Um analista modela casos de uso segundo a UML 2.5. Em Solicitar limite, o comportamento Validar identidade será obrigatoriamente reutilizado. O caso Solicitar limite é completo sem Notificar representante, cujo comportamento será inserido somente quando existir representante cadastrado, em um ponto de extensão definido no caso base.\n\nIndicando cada relação por origem → destino, a modelagem adequada utiliza",
+    "alternativas": {
+      "A": "include: Validar identidade → Solicitar limite; extend: Solicitar limite → Notificar representante.",
+      "B": "include: Solicitar limite → Validar identidade; extend: Notificar representante → Solicitar limite.",
+      "C": "extend: Solicitar limite → Validar identidade; include: Notificar representante → Solicitar limite.",
+      "D": "include: Solicitar limite → Validar identidade; extend: Solicitar limite → Notificar representante.",
+      "E": "extend: Validar identidade → Solicitar limite; include: Solicitar limite → Notificar representante."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0019",
+    "numero": 3,
+    "versao": "v01",
+    "enunciado": "O requisito de uma API estabelece: sob a carga de 300 usuários simultâneos e no ambiente de homologação definido no plano, pelo menos 95% das consultas devem terminar em até 2 segundos, medidos do envio ao recebimento da resposta pelo cliente de teste.\n\nEm um ensaio nessas condições, foram concluídas 1.000 consultas: 940 em até 2 segundos, 45 em mais de 2 até 3 segundos e 15 em mais de 3 segundos. Não houve erro ou consulta sem resposta. Com base nesses dados, a avaliação correta é que o requisito",
+    "alternativas": {
+      "A": "foi atendido, pois todas as consultas foram concluídas sem erro de execução.",
+      "B": "foi atendido, pois 98,5% das consultas terminaram em até 3 segundos.",
+      "C": "não pode ser avaliado, pois requisitos de desempenho não admitem critérios numéricos.",
+      "D": "foi atendido, pois somente 1,5% das consultas levaram mais de 3 segundos.",
+      "E": "não foi atendido, pois 94% das consultas terminaram no prazo de 2 segundos."
+    }
+  },
+  {
+    "id": "BAN-DS-01-0020",
+    "numero": 4,
+    "versao": "v01",
+    "enunciado": "Uma equipe adota Extreme Programming (XP). Dois desenvolvedores trabalham na mesma tarefa e estação, alternando quem escreve o código e quem examina sua direção e implicações. Além disso, qualquer integrante pode corrigir um arquivo necessário à tarefa, observando os testes e as convenções da equipe, mesmo que outro integrante o tenha criado.\n\nAs práticas descritas são, respectivamente,",
+    "alternativas": {
+      "A": "programação em pares e integração contínua.",
+      "B": "revisão posterior de código e propriedade individual.",
+      "C": "programação em pares e propriedade coletiva do código.",
+      "D": "planejamento de iteração e propriedade coletiva do código.",
+      "E": "revisão posterior de código e integração contínua."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0013",
+    "numero": 5,
+    "versao": "v01",
+    "enunciado": "Uma instituição empregava um desenho de governança de informação e tecnologia baseado no COBIT 2019. Após passar a ofertar um serviço digital sujeito a exigências adicionais de conformidade, alterou sua estratégia e o papel da TI no negócio. Um gestor propõe manter as mesmas prioridades e os mesmos níveis-alvo de capacidade porque o modelo de referência continua sendo o COBIT 2019.\n\nEm relação aos fatores de desenho, a orientação adequada é",
+    "alternativas": {
+      "A": "reexaminar o desenho diante do contexto alterado, ajustando prioridades e níveis-alvo conforme os fatores aplicáveis.",
+      "B": "manter as prioridades anteriores e alterar somente os nomes dos objetivos para refletir o novo serviço.",
+      "C": "substituir a análise dos fatores pela adoção de um mesmo nível-alvo para todos os objetivos do modelo.",
+      "D": "transferir a definição das prioridades ao fornecedor, pois requisitos de conformidade ficam fora do desenho.",
+      "E": "preservar o desenho inicial até que seja publicada outra edição do COBIT, independentemente da estratégia."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0014",
+    "numero": 6,
+    "versao": "v01",
+    "enunciado": "A área de negócios de uma instituição é cliente interna de um serviço mantido pela própria área de TI. Um documento registra, entre negócios e TI, as metas do serviço e as responsabilidades das duas partes. Outro documento registra, entre as equipes de aplicações e infraestrutura que compõem a TI provedora, os compromissos operacionais necessários para apoiar a entrega. Não há fornecedor externo nessa relação.\n\nNa gestão de níveis de serviço, esses documentos caracterizam, respectivamente,",
+    "alternativas": {
+      "A": "um OLA e um SLA, pois a área de negócios pertence à mesma instituição.",
+      "B": "dois OLAs, pois um SLA requer cliente situado fora da instituição.",
+      "C": "um SLA e um contrato de apoio, pois toda equipe de infraestrutura atua como fornecedor externo.",
+      "D": "um SLA e um OLA, considerando o papel de cliente da área de negócios e os compromissos internos da TI provedora.",
+      "E": "dois SLAs, pois qualquer compromisso entre equipes constitui acordo direto com o cliente."
+    }
+  },
+  {
+    "id": "BAN-DS-02-0015",
+    "numero": 7,
+    "versao": "v01",
+    "enunciado": "Em uma iniciativa de melhoria contínua, a equipe definiu a meta de reduzir a taxa de reabertura de chamados de 12% para, no máximo, 8%, usando a mesma fórmula e a mesma janela mensal de medição. Depois de testar um novo roteiro de atendimento em um piloto, apurou taxa de 6% e compara esse resultado com a meta, antes de decidir pela adoção mais ampla.\n\nNo ciclo PDCA, essa comparação corresponde à etapa",
+    "alternativas": {
+      "A": "Plan, pois medir o piloto define pela primeira vez a oportunidade de mudança.",
+      "B": "Do, pois a comparação equivale à execução do roteiro no atendimento.",
+      "C": "Act, pois confrontar um indicador com a meta já significa padronizar o roteiro.",
+      "D": "Plan, pois qualquer análise de resultado exige reiniciar o planejamento.",
+      "E": "Check, pois examina o resultado do teste diante do objetivo previamente definido."
+    }
+  },
+  {
+    "id": "BAN-DS-03-0029",
+    "numero": 8,
+    "versao": "v01",
+    "enunciado": "Em Python 3.14, um analista executa o programa abaixo:\n\nvalores = [2, 5, 8]\nfator = 3\ngerador = (n * fator for n in valores)\nprimeiro = next(gerador)\nfator = 4\nrestante = list(gerador)\nprint(primeiro, restante, list(gerador))\n\nA saída produzida é",
+    "alternativas": {
+      "A": "6 [15, 24] []",
+      "B": "6 [20, 32] []",
+      "C": "8 [20, 32] []",
+      "D": "6 [20, 32] [8, 20, 32]",
+      "E": "6 [8, 20, 32] []"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0030",
+    "numero": 9,
+    "versao": "v01",
+    "enunciado": "Considere o programa Java 17:\n\npublic class Exemplo {\n    public static void main(String[] args) {\n        String a = \"saldo\";\n        String b = a;\n        a.concat(\"!\");\n        b = b.substring(0, 3);\n        System.out.print(a + \"/\" + b);\n    }\n}\n\nAo executar normalmente esse programa, o texto exibido é",
+    "alternativas": {
+      "A": "saldo!/sal",
+      "B": "sal/sal",
+      "C": "saldo/saldo",
+      "D": "saldo/sal",
+      "E": "saldo!/saldo!"
+    }
+  },
+  {
+    "id": "BAN-DS-03-0031",
+    "numero": 10,
+    "versao": "v01",
+    "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\nusing System.Collections.Generic;\nusing System.Linq;\n\nclass Exemplo {\n    static void Main() {\n        var origem = new List<int> { 1, 3, 5 };\n        var consulta = origem.Where(n => n >= 3);\n        var copia = consulta.ToList();\n        origem.Add(7);\n        Console.WriteLine(string.Join(\",\", copia));\n        Console.WriteLine(string.Join(\",\", consulta));\n        origem.Remove(3);\n        Console.WriteLine(string.Join(\",\", consulta));\n    }\n}\n\nNas alternativas, o símbolo / separa as linhas da saída. As três linhas exibidas são, nessa ordem,",
+    "alternativas": {
+      "A": "3,5 / 3,5 / 3,5",
+      "B": "3,5,7 / 3,5,7 / 5,7",
+      "C": "3,5 / 3,5,7 / 5,7",
+      "D": "3,5 / 3,5,7 / 3,5,7",
+      "E": "3,5 / 5,7 / 5,7"
+    }
+  }
+]

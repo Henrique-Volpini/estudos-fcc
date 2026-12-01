@@ -1,0 +1,68 @@
+{
+  "elaborador": "13",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-13-0005",
+      "numero": 46,
+      "materia": "Git, Kubernetes, Rancher, deploy e CI/CD",
+      "topico": "Git: efeito de fetch sobre referência remota e branch local",
+      "versao": "v01",
+      "enunciado": "Em um repositório Git, main está selecionada e aponta para o commit C1. O remoto origin possui main apontando para C2, descendente de C1. A referência local origin/main ainda aponta para C1. O refspec de busca é +refs/heads/*:refs/remotes/origin/* e não há hooks ou configurações adicionais que alterem esse comportamento.\n\nApós executar com sucesso apenas git fetch origin, os destinos de main e origin/main são, respectivamente,",
+      "alternativas": {
+        "A": "C1 e C2.",
+        "B": "C2 e C2.",
+        "C": "C2 e C1.",
+        "D": "C1 e C1.",
+        "E": "um novo commit de merge e C2."
+      },
+      "gabarito": "A",
+      "resolucao": "O fetch obtém os objetos e atualiza as referências de acompanhamento de acordo com o refspec. Assim, origin/main passa a C2. Ele não executa merge ou rebase na main selecionada, que permanece em C1; tampouco cria um commit de integração.",
+      "justificativas": {
+        "A": "Atende: atualiza a referência de acompanhamento sem integrar a mudança à branch local.",
+        "B": "Não atende: pressupõe avanço de main que fetch, isoladamente, não realiza.",
+        "C": "Não atende: inverte a referência atualizada e a que permanece inalterada.",
+        "D": "Não atende: ignora a atualização prevista pelo refspec e pela execução bem-sucedida.",
+        "E": "Não atende: buscar objetos e referências não cria um commit de merge."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Git — git-fetch Documentation",
+          "url": "https://git-scm.com/docs/git-fetch",
+          "localizador": "Seções DESCRIPTION, CONFIGURED REMOTE-TRACKING BRANCHES e descrição de refspec: transferência de objetos e atualização das referências de acompanhamento segundo o refspec configurado, sem merge na branch de trabalho. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 10 ===, questão 43; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Git, Kubernetes, Rancher, deploy e CI/CD. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada. Dados e alternativas autorais aplicam essa construção ao tópico Git: efeito de fetch sobre referência remota e branch local.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_pistas",
+  "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+  "registradoEm": "2026-12-01T09:19:30.831393-03:00",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0017",
+      "versao": "v01",
+      "sha256Textos": "f62d228c58a798ad8c031620406f3815a1347ba6341a6f8c6b71368a2f645053",
+      "publico": {
+        "id": "BAN-DS-01-0017",
+        "numero": 1,
+        "versao": "v01",
+        "enunciado": "Durante uma Sprint, o Product Owner e os Developers detalham e dividem itens do Product Backlog que poderão ser selecionados no planejamento seguinte. Um integrante propõe interromper essa atividade, alegando que o Scrum Guide 2020 exige realizá-la como evento formal entre duas Sprints.\n\nDe acordo com o Guia, a equipe deve considerar que",
+        "alternativas": {
+          "A": "o refinamento é um evento que sucede a Sprint Review e antecede a Sprint Retrospective.",
+          "B": "o refinamento transfere ao Scrum Master a responsabilidade por selecionar os itens da próxima Sprint.",
+          "C": "o detalhamento durante a Sprint exige cancelar a Sprint atual para preservar a ordenação do backlog.",
+          "D": "o refinamento é uma atividade contínua, e os Developers selecionam itens em discussão com o Product Owner no Sprint Planning.",
+          "E": "o detalhamento substitui o Sprint Planning quando os itens já têm tamanho suficiente para uma Sprint."
+        }
+      },
+      "observacao": "As cinco opções descrevem a natureza ou o efeito do refinamento. A atividade narrada contextualiza a alegação a avaliar; a opção que combina continuidade e seleção no Planning contém mais informações, mas responde às duas partes da controvérsia e não traz marca de correção ou concordância exclusiva.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-01-0018",
+      "versao": "v01",
+      "sha256Textos": "6e9cd059f18e985ee40e62907d05a673289cadbaad19dea3bf7dc0dde7e4f800",
+      "publico": {
+        "id": "BAN-DS-01-0018",
+        "numero": 2,
+        "versao": "v01",
+        "enunciado": "Um analista modela casos de uso segundo a UML 2.5. Em Solicitar limite, o comportamento Validar identidade será obrigatoriamente reutilizado. O caso Solicitar limite é completo sem Notificar representante, cujo comportamento será inserido somente quando existir representante cadastrado, em um ponto de extensão definido no caso base.\n\nIndicando cada relação por origem → destino, a modelagem adequada utiliza",
+        "alternativas": {
+          "A": "include: Validar identidade → Solicitar limite; extend: Solicitar limite → Notificar representante.",
+          "B": "include: Solicitar limite → Validar identidade; extend: Notificar representante → Solicitar limite.",
+          "C": "extend: Solicitar limite → Validar identidade; include: Notificar representante → Solicitar limite.",
+          "D": "include: Solicitar limite → Validar identidade; extend: Solicitar limite → Notificar representante.",
+          "E": "extend: Validar identidade → Solicitar limite; include: Solicitar limite → Notificar representante."
+        }
+      },
+      "observacao": "As cinco opções são pares de relações e direções, em forma paralela; ponto de extensão e reutilização obrigatória são dados de UML, sem resolver o sentido das setas nas alternativas.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-01-0019",
+      "versao": "v01",
+      "sha256Textos": "06cdeef249d985dcde09ab6fac7589f9347e9a7610870a7af7e8cfc2c60dbc90",
+      "publico": {
+        "id": "BAN-DS-01-0019",
+        "numero": 3,
+        "versao": "v01",
+        "enunciado": "O requisito de uma API estabelece: sob a carga de 300 usuários simultâneos e no ambiente de homologação definido no plano, pelo menos 95% das consultas devem terminar em até 2 segundos, medidos do envio ao recebimento da resposta pelo cliente de teste.\n\nEm um ensaio nessas condições, foram concluídas 1.000 consultas: 940 em até 2 segundos, 45 em mais de 2 até 3 segundos e 15 em mais de 3 segundos. Não houve erro ou consulta sem resposta. Com base nesses dados, a avaliação correta é que o requisito",
+        "alternativas": {
+          "A": "foi atendido, pois todas as consultas foram concluídas sem erro de execução.",
+          "B": "foi atendido, pois 98,5% das consultas terminaram em até 3 segundos.",
+          "C": "não pode ser avaliado, pois requisitos de desempenho não admitem critérios numéricos.",
+          "D": "foi atendido, pois somente 1,5% das consultas levaram mais de 3 segundos.",
+          "E": "não foi atendido, pois 94% das consultas terminaram no prazo de 2 segundos."
+        }
+      },
+      "observacao": "As opções trazem julgamento e razão. Os valores de tempo e as quantidades são dados do cálculo de atendimento ao requisito; nenhum percentual-alvo aparece destacado junto de uma alternativa.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-01-0020",
+      "versao": "v01",
+      "sha256Textos": "67bbbc71382460201859b03d4f8231bb9afc4857bdcc3ab43689f7a4dcab80ba",
+      "publico": {
+        "id": "BAN-DS-01-0020",
+        "numero": 4,
+        "versao": "v01",
+        "enunciado": "Uma equipe adota Extreme Programming (XP). Dois desenvolvedores trabalham na mesma tarefa e estação, alternando quem escreve o código e quem examina sua direção e implicações. Além disso, qualquer integrante pode corrigir um arquivo necessário à tarefa, observando os testes e as convenções da equipe, mesmo que outro integrante o tenha criado.\n\nAs práticas descritas são, respectivamente,",
+        "alternativas": {
+          "A": "programação em pares e integração contínua.",
+          "B": "revisão posterior de código e propriedade individual.",
+          "C": "programação em pares e propriedade coletiva do código.",
+          "D": "planejamento de iteração e propriedade coletiva do código.",
+          "E": "revisão posterior de código e integração contínua."
+        }
+      },
+      "observacao": "Os pares de nomes de práticas têm forma homogênea. A narrativa não emprega os rótulos programação em pares ou propriedade coletiva, que precisam ser associados às ações descritas.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-02-0013",
+      "versao": "v01",
+      "sha256Textos": "60f23ea938a9b8d1ee0bf97e88b58fb2fec2a8d3c3ea6bd6a44406828841d06d",
+      "publico": {
+        "id": "BAN-DS-02-0013",
+        "numero": 5,
+        "versao": "v01",
+        "enunciado": "Uma instituição empregava um desenho de governança de informação e tecnologia baseado no COBIT 2019. Após passar a ofertar um serviço digital sujeito a exigências adicionais de conformidade, alterou sua estratégia e o papel da TI no negócio. Um gestor propõe manter as mesmas prioridades e os mesmos níveis-alvo de capacidade porque o modelo de referência continua sendo o COBIT 2019.\n\nEm relação aos fatores de desenho, a orientação adequada é",
+        "alternativas": {
+          "A": "reexaminar o desenho diante do contexto alterado, ajustando prioridades e níveis-alvo conforme os fatores aplicáveis.",
+          "B": "manter as prioridades anteriores e alterar somente os nomes dos objetivos para refletir o novo serviço.",
+          "C": "substituir a análise dos fatores pela adoção de um mesmo nível-alvo para todos os objetivos do modelo.",
+          "D": "transferir a definição das prioridades ao fornecedor, pois requisitos de conformidade ficam fora do desenho.",
+          "E": "preservar o desenho inicial até que seja publicada outra edição do COBIT, independentemente da estratégia."
+        }
+      },
+      "observacao": "As alternativas são orientações sobre desenho/prioridades de governança. A mudança de contexto é a hipótese substantiva; a opção de reexame não possui forma singular que a identifique sem avaliar a ideia de fatores de desenho.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-02-0014",
+      "versao": "v01",
+      "sha256Textos": "96dd05d763ac393cf7a02e4cfc0b75e50bc69ea524729ab231505b166b651cf1",
+      "publico": {
+        "id": "BAN-DS-02-0014",
+        "numero": 6,
+        "versao": "v01",
+        "enunciado": "A área de negócios de uma instituição é cliente interna de um serviço mantido pela própria área de TI. Um documento registra, entre negócios e TI, as metas do serviço e as responsabilidades das duas partes. Outro documento registra, entre as equipes de aplicações e infraestrutura que compõem a TI provedora, os compromissos operacionais necessários para apoiar a entrega. Não há fornecedor externo nessa relação.\n\nNa gestão de níveis de serviço, esses documentos caracterizam, respectivamente,",
+        "alternativas": {
+          "A": "um OLA e um SLA, pois a área de negócios pertence à mesma instituição.",
+          "B": "dois OLAs, pois um SLA requer cliente situado fora da instituição.",
+          "C": "um SLA e um contrato de apoio, pois toda equipe de infraestrutura atua como fornecedor externo.",
+          "D": "um SLA e um OLA, considerando o papel de cliente da área de negócios e os compromissos internos da TI provedora.",
+          "E": "dois SLAs, pois qualquer compromisso entre equipes constitui acordo direto com o cliente."
+        }
+      },
+      "observacao": "Os documentos são caracterizados pelos participantes da relação, sem siglas no enunciado. As cinco opções trazem nomes e razões; o detalhamento da opção sobre cliente interno é pertinente ao objetivo e não uma marca exclusiva de resposta.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-02-0015",
+      "versao": "v01",
+      "sha256Textos": "7ee2d4c8a90e8ee69ac2c6222ebbcc554a22aacbcf95963ab5de87302067922a",
+      "publico": {
+        "id": "BAN-DS-02-0015",
+        "numero": 7,
+        "versao": "v01",
+        "enunciado": "Em uma iniciativa de melhoria contínua, a equipe definiu a meta de reduzir a taxa de reabertura de chamados de 12% para, no máximo, 8%, usando a mesma fórmula e a mesma janela mensal de medição. Depois de testar um novo roteiro de atendimento em um piloto, apurou taxa de 6% e compara esse resultado com a meta, antes de decidir pela adoção mais ampla.\n\nNo ciclo PDCA, essa comparação corresponde à etapa",
+        "alternativas": {
+          "A": "Plan, pois medir o piloto define pela primeira vez a oportunidade de mudança.",
+          "B": "Do, pois a comparação equivale à execução do roteiro no atendimento.",
+          "C": "Act, pois confrontar um indicador com a meta já significa padronizar o roteiro.",
+          "D": "Plan, pois qualquer análise de resultado exige reiniciar o planejamento.",
+          "E": "Check, pois examina o resultado do teste diante do objetivo previamente definido."
+        }
+      },
+      "observacao": "Todas as opções combinam etapa do PDCA e justificativa. Há duas ocorrências de Plan, mas são justificativas diferentes e não denunciam a resposta. A comparação de resultado é o cenário a classificar.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0029",
+      "versao": "v01",
+      "sha256Textos": "e0dcf764f7da6905d54719af153bb89821e026eeeffc57dfca2a92f7ca39bd0c",
+      "publico": {
+        "id": "BAN-DS-03-0029",
+        "numero": 8,
+        "versao": "v01",
+        "enunciado": "Em Python 3.14, um analista executa o programa abaixo:\n\nvalores = [2, 5, 8]\nfator = 3\ngerador = (n * fator for n in valores)\nprimeiro = next(gerador)\nfator = 4\nrestante = list(gerador)\nprint(primeiro, restante, list(gerador))\n\nA saída produzida é",
+        "alternativas": {
+          "A": "6 [15, 24] []",
+          "B": "6 [20, 32] []",
+          "C": "8 [20, 32] []",
+          "D": "6 [20, 32] [8, 20, 32]",
+          "E": "6 [8, 20, 32] []"
+        }
+      },
+      "observacao": "As saídas têm a mesma estrutura numérica/listas, sem comentários resolvidos no programa; o nome gerador descreve o objeto, não o momento de avaliação ou a alternativa.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0030",
+      "versao": "v01",
+      "sha256Textos": "43227dab404a255b46d842019defa8217d1d95c6a8b209cce15b20504e8d74e7",
+      "publico": {
+        "id": "BAN-DS-03-0030",
+        "numero": 9,
+        "versao": "v01",
+        "enunciado": "Considere o programa Java 17:\n\npublic class Exemplo {\n    public static void main(String[] args) {\n        String a = \"saldo\";\n        String b = a;\n        a.concat(\"!\");\n        b = b.substring(0, 3);\n        System.out.print(a + \"/\" + b);\n    }\n}\n\nAo executar normalmente esse programa, o texto exibido é",
+        "alternativas": {
+          "A": "saldo!/sal",
+          "B": "sal/sal",
+          "C": "saldo/saldo",
+          "D": "saldo/sal",
+          "E": "saldo!/saldo!"
+        }
+      },
+      "observacao": "Cinco saídas textuais com separador comum; os métodos de String são dados do programa e não há rótulo de imutabilidade ou valor final no enunciado.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0031",
+      "versao": "v01",
+      "sha256Textos": "310981ddecb219ab530855927ae4b9c38ce0bc6965611fd55cdd7f8cdeeab153",
+      "publico": {
+        "id": "BAN-DS-03-0031",
+        "numero": 10,
+        "versao": "v01",
+        "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\nusing System.Collections.Generic;\nusing System.Linq;\n\nclass Exemplo {\n    static void Main() {\n        var origem = new List<int> { 1, 3, 5 };\n        var consulta = origem.Where(n => n >= 3);\n        var copia = consulta.ToList();\n        origem.Add(7);\n        Console.WriteLine(string.Join(\",\", copia));\n        Console.WriteLine(string.Join(\",\", consulta));\n        origem.Remove(3);\n        Console.WriteLine(string.Join(\",\", consulta));\n    }\n}\n\nNas alternativas, o símbolo / separa as linhas da saída. As três linhas exibidas são, nessa ordem,",
+        "alternativas": {
+          "A": "3,5 / 3,5 / 3,5",
+          "B": "3,5,7 / 3,5,7 / 5,7",
+          "C": "3,5 / 3,5,7 / 5,7",
+          "D": "3,5 / 3,5,7 / 3,5,7",
+          "E": "3,5 / 5,7 / 5,7"
+        }
+      },
+      "observacao": "Todas as opções apresentam três linhas com o mesmo separador convencional. ToList e as mutações não possuem comentário com a consequência; o julgamento depende da execução adiada/materialização.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0032",
+      "versao": "v01",
+      "sha256Textos": "02a6e9b09542df19ea41436f83d7297d8da8a0899c476a5d1ce43f8fb90cd384",
+      "publico": {
+        "id": "BAN-DS-03-0032",
+        "numero": 11,
+        "versao": "v01",
+        "enunciado": "Em C11, considere o programa abaixo. Os valores intermediários cabem nos tipos utilizados e todas as operações com ponteiros permanecem no array declarado.\n\n#include <stdio.h>\n#include <stddef.h>\n\nint main(void) {\n    int v[] = {11, 22, 33, 44, 55};\n    int *p = v + 1;\n    int *q = v + 4;\n    ptrdiff_t d = q - p;\n    p += 2;\n    printf(\"%td %d %d\", d, *p, *(q - 1));\n    return 0;\n}\n\nO texto exibido é",
+        "alternativas": {
+          "A": "3 44 44",
+          "B": "3 33 44",
+          "C": "4 44 55",
+          "D": "3 44 55",
+          "E": "4 33 44"
+        }
+      },
+      "observacao": "As cinco opções são trincas de números; a garantia de operações dentro do array elimina hipótese indefinida sem favorecer uma das trincas pela forma.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0033",
+      "versao": "v01",
+      "sha256Textos": "5c42a0da39a456ede35a5d5241b1e1bc731236dbd453eafb79cb8d6511555bef",
+      "publico": {
+        "id": "BAN-DS-03-0033",
+        "numero": 12,
+        "versao": "v01",
+        "enunciado": "Em PHP 8.3, considere o programa:\n\n<?php\n$codigo = \"07\";\n$numero = 7;\n$texto = \"7\";\necho ($codigo == $numero ? \"1\" : \"0\"),\n     ($codigo === $numero ? \"1\" : \"0\"),\n     ($codigo === $texto ? \"1\" : \"0\");\n\nO texto exibido é",
+        "alternativas": {
+          "A": "111",
+          "B": "000",
+          "C": "101",
+          "D": "100",
+          "E": "110"
+        }
+      },
+      "observacao": "As cinco opções são cadeias de três dígitos, sem diferença editorial; operadores == e === são o conteúdo que deve ser interpretado.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0034",
+      "versao": "v01",
+      "sha256Textos": "29491d3c3cc0b2931da81c509cb01dde9ddc8b209ca8d84c70f33a9684279baa",
+      "publico": {
+        "id": "BAN-DS-03-0034",
+        "numero": 13,
+        "versao": "v01",
+        "enunciado": "Uma interface de programação define o seguinte contrato para sacar(valor): para qualquer valor positivo que não exceda o saldo disponível, a operação deve concluir normalmente e reduzir o saldo exatamente nesse valor. Não há outras restrições de saque no contrato. Um cliente foi escrito usando apenas essa interface.\n\nConsiderando o princípio de substituição de Liskov, a implementação que viola o contrato ao substituir a interface é a que",
+        "alternativas": {
+          "A": "mantém o mesmo saldo final e registra a operação em uma estrutura interna de auditoria.",
+          "B": "utiliza outro algoritmo de verificação e aceita todos os valores admitidos no contrato.",
+          "C": "armazena o saldo em outra representação e preserva os resultados observáveis prometidos.",
+          "D": "acrescenta outro método e mantém o comportamento contratado de sacar(valor).",
+          "E": "recusa com exceção todo saque inferior a 100, mesmo havendo saldo suficiente para ele."
+        }
+      },
+      "observacao": "O comando pede a implementação que viola um contrato e mantém a mesma gramática para todas as opções. Quatro opções preservam aspectos e uma acrescenta recusa: a oposição é substantiva ao objetivo contratual, sem comentário externo de correção, destaque seletivo ou inversão involuntária da negativa.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-03-0035",
+      "versao": "v01",
+      "sha256Textos": "d14bcdfb5b27beabcd3097caab73b7b8f460d840c012e639c370b05fc5ceaf1f",
+      "publico": {
+        "id": "BAN-DS-03-0035",
+        "numero": 14,
+        "versao": "v01",
+        "enunciado": "Uma equipe utiliza o GitFlow descrito por Vincent Driessen, com os ramos permanentes master e develop. master contém a versão em produção; develop contém funcionalidades ainda não liberadas. É necessário corrigir um defeito urgente da produção sem incluir essas funcionalidades. Não existe ramo release em andamento e a correção também deve integrar o próximo desenvolvimento.\n\nO fluxo adequado para o ramo hotfix é",
+        "alternativas": {
+          "A": "originar em develop e reintegrar somente em master, deixando develop com a correção original.",
+          "B": "originar em master e reintegrar em master e develop após concluir a correção.",
+          "C": "originar em develop e reintegrar em master e develop, levando as funcionalidades pendentes à produção.",
+          "D": "originar em master e reintegrar somente em develop, mantendo master sem novo commit.",
+          "E": "originar em master e reintegrar somente em master, descartando a correção no desenvolvimento."
+        }
+      },
+      "observacao": "As cinco opções descrevem origem e destinos do ramo hotfix. A proibição de incluir funcionalidades e a necessidade de integrar a correção são requisitos do fluxo; as diferenças são operacionais, sem marca textual de resposta.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-16-0009",
+      "versao": "v01",
+      "sha256Textos": "f55264c2219632784f667fc284dbf04e5e604dcba7b016344f57a623827719d6",
+      "publico": {
+        "id": "BAN-DS-16-0009",
+        "numero": 49,
+        "versao": "v01",
+        "enunciado": "Considere o texto técnico autoral em inglês:\n\nBefore deploying the new release, the team stores the previous package in a separate repository so that the on-call engineer can restore it if the new version fails. The package is kept for seven days. The procedure does not replace the tests that must run before deployment.\n\nNo texto, a finalidade de armazenar o pacote anterior é",
+        "alternativas": {
+          "A": "permitir que o engenheiro de plantão restaure a versão anterior em caso de falha da nova.",
+          "B": "permitir que a equipe deixe de executar os testes anteriores à implantação.",
+          "C": "impedir que a nova versão seja implantada enquanto o pacote estiver armazenado.",
+          "D": "manter a nova versão em teste durante sete dias antes de disponibilizá-la.",
+          "E": "transferir ao repositório a responsabilidade de corrigir as falhas da nova versão."
+        }
+      },
+      "observacao": "O texto em inglês é o próprio objeto de compreensão; as cinco opções em português são finalidades concorrentes. A correspondência do propósito exige compreender so that e a condição, não interpretar metadados ou expressão revelada em português.",
+      "alternativaFavorecida": null
+    },
+    {
+      "id": "BAN-DS-16-0010",
+      "versao": "v01",
+      "sha256Textos": "38ab9f44410c1cd0971a4c65e0363c0c66d57017d06cd7bd35b8bcdce7e462b7",
+      "publico": {
+        "id": "BAN-DS-16-0010",
+        "numero": 50,
+        "versao": "v01",
+        "enunciado": "Considere o texto técnico autoral em inglês:\n\nOperators must record the release identifier before starting the deployment. They should also add a short note about the expected duration; this note is recommended, but the deployment may proceed without it. If they wish, operators may attach a diagram to the record. The release identifier, however, cannot be omitted.\n\nSegundo as orientações do texto,",
+        "alternativas": {
+          "A": "registrar o identificador é facultativo, e a nota de duração constitui exigência para iniciar a implantação.",
+          "B": "anexar um diagrama é obrigatório, e o identificador pode ser incluído depois da implantação.",
+          "C": "a nota de duração e o diagrama são exigidos, enquanto o identificador é apenas recomendado.",
+          "D": "o identificador é exigido antes da implantação, a nota é recomendada e o diagrama é facultativo.",
+          "E": "o identificador e o diagrama são facultativos, e a nota pode substituir o registro da versão."
+        }
+      },
+      "observacao": "As cinco opções em português distribuem obrigação/recomendação/faculdade em estruturas comparáveis. As reformulações do texto inglês integram a compreensão solicitada; não são tradução explicativa adicionada ao comando.",
+      "alternativaFavorecida": null
+    }
+  ]
+}

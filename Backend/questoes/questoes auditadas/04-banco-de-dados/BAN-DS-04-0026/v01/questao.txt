@@ -1,0 +1,31 @@
+ID: BAN-DS-04-0026
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: diferença para a linha anterior com LAG e valor padrão
+
+ENUNCIADO
+No PostgreSQL 15, a tabela movimento(id integer PRIMARY KEY, grupo text, valor integer) contém apenas:
+
+id | grupo | valor
+1  | A     | 100
+2  | B     | 200
+3  | A     | 140
+4  | A     | 130
+5  | B     | 170
+
+Executa-se:
+
+SELECT id,
+       valor - LAG(valor, 1, 0) OVER (
+         PARTITION BY grupo ORDER BY id
+       ) AS variacao
+FROM movimento
+ORDER BY id;
+
+A sequência de valores de variacao, na ordem de apresentação, é
+
+A) 0, 0, 40, -10 e -30.
+B) 100, 100, -60, -10 e 40.
+C) 100, 200, 140, 130 e 170.
+D) 40, -30, -10, 130 e 170.
+E) 100, 200, 40, -10 e -30.

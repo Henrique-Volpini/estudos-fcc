@@ -1,0 +1,15 @@
+ID: BAN-DS-12-0010
+Versão: v01
+Matéria: Computação em nuvem
+Tópico: Banco gerenciado em nuvem: responsabilidade pelo acesso aos dados
+
+ENUNCIADO
+Uma instituição contrata um banco de dados gerenciado. Pelo contrato, o provedor opera a infraestrutura física, o sistema operacional e a manutenção do mecanismo de banco. A instituição define os usuários de sua aplicação e as permissões de consulta e alteração dos dados. Uma equipe propõe conceder acesso amplo a todos os usuários, alegando que o serviço gerenciado transfere ao provedor a responsabilidade pelas permissões da aplicação.
+
+À luz da divisão contratual descrita, a instituição deve
+
+A) aceitar a proposta, pois o gerenciamento do mecanismo torna públicas as tabelas da aplicação.
+B) aceitar a proposta, pois a operação da infraestrutura substitui a política de acesso aos dados.
+C) definir e revisar as permissões dos usuários, preservando a responsabilidade que lhe foi atribuída.
+D) transferir a política de negócio ao sistema operacional, pois usuários deixam de existir no banco gerenciado.
+E) impedir o provedor de manter o mecanismo, pois o gerenciamento de usuários exige operar a infraestrutura física.

@@ -1,0 +1,378 @@
+{
+  "elaborador": "04",
+  "responsavel": "/root/s5_elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0025",
+      "numero": 15,
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: ausência de correspondência com NOT IN e NOT EXISTS diante de NULL",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, as tabelas candidato(id integer PRIMARY KEY) e impedimento(id integer) contêm somente os seguintes dados:\n\ncandidato.id: 10, 20, 30\nimpedimento.id: 20, NULL\n\nExecutam-se, separadamente:\n\n-- Consulta I\nSELECT c.id FROM candidato AS c\nWHERE c.id NOT IN (SELECT i.id FROM impedimento AS i)\nORDER BY c.id;\n\n-- Consulta II\nSELECT c.id FROM candidato AS c\nWHERE NOT EXISTS (\n  SELECT 1 FROM impedimento AS i WHERE i.id = c.id\n)\nORDER BY c.id;\n\nOs IDs retornados pelas consultas I e II são, respectivamente,",
+      "alternativas": {
+        "A": "10 e 30; 10 e 30.",
+        "B": "10 e 30; nenhum ID.",
+        "C": "nenhum ID; 10 e 30.",
+        "D": "10; 30.",
+        "E": "nenhum ID; 10, 20 e 30."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: para 10 e 30, a presença do nulo torna NOT IN desconhecido; essas linhas não passam pelo WHERE da consulta I.",
+        "B": "Não atende: inverte os resultados; NOT EXISTS encontra ausência de correspondência para 10 e 30.",
+        "C": "Atende: I não seleciona linhas; em II, apenas 20 possui uma linha com igualdade verdadeira na subconsulta.",
+        "D": "Não atende: 10 e 30 têm o mesmo comportamento em cada consulta; nenhum deles encontra igualdade com o valor 20.",
+        "E": "Não atende: a subconsulta de II encontra o impedimento de ID 20, e NOT EXISTS o exclui."
+      },
+      "resolucao": "Em I, o teste para 20 é falso. Para 10 e 30, a comparação com 20 é diferente, mas a comparação com NULL é desconhecida; NOT IN não se torna verdadeiro. O WHERE conserva apenas condições verdadeiras, portanto I não retorna linhas. Em II, a igualdade i.id = c.id é verdadeira somente para o candidato 20. Para 10 e 30 não há linha correspondente, logo NOT EXISTS é verdadeiro e ambos são retornados.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Subquery Expressions",
+          "url": "https://www.postgresql.org/docs/15/functions-subquery.html",
+          "localizador": "Seções 9.23.1 EXISTS e 9.23.3 NOT IN: existência de linhas e resultado desconhecido causado por NULL. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0026",
+      "numero": 16,
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: diferença para a linha anterior com LAG e valor padrão",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, a tabela movimento(id integer PRIMARY KEY, grupo text, valor integer) contém apenas:\n\nid | grupo | valor\n1  | A     | 100\n2  | B     | 200\n3  | A     | 140\n4  | A     | 130\n5  | B     | 170\n\nExecuta-se:\n\nSELECT id,\n       valor - LAG(valor, 1, 0) OVER (\n         PARTITION BY grupo ORDER BY id\n       ) AS variacao\nFROM movimento\nORDER BY id;\n\nA sequência de valores de variacao, na ordem de apresentação, é",
+      "alternativas": {
+        "A": "0, 0, 40, -10 e -30.",
+        "B": "100, 100, -60, -10 e 40.",
+        "C": "100, 200, 140, 130 e 170.",
+        "D": "40, -30, -10, 130 e 170.",
+        "E": "100, 200, 40, -10 e -30."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: nas primeiras linhas de cada grupo, LAG retorna o padrão 0; subtrair 0 preserva 100 e 200.",
+        "B": "Não atende: compara linhas consecutivas globais, desconsiderando PARTITION BY grupo.",
+        "C": "Não atende: conserva o valor original também onde há linha anterior; para o ID 3, por exemplo, a diferença é 40.",
+        "D": "Não atende: usa os valores da linha seguinte para algumas diferenças, mas LAG acessa a anterior.",
+        "E": "Atende: as diferenças de A são 100, 40 e -10; as de B são 200 e -30, intercaladas pelo ID externo."
+      },
+      "resolucao": "A partição A possui valores 100, 140 e 130; seus predecessores são 0, 100 e 140. As diferenças são 100, 40 e -10. A partição B possui 200 e 170, com predecessores 0 e 200, produzindo 200 e -30. O ORDER BY externo apresenta as linhas pelos IDs de 1 a 5. O valor padrão é utilizado por falta de predecessor, não substitui o valor atual.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Window Functions",
+          "url": "https://www.postgresql.org/docs/15/functions-window.html",
+          "localizador": "Tabela 9.63, função lag(value, offset, default); separação por partição e ordenação da janela. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0027",
+      "numero": 17,
+      "materia": "Banco de Dados",
+      "topico": "PostgreSQL 15: unicidade composta com NULLS NOT DISTINCT",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, cria-se e preenche-se a tabela:\n\nCREATE TABLE identificacao (\n  id integer PRIMARY KEY,\n  sistema text NOT NULL,\n  apelido text,\n  UNIQUE NULLS NOT DISTINCT (sistema, apelido)\n);\nINSERT INTO identificacao VALUES (1, 'X', NULL), (2, 'Y', 'ana');\n\nCada inserção abaixo é avaliada isoladamente sobre esse estado inicial. Não existem outras restrições nem gatilhos. A inserção aceita é",
+      "alternativas": {
+        "A": "INSERT INTO identificacao VALUES (3, 'Y', NULL);",
+        "B": "INSERT INTO identificacao VALUES (3, 'X', NULL);",
+        "C": "INSERT INTO identificacao VALUES (3, 'Y', 'ana');",
+        "D": "INSERT INTO identificacao VALUES (1, 'Z', 'bia');",
+        "E": "INSERT INTO identificacao VALUES (3, NULL, 'bia');"
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: o par (Y, NULL) ainda não existe; a chave 3 é nova e sistema não é nulo.",
+        "B": "Não atende: (X, NULL) repete o par da linha 1, pois os nulos são tratados como não distintos nessa restrição.",
+        "C": "Não atende: o par (Y, ana) já está presente na linha 2 e viola a unicidade composta.",
+        "D": "Não atende: a chave primária id = 1 já existe, embora o par de sistema e apelido fosse novo.",
+        "E": "Não atende: sistema = NULL viola NOT NULL, independentemente da unicidade do par."
+      },
+      "resolucao": "A restrição compara o conjunto das duas colunas: apelido nulo não é proibido, mas passa a participar da detecção de pares repetidos. A linha (X, NULL) já existe, enquanto (Y, NULL) é um par novo. Também devem ser atendidas a chave primária de id e a obrigatoriedade de sistema. Assim, somente a inserção de (3, Y, NULL) atende a todas as restrições.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — Constraints",
+          "url": "https://www.postgresql.org/docs/15/ddl-constraints.html",
+          "localizador": "Seção 5.4.3 Unique Constraints: unicidade de grupos de colunas e cláusula NULLS NOT DISTINCT; seções 5.4.2 e 5.4.4: NOT NULL e chave primária. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: PostgreSQL versões 14 e 15; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0028",
+      "numero": 18,
+      "materia": "Banco de Dados",
+      "topico": "PL/pgSQL: SELECT INTO sem STRICT, ausência de linha e FOUND",
+      "versao": "v01",
+      "enunciado": "No PostgreSQL 15, a tabela tarifa(id integer PRIMARY KEY, valor integer) contém somente (1, 12) e (2, 18). Executa-se o bloco PL/pgSQL:\n\nDO $$\nDECLARE\n  v_valor integer := 99;\nBEGIN\n  SELECT valor INTO v_valor FROM tarifa WHERE id = 9;\n  RAISE NOTICE 'valor=%, found=%', v_valor, FOUND;\nEND;\n$$;\n\nImediatamente antes do RAISE NOTICE, os valores de v_valor e FOUND são, respectivamente,",
+      "alternativas": {
+        "A": "99 e true.",
+        "B": "99 e false.",
+        "C": "NULL e true.",
+        "D": "NULL e false.",
+        "E": "indefinidos, pois o SELECT lança NO_DATA_FOUND."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: a ausência de linha não preserva o valor inicial e não torna FOUND verdadeiro.",
+        "B": "Não atende: FOUND é falso, mas o destino recebe NULL em vez de conservar 99.",
+        "C": "Não atende: o destino é nulo, porém FOUND somente seria verdadeiro se uma linha fosse obtida.",
+        "D": "Atende: sem STRICT e sem linha retornada, o destino recebe NULL e FOUND fica falso.",
+        "E": "Não atende: nesse SELECT INTO sem STRICT, a ausência de linhas não lança NO_DATA_FOUND."
+      },
+      "resolucao": "A busca não encontra id = 9. O SELECT INTO sem STRICT atribui nulos ao destino quando não há linha, e define FOUND como falso. A inicialização com 99 não serve como valor substituto para uma consulta vazia. A execução alcança o RAISE NOTICE; a alternativa trata dos valores internos, sem depender da representação textual usada para imprimir NULL.",
+      "fontes": [
+        {
+          "titulo": "PostgreSQL 15 — PL/pgSQL Basic Statements",
+          "url": "https://www.postgresql.org/docs/15/plpgsql-statements.html",
+          "localizador": "Seção 43.5.3 Executing a Command with a Single-Row Result, parágrafo If STRICT is not specified; seção 43.5.5 Obtaining the Result Status, SELECT INTO e FOUND. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0029",
+      "numero": 19,
+      "materia": "Banco de Dados",
+      "topico": "Oracle 19c PL/SQL: transferência de valores pelos modos IN e IN OUT",
+      "versao": "v01",
+      "enunciado": "No Oracle Database 19c, com DBMS_OUTPUT habilitado e sem erros, executa-se:\n\nDECLARE\n  v_delta NUMBER := 3;\n  v_total NUMBER := 10;\n  PROCEDURE somar(p_delta IN NUMBER, p_total IN OUT NUMBER) IS\n  BEGIN\n    p_total := p_total + p_delta;\n  END;\nBEGIN\n  somar(v_delta, v_total);\n  v_delta := v_delta + 2;\n  somar(v_delta, v_total);\n  DBMS_OUTPUT.PUT_LINE(v_delta || ',' || v_total);\nEND;\n\nOs valores numéricos finais de v_delta e v_total são, respectivamente,",
+      "alternativas": {
+        "A": "3 e 18.",
+        "B": "5 e 18.",
+        "C": "5 e 15.",
+        "D": "5 e 10.",
+        "E": "3 e 13."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: a atribuição v_delta := v_delta + 2 altera a variável do bloco de 3 para 5.",
+        "B": "Atende: a primeira chamada eleva o total a 13; após o incremento local de delta para 5, a segunda o eleva a 18.",
+        "C": "Não atende: 15 considera somente a segunda parcela sobre o total inicial; a primeira chamada já devolveu 13.",
+        "D": "Não atende: IN OUT devolve ao argumento o valor atualizado; o total não permanece em 10.",
+        "E": "Não atende: ignora a atualização de v_delta e a segunda chamada da procedure."
+      },
+      "resolucao": "IN recebe o valor de v_delta em cada chamada. IN OUT recebe o total corrente e o devolve atualizado ao término normal. Primeiro: 10 + 3 = 13. A atribuição do bloco altera delta para 5. Na segunda chamada: 13 + 5 = 18. Os argumentos são variáveis distintas; não há aliasing, NOCOPY ou término por exceção que exija outra hipótese.",
+      "fontes": [
+        {
+          "titulo": "Oracle Database 19c — Subprogram Parameters",
+          "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/subprogram-parameters.html",
+          "localizador": "Subprogram Parameter Modes, tabelas 8-1 e 8-2: IN recebe valor; IN OUT recebe valor inicial e devolve valor atualizado; nota sobre término normal. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===, questão 43. Leitura editorial em 2026-12-01. Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-04-0030",
+      "numero": 20,
+      "materia": "Banco de Dados",
+      "topico": "Modelagem dimensional: saldo como medida semi-aditiva no tempo",
+      "versao": "v01",
+      "enunciado": "Uma tabela fato de posição diária possui o grão de uma linha por conta e data, sem duplicidades. As duas únicas contas pertencem à mesma carteira, e a medida saldo_final representa o saldo de encerramento do dia:\n\nconta | data       | saldo_final\nA     | 2026-10-05 | 100\nB     | 2026-10-05 | 200\nA     | 2026-10-06 | 120\nB     | 2026-10-06 | 230\n\nDeseja-se o saldo total da carteira no encerramento de 6 de outubro, sem calcular saldo médio ou movimentação. Considerando a aditividade dessa medida, a interpretação adequada é",
+      "alternativas": {
+        "A": "650, pois o saldo final é aditivo em todas as dimensões e as quatro linhas devem participar da soma.",
+        "B": "325, pois o saldo da carteira é a média da soma das posições dos dois dias.",
+        "C": "350, pois somam-se as contas na data desejada, sem acumular suas posições ao longo dos dias.",
+        "D": "50, pois o saldo da carteira corresponde à diferença entre os totais das duas datas.",
+        "E": "175, pois o saldo não pode ser somado entre contas e deve ser obtido pela média das posições do dia."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: 650 soma posições de dias diferentes, contando os saldos de encerramento mais de uma vez no tempo.",
+        "B": "Não atende: 325 é a média dos totais diários 300 e 350, mas não se pediu saldo médio.",
+        "C": "Atende: na data de 6 de outubro, 120 + 230 = 350; a soma entre contas é válida nessa posição temporal.",
+        "D": "Não atende: 50 representa a variação do total, não o saldo de encerramento solicitado.",
+        "E": "Não atende: 175 é a média entre contas; os saldos das duas contas podem ser somados na mesma data."
+      },
+      "resolucao": "As linhas são posições, não fluxos. Para a data solicitada, o total é 120 + 230 = 350. Esse saldo é semi-aditivo: pode ser somado entre contas na mesma data, mas sua soma ao longo dos dias não representa o saldo de encerramento. As outras operações propostas respondem a perguntas diferentes ou acumulam posições indevidamente.",
+      "fontes": [
+        {
+          "titulo": "Kimball Group — Additive, Semi-Additive, and Non-Additive Facts",
+          "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/",
+          "localizador": "Parágrafo que classifica saldos como medidas semi-aditivas, com restrição de soma na dimensão tempo. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: conceitos de modelagem dimensional (fatos, dimensões, métricas, esquemas estrela e floco de neve); Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    }
+  ]
+}

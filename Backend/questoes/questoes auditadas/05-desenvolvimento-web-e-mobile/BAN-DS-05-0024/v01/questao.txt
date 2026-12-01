@@ -1,0 +1,19 @@
+ID: BAN-DS-05-0024
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: WCAG 2.2: aplicação das exceções de espaçamento e de alvo em linha no critério 2.5.8
+
+ENUNCIADO
+Uma equipe avalia exclusivamente o critério de sucesso 2.5.8 — Tamanho do alvo (mínimo), nível AA, da WCAG 2.2. Considere os casos independentes:
+
+I. Um botão de 20 × 20 pixels CSS possui espaçamento tal que o círculo de 24 pixels CSS de diâmetro centrado em seu retângulo delimitador não intersecta outro alvo nem o círculo correspondente a outro alvo pequeno.
+II. Dois botões de 20 × 20 pixels CSS estão tão próximos que os círculos de 24 pixels CSS centrados em seus retângulos se sobrepõem.
+III. Um link de 18 × 18 pixels CSS está inserido em uma frase de texto corrido.
+
+Os tamanhos são definidos pelo autor; não há controles equivalentes na página nem apresentação essencial ou imposição legal. Além das condições descritas, não se aplica outra exceção. Atendem ao critério, nos aspectos apresentados, APENAS
+
+A) I e III.
+B) I e II.
+C) II e III.
+D) I, II e III.
+E) III.

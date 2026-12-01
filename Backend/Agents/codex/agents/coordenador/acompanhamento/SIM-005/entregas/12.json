@@ -1,0 +1,130 @@
+{
+  "elaborador": "12",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-12-0009",
+      "numero": 44,
+      "materia": "Computação em nuvem",
+      "topico": "Nuvem: classificação de alterações verticais e horizontais de capacidade",
+      "versao": "v01",
+      "enunciado": "Em uma aplicação em nuvem, a ação I substitui cada máquina de 2 vCPUs e 4 GiB por uma de 4 vCPUs e 8 GiB, preservando a quantidade de máquinas. A ação II mantém o tamanho de cada máquina e aumenta a quantidade de duas para quatro instâncias. A aplicação admite ambas as configurações; não se pede avaliar custo ou disponibilidade.\n\nAs ações I e II correspondem, respectivamente, a escalabilidade",
+      "alternativas": {
+        "A": "horizontal e vertical.",
+        "B": "horizontal e horizontal.",
+        "C": "vertical e vertical.",
+        "D": "vertical e horizontal.",
+        "E": "híbrida e vertical."
+      },
+      "gabarito": "D",
+      "resolucao": "I amplia a capacidade de cada recurso, caracterizando escalabilidade vertical. II amplia a quantidade de instâncias de mesmo tamanho, caracterizando escalabilidade horizontal. A classificação decorre do recurso alterado, não da duplicação numérica dos totais.",
+      "justificativas": {
+        "A": "Não atende: inverte as duas formas de ampliação descritas.",
+        "B": "Não atende: I não altera a quantidade de instâncias.",
+        "C": "Não atende: II não altera o tamanho individual dos recursos.",
+        "D": "Atende: distingue capacidade por instância de quantidade de instâncias.",
+        "E": "Não atende: I descreve apenas aumento vertical; II descreve aumento horizontal."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Microsoft Learn — Azure Architecture Center, Autoscaling",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling",
+          "localizador": "Introdução: escalabilidade vertical altera a capacidade do recurso; horizontal altera a quantidade de instâncias. O exemplo usa recursos e condições próprios e não exige produto Azure. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico Nuvem: classificação de alterações verticais e horizontais de capacidade.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-12-0010",
+      "numero": 45,
+      "materia": "Computação em nuvem",
+      "topico": "Banco gerenciado em nuvem: responsabilidade pelo acesso aos dados",
+      "versao": "v01",
+      "enunciado": "Uma instituição contrata um banco de dados gerenciado. Pelo contrato, o provedor opera a infraestrutura física, o sistema operacional e a manutenção do mecanismo de banco. A instituição define os usuários de sua aplicação e as permissões de consulta e alteração dos dados. Uma equipe propõe conceder acesso amplo a todos os usuários, alegando que o serviço gerenciado transfere ao provedor a responsabilidade pelas permissões da aplicação.\n\nÀ luz da divisão contratual descrita, a instituição deve",
+      "alternativas": {
+        "A": "aceitar a proposta, pois o gerenciamento do mecanismo torna públicas as tabelas da aplicação.",
+        "B": "aceitar a proposta, pois a operação da infraestrutura substitui a política de acesso aos dados.",
+        "C": "definir e revisar as permissões dos usuários, preservando a responsabilidade que lhe foi atribuída.",
+        "D": "transferir a política de negócio ao sistema operacional, pois usuários deixam de existir no banco gerenciado.",
+        "E": "impedir o provedor de manter o mecanismo, pois o gerenciamento de usuários exige operar a infraestrutura física."
+      },
+      "gabarito": "C",
+      "resolucao": "O contrato separa a operação da plataforma e a definição dos acessos da aplicação. O gerenciamento pelo provedor não elimina as decisões que permanecem sob controle da instituição. Ela deve administrar as permissões conforme sua política e revisar concessões excessivas.",
+      "justificativas": {
+        "A": "Não atende: serviço gerenciado não equivale a publicação irrestrita das tabelas.",
+        "B": "Não atende: operar infraestrutura não estabelece quais usuários podem acessar os dados.",
+        "C": "Atende: mantém com a instituição a decisão de acesso explicitamente atribuída a ela.",
+        "D": "Não atende: usuários e autorizações continuam necessários; o sistema operacional não decide a política de negócio.",
+        "E": "Não atende: as duas responsabilidades podem ser separadas conforme o contrato do cenário."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "AWS — Security in Amazon RDS",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html",
+          "localizador": "Seções Security of the cloud e Security in the cloud; gestão de acesso aos recursos RDS e ao banco pelo cliente. Base conceitual da responsabilidade compartilhada, delimitada pelo contrato descrito no enunciado. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Banco gerenciado em nuvem: responsabilidade pelo acesso aos dados.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

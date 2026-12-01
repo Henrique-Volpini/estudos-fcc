@@ -1,0 +1,136 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_elab_a",
+  "codigo": "16",
+  "questoes": [
+    {
+      "id": "BAN-DS-16-0009",
+      "numero": 49,
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: finalidade expressa por so that em texto autoral sobre implantação",
+      "versao": "v01",
+      "enunciado": "Considere o texto técnico autoral em inglês:\n\nBefore deploying the new release, the team stores the previous package in a separate repository so that the on-call engineer can restore it if the new version fails. The package is kept for seven days. The procedure does not replace the tests that must run before deployment.\n\nNo texto, a finalidade de armazenar o pacote anterior é",
+      "alternativas": {
+        "A": "permitir que o engenheiro de plantão restaure a versão anterior em caso de falha da nova.",
+        "B": "permitir que a equipe deixe de executar os testes anteriores à implantação.",
+        "C": "impedir que a nova versão seja implantada enquanto o pacote estiver armazenado.",
+        "D": "manter a nova versão em teste durante sete dias antes de disponibilizá-la.",
+        "E": "transferir ao repositório a responsabilidade de corrigir as falhas da nova versão."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: preserva o objetivo expresso em so that e a condição if the new version fails.",
+        "B": "Não atende: contradiz does not replace the tests.",
+        "C": "Não atende: o armazenamento ocorre antes da implantação e não é apresentado como impedimento.",
+        "D": "Não atende: os sete dias se referem à guarda do pacote, não a um período de teste da nova versão.",
+        "E": "Não atende: restore significa restaurar; o texto não atribui ao repositório a correção de código."
+      },
+      "resolucao": "A oração introduzida por so that apresenta a finalidade de guardar o pacote: dar ao engenheiro de plantão a possibilidade de restaurá-lo se a nova versão falhar. O prazo de sete dias se refere à guarda. A última frase afirma que os testes anteriores à implantação continuam necessários.",
+      "fontes": [
+        {
+          "titulo": "BBC Learning English — Grammar Challenge: To, for, so that, 2007",
+          "url": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_37_to_for_sothat.pdf",
+          "localizador": "Catherine’s Grammar Explanation, páginas 1–2: so that seguido de sujeito e verbo para expressar finalidade. Texto técnico inteiramente autoral. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 7ª Região — 2009 — referência editorial",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg. Questão Q128173, identificador do acervo; numeração original não obtida; página paginação original não obtida. Texto em inglês e comando em português que pede uma informação apoiada na passagem, com cinco interpretações alternativas; aqui se avalia a finalidade expressa por so that. Consulta efetiva em 2026-12-01."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2009,
+          "caderno": "tipo original não obtido",
+          "questao": "Q128173, identificador do acervo; numeração original não obtida",
+          "pagina": "paginação original não obtida",
+          "origem": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.",
+          "caracteristicaAplicada": "Texto em inglês e comando em português que pede uma informação apoiada na passagem, com cinco interpretações alternativas; aqui se avalia a finalidade expressa por so that.",
+          "limites": "Consulta direta ao acervo secundário Qconcursos. O texto e as alternativas aqui são autorais. Caderno e página originais indisponíveis, sem inferência de frequência atual."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-16-0010",
+      "numero": 50,
+      "materia": "Inglês técnico",
+      "topico": "Inglês técnico: recomendação e obrigação expressas por verbos modais em texto autoral",
+      "versao": "v01",
+      "enunciado": "Considere o texto técnico autoral em inglês:\n\nOperators must record the release identifier before starting the deployment. They should also add a short note about the expected duration; this note is recommended, but the deployment may proceed without it. If they wish, operators may attach a diagram to the record. The release identifier, however, cannot be omitted.\n\nSegundo as orientações do texto,",
+      "alternativas": {
+        "A": "registrar o identificador é facultativo, e a nota de duração constitui exigência para iniciar a implantação.",
+        "B": "anexar um diagrama é obrigatório, e o identificador pode ser incluído depois da implantação.",
+        "C": "a nota de duração e o diagrama são exigidos, enquanto o identificador é apenas recomendado.",
+        "D": "o identificador é exigido antes da implantação, a nota é recomendada e o diagrama é facultativo.",
+        "E": "o identificador e o diagrama são facultativos, e a nota pode substituir o registro da versão."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inverte a obrigatoriedade do identificador e a recomendação da nota.",
+        "B": "Não atende: may não exige o diagrama e before não permite adiar o identificador.",
+        "C": "Não atende: transforma recomendações/permissões em exigências e enfraquece must.",
+        "D": "Atende: preserva o momento obrigatório, a recomendação e a faculdade indicados.",
+        "E": "Não atende: o texto proíbe omitir o identificador e não autoriza substituí-lo pela nota."
+      },
+      "resolucao": "Must record e cannot be omitted tornam o identificador obrigatório, antes da implantação. Should expressa a recomendação sobre a nota, esclarecida pela possibilidade de prosseguir sem ela. May attach e if they wish permitem o diagrama sem obrigá-lo. A alternativa D conserva essas três relações.",
+      "fontes": [
+        {
+          "titulo": "British Council — Suggestions and obligations",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations",
+          "localizador": "Suggestions e Obligations; should para conselho e must para obrigação. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "British Council — Modals: permission and obligation",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation",
+          "localizador": "Permission — can e may; Obligation — must. As permissões e recomendações também são explicitadas no texto autoral. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 7ª Região — 2009 — referência editorial",
+          "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16",
+          "localizador": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg. Questão Q128174, identificador do acervo; numeração original não obtida; página paginação original não obtida. Comando Segundo o texto e cinco paráfrases em português para verificar informações da passagem inglesa; aqui se comparam obrigação, recomendação e permissão em contexto técnico. Consulta efetiva em 2026-12-01."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+          "cargo": "Analista Judiciário — Tecnologia da Informação",
+          "ano": 2009,
+          "caderno": "tipo original não obtido",
+          "questao": "Q128174, identificador do acervo; numeração original não obtida",
+          "pagina": "paginação original não obtida",
+          "origem": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16; nota Backend/Agents/conteudo/referencias-fcc/ingles-trt7-2009-referencia.txt; texto associado visualmente lido em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg.",
+          "caracteristicaAplicada": "Comando Segundo o texto e cinco paráfrases em português para verificar informações da passagem inglesa; aqui se comparam obrigação, recomendação e permissão em contexto técnico.",
+          "limites": "Consulta direta ao acervo secundário Qconcursos. O texto e as alternativas aqui são autorais. Caderno e página originais indisponíveis, sem inferência de frequência atual."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    }
+  ]
+}

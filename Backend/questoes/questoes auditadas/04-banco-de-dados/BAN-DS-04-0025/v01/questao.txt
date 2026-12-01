@@ -1,0 +1,32 @@
+ID: BAN-DS-04-0025
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: ausência de correspondência com NOT IN e NOT EXISTS diante de NULL
+
+ENUNCIADO
+No PostgreSQL 15, as tabelas candidato(id integer PRIMARY KEY) e impedimento(id integer) contêm somente os seguintes dados:
+
+candidato.id: 10, 20, 30
+impedimento.id: 20, NULL
+
+Executam-se, separadamente:
+
+-- Consulta I
+SELECT c.id FROM candidato AS c
+WHERE c.id NOT IN (SELECT i.id FROM impedimento AS i)
+ORDER BY c.id;
+
+-- Consulta II
+SELECT c.id FROM candidato AS c
+WHERE NOT EXISTS (
+  SELECT 1 FROM impedimento AS i WHERE i.id = c.id
+)
+ORDER BY c.id;
+
+Os IDs retornados pelas consultas I e II são, respectivamente,
+
+A) 10 e 30; 10 e 30.
+B) 10 e 30; nenhum ID.
+C) nenhum ID; 10 e 30.
+D) 10; 30.
+E) nenhum ID; 10, 20 e 30.

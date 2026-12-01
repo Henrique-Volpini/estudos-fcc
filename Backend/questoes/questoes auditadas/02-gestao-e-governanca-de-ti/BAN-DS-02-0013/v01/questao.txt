@@ -1,0 +1,15 @@
+ID: BAN-DS-02-0013
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: COBIT 2019: fatores de desenho e adaptação do sistema de governança ao contexto da organização
+
+ENUNCIADO
+Uma instituição empregava um desenho de governança de informação e tecnologia baseado no COBIT 2019. Após passar a ofertar um serviço digital sujeito a exigências adicionais de conformidade, alterou sua estratégia e o papel da TI no negócio. Um gestor propõe manter as mesmas prioridades e os mesmos níveis-alvo de capacidade porque o modelo de referência continua sendo o COBIT 2019.
+
+Em relação aos fatores de desenho, a orientação adequada é
+
+A) reexaminar o desenho diante do contexto alterado, ajustando prioridades e níveis-alvo conforme os fatores aplicáveis.
+B) manter as prioridades anteriores e alterar somente os nomes dos objetivos para refletir o novo serviço.
+C) substituir a análise dos fatores pela adoção de um mesmo nível-alvo para todos os objetivos do modelo.
+D) transferir a definição das prioridades ao fornecedor, pois requisitos de conformidade ficam fora do desenho.
+E) preservar o desenho inicial até que seja publicada outra edição do COBIT, independentemente da estratégia.

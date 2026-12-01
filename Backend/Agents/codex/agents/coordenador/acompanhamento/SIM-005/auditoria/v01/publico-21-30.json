@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-05-0021",
+    "numero": 21,
+    "versao": "v01",
+    "enunciado": "Em JavaScript conforme ECMAScript 2023, executa-se integralmente o código síncrono abaixo, sem outras alterações nos dados:\n\nconst funcoes = [];\nfor (let i = 1; i <= 3; i++) {\n  funcoes.push(() => i * 2);\n}\nconst a = funcoes[0]();\nconst b = funcoes[2]();\n\nOs valores de a e b são, respectivamente,",
+    "alternativas": {
+      "A": "2 e 8.",
+      "B": "6 e 6.",
+      "C": "8 e 8.",
+      "D": "2 e 6.",
+      "E": "1 e 3."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0022",
+    "numero": 22,
+    "versao": "v01",
+    "enunciado": "Uma página utiliza CSS Grid Layout Level 1. O contêiner .painel tem escrita horizontal da esquerda para a direita, sem bordas ou preenchimento. Não há outras regras de estilo que alterem a grade. Seu único item é .item:\n\n.painel {\n  display: grid;\n  grid-template-columns: 100px 100px 100px;\n  grid-template-rows: 40px 60px;\n  column-gap: 10px;\n  row-gap: 5px;\n}\n.item {\n  grid-column: 2 / 4;\n  grid-row: 1 / 3;\n}\n\nA largura e a altura da área da grade delimitada para .item são, em pixels CSS, respectivamente,",
+    "alternativas": {
+      "A": "200 e 100.",
+      "B": "210 e 105.",
+      "C": "320 e 105.",
+      "D": "210 e 60.",
+      "E": "100 e 105."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0023",
+    "numero": 23,
+    "versao": "v01",
+    "enunciado": "O corpo JSON de uma requisição é validado exclusivamente pelo seguinte Schema Object de um contrato OpenAPI 3.0.3, sem outras restrições:\n\ntype: object\nrequired: [codigo]\nproperties:\n  codigo:\n    type: string\n    nullable: true\n  apelido:\n    type: string\n\nQual corpo atende ao schema?",
+    "alternativas": {
+      "A": "{}",
+      "B": "{\"codigo\": 7}",
+      "C": "{\"codigo\": \"Q\", \"apelido\": null}",
+      "D": "{\"apelido\": \"Lia\"}",
+      "E": "{\"codigo\": null, \"apelido\": \"Lia\"}"
+    }
+  },
+  {
+    "id": "BAN-DS-05-0024",
+    "numero": 24,
+    "versao": "v01",
+    "enunciado": "Uma equipe avalia exclusivamente o critério de sucesso 2.5.8 — Tamanho do alvo (mínimo), nível AA, da WCAG 2.2. Considere os casos independentes:\n\nI. Um botão de 20 × 20 pixels CSS possui espaçamento tal que o círculo de 24 pixels CSS de diâmetro centrado em seu retângulo delimitador não intersecta outro alvo nem o círculo correspondente a outro alvo pequeno.\nII. Dois botões de 20 × 20 pixels CSS estão tão próximos que os círculos de 24 pixels CSS centrados em seus retângulos se sobrepõem.\nIII. Um link de 18 × 18 pixels CSS está inserido em uma frase de texto corrido.\n\nOs tamanhos são definidos pelo autor; não há controles equivalentes na página nem apresentação essencial ou imposição legal. Além das condições descritas, não se aplica outra exceção. Atendem ao critério, nos aspectos apresentados, APENAS",
+    "alternativas": {
+      "A": "I e III.",
+      "B": "I e II.",
+      "C": "II e III.",
+      "D": "I, II e III.",
+      "E": "III."
+    }
+  },
+  {
+    "id": "BAN-DS-05-0025",
+    "numero": 25,
+    "versao": "v01",
+    "enunciado": "Em um módulo Vue.js 3 com Composition API, ref e computed são importados do pacote vue. Executa-se, de forma síncrona:\n\nconst quantidade = ref(3);\nconst dobro = computed(() => quantidade.value * 2);\nconst a = dobro.value;\nquantidade.value = 4;\nconst b = dobro.value;\nconst c = dobro.value;\n\nO getter de dobro depende somente de quantidade.value e não produz efeitos colaterais. Não há outras alterações de estado. Os valores de a, b e c, e o comportamento da última leitura, são",
+    "alternativas": {
+      "A": "6, 6 e 6; o valor calculado é fixado quando computed é criado.",
+      "B": "6, 8 e 8; o getter é executado novamente em toda leitura, mesmo sem mudança de dependências.",
+      "C": "6, 8 e 8; a leitura de c reutiliza o resultado calculado na leitura de b.",
+      "D": "6, 6 e 8; o novo valor só fica disponível depois de uma leitura intermediária.",
+      "E": "8, 8 e 8; a alteração da referência atualiza retroativamente o valor guardado em a."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0017",
+    "numero": 26,
+    "versao": "v01",
+    "enunciado": "Uma aplicação de câmbio utiliza arquitetura hexagonal. Para a única interação de obtenção de cotação, o núcleo define a porta CotarMoeda, com um contrato estável independente de protocolo. Há dois adaptadores que implementam esse contrato: um acessa um provedor REST e outro fornece cotações fixas em testes.\n\nSerá acrescentado um terceiro adaptador para um provedor SOAP. Ele atenderá ao mesmo contrato, e a composição da aplicação escolherá a implementação a utilizar. Não haverá nova interação nem alteração no contrato do núcleo. Desconsiderando outras funções da aplicação, após essa inclusão, as quantidades de portas de cotação e de implementações de adaptadores descritas serão, respectivamente,",
+    "alternativas": {
+      "A": "1 e 2.",
+      "B": "1 e 3.",
+      "C": "2 e 3.",
+      "D": "3 e 1.",
+      "E": "3 e 3."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0018",
+    "numero": 27,
+    "versao": "v01",
+    "enunciado": "Um intermediário entrega tarefas de uma única fila FIFO a dois consumidores concorrentes. Em uma execução sem falhas ou reentregas, entrega a tarefa A ao consumidor C1 no instante 0 s e a tarefa B ao consumidor C2 no instante 1 s, nessa ordem.\n\nCada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,",
+    "alternativas": {
+      "A": "A conclui antes de B, pois FIFO estabelece a mesma ordem para a entrega e para a conclusão.",
+      "B": "B somente inicia após a conclusão de A, pois consumidores da mesma fila processam de forma serial.",
+      "C": "C1 e C2 processam cópias de A e B, pois cada consumidor recebe todas as tarefas da fila.",
+      "D": "A é cancelada quando B termina, pois a confirmação de uma tarefa encerra as demais em processamento.",
+      "E": "B conclui antes de A, embora A tenha sido entregue primeiro, pois as tarefas são processadas em paralelo."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0019",
+    "numero": 28,
+    "versao": "v01",
+    "enunciado": "Um cliente utiliza circuit breaker com a seguinte política: no estado fechado, duas falhas consecutivas abrem o circuito; no estado aberto, chamadas comuns são rejeitadas sem acessar o serviço; após 10 s nesse estado, o circuito passa a semiaberto e admite uma chamada de teste. Se essa chamada falhar, o circuito volta a aberto; se tiver sucesso, volta a fechado.\n\nPartindo do estado fechado, ocorrem duas falhas consecutivas. Não há nova chamada durante os 10 s seguintes. Encerrado esse prazo, uma chamada de teste é admitida e falha.\n\nOs estados imediatamente após a segunda falha, após o prazo de 10 s antes da chamada de teste, e após a falha dessa chamada são, respectivamente,",
+    "alternativas": {
+      "A": "fechado, aberto e semiaberto.",
+      "B": "aberto, fechado e semiaberto.",
+      "C": "semiaberto, aberto e fechado.",
+      "D": "aberto, semiaberto e aberto.",
+      "E": "aberto, semiaberto e fechado."
+    }
+  },
+  {
+    "id": "BAN-DS-06-0020",
+    "numero": 29,
+    "versao": "v01",
+    "enunciado": "Dentro de um mesmo contexto delimitado, especialistas e desenvolvedores de uma instituição distinguem dois conceitos: reservar recursos, mantendo-os retidos provisoriamente, e liquidar uma operação, efetuando a transferência definitiva. Nas reuniões usam esses termos, mas o código e os testes chamam ambas as ações de processar, exigindo traduções frequentes para explicar qual regra foi implementada.\n\nPara aplicar a linguagem ubíqua de DDD a esse problema, a equipe deve",
+    "alternativas": {
+      "A": "construir em conjunto os significados de reserva e liquidação e expressar essa distinção de modo consistente nas conversas, no modelo, no código e nos testes.",
+      "B": "preservar processar no modelo e no código e concentrar os significados de reserva e liquidação em um glossário utilizado pelos especialistas nas reuniões.",
+      "C": "adotar termos técnicos escolhidos pelos desenvolvedores no modelo e no código, deixando aos especialistas a tradução para os conceitos empregados nas reuniões.",
+      "D": "padronizar reserva e liquidação nas telas e nos documentos, mantendo a distinção entre as regras fora do vocabulário dos testes e do modelo.",
+      "E": "selecionar reserva como nome único para as duas ações no modelo e nos testes, mantendo liquidação apenas como expressão informal utilizada pelos especialistas."
+    }
+  },
+  {
+    "id": "BAN-DS-07-0013",
+    "numero": 30,
+    "versao": "v01",
+    "enunciado": "Uma política de pipeline permite publicar somente pacotes assinados pela identidade automatizada de build aprovada e acompanhados de atestação que os vincule ao repositório e ao commit autorizados. Um pacote recebido possui assinatura criptograficamente válida, mas o signatário é uma conta diferente da aprovada. A atestação refere-se a esse pacote e ao commit esperado.\n\nConsiderando os requisitos da política, a decisão adequada é",
+    "alternativas": {
+      "A": "publicar, pois uma assinatura válida dispensa a verificação da identidade de quem assinou.",
+      "B": "publicar, pois a coincidência do commit substitui a exigência quanto ao signatário.",
+      "C": "publicar, pois o pacote assinado passa a herdar a identidade do repositório indicado.",
+      "D": "bloquear, pois a identidade do signatário também precisa satisfazer a política de confiança.",
+      "E": "bloquear, pois assinaturas e atestações são mecanismos incompatíveis no mesmo pacote."
+    }
+  }
+]

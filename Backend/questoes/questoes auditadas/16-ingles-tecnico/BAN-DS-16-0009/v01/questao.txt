@@ -1,0 +1,17 @@
+ID: BAN-DS-16-0009
+Versão: v01
+Matéria: Inglês técnico
+Tópico: Inglês técnico: finalidade expressa por so that em texto autoral sobre implantação
+
+ENUNCIADO
+Considere o texto técnico autoral em inglês:
+
+Before deploying the new release, the team stores the previous package in a separate repository so that the on-call engineer can restore it if the new version fails. The package is kept for seven days. The procedure does not replace the tests that must run before deployment.
+
+No texto, a finalidade de armazenar o pacote anterior é
+
+A) permitir que o engenheiro de plantão restaure a versão anterior em caso de falha da nova.
+B) permitir que a equipe deixe de executar os testes anteriores à implantação.
+C) impedir que a nova versão seja implantada enquanto o pacote estiver armazenado.
+D) manter a nova versão em teste durante sete dias antes de disponibilizá-la.
+E) transferir ao repositório a responsabilidade de corrigir as falhas da nova versão.

@@ -1,0 +1,201 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_elab_a",
+  "codigo": "02",
+  "questoes": [
+    {
+      "id": "BAN-DS-02-0013",
+      "numero": 5,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "COBIT 2019: fatores de desenho e adaptação do sistema de governança ao contexto da organização",
+      "versao": "v01",
+      "enunciado": "Uma instituição empregava um desenho de governança de informação e tecnologia baseado no COBIT 2019. Após passar a ofertar um serviço digital sujeito a exigências adicionais de conformidade, alterou sua estratégia e o papel da TI no negócio. Um gestor propõe manter as mesmas prioridades e os mesmos níveis-alvo de capacidade porque o modelo de referência continua sendo o COBIT 2019.\n\nEm relação aos fatores de desenho, a orientação adequada é",
+      "alternativas": {
+        "A": "reexaminar o desenho diante do contexto alterado, ajustando prioridades e níveis-alvo conforme os fatores aplicáveis.",
+        "B": "manter as prioridades anteriores e alterar somente os nomes dos objetivos para refletir o novo serviço.",
+        "C": "substituir a análise dos fatores pela adoção de um mesmo nível-alvo para todos os objetivos do modelo.",
+        "D": "transferir a definição das prioridades ao fornecedor, pois requisitos de conformidade ficam fora do desenho.",
+        "E": "preservar o desenho inicial até que seja publicada outra edição do COBIT, independentemente da estratégia."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: aplica a adaptação do desenho às características atuais da instituição.",
+        "B": "Não atende: mudar nomes não reavalia os efeitos da nova estratégia e da conformidade.",
+        "C": "Não atende: um nível uniforme ignora a priorização orientada pelos fatores de desenho.",
+        "D": "Não atende: conformidade influencia o desenho e não transfere a decisão organizacional ao fornecedor.",
+        "E": "Não atende: a revisão do contexto não depende de mudança da edição do COBIT."
+      },
+      "resolucao": "No COBIT 2019, o modelo de referência serve de ponto de partida para um desenho adaptado. Mudanças na estratégia, na função da TI e nas exigências de conformidade justificam reavaliar os fatores de desenho e suas consequências para prioridades e níveis-alvo. Não é necessário aguardar uma edição nova do framework.",
+      "fontes": [
+        {
+          "titulo": "ISACA — Designing Your Organization’s Custom COBIT, 04/03/2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit",
+          "localizador": "Parágrafos sobre contexto, processo iterativo de desenho, fatores e determinação de prioridades e target capability levels. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "ISACA — COBIT Design Factors, 04/02/2019",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors",
+          "localizador": "Seção COBIT Design Factors: The Solution; princípios Dynamic governance system e Tailored to enterprise needs. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — COBIT 2019; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Cenário técnico seguido de cinco afirmações discriminando uma orientação válida; aplicado à mudança do contexto de governança. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Cenário técnico seguido de cinco afirmações discriminando uma orientação válida; aplicado à mudança do contexto de governança.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-02-0014",
+      "numero": 6,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "SLA e OLA: cliente interno e responsabilidades de equipes provedoras",
+      "versao": "v01",
+      "enunciado": "A área de negócios de uma instituição é cliente interna de um serviço mantido pela própria área de TI. Um documento registra, entre negócios e TI, as metas do serviço e as responsabilidades das duas partes. Outro documento registra, entre as equipes de aplicações e infraestrutura que compõem a TI provedora, os compromissos operacionais necessários para apoiar a entrega. Não há fornecedor externo nessa relação.\n\nNa gestão de níveis de serviço, esses documentos caracterizam, respectivamente,",
+      "alternativas": {
+        "A": "um OLA e um SLA, pois a área de negócios pertence à mesma instituição.",
+        "B": "dois OLAs, pois um SLA requer cliente situado fora da instituição.",
+        "C": "um SLA e um contrato de apoio, pois toda equipe de infraestrutura atua como fornecedor externo.",
+        "D": "um SLA e um OLA, considerando o papel de cliente da área de negócios e os compromissos internos da TI provedora.",
+        "E": "dois SLAs, pois qualquer compromisso entre equipes constitui acordo direto com o cliente."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inverte o acordo com o cliente e os compromissos internos de suporte.",
+        "B": "Não atende: um cliente interno também pode celebrar SLA com o provedor.",
+        "C": "Não atende: infraestrutura foi apresentada como parte da TI, sem fornecedor externo.",
+        "D": "Atende: distingue a relação cliente–provedor da relação operacional dentro do provedor.",
+        "E": "Não atende: o acordo entre equipes provedoras apoia o SLA, sem se tornar por isso um SLA com o cliente."
+      },
+      "resolucao": "O cliente do serviço pode ser interno. Assim, o compromisso de nível do serviço entre negócios e a TI provedora é um SLA. Já os compromissos entre equipes que apoiam a operação da TI provedora caracterizam um OLA. O papel desempenhado por cada parte, e não apenas sua localização na instituição, distingue os documentos.",
+      "fontes": [
+        {
+          "titulo": "IBM Redbooks — Best Practices for SOA Management, Redpaper REDP-4233, 2007",
+          "url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp4233.pdf",
+          "localizador": "Seção 2.2.1, Relationship of non-functional requirements and SLAs, página impressa 24, página 37 do PDF; cliente interno/externo e função de OLAs. Referência conceitual de SLA/OLA, sem atribuição à ITIL Version 5. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de níveis de serviço (SLAs e OLAs); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 33; página 8. Descrição de duas funções e identificação em pares; aplicado aos documentos de relação com cliente interno e de suporte operacional. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Descrição de duas funções e identificação em pares; aplicado aos documentos de relação com cliente interno e de suporte operacional.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-02-0015",
+      "numero": 7,
+      "materia": "Gestão e Governança de Tecnologia da Informação",
+      "topico": "Melhoria contínua: ciclo PDCA e indicadores de resultado em serviço de TI",
+      "versao": "v01",
+      "enunciado": "Em uma iniciativa de melhoria contínua, a equipe definiu a meta de reduzir a taxa de reabertura de chamados de 12% para, no máximo, 8%, usando a mesma fórmula e a mesma janela mensal de medição. Depois de testar um novo roteiro de atendimento em um piloto, apurou taxa de 6% e compara esse resultado com a meta, antes de decidir pela adoção mais ampla.\n\nNo ciclo PDCA, essa comparação corresponde à etapa",
+      "alternativas": {
+        "A": "Plan, pois medir o piloto define pela primeira vez a oportunidade de mudança.",
+        "B": "Do, pois a comparação equivale à execução do roteiro no atendimento.",
+        "C": "Act, pois confrontar um indicador com a meta já significa padronizar o roteiro.",
+        "D": "Plan, pois qualquer análise de resultado exige reiniciar o planejamento.",
+        "E": "Check, pois examina o resultado do teste diante do objetivo previamente definido."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: a oportunidade e a meta já foram definidas antes do piloto.",
+        "B": "Não atende: o piloto já ocorreu; o trecho focaliza sua avaliação.",
+        "C": "Não atende: a comparação antecede a decisão de padronizar ou ampliar a mudança.",
+        "D": "Não atende: a análise do teste é uma etapa própria, sem reinício automático do planejamento.",
+        "E": "Atende: identifica a verificação do resultado, usando indicador e critério previamente fixados."
+      },
+      "resolucao": "Plan definiu a mudança e a meta; Do correspondeu à realização do piloto. Confrontar o resultado de 6% com a meta de até 8% é Check. A decisão e as ações de adotar, ajustar ou ampliar a mudança pertencem a Act e ainda não foram tomadas no cenário.",
+      "fontes": [
+        {
+          "titulo": "ASQ — What is the Plan-Do-Check-Act (PDCA) Cycle?",
+          "url": "https://asq.org/quality-resources/pdca-cycle",
+          "localizador": "The Plan-do-check-act Procedure, passos Plan, Do, Check e Act; análise dos resultados do teste em Check e ação posterior em Act. Dados do piloto autorais. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — melhoria contínua; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 11 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 48; página 11. Situação de uma analista com ações delimitadas, seguida da identificação da abordagem; aplicado à etapa do PDCA que realiza a comparação indicada. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 48,
+          "pagina": 11,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 11 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Situação de uma analista com ações delimitadas, seguida da identificação da abordagem; aplicado à etapa do PDCA que realiza a comparação indicada.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    }
+  ]
+}

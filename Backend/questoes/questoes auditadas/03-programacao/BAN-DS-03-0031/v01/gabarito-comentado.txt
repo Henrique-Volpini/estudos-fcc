@@ -1,0 +1,35 @@
+ID: BAN-DS-03-0031
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: Distinguir snapshot materializado por ToList de enumerações posteriores da consulta.
+
+RESOLUÇÃO
+ToList materializa 3 e 5 antes de Add(7), e essa lista de inteiros não muda com a origem. A primeira enumeração posterior de consulta encontra 3,5,7. Após Remove(3), a próxima enumeração encontra 5,7. Não há modificação durante uma enumeração: cada alteração termina antes da chamada que a percorre. As barras nas alternativas separam linhas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: trata as enumerações de consulta como se reutilizassem a lista materializada.
+B) Não atende: inclui 7 na copia, embora ToList tenha sido chamado antes de Add(7).
+C) Atende: distingue a cópia materializada das duas enumerações posteriores da consulta.
+D) Não atende: ignora a remoção de 3 antes da última enumeração.
+E) Não atende: antecipa a remoção de 3 para a enumeração feita antes de Remove(3).
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft — Enumerable.ToList<TSource>, .NET 8 | https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.tolist?view=net-8.0 | Remarks; materialização imediata dos resultados em List<T>. Consulta efetiva em 2026-12-01.
+- Microsoft — Deferred execution and lazy evaluation | https://learn.microsoft.com/en-us/dotnet/standard/linq/deferred-execution-lazy-evaluation | Deferred execution; avaliação quando o resultado é solicitado; aplicado a nova enumeração após alterações anteriores ao percurso. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; arcabouço de desenvolvimento .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Material estruturado no enunciado, com cinco resultados alternativos completos; aplicado à leitura de uma sequência de enumerações.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

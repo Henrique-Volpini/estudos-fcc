@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0029
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Determinar os valores gerados, o efeito da mudança de uma variável e o estado após consumo.
+
+RESOLUÇÃO
+next consome o primeiro valor quando fator vale 3: 2 × 3 = 6. Os itens restantes são calculados após fator receber 4: 5 × 4 = 20 e 8 × 4 = 32. A conversão em lista esgota o gerador; a conversão seguinte resulta em lista vazia. A saída é 6 [20, 32] [].
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: congela fator em 3 para os valores ainda não produzidos.
+B) Atende: considera a avaliação sob demanda e o consumo definitivo do iterador.
+C) Não atende: aplica fator=4 ao valor já consumido antes da atribuição.
+D) Não atende: supõe reinício automático do gerador depois de esgotado.
+E) Não atende: inclui novamente o primeiro elemento que next já consumiu.
+
+FONTES TÉCNICAS CONSULTADAS
+- Python Software Foundation — Python 3.14 Language Reference, Expressions | https://docs.python.org/3.14/reference/expressions.html#generator-expressions | Seção 6.2.9 Generator expressions; avaliação sob demanda. A saída foi também conferida pela execução local indicada nas verificações. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento completo no enunciado e cinco representações alternativas de seu resultado; aplicado a saída de programa autoral.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Execução local em CPython 3.14.10 (Windows), pelo arquivo verificar-python-a.py; saída observada: 6 [20, 32] [].
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

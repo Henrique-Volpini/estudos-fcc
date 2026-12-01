@@ -1,0 +1,16 @@
+ID: BAN-DS-05-0024
+Matéria: 05 - Desenvolvimento de aplicações web e mobile
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/05-desenvolvimento-web-e-mobile.txt
+Tópico do conteúdo: usabilidade, experiência do usuário (UX) e acessibilidade digital conforme WCAG versões 2.1/2.2 e ABNT NBR 17225:2025;
+Objetivo da questão: WCAG 2.2: aplicação das exceções de espaçamento e de alvo em linha no critério 2.5.8
+Tarefa de origem: SIM-005
+Responsável pela elaboração: /root/s5_elab_b
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0024/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0024/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando os três perfis de auditoria.
+Histórico:
+- 2026-12-01 | v01 | Elaboração e conferência dos componentes concluídas | /root/s5_elab_b | Primeira entrega para auditoria.

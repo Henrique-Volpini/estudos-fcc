@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0028
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A busca não encontra id = 9. O SELECT INTO sem STRICT atribui nulos ao destino quando não há linha, e define FOUND como falso. A inicialização com 99 não serve como valor substituto para uma consulta vazia. A execução alcança o RAISE NOTICE; a alternativa trata dos valores internos, sem depender da representação textual usada para imprimir NULL.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a ausência de linha não preserva o valor inicial e não torna FOUND verdadeiro.
+B) Não atende: FOUND é falso, mas o destino recebe NULL em vez de conservar 99.
+C) Não atende: o destino é nulo, porém FOUND somente seria verdadeiro se uma linha fosse obtida.
+D) Atende: sem STRICT e sem linha retornada, o destino recebe NULL e FOUND fica falso.
+E) Não atende: nesse SELECT INTO sem STRICT, a ausência de linhas não lança NO_DATA_FOUND.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — PL/pgSQL Basic Statements | https://www.postgresql.org/docs/15/plpgsql-statements.html | Seção 43.5.3 Executing a Command with a Single-Row Result, parágrafo If STRICT is not specified; seção 43.5.5 Obtaining the Result Status, SELECT INTO e FOUND. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

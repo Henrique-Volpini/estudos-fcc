@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0020
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: OpenID Connect: validação do nonce vinculado à requisição de autenticação
+
+ENUNCIADO
+Um cliente OpenID Connect 1.0 iniciou uma autenticação com nonce N1, guardado na sessão correspondente. Recebeu um ID Token com assinatura, emissor, audiência e prazo válidos, mas com a claim nonce igual a N2, diferente de N1. O servidor de autorização recebeu N1 na requisição; não há outra autenticação pendente nessa sessão.
+
+Quanto à vinculação dessa resposta à autenticação iniciada, o cliente deve
+
+A) aceitar o token, pois a assinatura válida substitui a comparação do nonce.
+B) rejeitar o token, pois o nonce recebido não corresponde ao enviado nessa autenticação.
+C) substituir N1 por N2 na sessão e aceitar o token após essa atualização.
+D) aceitar o token, pois nonce identifica o servidor emissor e pode variar em cada resposta.
+E) ignorar a claim nonce e usar a audiência como identificador exclusivo dessa tentativa.

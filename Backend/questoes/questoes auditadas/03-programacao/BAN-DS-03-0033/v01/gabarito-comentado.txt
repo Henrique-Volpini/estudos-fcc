@@ -1,0 +1,34 @@
+ID: BAN-DS-03-0033
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir igualdade com conversão e identidade de tipos e conteúdos em PHP.
+
+RESOLUÇÃO
+Na comparação ==, a string numérica "07" e o inteiro 7 têm igualdade numérica, produzindo 1. === exige também o mesmo tipo: string e inteiro não são idênticos, produzindo 0. Entre duas strings, === preserva seus conteúdos distintos: "07" difere de "7", produzindo 0. A saída é 100.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: transforma igualdade numérica em identidade nas duas últimas comparações.
+B) Não atende: ignora a igualdade numérica reconhecida pelo primeiro operador.
+C) Não atende: considera idênticas strings com sequências de caracteres diferentes.
+D) Atende: distingue a conversão usada em == das exigências de ===.
+E) Não atende: considera idênticos os valores de tipos string e inteiro na segunda comparação.
+
+FONTES TÉCNICAS CONSULTADAS
+- PHP Group — PHP Manual, Comparison Operators | https://www.php.net/manual/en/language.operators.comparison.php | Tabela Comparison Operators: == Equal e === Identical; regras de comparação de string numérica com número, aplicáveis a PHP 8.3. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; tipos primitivos de dados; operadores e precedência; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 43; 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Fragmento completo seguido da representação compatível com ele; aplicado à sequência de três resultados de comparação.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

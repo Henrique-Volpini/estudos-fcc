@@ -1,0 +1,34 @@
+ID: BAN-DS-08-0010
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A localização relevante é a dos objetos de computador. O vínculo à OU Estacoes delimita o escopo pretendido, e a regra pertence à parte Configuração do Computador. Grupos e contas individuais não são locais de vínculo de GPO; uma descrição não restringe um vínculo ao domínio.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: um grupo pode participar de filtragem de segurança, mas não é local de vínculo de GPO.
+B) Não atende: troca o objeto de computador pelo usuário e usa a categoria errada para a configuração solicitada.
+C) Atende: combina o contêiner dos computadores com a categoria de configuração correspondente.
+D) Não atende: o vínculo ao domínio tem outro escopo; a descrição não o restringe à OU.
+E) Não atende: a conta individual não é local de vínculo e não define o escopo dos computadores.
+
+FONTES TÉCNICAS CONSULTADAS
+- Microsoft Learn — Group Policy overview for Windows Server | https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview | Seção What is a Group Policy: configurações de usuário e computador; vínculo de GPO a sites, domínios e unidades organizacionais. A página inclui Windows Server 2019/2022 no campo Applies to. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Sistemas Operacionais. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Active Directory: vínculo de GPO à OU de computadores.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

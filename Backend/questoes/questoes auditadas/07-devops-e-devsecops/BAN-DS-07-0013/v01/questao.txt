@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0013
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: DevSecOps: verificação da identidade do produtor e da origem atestada do artefato
+
+ENUNCIADO
+Uma política de pipeline permite publicar somente pacotes assinados pela identidade automatizada de build aprovada e acompanhados de atestação que os vincule ao repositório e ao commit autorizados. Um pacote recebido possui assinatura criptograficamente válida, mas o signatário é uma conta diferente da aprovada. A atestação refere-se a esse pacote e ao commit esperado.
+
+Considerando os requisitos da política, a decisão adequada é
+
+A) publicar, pois uma assinatura válida dispensa a verificação da identidade de quem assinou.
+B) publicar, pois a coincidência do commit substitui a exigência quanto ao signatário.
+C) publicar, pois o pacote assinado passa a herdar a identidade do repositório indicado.
+D) bloquear, pois a identidade do signatário também precisa satisfazer a política de confiança.
+E) bloquear, pois assinaturas e atestações são mecanismos incompatíveis no mesmo pacote.

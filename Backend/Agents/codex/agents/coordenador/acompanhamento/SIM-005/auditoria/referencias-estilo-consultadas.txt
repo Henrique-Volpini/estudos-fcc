@@ -1,0 +1,55 @@
+SIM-005 — REGISTRO DE CONSULTA DO AUDITOR ESTILO_FCC
+Responsável: /root/s5_aud_estilo
+Data: 2026-12-01
+
+TRT DA 4ª REGIÃO, 2022
+Cargo: Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação.
+Caderno A14, Tipo 001. Identidade conferida no início e cabeçalhos da extração.
+Arquivo efetivamente lido: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt.
+Proveniência: fontes.json na mesma pasta; PDF em trt4-2022-ti-a14-001.pdf.
+URL: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+Cópia secundária identificada. Não foi usado gabarito da prova para certificação.
+Questões efetivamente examinadas nos respectivos marcadores de página:
+- 31 e 32, página 8: identificação técnica curta e alternativas assertivas.
+- 33, página 8: duas associações solicitadas na ordem, cinco pares de termos.
+- 36, página 9: afirmações sobre assinatura digital, usadas somente como forma.
+- 38, página 9: itens romanos e seleção da combinação que atende ao comando.
+- 40, página 9, e 41, página 10: seleção de instrução técnica em contexto.
+- 42, 43 e 44, página 10: declaração, fragmento estruturado e opções de código.
+- 48, página 11: ações de cenário e identificação da abordagem.
+- 52, página 12: saída técnica fornecida e comando de três elementos ordenados.
+- 57, página 13: cenário técnico com cinco respostas numéricas curtas.
+
+O item 43 trata de representação XML/JSON: ele evidencia fragmento fornecido e
+cinco representações alternativas; isoladamente não prova uma frequência de
+questões de execução de programas. Essa limitação motivou a ampliação abaixo.
+
+EVIDÊNCIA COMPLEMENTAR — LEITURA DE CÓDIGO
+FCC, TRT da 14ª Região, 2022, Analista Judiciário — Tecnologia da Informação.
+Q2016873 no acervo secundário Qconcursos; caderno, página e número original
+não obtidos nesta consulta e não inferidos de outros acervos.
+URL efetivamente consultada:
+https://www.qconcursos.com/questoes-de-concursos/disciplinas/tecnologia-da-informacao-programacao/linguagens-de-programacao/questoes?page=148
+O código Java completo foi lido com as cinco opções. A tarefa exige identificar
+uma sequência de três valores após as atribuições. A evidência complementa a
+comparação de questões autorais de leitura de código; não fornece a solução
+técnica dos programas novos nem demonstra frequência de formatos da banca.
+
+INGLÊS — TRT DA 7ª REGIÃO, 2009
+Cargo: Analista Judiciário — Tecnologia da Informação. Acervo secundário.
+Itens Q128173 e Q128174 efetivamente abertos e lidos, incluindo as cinco opções.
+URL:
+https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2009-trt-7-regiao-ce-analista-judiciario-tecnologia-da-informacao/questoes?discipline_ids%5B%5D=16
+O texto associado foi examinado visualmente em:
+Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-003/auditoria/v01/referencia-ingles-trt7-2009.jpg
+Os comandos verificam informação expressa em passagem inglesa por meio de
+cinco interpretações em português. Os dois itens autorais conservam essa
+relação de competência e usam textos, situações e alternativas próprios.
+Tipo do caderno, numeração e paginação originais não foram obtidos; os IDs
+acima identificam o acervo. O texto novo é mais curto; isso não constitui um
+defeito editorial por si só, nem há requisito de copiar extensão do exemplo.
+
+LIMITES
+A amostra sustenta comparações editoriais pontuais, sem regra universal sobre
+comprimento, incidência, dificuldade ou formato obrigatório. A consulta não
+certifica conceitos, versões técnicas, cálculos ou gabaritos das questões novas.

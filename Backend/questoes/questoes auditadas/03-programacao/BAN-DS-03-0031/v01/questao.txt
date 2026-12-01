@@ -1,0 +1,32 @@
+ID: BAN-DS-03-0031
+Versão: v01
+Matéria: Programação
+Tópico: C#/.NET: snapshot materializado por ToList e enumerações posteriores de consulta LINQ
+
+ENUNCIADO
+Em C# 12 com .NET 8, considere o programa:
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+class Exemplo {
+    static void Main() {
+        var origem = new List<int> { 1, 3, 5 };
+        var consulta = origem.Where(n => n >= 3);
+        var copia = consulta.ToList();
+        origem.Add(7);
+        Console.WriteLine(string.Join(",", copia));
+        Console.WriteLine(string.Join(",", consulta));
+        origem.Remove(3);
+        Console.WriteLine(string.Join(",", consulta));
+    }
+}
+
+Nas alternativas, o símbolo / separa as linhas da saída. As três linhas exibidas são, nessa ordem,
+
+A) 3,5 / 3,5 / 3,5
+B) 3,5,7 / 3,5,7 / 5,7
+C) 3,5 / 3,5,7 / 5,7
+D) 3,5 / 3,5,7 / 3,5,7
+E) 3,5 / 5,7 / 5,7

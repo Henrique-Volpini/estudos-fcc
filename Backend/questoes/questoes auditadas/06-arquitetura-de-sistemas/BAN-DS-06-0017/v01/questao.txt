@@ -1,0 +1,15 @@
+ID: BAN-DS-06-0017
+Versão: v01
+Matéria: Arquitetura de sistemas
+Tópico: Arquitetura hexagonal: múltiplos adaptadores concretos para uma mesma porta
+
+ENUNCIADO
+Uma aplicação de câmbio utiliza arquitetura hexagonal. Para a única interação de obtenção de cotação, o núcleo define a porta CotarMoeda, com um contrato estável independente de protocolo. Há dois adaptadores que implementam esse contrato: um acessa um provedor REST e outro fornece cotações fixas em testes.
+
+Será acrescentado um terceiro adaptador para um provedor SOAP. Ele atenderá ao mesmo contrato, e a composição da aplicação escolherá a implementação a utilizar. Não haverá nova interação nem alteração no contrato do núcleo. Desconsiderando outras funções da aplicação, após essa inclusão, as quantidades de portas de cotação e de implementações de adaptadores descritas serão, respectivamente,
+
+A) 1 e 2.
+B) 1 e 3.
+C) 2 e 3.
+D) 3 e 1.
+E) 3 e 3.

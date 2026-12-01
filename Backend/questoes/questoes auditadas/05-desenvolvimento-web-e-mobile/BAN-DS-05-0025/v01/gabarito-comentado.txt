@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0025
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A primeira leitura de dobro.value usa quantidade = 3 e produz 6. A atribuição de 4 invalida o valor em cache. A leitura de b calcula 8, e a de c reaproveita esse resultado porque a dependência permanece igual. a, b e c guardam os valores numéricos das leituras, não o próprio computed ref.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: quantidade é dependência reativa; sua alteração invalida o resultado calculado anteriormente.
+B) Não atende: os valores estão certos, mas computed reutiliza o resultado enquanto as dependências reativas não mudam.
+C) Atende: a primeira leitura resulta em 6; após a mudança, a leitura seguinte calcula 8, reutilizado na última leitura.
+D) Não atende: a leitura de b já observa a dependência alterada e obtém 8; não existe essa leitura de atraso.
+E) Não atende: a guarda o número 6 obtido antes da mudança; ele não é uma referência computada que passe a valer 8.
+
+FONTES TÉCNICAS CONSULTADAS
+- Vue.js — Computed Properties, documentação Vue 3 | https://vuejs.org/guide/essentials/computed.html | Basic Example: computed ref e acesso por .value; Computed Caching vs. Methods: cache segundo dependências reativas e reavaliação após mudança. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: frameworks JavaScript (React, React Native, Angular, Vue.js ou equivalentes) e ambiente de execução Node.js; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

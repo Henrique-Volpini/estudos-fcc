@@ -1,0 +1,68 @@
+{
+  "elaborador": "14",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-14-0005",
+      "numero": 47,
+      "materia": "Levantamento de requisitos, testes, integração e documentação técnica",
+      "topico": "Testes: instruções executadas e resultados das decisões cobertos",
+      "versao": "v01",
+      "enunciado": "Considere o pseudocódigo, executado de início a fim sem exceções:\n\n1  total <- 0\n2  se x > 0 então\n3      total <- total + 1\n4  fim-se\n5  se y > 0 então\n6      total <- total + 2\n7  fim-se\n8  retornar total\n\nPara esta medição, as instruções executáveis são somente as linhas 1, 3, 6 e 8. A cobertura de decisões é a fração dos quatro resultados possíveis dos dois se (verdadeiro e falso de cada um) exercitados pelo conjunto de testes. Executa-se somente o teste x=1, y=1.\n\nAs coberturas de instruções e de decisões são, respectivamente,",
+      "alternativas": {
+        "A": "50% e 50%.",
+        "B": "50% e 100%.",
+        "C": "75% e 50%.",
+        "D": "100% e 100%.",
+        "E": "100% e 50%."
+      },
+      "gabarito": "E",
+      "resolucao": "O teste executa as linhas 1, 3, 6 e 8: 4/4=100% das instruções definidas. Ele exercita o resultado verdadeiro de cada decisão, mas nenhum resultado falso: 2/4=50%. Isso ilustra que executar todas as instruções não implica exercitar os dois resultados de todas as decisões.",
+      "justificativas": {
+        "A": "Não atende: todas as quatro instruções indicadas são executadas, não apenas metade.",
+        "B": "Não atende: inverte a situação das instruções e dos resultados das decisões.",
+        "C": "Não atende: não há uma das quatro instruções definida como não executada.",
+        "D": "Não atende: os resultados falsos de ambos os se não foram exercitados.",
+        "E": "Atende: conta quatro instruções e dois dos quatro resultados das decisões."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "ISTQB — CTFL Syllabus v4.0.1",
+          "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+          "localizador": "Seções 4.3.1 Statement Testing and Statement Coverage, página 42 impressa, e 4.3.2 Branch Testing and Branch Coverage, página 43 impressa (páginas 42–43 do PDF): cobertura das instruções e dos ramos. O enunciado define os denominadores explicitamente e usa cobertura dos resultados das decisões. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 10 ===, questão 43; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Levantamento de requisitos, testes, integração e documentação técnica. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Estrutura técnica explícita no enunciado e cinco alternativas que respondem à mesma transformação, configuração ou consequência solicitada. Dados e alternativas autorais aplicam essa construção ao tópico Testes: instruções executadas e resultados das decisões cobertos.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

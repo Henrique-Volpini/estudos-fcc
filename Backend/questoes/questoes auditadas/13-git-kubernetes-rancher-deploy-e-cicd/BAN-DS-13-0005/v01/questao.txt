@@ -1,0 +1,15 @@
+ID: BAN-DS-13-0005
+Versão: v01
+Matéria: Git, Kubernetes, Rancher, deploy e CI/CD
+Tópico: Git: efeito de fetch sobre referência remota e branch local
+
+ENUNCIADO
+Em um repositório Git, main está selecionada e aponta para o commit C1. O remoto origin possui main apontando para C2, descendente de C1. A referência local origin/main ainda aponta para C1. O refspec de busca é +refs/heads/*:refs/remotes/origin/* e não há hooks ou configurações adicionais que alterem esse comportamento.
+
+Após executar com sucesso apenas git fetch origin, os destinos de main e origin/main são, respectivamente,
+
+A) C1 e C2.
+B) C2 e C2.
+C) C2 e C1.
+D) C1 e C1.
+E) um novo commit de merge e C2.

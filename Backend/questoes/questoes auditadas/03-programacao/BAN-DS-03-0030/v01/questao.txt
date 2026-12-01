@@ -1,0 +1,25 @@
+ID: BAN-DS-03-0030
+Versão: v01
+Matéria: Programação
+Tópico: Java: imutabilidade de String e referências
+
+ENUNCIADO
+Considere o programa Java 17:
+
+public class Exemplo {
+    public static void main(String[] args) {
+        String a = "saldo";
+        String b = a;
+        a.concat("!");
+        b = b.substring(0, 3);
+        System.out.print(a + "/" + b);
+    }
+}
+
+Ao executar normalmente esse programa, o texto exibido é
+
+A) saldo!/sal
+B) sal/sal
+C) saldo/saldo
+D) saldo/sal
+E) saldo!/saldo!

@@ -1,0 +1,68 @@
+{
+  "elaborador": "15",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-15-0005",
+      "numero": 48,
+      "materia": "Governança de dados, autenticação e controle de acesso",
+      "topico": "Governança de dados: decisão do owner e execução operacional pelo steward",
+      "versao": "v01",
+      "enunciado": "Uma política de governança atribui ao data owner a aprovação das definições de negócio de um domínio de dados e ao data steward a manutenção do glossário e a triagem de problemas de qualidade segundo essas definições. A área de cadastro propõe mudar o significado de cliente ativo. A proposta afeta relatórios de outras áreas e ainda não foi aprovada.\n\nConforme essa distribuição de responsabilidades, o encaminhamento adequado é",
+      "alternativas": {
+        "A": "o steward publicar a nova definição como definitiva e solicitar aprovação apenas se houver reclamação.",
+        "B": "o steward reunir os impactos e submeter a mudança ao owner, atualizando o glossário após a aprovação.",
+        "C": "o owner transferir sua aprovação aos usuários que primeiro consultarem os relatórios afetados.",
+        "D": "o steward alterar somente os relatórios, mantendo a definição antiga no glossário para evitar revisão.",
+        "E": "o owner deixar a definição a cargo de cada área, dispensando a coordenação do domínio compartilhado."
+      },
+      "gabarito": "B",
+      "resolucao": "A mudança é uma decisão de significado de negócio reservada ao owner. O steward prepara o encaminhamento e mantém a documentação conforme a decisão aprovada. Publicar antes da aprovação, manter documentação divergente ou fragmentar uma definição compartilhada contraria as atribuições dadas.",
+      "justificativas": {
+        "A": "Não atende: antecipa uma decisão cuja aprovação pertence ao owner.",
+        "B": "Atende: organiza a análise operacional, respeita a alçada decisória e mantém o glossário coerente.",
+        "C": "Não atende: os primeiros usuários dos relatórios não receberam a responsabilidade de aprovação.",
+        "D": "Não atende: preserva divergência deliberada entre a definição documentada e os relatórios.",
+        "E": "Não atende: elimina a coordenação de um domínio cujo significado afeta várias áreas."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "UK Government Digital Service — Data ownership model",
+          "url": "https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model",
+          "localizador": "Seção 6, subtítulos Data owners e Data stewards: responsabilidades decisórias do owner e atividades operacionais de governança do steward. Referência conceitual; a política local é dada na questão e não se importa legislação estrangeira. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Governança de dados: decisão do owner e execução operacional pelo steward.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

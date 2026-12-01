@@ -1,0 +1,408 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_estilo",
+  "papel": "AUDITOR",
+  "perfil": "ESTILO_FCC",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0017",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0017/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "f62d228c58a798ad8c031620406f3815a1347ba6341a6f8c6b71368a2f645053",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-01-0018",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0018/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "6e9cd059f18e985ee40e62907d05a673289cadbaad19dea3bf7dc0dde7e4f800",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-01-0019",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0019/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "06cdeef249d985dcde09ab6fac7589f9347e9a7610870a7af7e8cfc2c60dbc90",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-01-0020",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0020/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "67bbbc71382460201859b03d4f8231bb9afc4857bdcc3ab43689f7a4dcab80ba",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-02-0013",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0013/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "60f23ea938a9b8d1ee0bf97e88b58fb2fec2a8d3c3ea6bd6a44406828841d06d",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-02-0014",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0014/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "96dd05d763ac393cf7a02e4cfc0b75e50bc69ea524729ab231505b166b651cf1",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-02-0015",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0015/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "7ee2d4c8a90e8ee69ac2c6222ebbcc554a22aacbcf95963ab5de87302067922a",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0029",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0029/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "e0dcf764f7da6905d54719af153bb89821e026eeeffc57dfca2a92f7ca39bd0c",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0030",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0030/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "43227dab404a255b46d842019defa8217d1d95c6a8b209cce15b20504e8d74e7",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0031",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0031/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "310981ddecb219ab530855927ae4b9c38ce0bc6965611fd55cdd7f8cdeeab153",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0032",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0032/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "02a6e9b09542df19ea41436f83d7297d8da8a0899c476a5d1ce43f8fb90cd384",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0033",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0033/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "5c42a0da39a456ede35a5d5241b1e1bc731236dbd453eafb79cb8d6511555bef",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0034",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0034/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "29491d3c3cc0b2931da81c509cb01dde9ddc8b209ca8d84c70f33a9684279baa",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-03-0035",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0035/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "d14bcdfb5b27beabcd3097caab73b7b8f460d840c012e639c370b05fc5ceaf1f",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-04-0025",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0025/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "fc90f0f04ba6c6db9e2060f9ff6ca3be787338dcf78b2651439622842967da3d",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-04-0026",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0026/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "2dbed986379fc3702b2794550f986a024670866f38e5c908a72b69d46874f115",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-04-0027",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0027/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "bf3fd4e5c77e4d241c0d5ab47c96c4d27723e6968032224cbbcf904cecd5b46e",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-04-0028",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0028/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "26548725a74716b657697648fafd74ba8e292a7795b404fb224d07e7fcbcfbb6",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-04-0029",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0029/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "a7c5527bf7644abb7002f8014271dcef28a2c730f4b91acc4075324f17fc9b06",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-04-0030",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0030/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "4150f7ea97edbefd4df6421e220bf82f012e55a6e776bae3ebdda688386f3310",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-05-0021",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0021/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "c3f83cfe3d99e3ac1de7438e0b4e7c90419c58d29db6b7e16d153148c91ea8b3",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-05-0022",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0022/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "6a1973eaa3ce2a3057f5c8249224947acc8233eb3e5089c9f504d00011aaff81",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-05-0023",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0023/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "8830e97f477862c7ec77d8da42f8e7a7da8e5c4112e695f1b15af4ac68b4f20b",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-05-0024",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0024/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "c2522b5d1efe33b1058a5ac5a67dbcdd3c2c5dd6b28d2e5a98c6c3d3ea983b73",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-05-0025",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0025/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "affcd7b32ca257c10329539517e760352e167f5743aa2127df4d830bd252bf8d",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-06-0017",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0017/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "ed4afd0a1eab35634bc97c28febb019e4aab6972e2645193cb3257ac8c6587e2",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-06-0018",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0018/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "f1076f3d9f46730ef51de47b7f7c5c1e8c0ea4b092d615b151024a9722197742",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-06-0019",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0019/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "abdc3708b17b090f1e4ec00084fea14fe36bb954ea84801d656aa2aa29ffcadf",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-06-0020",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0020/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "e2ee16cde6e57e702363f28ab4608c70cbe30af00797644b006fea83b869396e",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-07-0013",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "fa708a5b1717c3bc4b48a10cc10e298e825d25ed5ab3ea83b3e82a1d1ef5e21b",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-07-0014",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0014/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "63d04b12acebdcceaf203abba6d8759143fb187c120115f39c1b1d0aca19380d",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-07-0015",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0015/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "dd321d8c53feb0443a29fb09bb6e28c70f808dc9990f9f5b29b23792aab651a9",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-08-0009",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "df3595aa72b4f94f9caa1872f350037f989e19896673a4a1a34a08c6e83650b5",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-08-0010",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0010/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "d5f9a39e95fdf64763e6e5079018376d3311d07d4a080d80237fb0b0a2bb4a3b",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-09-0013",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0013/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "5f0271301928a7bcea3774ef1f3e7eb180c3982304c75d403f593d3aafc33639",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-09-0014",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0014/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "79bebcfbd6f3391ce34efbcca821f87a1311d778615469bb5572402f63d99733",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-09-0015",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "b5c7affde33edea31b9dd8f05e528756b6fb5bb61fee2159289c149965d03b32",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-10-0009",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "89759a0422a06c9e97c6a3245ca9b35683b9232a78a3c0f34939a4c62271267e",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-10-0010",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "4c6a061f7bf0168a26dc53199ad46573833014f88611de1210838bca9d152f39",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-11-0017",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0017/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "7184baf5eab2408b0574b3cc00bbab3a0866fb5af0c9c50c9519dc10fea977d3",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-11-0018",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0018/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "19304735256f45e1054d050d4bc8db2a8bb5d11cf33b97e7e93247c3b4770671",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-11-0019",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0019/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "fc052c7fd80b1b59da60bf195560b983acf2311338dad8dcf9fa89b56ce776ff",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-11-0020",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0020/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "b7367be30f3ac7e9f42156728d9d02ac3a840a96c255d5698349d38e5eed3cea",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-12-0009",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "e763358c02304b5b2b0cf4d2c9ac54b3233ac6c6ce1508587562cf10367852b9",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-12-0010",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0010/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "7b1efa9a5ac0318c45351c7c5e7fb231ec011364cf690d8f1cd515272e3c1499",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-13-0005",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "b2cf6b8415ae54bfe98738cfb65d59e7866d1972ed49d69d6d4bc435127086ee",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-14-0005",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "7cd83f61cb1a33486331413c81f863d0ebc1dd907aa45c0361f18b8379d6e152",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-15-0005",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "e36fd4af5e02d30bf0bccc59a82923960a902fa047716e51af6fdac9bee5659c",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-16-0009",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0009/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "f55264c2219632784f667fc284dbf04e5e604dcba7b016344f57a623827719d6",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    },
+    {
+      "id": "BAN-DS-16-0010",
+      "versao": "v01",
+      "resultado": "APROVADA",
+      "parecer": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0010/v01/parecer-estilo-fcc.txt",
+      "sha256Textos": "38ab9f44410c1cd0971a4c65e0363c0c66d57017d06cd7bd35b8bcdce7e462b7",
+      "pendencias": "nenhuma no escopo ESTILO_FCC"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+ID: BAN-DS-10-0010
+Matéria: 10 - Serviços e gerenciamento de redes
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/10-servicos-e-gerenciamento-de-redes.txt
+Tópico do conteúdo: serviços de e-mail, DHCP e Web Proxy; VoIP, ToIP e videoconferência: SIP, H.323, Multicast e IGMP;
+Objetivo da questão: Web Proxy: identificação do papel reverso diante dos servidores de aplicação
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.

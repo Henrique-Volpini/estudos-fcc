@@ -1,0 +1,15 @@
+ID: BAN-DS-07-0014
+Versão: v01
+Matéria: DevOps e DevSecOps
+Tópico: Docker: reutilização de volume nomeado após remoção do container
+
+ENUNCIADO
+Um container Docker chamado app utiliza o volume nomeado registros, montado em /dados. Uma aplicação gravou um arquivo nesse diretório e concluiu a gravação. O container foi parado e removido, sem remoção do volume. Em seguida, outro container monta registros em /dados. Não houve exclusão de arquivos, limpeza de volumes ou falha de armazenamento.
+
+Nessas condições, o arquivo
+
+A) será descartado, pois a remoção do container elimina também todo volume nomeado montado.
+B) poderá ser encontrado em /dados no novo container, pois o volume foi preservado e reutilizado.
+C) será incorporado à imagem do novo container, pois volumes modificam as camadas da imagem.
+D) ficará acessível somente ao container removido, pois o nome do volume não pode ser reutilizado.
+E) será recriado vazio, pois a montagem de um volume existente reinicializa seus arquivos.

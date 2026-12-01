@@ -1,0 +1,15 @@
+ID: BAN-DS-08-0010
+Versão: v01
+Matéria: Sistemas Operacionais
+Tópico: Active Directory: vínculo de GPO à OU de computadores
+
+ENUNCIADO
+Em um domínio Active Directory com Windows Server 2022, os objetos de computador das estações de uma unidade estão na OU Estacoes. Deseja-se aplicar uma configuração de computador somente a essas estações. Não há herança bloqueada, filtros WMI, restrições de segurança, loopback ou outras GPOs que interfiram.
+
+Para definir o escopo pela localização desses objetos no diretório, o administrador deve
+
+A) vincular a GPO ao grupo de segurança que contém os usuários da unidade.
+B) vincular a GPO à OU dos usuários e incluir a regra em Configuração do Usuário.
+C) vincular a GPO à OU Estacoes e incluir a regra em Configuração do Computador.
+D) vincular a GPO ao domínio e usar o nome da OU como descrição da regra.
+E) vincular a GPO à conta de um administrador e incluir a regra no perfil desse usuário.

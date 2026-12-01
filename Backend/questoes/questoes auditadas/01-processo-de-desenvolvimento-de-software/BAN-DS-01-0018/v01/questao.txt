@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0018
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: UML 2.5: relações include e extend entre casos de uso
+
+ENUNCIADO
+Um analista modela casos de uso segundo a UML 2.5. Em Solicitar limite, o comportamento Validar identidade será obrigatoriamente reutilizado. O caso Solicitar limite é completo sem Notificar representante, cujo comportamento será inserido somente quando existir representante cadastrado, em um ponto de extensão definido no caso base.
+
+Indicando cada relação por origem → destino, a modelagem adequada utiliza
+
+A) include: Validar identidade → Solicitar limite; extend: Solicitar limite → Notificar representante.
+B) include: Solicitar limite → Validar identidade; extend: Notificar representante → Solicitar limite.
+C) extend: Solicitar limite → Validar identidade; include: Notificar representante → Solicitar limite.
+D) include: Solicitar limite → Validar identidade; extend: Solicitar limite → Notificar representante.
+E) extend: Validar identidade → Solicitar limite; include: Solicitar limite → Notificar representante.

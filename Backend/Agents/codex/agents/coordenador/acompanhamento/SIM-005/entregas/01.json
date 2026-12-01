@@ -1,0 +1,264 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_elab_a",
+  "codigo": "01",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0017",
+      "numero": 1,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Scrum: refinamento do Product Backlog e planejamento da Sprint",
+      "versao": "v01",
+      "enunciado": "Durante uma Sprint, o Product Owner e os Developers detalham e dividem itens do Product Backlog que poderão ser selecionados no planejamento seguinte. Um integrante propõe interromper essa atividade, alegando que o Scrum Guide 2020 exige realizá-la como evento formal entre duas Sprints.\n\nDe acordo com o Guia, a equipe deve considerar que",
+      "alternativas": {
+        "A": "o refinamento é um evento que sucede a Sprint Review e antecede a Sprint Retrospective.",
+        "B": "o refinamento transfere ao Scrum Master a responsabilidade por selecionar os itens da próxima Sprint.",
+        "C": "o detalhamento durante a Sprint exige cancelar a Sprint atual para preservar a ordenação do backlog.",
+        "D": "o refinamento é uma atividade contínua, e os Developers selecionam itens em discussão com o Product Owner no Sprint Planning.",
+        "E": "o detalhamento substitui o Sprint Planning quando os itens já têm tamanho suficiente para uma Sprint."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: inventa uma posição obrigatória para um evento que o Guia não define.",
+        "B": "Não atende: a seleção para a Sprint não passa ao Scrum Master por causa do refinamento.",
+        "C": "Não atende: detalhar itens futuros não exige cancelar a Sprint em andamento.",
+        "D": "Atende: diferencia o detalhamento contínuo da seleção de itens no planejamento.",
+        "E": "Não atende: itens mais precisos continuam sujeitos ao Sprint Planning."
+      },
+      "resolucao": "O refinamento torna itens do Product Backlog mais precisos e pode ocorrer ao longo da Sprint; não é um evento formal adicional entre Sprints. No Sprint Planning, os Developers discutem com o Product Owner e selecionam os itens para a Sprint. Portanto, a atividade descrita pode continuar e não substitui o planejamento.",
+      "fontes": [
+        {
+          "titulo": "Schwaber e Sutherland — The Scrum Guide, novembro de 2020",
+          "url": "https://scrumguides.org/scrum-guide.html",
+          "localizador": "Seções The Sprint, Sprint Planning — Topic Two: What can be Done this Sprint?, e Product Backlog; refinamento contínuo e seleção de itens pelos Developers com o Product Owner. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Cinco afirmações paralelas sobre um mecanismo após contextualização técnica; aplicado à relação entre duas atividades do Scrum. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Cinco afirmações paralelas sobre um mecanismo após contextualização técnica; aplicado à relação entre duas atividades do Scrum.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-01-0018",
+      "numero": 2,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "UML 2.5: relações include e extend entre casos de uso",
+      "versao": "v01",
+      "enunciado": "Um analista modela casos de uso segundo a UML 2.5. Em Solicitar limite, o comportamento Validar identidade será obrigatoriamente reutilizado. O caso Solicitar limite é completo sem Notificar representante, cujo comportamento será inserido somente quando existir representante cadastrado, em um ponto de extensão definido no caso base.\n\nIndicando cada relação por origem → destino, a modelagem adequada utiliza",
+      "alternativas": {
+        "A": "include: Validar identidade → Solicitar limite; extend: Solicitar limite → Notificar representante.",
+        "B": "include: Solicitar limite → Validar identidade; extend: Notificar representante → Solicitar limite.",
+        "C": "extend: Solicitar limite → Validar identidade; include: Notificar representante → Solicitar limite.",
+        "D": "include: Solicitar limite → Validar identidade; extend: Solicitar limite → Notificar representante.",
+        "E": "extend: Validar identidade → Solicitar limite; include: Solicitar limite → Notificar representante."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: inverte tanto a origem de include quanto a de extend.",
+        "B": "Atende: a inclusão aponta para Validar identidade, e a extensão aponta para o caso base Solicitar limite.",
+        "C": "Não atende: troca os papéis de inclusão e extensão nos dois comportamentos.",
+        "D": "Não atende: a inclusão está adequada, mas a extensão deve partir de Notificar representante.",
+        "E": "Não atende: troca as relações de reutilização obrigatória e de acréscimo condicional."
+      },
+      "resolucao": "O comportamento reutilizado integra o caso que o inclui: include parte de Solicitar limite e aponta para Validar identidade. Já Notificar representante acrescenta comportamento condicional ao caso base completo: extend parte da extensão e aponta para Solicitar limite.",
+      "fontes": [
+        {
+          "titulo": "OMG — Unified Modeling Language 2.5, formal/2015-03-01",
+          "url": "https://www.omg.org/spec/UML/2.5/PDF",
+          "localizador": "Seções 18.1.3.2 Extends e 18.1.3.3 Includes, páginas impressas 638–639, páginas 680–681 do PDF; semântica e direção das relações. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — UML 2.5; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 33; página 8. Cenário de trabalho de analista que exige associar corretamente dois elementos técnicos; aplicado a duas relações e às respectivas direções. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Cenário de trabalho de analista que exige associar corretamente dois elementos técnicos; aplicado a duas relações e às respectivas direções.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-01-0019",
+      "numero": 3,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "Requisitos não funcionais: critérios mensuráveis de desempenho",
+      "versao": "v01",
+      "enunciado": "O requisito de uma API estabelece: sob a carga de 300 usuários simultâneos e no ambiente de homologação definido no plano, pelo menos 95% das consultas devem terminar em até 2 segundos, medidos do envio ao recebimento da resposta pelo cliente de teste.\n\nEm um ensaio nessas condições, foram concluídas 1.000 consultas: 940 em até 2 segundos, 45 em mais de 2 até 3 segundos e 15 em mais de 3 segundos. Não houve erro ou consulta sem resposta. Com base nesses dados, a avaliação correta é que o requisito",
+      "alternativas": {
+        "A": "foi atendido, pois todas as consultas foram concluídas sem erro de execução.",
+        "B": "foi atendido, pois 98,5% das consultas terminaram em até 3 segundos.",
+        "C": "não pode ser avaliado, pois requisitos de desempenho não admitem critérios numéricos.",
+        "D": "foi atendido, pois somente 1,5% das consultas levaram mais de 3 segundos.",
+        "E": "não foi atendido, pois 94% das consultas terminaram no prazo de 2 segundos."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: ausência de erros não substitui o limite de tempo e de proporção.",
+        "B": "Não atende: usa a proporção no prazo de 3 segundos, diferente do exigido.",
+        "C": "Não atende: desempenho pode ser especificado por condições e limiares verificáveis.",
+        "D": "Não atende: mede a cauda acima de 3 segundos e ignora as 45 consultas que também excederam 2 segundos.",
+        "E": "Atende: compara a proporção relevante de 94% com a meta mínima de 95%."
+      },
+      "resolucao": "O critério verificável combina carga, ambiente, pontos de medição, prazo e proporção mínima. A proporção no prazo é 940/1.000 = 94%, inferior aos 95% exigidos. Concluir sem erros ou em até 3 segundos não satisfaz o limite declarado de 2 segundos.",
+      "fontes": [
+        {
+          "titulo": "NASA — Systems Engineering Handbook, Appendix C: How to Write a Good Requirement",
+          "url": "https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/",
+          "localizador": "C.4, Performance e Verifiability/Testability; requisitos de desempenho e critérios verificáveis. Os números, o cenário e os cálculos são autorais. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — engenharia de requisitos; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Dados completos seguidos de alternativas para sua interpretação correta; aplicado a um ensaio e ao critério de desempenho explicitado. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Dados completos seguidos de alternativas para sua interpretação correta; aplicado a um ensaio e ao critério de desempenho explicitado.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-01-0020",
+      "numero": 4,
+      "materia": "Processo de desenvolvimento de software",
+      "topico": "XP: programação em pares e propriedade coletiva do código",
+      "versao": "v01",
+      "enunciado": "Uma equipe adota Extreme Programming (XP). Dois desenvolvedores trabalham na mesma tarefa e estação, alternando quem escreve o código e quem examina sua direção e implicações. Além disso, qualquer integrante pode corrigir um arquivo necessário à tarefa, observando os testes e as convenções da equipe, mesmo que outro integrante o tenha criado.\n\nAs práticas descritas são, respectivamente,",
+      "alternativas": {
+        "A": "programação em pares e integração contínua.",
+        "B": "revisão posterior de código e propriedade individual.",
+        "C": "programação em pares e propriedade coletiva do código.",
+        "D": "planejamento de iteração e propriedade coletiva do código.",
+        "E": "revisão posterior de código e integração contínua."
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: a primeira prática está adequada; a segunda descrição trata de quem pode alterar o código, não da frequência de integração.",
+        "B": "Não atende: o exame ocorre durante o trabalho conjunto e os arquivos não são exclusivos de um autor.",
+        "C": "Atende: associa a colaboração simultânea à programação em pares e a responsabilidade compartilhada à propriedade coletiva.",
+        "D": "Não atende: alternar papéis na implementação não descreve planejamento da iteração.",
+        "E": "Não atende: substitui o trabalho simultâneo por revisão posterior e confunde permissão de mudança com integração."
+      },
+      "resolucao": "O trabalho simultâneo e colaborativo de dois programadores na mesma tarefa, com alternância de papéis, caracteriza programação em pares. A possibilidade de integrantes alterarem o código necessário ao trabalho, sem exclusividade do autor original, caracteriza propriedade coletiva. Testes e convenções continuam a orientar as alterações.",
+      "fontes": [
+        {
+          "titulo": "Agile Alliance — Pair Programming",
+          "url": "https://agilealliance.org/glossary/pair-programming/",
+          "localizador": "What is Pair Programming?; trabalho compartilhado, driver/navigator e alternância de papéis. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Agile Alliance — Collective Ownership",
+          "url": "https://agilealliance.org/glossary/collective-ownership/",
+          "localizador": "What is Collective Ownership?, Expected Benefits e Origins; alteração de arquivos pelos integrantes e papel dos testes/convenções em XP. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 33; página 8. Associação de duas descrições técnicas a dois conceitos, com cinco pares de respostas; aplicado às práticas de XP. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 33,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Associação de duas descrições técnicas a dois conceitos, com cinco pares de respostas; aplicado às práticas de XP.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    }
+  ]
+}

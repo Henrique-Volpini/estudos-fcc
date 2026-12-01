@@ -1,0 +1,15 @@
+ID: BAN-DS-02-0014
+Versão: v01
+Matéria: Gestão e Governança de Tecnologia da Informação
+Tópico: SLA e OLA: cliente interno e responsabilidades de equipes provedoras
+
+ENUNCIADO
+A área de negócios de uma instituição é cliente interna de um serviço mantido pela própria área de TI. Um documento registra, entre negócios e TI, as metas do serviço e as responsabilidades das duas partes. Outro documento registra, entre as equipes de aplicações e infraestrutura que compõem a TI provedora, os compromissos operacionais necessários para apoiar a entrega. Não há fornecedor externo nessa relação.
+
+Na gestão de níveis de serviço, esses documentos caracterizam, respectivamente,
+
+A) um OLA e um SLA, pois a área de negócios pertence à mesma instituição.
+B) dois OLAs, pois um SLA requer cliente situado fora da instituição.
+C) um SLA e um contrato de apoio, pois toda equipe de infraestrutura atua como fornecedor externo.
+D) um SLA e um OLA, considerando o papel de cliente da área de negócios e os compromissos internos da TI provedora.
+E) dois SLAs, pois qualquer compromisso entre equipes constitui acordo direto com o cliente.

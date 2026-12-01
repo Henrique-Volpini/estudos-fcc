@@ -1,0 +1,15 @@
+ID: BAN-DS-11-0017
+Versão: v01
+Matéria: Segurança da Informação
+Tópico: RBAC: remoção central de permissão e autorizações futuras
+
+ENUNCIADO
+Em um sistema RBAC sem hierarquia de papéis, Ana possui somente o papel Analista, e Bruno possui somente o papel Supervisor. O papel Analista contém consultar e exportar; Supervisor contém consultar e aprovar. Não existem permissões diretas, outros papéis ou regras de exceção. Cada nova autorização consulta a configuração vigente, sem cache.
+
+O administrador remove exportar do papel Analista, preservando as demais associações. A consequência para as novas autorizações é
+
+A) Ana mantém exportar por continuar associada ao papel, e Bruno perde aprovar.
+B) Ana perde consultar e exportar, enquanto Bruno conserva somente aprovar.
+C) Ana passa a obter exportar de Supervisor, mesmo sem associação a esse papel.
+D) Ana conserva consultar e perde exportar, enquanto Bruno conserva suas duas permissões.
+E) Ana perde apenas o nome do papel, mas as duas permissões ficam atribuídas diretamente a ela.

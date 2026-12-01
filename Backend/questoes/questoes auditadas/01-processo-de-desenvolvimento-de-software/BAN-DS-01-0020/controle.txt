@@ -1,0 +1,16 @@
+ID: BAN-DS-01-0020
+Matéria: 01 - Processo de desenvolvimento de software
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/01-processo-de-desenvolvimento-de-software.txt
+Tópico do conteúdo: PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares);
+Objetivo da questão: Identificar as duas práticas de XP a partir de comportamentos da equipe.
+Tarefa de origem: SIM-005; IDs, quantidades e tópicos reservados pelo coordenador.
+Responsável pela elaboração: /root/s5_elab_a
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0020/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0020/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | Elaboração autoral completa com fontes primárias e referência editorial FCC; /root/s5_elab_a.

@@ -1,0 +1,34 @@
+ID: BAN-DS-15-0005
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+A mudança é uma decisão de significado de negócio reservada ao owner. O steward prepara o encaminhamento e mantém a documentação conforme a decisão aprovada. Publicar antes da aprovação, manter documentação divergente ou fragmentar uma definição compartilhada contraria as atribuições dadas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: antecipa uma decisão cuja aprovação pertence ao owner.
+B) Atende: organiza a análise operacional, respeita a alçada decisória e mantém o glossário coerente.
+C) Não atende: os primeiros usuários dos relatórios não receberam a responsabilidade de aprovação.
+D) Não atende: preserva divergência deliberada entre a definição documentada e os relatórios.
+E) Não atende: elimina a coordenação de um domínio cujo significado afeta várias áreas.
+
+FONTES TÉCNICAS CONSULTADAS
+- UK Government Digital Service — Data ownership model | https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model | Seção 6, subtítulos Data owners e Data stewards: responsabilidades decisórias do owner e atividades operacionais de governança do steward. Referência conceitual; a política local é dada na questão e não se importa legislação estrangeira. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Governança de dados: decisão do owner e execução operacional pelo steward.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

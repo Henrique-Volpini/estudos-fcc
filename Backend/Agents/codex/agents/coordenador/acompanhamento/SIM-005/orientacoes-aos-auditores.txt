@@ -1,0 +1,47 @@
+SIM-005 — ORIENTAÇÕES DA COORDENAÇÃO AOS TRÊS AUDITORES
+Data: 2026-12-01
+
+Responsáveis previstos, todos distintos dos três elaboradores:
+ESTILO_FCC: /root/s5_aud_estilo
+PISTAS_DE_RESPOSTA: /root/s5_aud_pistas
+REDACAO_E_CONFORMIDADE: /root/s5_aud_redacao
+A atribuição só é considerada iniciada quando o agente real recebe sua tarefa.
+
+Ler as regras gerais dos auditores, modelo-de-parecer e arquivo do seu perfil.
+Destino dos pareceres: a pasta da versão examinada de cada questão; não alterar
+texto, gabarito, controle ou parecer de outro responsável.
+
+O manifesto de auditoria informa os IDs, versões exatas, autores, controles,
+caminhos e hash dos dois textos. Os arquivos publico-NN-NN.json contêm somente
+enunciados e alternativas para primeira leitura sem gabarito. Trabalhar em lotes
+legíveis, registrar observações por ID antes de acessar a resposta ou referências
+e depois consultar apenas os componentes necessários ao perfil. Não emitir
+aprovação automática nem construir parecer a partir de métricas de comprimento.
+
+Após a primeira leitura independente:
+- Estilo: ler as questões FCC efetivamente referenciadas e comparar comando,
+  cenário, estrutura, vocabulário, opções e peculiaridades de formato; usar
+  evidência específica de inglês nas duas questões da competência.
+- Pistas: comparar as observações prévias com a letra do gabarito, sem resolver
+  a questão ou certificar tecnicamente a resposta.
+- Redação: conferir os componentes, identificação, versões, coerência textual,
+  fontes/localizadores e respostas à revisão, sem certificar conteúdo técnico.
+
+Cada parecer usa os campos do modelo e registra critérios com evidências da
+questão, primeira leitura real, achados acionáveis ou nenhum achado impeditivo,
+pendências e justificativa no escopo do perfil.
+
+Retorno estruturado: auditoria/retornos-estilo.json, retornos-pistas.json ou
+retornos-redacao.json, com objeto:
+simulado, responsavel, perfil e questoes.
+Cada questão: id, versao, resultado (APROVADA/REVISAR/BLOQUEADA), parecer,
+sha256Textos (hash dos textos examinados informado no manifesto) e pendencias.
+Confirmar expressamente a conclusão na conversa; um arquivo isolado não é OK.
+
+Em nova versão, repetir todos os critérios do perfil, preservando o parecer
+anterior e emitindo novo parecer na nova pasta. Aprovação v01 não aprova v02.
+Na mesma versão, complemento recebe sufixo r02, com referência ao substituído.
+Nunca alterar uma decisão antiga para ocultar uma devolução.
+
+A conformidade editorial aprovada não certifica tecnicamente fontes ou gabarito.
+Ausência de achados não substitui a avaliação real dos critérios obrigatórios.

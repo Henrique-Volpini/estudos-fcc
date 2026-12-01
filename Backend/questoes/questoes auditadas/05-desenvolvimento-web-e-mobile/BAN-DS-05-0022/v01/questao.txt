@@ -1,0 +1,27 @@
+ID: BAN-DS-05-0022
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: CSS Grid: dimensões de área entre linhas explícitas e espaçamentos
+
+ENUNCIADO
+Uma página utiliza CSS Grid Layout Level 1. O contêiner .painel tem escrita horizontal da esquerda para a direita, sem bordas ou preenchimento. Não há outras regras de estilo que alterem a grade. Seu único item é .item:
+
+.painel {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows: 40px 60px;
+  column-gap: 10px;
+  row-gap: 5px;
+}
+.item {
+  grid-column: 2 / 4;
+  grid-row: 1 / 3;
+}
+
+A largura e a altura da área da grade delimitada para .item são, em pixels CSS, respectivamente,
+
+A) 200 e 100.
+B) 210 e 105.
+C) 320 e 105.
+D) 210 e 60.
+E) 100 e 105.

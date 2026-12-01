@@ -1,0 +1,52 @@
+Simulado: SIM-005
+Questão: BAN-DS-10-0009
+Versão examinada: v02
+Responsável: /root/s5_aud_pistas
+Papel: AUDITOR
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-12-01
+Resultado: APROVADA
+Parecer anterior substituído: nenhum nesta versão.
+Parecer de origem reavaliado: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-pistas-de-resposta.txt — v01, REVISAR, preservado integralmente.
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-pistas-v02.json — primeira leitura de enunciado e alternativas v02 registrada antes da letra proposta e da resposta do elaborador.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/questao.txt — corpo público, identificação e cotejo com registro da primeira leitura.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/controle.txt — identificação, responsável e versão atual completa v02.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/gabarito-comentado.txt — somente a letra proposta para comparação posterior; arquivo integrante do hash mecânico, sem certificação de resolução ou fontes.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/resposta-a-revisao.txt — resposta ao achado 01 de v01.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-pistas-de-resposta.txt — achado 01 e decisão da versão de origem.
+- Backend/Agents/codex/agents/regras gerais/auditores.txt
+- Backend/Agents/codex/agents/regras gerais/modelo-de-parecer.txt
+- Backend/Agents/codex/agents/auditores/02-pistas-de-resposta.txt
+
+PRIMEIRA LEITURA SEM GABARITO
+O cenário informa que foram observados SIP, RTP, INVITE/BYE e amostras de voz, sem atribuir a cada protocolo sua função. As cinco opções propõem associações em formato paralelo. A opção A já não reproduz uma associação dada no enunciado: sua escolha exige a distinção entre sinalização e mídia. Não identifiquei comentário resolvido, repetição exclusiva reveladora, concordância seletiva, detalhe editorial singular, distrator descartável por linguagem, marca de correção ou negativa que favoreça alguma letra.
+
+CRITÉRIOS EXAMINADOS
+- Revelação dentro do texto público: atendido. A abertura apenas enumera os protocolos e elementos da captura; não atribui sinalização ao SIP ou áudio ao RTP e não contém uma solução em comentário.
+- Correspondência exclusiva de palavras ou siglas: atendido. SIP e RTP figuram em todas as opções. INVITE e BYE fazem parte dos dados a interpretar, sem definição que permita selecionar uma alternativa por pareamento da resposta já dada.
+- Concordância gramatical: atendido. A descrição correta dessas funções é admite as cinco opções como respostas completas; não há concordância exclusiva.
+- Tratamento editorial singular: atendido. A–E associam funções a protocolos com estruturas e níveis de detalhe comparáveis, sem marca ou explicação suplementar exclusiva de correção.
+- Construção dos distratores: atendido. As cinco opções tratam de sinalização, mídia ou garantias na comunicação descrita. O descarte depende do conhecimento das funções dos protocolos, sem frase truncada ou defeito gramatical revelador.
+- Marcas de correção, formatação e metadados: atendido. O corpo ENUNCIADO e as alternativas não expõem letra proposta, histórico, comentário interno ou sinal de correção. Os campos anteriores a ENUNCIADO permanecem fora da primeira leitura como candidato.
+- Negativas e exceções: não aplicável a comando INCORRETA/EXCEÇÃO; o comando é afirmativo e uniforme para as cinco opções, sem negação seletiva.
+
+COMPARAÇÃO POSTERIOR COM A LETRA PROPOSTA
+A letra proposta consultada depois da primeira leitura é A. Nenhuma alternativa foi registrada como favorecida na primeira fase de v02; A já não reproduz uma associação fornecida na abertura. Não foi refeita a solução técnica nem auditada a validade das fontes.
+
+REAVALIAÇÃO DO ACHADO 01 DE v01
+O elaborador concordou com a devolução e retirou a atribuição de funções do primeiro período, além de retirar a frase de exclusão de encapsulamento. O novo cenário informa observações de uma captura, mantendo a identificação dos protocolos e o comando de classificação. A inspeção independente de v02 confirma a retirada da correspondência que permitia favorecer A sem conhecimento. Achado 01 resolvido no perfil PISTAS_DE_RESPOSTA. Os outros critérios foram integralmente reavaliados; não se herdou aprovação de v01.
+
+ACHADOS
+Nenhum achado impeditivo na versão v02 no escopo PISTAS_DE_RESPOSTA.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável neste perfil; nenhuma comparação com prova FCC ou certificação de estilo foi feita.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma neste perfil. A decisão não substitui as reauditorias dos demais perfis nem certifica o conteúdo técnico.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA exclusivamente no perfil PISTAS_DE_RESPOSTA. A leitura independente de v02, registrada antes do gabarito e da resposta à revisão, não encontrou pista involuntária impeditiva; a comparação posterior e o exame da alteração confirmam a solução do achado 01. Parecer e textos v01 permanecem preservados.

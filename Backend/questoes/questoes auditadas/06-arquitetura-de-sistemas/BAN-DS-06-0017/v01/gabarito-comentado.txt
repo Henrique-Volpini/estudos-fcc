@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0017
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+Uma porta representa o contrato de uma interação com determinada finalidade. Um adaptador concretiza esse contrato para uma tecnologia ou situação externa. Como CotarMoeda permanece o único contrato e já admite duas implementações, o adaptador SOAP é a terceira implementação da mesma porta. O desenho não impõe uma correspondência de uma porta para cada protocolo nem uma quantidade fixa de seis portas.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a porta continua única, mas o adaptador SOAP se soma aos dois adaptadores existentes.
+B) Atende: os três adaptadores atendem ao mesmo contrato de cotação, representado por uma única porta.
+C) Não atende: a adição de uma tecnologia externa não exige outra porta quando a finalidade e o contrato são os mesmos.
+D) Não atende: inverte os papéis; REST, teste e SOAP são três implementações externas do contrato único.
+E) Não atende: confunde quantidade de adaptadores com quantidade de portas; uma porta pode possuir implementações alternativas.
+
+FONTES TÉCNICAS CONSULTADAS
+- Alistair Cockburn — Hexagonal architecture, artigo original de 2005 | https://alistair.cockburn.us/hexagonal-architecture | Nature of the Solution: protocolo da porta definido pela finalidade da conversa e vários adaptadores que atendem à mesma porta; exemplos de interface, testes e persistência. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 57 | página 13.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas. O cálculo usa dados autorais e premissas suficientes; as alternativas mantêm a apresentação numérica direta.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

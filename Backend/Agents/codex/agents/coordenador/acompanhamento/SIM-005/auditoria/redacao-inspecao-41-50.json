@@ -1,0 +1,122 @@
+[
+  {
+    "id": "BAN-DS-11-0018",
+    "numero": 41,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "19304735256f45e1054d050d4bc8db2a8bb5d11cf33b97e7e93247c3b4770671",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- NIST — FIPS 186-5, Digital Signature Standard (DSS) | https://csrc.nist.gov/pubs/fips/186-5/final | Abstract: detecção de alterações não autorizadas e autenticação da identidade do signatário. Uso conceitual de assinatura; não cobra algoritmo específico ou requisito normativo fora do edital. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-11-0019",
+    "numero": 42,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "fc052c7fd80b1b59da60bf195560b983acf2311338dad8dcf9fa89b56ce776ff",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- NIST CSRC Glossary — defense-in-depth | https://csrc.nist.gov/glossary/term/defense_in_depth | Definitions, especialmente entradas de NIST SP 800-53 Rev. 5 e NISTIR 8183: barreiras em várias camadas e tecnologias heterogêneas para tratar ataques que ultrapassem um controle. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-11-0020",
+    "numero": 43,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "b7367be30f3ac7e9f42156728d9d02ac3a840a96c255d5698349d38e5eed3cea",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- OpenID Foundation — OpenID Connect Core 1.0, errata set 2 | https://openid.net/specs/openid-connect-core-1_0.html | Seção 2 ID Token, claim nonce, e seção 3.1.3.7 ID Token Validation, item 11: nonce recebido precisa coincidir com o enviado na requisição de autenticação; mitiga replay. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-12-0009",
+    "numero": 44,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "e763358c02304b5b2b0cf4d2c9ac54b3233ac6c6ce1508587562cf10367852b9",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Microsoft Learn — Azure Architecture Center, Autoscaling | https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling | Introdução: escalabilidade vertical altera a capacidade do recurso; horizontal altera a quantidade de instâncias. O exemplo usa recursos e condições próprios e não exige produto Azure. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-12-0010",
+    "numero": 45,
+    "versao": "v01",
+    "gabarito": "C",
+    "sha256Textos": "7b1efa9a5ac0318c45351c7c5e7fb231ec011364cf690d8f1cd515272e3c1499",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- AWS — Security in Amazon RDS | https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.html | Seções Security of the cloud e Security in the cloud; gestão de acesso aos recursos RDS e ao banco pelo cliente. Base conceitual da responsabilidade compartilhada, delimitada pelo contrato descrito no enunciado. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Computação em nuvem. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-13-0005",
+    "numero": 46,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "b2cf6b8415ae54bfe98738cfb65d59e7866d1972ed49d69d6d4bc435127086ee",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Git — git-fetch Documentation | https://git-scm.com/docs/git-fetch | Seções DESCRIPTION, CONFIGURED REMOTE-TRACKING BRANCHES e descrição de refspec: transferência de objetos e atualização das referências de acompanhamento segundo o refspec configurado, sem merge na branch de trabalho. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Git, Kubernetes, Rancher, deploy e CI/CD. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-14-0005",
+    "numero": 47,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "7cd83f61cb1a33486331413c81f863d0ebc1dd907aa45c0361f18b8379d6e152",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- ISTQB — CTFL Syllabus v4.0.1 | https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf | Seções 4.3.1 Statement Testing and Statement Coverage, página 42 impressa, e 4.3.2 Branch Testing and Branch Coverage, página 43 impressa (páginas 42–43 do PDF): cobertura das instruções e dos ramos. O enunciado define os denominadores explicitamente e usa cobertura dos resultados das decisões. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Levantamento de requisitos, testes, integração e documentação técnica. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-15-0005",
+    "numero": 48,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "e36fd4af5e02d30bf0bccc59a82923960a902fa047716e51af6fdac9bee5659c",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- UK Government Digital Service — Data ownership model | https://www.gov.uk/government/publications/data-ownership-in-government/data-ownership-model | Seção 6, subtítulos Data owners e Data stewards: responsabilidades decisórias do owner e atividades operacionais de governança do steward. Referência conceitual; a política local é dada na questão e não se importa legislação estrangeira. Consulta efetiva pela web em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Governança de dados, autenticação e controle de acesso. Delimita o escopo; não é fundamentação técnica da resposta.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração. Aguardando auditorias independentes."
+  },
+  {
+    "id": "BAN-DS-16-0009",
+    "numero": 49,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "f55264c2219632784f667fc284dbf04e5e604dcba7b016344f57a623827719d6",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- BBC Learning English — Grammar Challenge: To, for, so that, 2007 | https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_37_to_for_sothat.pdf | Catherine’s Grammar Explanation, páginas 1–2: so that seguido de sujeito e verbo para expressar finalidade. Texto técnico inteiramente autoral. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-16-0010",
+    "numero": 50,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "38ab9f44410c1cd0971a4c65e0363c0c66d57017d06cd7bd35b8bcdce7e462b7",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- British Council — Suggestions and obligations | https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/suggestions-obligations | Suggestions e Obligations; should para conselho e must para obrigação. Consulta efetiva em 2026-12-01.\n- British Council — Modals: permission and obligation | https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation | Permission — can e may; Obligation — must. As permissões e recomendações também são explicitadas no texto autoral. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; INGLÊS TÉCNICO. Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  }
+]

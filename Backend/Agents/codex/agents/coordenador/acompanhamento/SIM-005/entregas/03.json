@@ -1,0 +1,458 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_elab_a",
+  "codigo": "03",
+  "questoes": [
+    {
+      "id": "BAN-DS-03-0029",
+      "numero": 8,
+      "materia": "Programação",
+      "topico": "Python 3: geradores, consumo e avaliação sob demanda",
+      "versao": "v01",
+      "enunciado": "Em Python 3.14, um analista executa o programa abaixo:\n\nvalores = [2, 5, 8]\nfator = 3\ngerador = (n * fator for n in valores)\nprimeiro = next(gerador)\nfator = 4\nrestante = list(gerador)\nprint(primeiro, restante, list(gerador))\n\nA saída produzida é",
+      "alternativas": {
+        "A": "6 [15, 24] []",
+        "B": "6 [20, 32] []",
+        "C": "8 [20, 32] []",
+        "D": "6 [20, 32] [8, 20, 32]",
+        "E": "6 [8, 20, 32] []"
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: congela fator em 3 para os valores ainda não produzidos.",
+        "B": "Atende: considera a avaliação sob demanda e o consumo definitivo do iterador.",
+        "C": "Não atende: aplica fator=4 ao valor já consumido antes da atribuição.",
+        "D": "Não atende: supõe reinício automático do gerador depois de esgotado.",
+        "E": "Não atende: inclui novamente o primeiro elemento que next já consumiu."
+      },
+      "resolucao": "next consome o primeiro valor quando fator vale 3: 2 × 3 = 6. Os itens restantes são calculados após fator receber 4: 5 × 4 = 20 e 8 × 4 = 32. A conversão em lista esgota o gerador; a conversão seguinte resulta em lista vazia. A saída é 6 [20, 32] [].",
+      "fontes": [
+        {
+          "titulo": "Python Software Foundation — Python 3.14 Language Reference, Expressions",
+          "url": "https://docs.python.org/3.14/reference/expressions.html#generator-expressions",
+          "localizador": "Seção 6.2.9 Generator expressions; avaliação sob demanda. A saída foi também conferida pela execução local indicada nas verificações. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento completo no enunciado e cinco representações alternativas de seu resultado; aplicado a saída de programa autoral. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento completo no enunciado e cinco representações alternativas de seu resultado; aplicado a saída de programa autoral.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Execução local em CPython 3.14.10 (Windows), pelo arquivo verificar-python-a.py; saída observada: 6 [20, 32] []."
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0030",
+      "numero": 9,
+      "materia": "Programação",
+      "topico": "Java: imutabilidade de String e referências",
+      "versao": "v01",
+      "enunciado": "Considere o programa Java 17:\n\npublic class Exemplo {\n    public static void main(String[] args) {\n        String a = \"saldo\";\n        String b = a;\n        a.concat(\"!\");\n        b = b.substring(0, 3);\n        System.out.print(a + \"/\" + b);\n    }\n}\n\nAo executar normalmente esse programa, o texto exibido é",
+      "alternativas": {
+        "A": "saldo!/sal",
+        "B": "sal/sal",
+        "C": "saldo/saldo",
+        "D": "saldo/sal",
+        "E": "saldo!/saldo!"
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: atribui a concat um efeito de alteração do objeto original.",
+        "B": "Não atende: trata a atribuição de substring a b como se também reatribuísse a.",
+        "C": "Não atende: ignora a atribuição do resultado de substring a b.",
+        "D": "Atende: mantém a e altera a referência b para a substring retornada.",
+        "E": "Não atende: supõe concat mutável e ignora a nova atribuição a b."
+      },
+      "resolucao": "String é imutável. concat retorna uma string cujo valor, neste código, é descartado; a continua com \"saldo\". substring(0,3) retorna \"sal\", atribuído somente a b. A concatenação final produz saldo/sal.",
+      "fontes": [
+        {
+          "titulo": "Oracle — Java SE 17 API, java.lang.String",
+          "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html",
+          "localizador": "Descrição da classe: imutabilidade; métodos concat(String) e substring(int beginIndex, int endIndex), com limite final exclusivo. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — variáveis, literais e strings; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento estruturado completo seguido da representação correta de seu efeito; aplicado ao estado de duas referências e à saída do programa. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento estruturado completo seguido da representação correta de seu efeito; aplicado ao estado de duas referências e à saída do programa.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0031",
+      "numero": 10,
+      "materia": "Programação",
+      "topico": "C#/.NET: snapshot materializado por ToList e enumerações posteriores de consulta LINQ",
+      "versao": "v01",
+      "enunciado": "Em C# 12 com .NET 8, considere o programa:\n\nusing System;\nusing System.Collections.Generic;\nusing System.Linq;\n\nclass Exemplo {\n    static void Main() {\n        var origem = new List<int> { 1, 3, 5 };\n        var consulta = origem.Where(n => n >= 3);\n        var copia = consulta.ToList();\n        origem.Add(7);\n        Console.WriteLine(string.Join(\",\", copia));\n        Console.WriteLine(string.Join(\",\", consulta));\n        origem.Remove(3);\n        Console.WriteLine(string.Join(\",\", consulta));\n    }\n}\n\nNas alternativas, o símbolo / separa as linhas da saída. As três linhas exibidas são, nessa ordem,",
+      "alternativas": {
+        "A": "3,5 / 3,5 / 3,5",
+        "B": "3,5,7 / 3,5,7 / 5,7",
+        "C": "3,5 / 3,5,7 / 5,7",
+        "D": "3,5 / 3,5,7 / 3,5,7",
+        "E": "3,5 / 5,7 / 5,7"
+      },
+      "gabarito": "C",
+      "justificativas": {
+        "A": "Não atende: trata as enumerações de consulta como se reutilizassem a lista materializada.",
+        "B": "Não atende: inclui 7 na copia, embora ToList tenha sido chamado antes de Add(7).",
+        "C": "Atende: distingue a cópia materializada das duas enumerações posteriores da consulta.",
+        "D": "Não atende: ignora a remoção de 3 antes da última enumeração.",
+        "E": "Não atende: antecipa a remoção de 3 para a enumeração feita antes de Remove(3)."
+      },
+      "resolucao": "ToList materializa 3 e 5 antes de Add(7), e essa lista de inteiros não muda com a origem. A primeira enumeração posterior de consulta encontra 3,5,7. Após Remove(3), a próxima enumeração encontra 5,7. Não há modificação durante uma enumeração: cada alteração termina antes da chamada que a percorre. As barras nas alternativas separam linhas.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Enumerable.ToList<TSource>, .NET 8",
+          "url": "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.tolist?view=net-8.0",
+          "localizador": "Remarks; materialização imediata dos resultados em List<T>. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Microsoft — Deferred execution and lazy evaluation",
+          "url": "https://learn.microsoft.com/en-us/dotnet/standard/linq/deferred-execution-lazy-evaluation",
+          "localizador": "Deferred execution; avaliação quando o resultado é solicitado; aplicado a nova enumeração após alterações anteriores ao percurso. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; arcabouço de desenvolvimento .NET; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Material estruturado no enunciado, com cinco resultados alternativos completos; aplicado à leitura de uma sequência de enumerações. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Material estruturado no enunciado, com cinco resultados alternativos completos; aplicado à leitura de uma sequência de enumerações.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "difícil",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0032",
+      "numero": 11,
+      "materia": "Programação",
+      "topico": "C: aritmética de ponteiros e diferença dentro do mesmo array",
+      "versao": "v01",
+      "enunciado": "Em C11, considere o programa abaixo. Os valores intermediários cabem nos tipos utilizados e todas as operações com ponteiros permanecem no array declarado.\n\n#include <stdio.h>\n#include <stddef.h>\n\nint main(void) {\n    int v[] = {11, 22, 33, 44, 55};\n    int *p = v + 1;\n    int *q = v + 4;\n    ptrdiff_t d = q - p;\n    p += 2;\n    printf(\"%td %d %d\", d, *p, *(q - 1));\n    return 0;\n}\n\nO texto exibido é",
+      "alternativas": {
+        "A": "3 44 44",
+        "B": "3 33 44",
+        "C": "4 44 55",
+        "D": "3 44 55",
+        "E": "4 33 44"
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: usa diferença em elementos e localiza ambos os acessos no índice 3.",
+        "B": "Não atende: avança p somente um elemento, em vez dos dois indicados por p+=2.",
+        "C": "Não atende: usa distância errada e lê q, em vez de q-1.",
+        "D": "Não atende: os dois primeiros valores estão adequados, mas q-1 acessa 44, não 55.",
+        "E": "Não atende: erra a distância entre índices e o avanço de p."
+      },
+      "resolucao": "p inicia no índice 1 e q no índice 4. A diferença q-p é 3 elementos, guardada em d. Após p+=2, p aponta para o índice 3, cujo valor é 44. q-1 também aponta para o índice 3. A saída é 3 44 44, independentemente do número de bytes ocupado por int.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — C Additive Operators",
+          "url": "https://learn.microsoft.com/en-us/cpp/c-language/c-additive-operators?view=msvc-170",
+          "localizador": "Operadores aditivos de C e remissão a Additive Operators: + and -. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Microsoft — Additive Operators: + and -",
+          "url": "https://learn.microsoft.com/en-us/cpp/cpp/additive-operators-plus-and?view=msvc-170",
+          "localizador": "Pointer addition e Pointer subtraction; avanço por elementos e resultado ptrdiff_t na subtração de ponteiros do mesmo array. Regras comuns ao caso de C analisado; não há uso de recurso exclusivo de C++. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; operadores e precedência; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento delimitado e cinco interpretações completas do resultado; aplicado a valores obtidos por ponteiros no mesmo array. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento delimitado e cinco interpretações completas do resultado; aplicado a valores obtidos por ponteiros no mesmo array.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0033",
+      "numero": 12,
+      "materia": "Programação",
+      "topico": "PHP 8: igualdade, identidade e comparações entre tipos",
+      "versao": "v01",
+      "enunciado": "Em PHP 8.3, considere o programa:\n\n<?php\n$codigo = \"07\";\n$numero = 7;\n$texto = \"7\";\necho ($codigo == $numero ? \"1\" : \"0\"),\n     ($codigo === $numero ? \"1\" : \"0\"),\n     ($codigo === $texto ? \"1\" : \"0\");\n\nO texto exibido é",
+      "alternativas": {
+        "A": "111",
+        "B": "000",
+        "C": "101",
+        "D": "100",
+        "E": "110"
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: transforma igualdade numérica em identidade nas duas últimas comparações.",
+        "B": "Não atende: ignora a igualdade numérica reconhecida pelo primeiro operador.",
+        "C": "Não atende: considera idênticas strings com sequências de caracteres diferentes.",
+        "D": "Atende: distingue a conversão usada em == das exigências de ===.",
+        "E": "Não atende: considera idênticos os valores de tipos string e inteiro na segunda comparação."
+      },
+      "resolucao": "Na comparação ==, a string numérica \"07\" e o inteiro 7 têm igualdade numérica, produzindo 1. === exige também o mesmo tipo: string e inteiro não são idênticos, produzindo 0. Entre duas strings, === preserva seus conteúdos distintos: \"07\" difere de \"7\", produzindo 0. A saída é 100.",
+      "fontes": [
+        {
+          "titulo": "PHP Group — PHP Manual, Comparison Operators",
+          "url": "https://www.php.net/manual/en/language.operators.comparison.php",
+          "localizador": "Tabela Comparison Operators: == Equal e === Identical; regras de comparação de string numérica com número, aplicáveis a PHP 8.3. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; tipos primitivos de dados; operadores e precedência; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 43; página 10. Fragmento completo seguido da representação compatível com ele; aplicado à sequência de três resultados de comparação. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 43,
+          "pagina": 10,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 10 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Fragmento completo seguido da representação compatível com ele; aplicado à sequência de três resultados de comparação.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0034",
+      "numero": 13,
+      "materia": "Programação",
+      "topico": "SOLID: substituição de Liskov e contratos comportamentais",
+      "versao": "v01",
+      "enunciado": "Uma interface de programação define o seguinte contrato para sacar(valor): para qualquer valor positivo que não exceda o saldo disponível, a operação deve concluir normalmente e reduzir o saldo exatamente nesse valor. Não há outras restrições de saque no contrato. Um cliente foi escrito usando apenas essa interface.\n\nConsiderando o princípio de substituição de Liskov, a implementação que viola o contrato ao substituir a interface é a que",
+      "alternativas": {
+        "A": "mantém o mesmo saldo final e registra a operação em uma estrutura interna de auditoria.",
+        "B": "utiliza outro algoritmo de verificação e aceita todos os valores admitidos no contrato.",
+        "C": "armazena o saldo em outra representação e preserva os resultados observáveis prometidos.",
+        "D": "acrescenta outro método e mantém o comportamento contratado de sacar(valor).",
+        "E": "recusa com exceção todo saque inferior a 100, mesmo havendo saldo suficiente para ele."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: o registro interno não rompe o saldo final nem a conclusão normal prometidos.",
+        "B": "Não atende: um algoritmo diferente pode preservar o conjunto de chamadas válidas.",
+        "C": "Não atende: representação interna diferente é compatível se o contrato observável permanece válido.",
+        "D": "Não atende: acrescentar método não invalida, por si só, o comportamento da operação existente.",
+        "E": "Atende: a restrição mínima fortalece a precondição e rejeita chamadas que o cliente pode legitimamente fazer."
+      },
+      "resolucao": "O cliente pode solicitar qualquer valor positivo até o saldo, inclusive 20. Recusar esse valor por exigir mínimo de 100 acrescenta uma precondição ausente e invalida uma chamada permitida pelo contrato. Mudar algoritmo, representação ou acrescentar operações não constitui por si só essa violação quando o comportamento contratado é preservado.",
+      "fontes": [
+        {
+          "titulo": "Barbara Liskov e Jeannette Wing — A Behavioral Notion of Subtyping, ACM TOPLAS 16(6), 1994",
+          "url": "https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf",
+          "localizador": "Seção 5.2.1, páginas impressas 1822–1823, páginas 12–13 do PDF; pre-condition rule, post-condition rule e preservação do comportamento dos métodos. Contrato e exemplo autorais. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — princípios de orientação a objetos e princípios SOLID; Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Cinco afirmações alternativas sobre as condições de uso de um mecanismo; aplicado a um contrato comportamental explicitado. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Cinco afirmações alternativas sobre as condições de uso de um mecanismo; aplicado a um contrato comportamental explicitado.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    },
+    {
+      "id": "BAN-DS-03-0035",
+      "numero": 14,
+      "materia": "Programação",
+      "topico": "GitFlow: hotfix e integração entre ramos de manutenção e desenvolvimento",
+      "versao": "v01",
+      "enunciado": "Uma equipe utiliza o GitFlow descrito por Vincent Driessen, com os ramos permanentes master e develop. master contém a versão em produção; develop contém funcionalidades ainda não liberadas. É necessário corrigir um defeito urgente da produção sem incluir essas funcionalidades. Não existe ramo release em andamento e a correção também deve integrar o próximo desenvolvimento.\n\nO fluxo adequado para o ramo hotfix é",
+      "alternativas": {
+        "A": "originar em develop e reintegrar somente em master, deixando develop com a correção original.",
+        "B": "originar em master e reintegrar em master e develop após concluir a correção.",
+        "C": "originar em develop e reintegrar em master e develop, levando as funcionalidades pendentes à produção.",
+        "D": "originar em master e reintegrar somente em develop, mantendo master sem novo commit.",
+        "E": "originar em master e reintegrar somente em master, descartando a correção no desenvolvimento."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: partir de develop usa a linha com funcionalidades ainda não liberadas.",
+        "B": "Atende: isola a correção da produção e a mantém nas duas linhas permanentes necessárias.",
+        "C": "Não atende: explicita a inclusão das funcionalidades que deveriam ficar fora da liberação.",
+        "D": "Não atende: sem reintegração a master, a linha de produção fica sem a correção.",
+        "E": "Não atende: omite a propagação da correção ao desenvolvimento, exigida no cenário."
+      },
+      "resolucao": "No cenário sem release ativo, o hotfix parte de master para trabalhar sobre a versão de produção. A correção concluída retorna a master e também a develop, preservando-a no desenvolvimento futuro. Partir de develop arriscaria incluir as funcionalidades que o enunciado exige manter fora da liberação urgente.",
+      "fontes": [
+        {
+          "titulo": "Vincent Driessen — A successful Git branching model, 05/01/2010",
+          "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+          "localizador": "Seções Hotfix branches, Creating the hotfix branch e Finishing a hotfix branch; origem em master, integração em master/develop e exceção para release ativo, explicitamente ausente no cenário. A nota de 2020 do autor delimita a aplicabilidade do modelo, sem torná-lo obrigatório para todo projeto. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — fluxos de trabalho colaborativos (GitFlow, pull requests e code review); Delimitação do escopo."
+        },
+        {
+          "titulo": "FCC — Tribunal Regional do Trabalho da 4ª Região — 2022 — referência editorial",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json. Questão 32; página 8. Condições de configuração expostas no enunciado e escolha de uma afirmação operacional; aplicado a uma necessidade de manutenção com ramos delimitados. Consulta efetiva em 2026-12-01.",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt"
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.",
+          "caracteristicaAplicada": "Condições de configuração expostas no enunciado e escolha de uma afirmação operacional; aplicado a uma necessidade de manutenção com ramos delimitados.",
+          "limites": "Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos."
+        }
+      ],
+      "autor": "/root/s5_elab_a",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias efetivamente consultadas nos localizadores informados.",
+        "Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.",
+        "Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.",
+        "Não houve execução de programa ou simulação desta questão; conferência documental e analítica."
+      ]
+    }
+  ]
+}

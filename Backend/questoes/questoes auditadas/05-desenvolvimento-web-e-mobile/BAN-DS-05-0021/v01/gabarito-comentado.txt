@@ -1,0 +1,33 @@
+ID: BAN-DS-05-0021
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A declaração let no cabeçalho desse for produz um vínculo de i próprio para cada iteração. As funções guardadas referenciam os vínculos de 1, 2 e 3. Ao chamá-las depois do laço, a primeira calcula 1 × 2 e a terceira calcula 3 × 2. Não há agendamento assíncrono nem mutação posterior dos vínculos capturados.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a terceira função conserva o vínculo da iteração com i = 3, não o valor 4 após o laço.
+B) Não atende: as funções não compartilham um único vínculo de i com valor final 3.
+C) Não atende: esse resultado corresponderia ao uso de um vínculo compartilhado final com i = 4; o let do laço cria vínculos por iteração.
+D) Atende: a primeira função usa i = 1 e a terceira usa i = 3; multiplicadas por 2, produzem 2 e 6.
+E) Não atende: 1 e 3 são os valores capturados de i, mas cada função retorna o dobro deles.
+
+FONTES TÉCNICAS CONSULTADAS
+- ECMA International — ECMAScript 2023, 14ª edição | https://262.ecma-international.org/14.0/#sec-createperiterationenvironment | Seções 14.7.4.2 ForLoopEvaluation, 14.7.4.3 ForBodyEvaluation e 14.7.4.4 CreatePerIterationEnvironment: vínculos lexicais por iteração. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Desenvolvimento de aplicações web e mobile, item: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

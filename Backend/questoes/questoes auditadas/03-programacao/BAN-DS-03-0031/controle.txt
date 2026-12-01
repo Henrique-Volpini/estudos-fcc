@@ -1,0 +1,16 @@
+ID: BAN-DS-03-0031
+Matéria: 03 - Programação
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/03-programacao.txt
+Tópico do conteúdo: PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; arcabouço de desenvolvimento .NET;
+Objetivo da questão: Distinguir snapshot materializado por ToList de enumerações posteriores da consulta.
+Tarefa de origem: SIM-005; IDs, quantidades e tópicos reservados pelo coordenador.
+Responsável pela elaboração: /root/s5_elab_a
+Dificuldade estimada: difícil
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0031/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0031/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | Elaboração autoral completa com fontes primárias e referência editorial FCC; /root/s5_elab_a.

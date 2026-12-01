@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0019
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: Requisitos não funcionais: critérios mensuráveis de desempenho
+
+ENUNCIADO
+O requisito de uma API estabelece: sob a carga de 300 usuários simultâneos e no ambiente de homologação definido no plano, pelo menos 95% das consultas devem terminar em até 2 segundos, medidos do envio ao recebimento da resposta pelo cliente de teste.
+
+Em um ensaio nessas condições, foram concluídas 1.000 consultas: 940 em até 2 segundos, 45 em mais de 2 até 3 segundos e 15 em mais de 3 segundos. Não houve erro ou consulta sem resposta. Com base nesses dados, a avaliação correta é que o requisito
+
+A) foi atendido, pois todas as consultas foram concluídas sem erro de execução.
+B) foi atendido, pois 98,5% das consultas terminaram em até 3 segundos.
+C) não pode ser avaliado, pois requisitos de desempenho não admitem critérios numéricos.
+D) foi atendido, pois somente 1,5% das consultas levaram mais de 3 segundos.
+E) não foi atendido, pois 94% das consultas terminaram no prazo de 2 segundos.

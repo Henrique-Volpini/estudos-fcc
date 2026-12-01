@@ -1,0 +1,15 @@
+ID: BAN-DS-09-0014
+Versão: v01
+Matéria: Redes de computadores
+Tópico: Ethernet: aprendizagem por MAC de origem e flooding de destino desconhecido
+
+ENUNCIADO
+Um switch possui somente três portas, P1, P2 e P3, todas ativas na mesma VLAN. A tabela MAC está inicialmente vazia. Primeiro chega a P1 um quadro unicast com origem A e destino B. Depois chega a P2 um quadro unicast com origem B e destino A. Não há outros quadros, expiração de entradas, limitações de aprendizagem ou filtros.
+
+As portas de saída do primeiro e do segundo quadro são, respectivamente,
+
+A) P2; P1 e P3.
+B) P2 e P3; P1.
+C) P1, P2 e P3; P1.
+D) P2 e P3; P1 e P3.
+E) P3; P2.

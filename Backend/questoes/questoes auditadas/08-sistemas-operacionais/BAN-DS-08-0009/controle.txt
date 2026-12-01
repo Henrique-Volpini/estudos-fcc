@@ -1,0 +1,16 @@
+ID: BAN-DS-08-0009
+Matéria: 08 - Sistemas Operacionais
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/08-sistemas-operacionais.txt
+Tópico do conteúdo: sincronização; Active Directory;
+Objetivo da questão: Sincronização: exclusão mútua com semáforo compartilhado
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.

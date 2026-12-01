@@ -1,0 +1,14 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_estilo",
+  "perfil": "ESTILO_FCC",
+  "fase": "primeira leitura exclusiva do enunciado e alternativas v02, antes de referências e resposta à revisão",
+  "data": "2026-12-01",
+  "questoes": [
+    {
+      "id": "BAN-DS-10-0009",
+      "versao": "v02",
+      "observacao": "O cenário agora descreve a captura, os protocolos e as mensagens observadas, sem antecipar a associação entre cada protocolo e sua função. O comando solicita identificar essa associação. As cinco alternativas permanecem afirmações paralelas de funções de sinalização, transporte ou reserva, vinculadas ao mesmo cenário. A estrutura é de aplicação de conhecimento técnico a uma situação delimitada, com comando direto e cinco afirmações comparáveis. Não há formato especial de código, proposições ou inglês a exigir referência adicional."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "BAN-DS-11-0018",
+    "numero": 41,
+    "versao": "v01",
+    "enunciado": "Um arquivo de texto F possui assinatura digital destacada S, calculada sobre seus bytes, sem etapa de normalização. Uma rotina altera quebras de linha de LF para CRLF e produz F2, mantendo a mesma aparência textual. Pelo menos um byte é alterado. A chave pública do signatário foi obtida de modo autenticado; não há comprometimento de chave ou falha criptográfica.\n\nAo verificar F2 com a assinatura original S, espera-se que a verificação",
+    "alternativas": {
+      "A": "falhe, pois a assinatura original se refere à sequência de bytes de F, que foi modificada.",
+      "B": "tenha sucesso, pois a aparência textual equivalente preserva toda assinatura digital.",
+      "C": "tenha sucesso, pois a chave pública transforma automaticamente CRLF novamente em LF.",
+      "D": "falhe, pois a utilização de uma assinatura destacada impede a verificação de arquivos de texto.",
+      "E": "tenha sucesso, pois alterações de quebra de linha são excluídas pelo algoritmo sem configuração."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0019",
+    "numero": 42,
+    "versao": "v01",
+    "enunciado": "Uma instituição utiliza segmentação de rede, autenticação multifator e detecção de atividades suspeitas com resposta operacional. Uma credencial válida foi usada indevidamente e uma barreira preventiva não conteve a tentativa. A equipe precisa preservar a estratégia de defesa em profundidade.\n\nA decisão coerente com essa estratégia é",
+    "alternativas": {
+      "A": "retirar a monitoração, pois ela só tem utilidade quando os controles preventivos funcionam.",
+      "B": "concentrar os controles na autenticação, pois a validade da credencial torna dispensável a segmentação.",
+      "C": "substituir as camadas por um único controle, tratando sua aprovação como garantia de proteção integral.",
+      "D": "dispensar a resposta operacional, pois a repetição de controles preventivos substitui a investigação.",
+      "E": "acionar os controles de detecção e resposta e revisar a barreira falha, mantendo camadas complementares."
+    }
+  },
+  {
+    "id": "BAN-DS-11-0020",
+    "numero": 43,
+    "versao": "v01",
+    "enunciado": "Um cliente OpenID Connect 1.0 iniciou uma autenticação com nonce N1, guardado na sessão correspondente. Recebeu um ID Token com assinatura, emissor, audiência e prazo válidos, mas com a claim nonce igual a N2, diferente de N1. O servidor de autorização recebeu N1 na requisição; não há outra autenticação pendente nessa sessão.\n\nQuanto à vinculação dessa resposta à autenticação iniciada, o cliente deve",
+    "alternativas": {
+      "A": "aceitar o token, pois a assinatura válida substitui a comparação do nonce.",
+      "B": "rejeitar o token, pois o nonce recebido não corresponde ao enviado nessa autenticação.",
+      "C": "substituir N1 por N2 na sessão e aceitar o token após essa atualização.",
+      "D": "aceitar o token, pois nonce identifica o servidor emissor e pode variar em cada resposta.",
+      "E": "ignorar a claim nonce e usar a audiência como identificador exclusivo dessa tentativa."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0009",
+    "numero": 44,
+    "versao": "v01",
+    "enunciado": "Em uma aplicação em nuvem, a ação I substitui cada máquina de 2 vCPUs e 4 GiB por uma de 4 vCPUs e 8 GiB, preservando a quantidade de máquinas. A ação II mantém o tamanho de cada máquina e aumenta a quantidade de duas para quatro instâncias. A aplicação admite ambas as configurações; não se pede avaliar custo ou disponibilidade.\n\nAs ações I e II correspondem, respectivamente, a escalabilidade",
+    "alternativas": {
+      "A": "horizontal e vertical.",
+      "B": "horizontal e horizontal.",
+      "C": "vertical e vertical.",
+      "D": "vertical e horizontal.",
+      "E": "híbrida e vertical."
+    }
+  },
+  {
+    "id": "BAN-DS-12-0010",
+    "numero": 45,
+    "versao": "v01",
+    "enunciado": "Uma instituição contrata um banco de dados gerenciado. Pelo contrato, o provedor opera a infraestrutura física, o sistema operacional e a manutenção do mecanismo de banco. A instituição define os usuários de sua aplicação e as permissões de consulta e alteração dos dados. Uma equipe propõe conceder acesso amplo a todos os usuários, alegando que o serviço gerenciado transfere ao provedor a responsabilidade pelas permissões da aplicação.\n\nÀ luz da divisão contratual descrita, a instituição deve",
+    "alternativas": {
+      "A": "aceitar a proposta, pois o gerenciamento do mecanismo torna públicas as tabelas da aplicação.",
+      "B": "aceitar a proposta, pois a operação da infraestrutura substitui a política de acesso aos dados.",
+      "C": "definir e revisar as permissões dos usuários, preservando a responsabilidade que lhe foi atribuída.",
+      "D": "transferir a política de negócio ao sistema operacional, pois usuários deixam de existir no banco gerenciado.",
+      "E": "impedir o provedor de manter o mecanismo, pois o gerenciamento de usuários exige operar a infraestrutura física."
+    }
+  },
+  {
+    "id": "BAN-DS-13-0005",
+    "numero": 46,
+    "versao": "v01",
+    "enunciado": "Em um repositório Git, main está selecionada e aponta para o commit C1. O remoto origin possui main apontando para C2, descendente de C1. A referência local origin/main ainda aponta para C1. O refspec de busca é +refs/heads/*:refs/remotes/origin/* e não há hooks ou configurações adicionais que alterem esse comportamento.\n\nApós executar com sucesso apenas git fetch origin, os destinos de main e origin/main são, respectivamente,",
+    "alternativas": {
+      "A": "C1 e C2.",
+      "B": "C2 e C2.",
+      "C": "C2 e C1.",
+      "D": "C1 e C1.",
+      "E": "um novo commit de merge e C2."
+    }
+  },
+  {
+    "id": "BAN-DS-14-0005",
+    "numero": 47,
+    "versao": "v01",
+    "enunciado": "Considere o pseudocódigo, executado de início a fim sem exceções:\n\n1  total <- 0\n2  se x > 0 então\n3      total <- total + 1\n4  fim-se\n5  se y > 0 então\n6      total <- total + 2\n7  fim-se\n8  retornar total\n\nPara esta medição, as instruções executáveis são somente as linhas 1, 3, 6 e 8. A cobertura de decisões é a fração dos quatro resultados possíveis dos dois se (verdadeiro e falso de cada um) exercitados pelo conjunto de testes. Executa-se somente o teste x=1, y=1.\n\nAs coberturas de instruções e de decisões são, respectivamente,",
+    "alternativas": {
+      "A": "50% e 50%.",
+      "B": "50% e 100%.",
+      "C": "75% e 50%.",
+      "D": "100% e 100%.",
+      "E": "100% e 50%."
+    }
+  },
+  {
+    "id": "BAN-DS-15-0005",
+    "numero": 48,
+    "versao": "v01",
+    "enunciado": "Uma política de governança atribui ao data owner a aprovação das definições de negócio de um domínio de dados e ao data steward a manutenção do glossário e a triagem de problemas de qualidade segundo essas definições. A área de cadastro propõe mudar o significado de cliente ativo. A proposta afeta relatórios de outras áreas e ainda não foi aprovada.\n\nConforme essa distribuição de responsabilidades, o encaminhamento adequado é",
+    "alternativas": {
+      "A": "o steward publicar a nova definição como definitiva e solicitar aprovação apenas se houver reclamação.",
+      "B": "o steward reunir os impactos e submeter a mudança ao owner, atualizando o glossário após a aprovação.",
+      "C": "o owner transferir sua aprovação aos usuários que primeiro consultarem os relatórios afetados.",
+      "D": "o steward alterar somente os relatórios, mantendo a definição antiga no glossário para evitar revisão.",
+      "E": "o owner deixar a definição a cargo de cada área, dispensando a coordenação do domínio compartilhado."
+    }
+  },
+  {
+    "id": "BAN-DS-16-0009",
+    "numero": 49,
+    "versao": "v01",
+    "enunciado": "Considere o texto técnico autoral em inglês:\n\nBefore deploying the new release, the team stores the previous package in a separate repository so that the on-call engineer can restore it if the new version fails. The package is kept for seven days. The procedure does not replace the tests that must run before deployment.\n\nNo texto, a finalidade de armazenar o pacote anterior é",
+    "alternativas": {
+      "A": "permitir que o engenheiro de plantão restaure a versão anterior em caso de falha da nova.",
+      "B": "permitir que a equipe deixe de executar os testes anteriores à implantação.",
+      "C": "impedir que a nova versão seja implantada enquanto o pacote estiver armazenado.",
+      "D": "manter a nova versão em teste durante sete dias antes de disponibilizá-la.",
+      "E": "transferir ao repositório a responsabilidade de corrigir as falhas da nova versão."
+    }
+  },
+  {
+    "id": "BAN-DS-16-0010",
+    "numero": 50,
+    "versao": "v01",
+    "enunciado": "Considere o texto técnico autoral em inglês:\n\nOperators must record the release identifier before starting the deployment. They should also add a short note about the expected duration; this note is recommended, but the deployment may proceed without it. If they wish, operators may attach a diagram to the record. The release identifier, however, cannot be omitted.\n\nSegundo as orientações do texto,",
+    "alternativas": {
+      "A": "registrar o identificador é facultativo, e a nota de duração constitui exigência para iniciar a implantação.",
+      "B": "anexar um diagrama é obrigatório, e o identificador pode ser incluído depois da implantação.",
+      "C": "a nota de duração e o diagrama são exigidos, enquanto o identificador é apenas recomendado.",
+      "D": "o identificador é exigido antes da implantação, a nota é recomendada e o diagrama é facultativo.",
+      "E": "o identificador e o diagrama são facultativos, e a nota pode substituir o registro da versão."
+    }
+  }
+]

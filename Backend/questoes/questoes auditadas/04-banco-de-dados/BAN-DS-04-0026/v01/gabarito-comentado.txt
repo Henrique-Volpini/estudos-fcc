@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0026
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+A partição A possui valores 100, 140 e 130; seus predecessores são 0, 100 e 140. As diferenças são 100, 40 e -10. A partição B possui 200 e 170, com predecessores 0 e 200, produzindo 200 e -30. O ORDER BY externo apresenta as linhas pelos IDs de 1 a 5. O valor padrão é utilizado por falta de predecessor, não substitui o valor atual.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: nas primeiras linhas de cada grupo, LAG retorna o padrão 0; subtrair 0 preserva 100 e 200.
+B) Não atende: compara linhas consecutivas globais, desconsiderando PARTITION BY grupo.
+C) Não atende: conserva o valor original também onde há linha anterior; para o ID 3, por exemplo, a diferença é 40.
+D) Não atende: usa os valores da linha seguinte para algumas diferenças, mas LAG acessa a anterior.
+E) Atende: as diferenças de A são 100, 40 e -10; as de B são 200 e -30, intercaladas pelo ID externo.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Window Functions | https://www.postgresql.org/docs/15/functions-window.html | Tabela 9.63, função lag(value, offset, default); separação por partição e ordenação da janela. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

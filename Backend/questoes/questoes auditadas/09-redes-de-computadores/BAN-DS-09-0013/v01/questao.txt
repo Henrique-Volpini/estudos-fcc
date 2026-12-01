@@ -1,0 +1,17 @@
+ID: BAN-DS-09-0013
+Versão: v01
+Matéria: Redes de computadores
+Tópico: IPv6: equivalência de representação textual com compressão de zeros
+
+ENUNCIADO
+Um endereço IPv6 foi registrado como
+
+2001:0db8:0000:0000:0034:0000:0000:009a
+
+A representação abaixo que é sintaticamente válida e identifica exatamente esse mesmo endereço é
+
+A) 2001:db8::34::9a
+B) 2001:db8:34::9a
+C) 2001:db8::34:0:9a
+D) 2001:db8::34:0:0:9a
+E) 2001:db8:0:0:3400::9a

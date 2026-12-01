@@ -1,0 +1,33 @@
+ID: BAN-DS-06-0020
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+Linguagem ubíqua é desenvolvida conjuntamente e deve representar os conceitos do domínio de forma coerente no contexto delimitado. O problema é a distância entre os termos compartilhados nas conversas e a representação genérica no software. A distinção entre reservar e liquidar precisa integrar o modelo e suas expressões em código e testes, com significados acordados. Um glossário isolado ou a imposição de termos de apenas um grupo mantém a tradução e não resolve a divergência descrita.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: a linguagem é compartilhada por especialistas e desenvolvedores e conecta o entendimento dos conceitos à representação no software.
+B) Não atende: mantém a tradução entre a linguagem das conversas e a do modelo e do código, justamente o problema descrito.
+C) Não atende: estabelece uma linguagem técnica separada para os desenvolvedores, em vez de uma linguagem construída e usada pela equipe.
+D) Não atende: a linguagem fica restrita à apresentação e à documentação, sem alcançar o modelo e os testes que representam as regras.
+E) Não atende: apaga do vocabulário do modelo uma distinção de domínio relevante que a equipe já identificou.
+
+FONTES TÉCNICAS CONSULTADAS
+- Vaughn Vernon — Getting Started with Domain-Driven Design, How To Do DDD | https://www.informit.com/articles/article.aspx?p=1944876&seqNum=3 | Ubiquitous Language: linguagem desenvolvida conjuntamente por especialistas e desenvolvedores; Table 1.5 e discussão sobre expressar os conceitos de domínio no código. Artigo do autor publicado pela editora InformIT em 9/11/2012. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

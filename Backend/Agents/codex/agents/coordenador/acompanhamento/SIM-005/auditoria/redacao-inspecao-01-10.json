@@ -1,0 +1,122 @@
+[
+  {
+    "id": "BAN-DS-01-0017",
+    "numero": 1,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "f62d228c58a798ad8c031620406f3815a1347ba6341a6f8c6b71368a2f645053",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Schwaber e Sutherland — The Scrum Guide, novembro de 2020 | https://scrumguides.org/scrum-guide.html | Seções The Sprint, Sprint Planning — Topic Two: What can be Done this Sprint?, e Product Backlog; refinamento contínuo e seleção de itens pelos Developers com o Product Owner. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-01-0018",
+    "numero": 2,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "6e9cd059f18e985ee40e62907d05a673289cadbaad19dea3bf7dc0dde7e4f800",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- OMG — Unified Modeling Language 2.5, formal/2015-03-01 | https://www.omg.org/spec/UML/2.5/PDF | Seções 18.1.3.2 Extends e 18.1.3.3 Includes, páginas impressas 638–639, páginas 680–681 do PDF; semântica e direção das relações. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — UML 2.5; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-01-0019",
+    "numero": 3,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "06cdeef249d985dcde09ab6fac7589f9347e9a7610870a7af7e8cfc2c60dbc90",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- NASA — Systems Engineering Handbook, Appendix C: How to Write a Good Requirement | https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/ | C.4, Performance e Verifiability/Testability; requisitos de desempenho e critérios verificáveis. Os números, o cenário e os cálculos são autorais. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — engenharia de requisitos; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-01-0020",
+    "numero": 4,
+    "versao": "v01",
+    "gabarito": "C",
+    "sha256Textos": "67bbbc71382460201859b03d4f8231bb9afc4857bdcc3ab43689f7a4dcab80ba",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Agile Alliance — Pair Programming | https://agilealliance.org/glossary/pair-programming/ | What is Pair Programming?; trabalho compartilhado, driver/navigator e alternância de papéis. Consulta efetiva em 2026-12-01.\n- Agile Alliance — Collective Ownership | https://agilealliance.org/glossary/collective-ownership/ | What is Collective Ownership?, Expected Benefits e Origins; alteração de arquivos pelos integrantes e papel dos testes/convenções em XP. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — métodos ágeis (Scrum, Kanban, XP e similares); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-02-0013",
+    "numero": 5,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "60f23ea938a9b8d1ee0bf97e88b58fb2fec2a8d3c3ea6bd6a44406828841d06d",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- ISACA — Designing Your Organization’s Custom COBIT, 04/03/2019 | https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit | Parágrafos sobre contexto, processo iterativo de desenho, fatores e determinação de prioridades e target capability levels. Consulta efetiva em 2026-12-01.\n- ISACA — COBIT Design Factors, 04/02/2019 | https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors | Seção COBIT Design Factors: The Solution; princípios Dynamic governance system e Tailored to enterprise needs. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — COBIT 2019; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-02-0014",
+    "numero": 6,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "96dd05d763ac393cf7a02e4cfc0b75e50bc69ea524729ab231505b166b651cf1",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- IBM Redbooks — Best Practices for SOA Management, Redpaper REDP-4233, 2007 | https://www.redbooks.ibm.com/redpapers/pdfs/redp4233.pdf | Seção 2.2.1, Relationship of non-functional requirements and SLAs, página impressa 24, página 37 do PDF; cliente interno/externo e função de OLAs. Referência conceitual de SLA/OLA, sem atribuição à ITIL Version 5. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de níveis de serviço (SLAs e OLAs); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-02-0015",
+    "numero": 7,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "7ee2d4c8a90e8ee69ac2c6222ebbcc554a22aacbcf95963ab5de87302067922a",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- ASQ — What is the Plan-Do-Check-Act (PDCA) Cycle? | https://asq.org/quality-resources/pdca-cycle | The Plan-do-check-act Procedure, passos Plan, Do, Check e Act; análise dos resultados do teste em Check e ação posterior em Act. Dados do piloto autorais. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — melhoria contínua; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-03-0029",
+    "numero": 8,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "e0dcf764f7da6905d54719af153bb89821e026eeeffc57dfca2a92f7ca39bd0c",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Python Software Foundation — Python 3.14 Language Reference, Expressions | https://docs.python.org/3.14/reference/expressions.html#generator-expressions | Seção 6.2.9 Generator expressions; avaliação sob demanda. A saída foi também conferida pela execução local indicada nas verificações. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; estruturas de controle e repetição; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-03-0030",
+    "numero": 9,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "43227dab404a255b46d842019defa8217d1d95c6a8b209cce15b20504e8d74e7",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Oracle — Java SE 17 API, java.lang.String | https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html | Descrição da classe: imutabilidade; métodos concat(String) e substring(int beginIndex, int endIndex), com limite final exclusivo. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — variáveis, literais e strings; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-03-0031",
+    "numero": 10,
+    "versao": "v01",
+    "gabarito": "C",
+    "sha256Textos": "310981ddecb219ab530855927ae4b9c38ce0bc6965611fd55cdd7f8cdeeab153",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Microsoft — Enumerable.ToList<TSource>, .NET 8 | https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.tolist?view=net-8.0 | Remarks; materialização imediata dos resultados em List<T>. Consulta efetiva em 2026-12-01.\n- Microsoft — Deferred execution and lazy evaluation | https://learn.microsoft.com/en-us/dotnet/standard/linq/deferred-execution-lazy-evaluation | Deferred execution; avaliação quando o resultado é solicitado; aplicado a nova enumeração após alterações anteriores ao percurso. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; arcabouço de desenvolvimento .NET; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  }
+]

@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0010
+Versão: v01
+Matéria: Serviços e gerenciamento de redes
+Tópico: Web Proxy: identificação do papel reverso diante dos servidores de aplicação
+
+ENUNCIADO
+Um banco disponibiliza o endereço público portal.exemplo. As requisições recebidas nesse endereço chegam a um servidor HTTP, que as encaminha aos servidores internos de aplicação e devolve as respostas aos clientes. Os clientes utilizam a URL do portal e não configuram esse servidor como intermediário de sua navegação em outros sites.
+
+O papel exercido pelo servidor HTTP nesse fluxo é o de
+
+A) proxy direto dos clientes, selecionando qualquer destino externo da navegação.
+B) servidor DNS recursivo, resolvendo nomes antes de cada resposta HTTP.
+C) proxy reverso dos serviços internos, recebendo o tráfego destinado ao portal.
+D) cliente DHCP dos navegadores, distribuindo endereços aos usuários externos.
+E) agente SNMP das aplicações, convertendo requisições HTTP em consultas à MIB.

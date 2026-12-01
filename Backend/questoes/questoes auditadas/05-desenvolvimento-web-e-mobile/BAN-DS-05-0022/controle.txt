@@ -1,0 +1,16 @@
+ID: BAN-DS-05-0022
+Matéria: 05 - Desenvolvimento de aplicações web e mobile
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/05-desenvolvimento-web-e-mobile.txt
+Tópico do conteúdo: HTML5, CSS3, Bootstrap 5, JavaScript, TypeScript, Python e .NET;
+Objetivo da questão: CSS Grid: dimensões de área entre linhas explícitas e espaçamentos
+Tarefa de origem: SIM-005
+Responsável pela elaboração: /root/s5_elab_b
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0022/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0022/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando os três perfis de auditoria.
+Histórico:
+- 2026-12-01 | v01 | Elaboração e conferência dos componentes concluídas | /root/s5_elab_b | Primeira entrega para auditoria.

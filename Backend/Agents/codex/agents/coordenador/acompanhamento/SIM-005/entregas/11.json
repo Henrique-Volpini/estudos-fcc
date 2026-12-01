@@ -1,0 +1,254 @@
+{
+  "elaborador": "11",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-11-0017",
+      "numero": 40,
+      "materia": "Segurança da Informação",
+      "topico": "RBAC: remoção central de permissão e autorizações futuras",
+      "versao": "v01",
+      "enunciado": "Em um sistema RBAC sem hierarquia de papéis, Ana possui somente o papel Analista, e Bruno possui somente o papel Supervisor. O papel Analista contém consultar e exportar; Supervisor contém consultar e aprovar. Não existem permissões diretas, outros papéis ou regras de exceção. Cada nova autorização consulta a configuração vigente, sem cache.\n\nO administrador remove exportar do papel Analista, preservando as demais associações. A consequência para as novas autorizações é",
+      "alternativas": {
+        "A": "Ana mantém exportar por continuar associada ao papel, e Bruno perde aprovar.",
+        "B": "Ana perde consultar e exportar, enquanto Bruno conserva somente aprovar.",
+        "C": "Ana passa a obter exportar de Supervisor, mesmo sem associação a esse papel.",
+        "D": "Ana conserva consultar e perde exportar, enquanto Bruno conserva suas duas permissões.",
+        "E": "Ana perde apenas o nome do papel, mas as duas permissões ficam atribuídas diretamente a ela."
+      },
+      "gabarito": "D",
+      "resolucao": "Permissões são obtidas pelos papéis atribuídos. A remoção altera o conjunto de Analista para {consultar}; Supervisor não é modificado. Nas novas verificações, sem cache, Ana não obtém exportar e Bruno continua obtendo consultar e aprovar.",
+      "justificativas": {
+        "A": "Não atende: a associação ao papel não preserva uma permissão removida, e Supervisor não foi alterado.",
+        "B": "Não atende: consultar permanece em Analista e em Supervisor.",
+        "C": "Não atende: Ana não possui Supervisor, e esse papel nem contém exportar.",
+        "D": "Atende: aplica a alteração ao papel afetado e preserva as associações restantes.",
+        "E": "Não atende: remover uma permissão do papel não converte permissões em atribuições diretas."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "NIST CSRC — Role Based Access Control, FAQs",
+          "url": "https://csrc.nist.gov/projects/role-based-access-control/faqs",
+          "localizador": "General, What Is Role Based Access Control? e Core RBAC: relações usuário-papel e permissão-papel e ativação de papel. Cálculo dos conjuntos e efeito da remoção são derivados analiticamente das condições explícitas da questão. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico RBAC: remoção central de permissão e autorizações futuras.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0018",
+      "numero": 41,
+      "materia": "Segurança da Informação",
+      "topico": "Assinatura digital: verificação sobre a sequência de bytes assinada",
+      "versao": "v01",
+      "enunciado": "Um arquivo de texto F possui assinatura digital destacada S, calculada sobre seus bytes, sem etapa de normalização. Uma rotina altera quebras de linha de LF para CRLF e produz F2, mantendo a mesma aparência textual. Pelo menos um byte é alterado. A chave pública do signatário foi obtida de modo autenticado; não há comprometimento de chave ou falha criptográfica.\n\nAo verificar F2 com a assinatura original S, espera-se que a verificação",
+      "alternativas": {
+        "A": "falhe, pois a assinatura original se refere à sequência de bytes de F, que foi modificada.",
+        "B": "tenha sucesso, pois a aparência textual equivalente preserva toda assinatura digital.",
+        "C": "tenha sucesso, pois a chave pública transforma automaticamente CRLF novamente em LF.",
+        "D": "falhe, pois a utilização de uma assinatura destacada impede a verificação de arquivos de texto.",
+        "E": "tenha sucesso, pois alterações de quebra de linha são excluídas pelo algoritmo sem configuração."
+      },
+      "gabarito": "A",
+      "resolucao": "A entrada autenticada são os bytes de F, não sua apresentação visual. O cenário exclui normalização e declara alteração de bytes; S não deve validar F2. Uma assinatura destacada é válida como forma de armazenamento, mas precisa ser verificada contra o conteúdo correspondente.",
+      "justificativas": {
+        "A": "Atende: reconhece que a alteração da entrada rompe a verificação da assinatura original.",
+        "B": "Não atende: equivalência visual não implica igualdade dos bytes assinados.",
+        "C": "Não atende: a chave pública participa da verificação criptográfica, não dessa conversão textual.",
+        "D": "Não atende: o armazenamento destacado não impede assinar e verificar texto.",
+        "E": "Não atende: o enunciado exclui normalização; não há dispensa automática desses bytes."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "NIST — FIPS 186-5, Digital Signature Standard (DSS)",
+          "url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+          "localizador": "Abstract: detecção de alterações não autorizadas e autenticação da identidade do signatário. Uso conceitual de assinatura; não cobra algoritmo específico ou requisito normativo fora do edital. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Assinatura digital: verificação sobre a sequência de bytes assinada.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0019",
+      "numero": 42,
+      "materia": "Segurança da Informação",
+      "topico": "Defesa em profundidade: resposta ao fracasso de uma barreira preventiva",
+      "versao": "v01",
+      "enunciado": "Uma instituição utiliza segmentação de rede, autenticação multifator e detecção de atividades suspeitas com resposta operacional. Uma credencial válida foi usada indevidamente e uma barreira preventiva não conteve a tentativa. A equipe precisa preservar a estratégia de defesa em profundidade.\n\nA decisão coerente com essa estratégia é",
+      "alternativas": {
+        "A": "retirar a monitoração, pois ela só tem utilidade quando os controles preventivos funcionam.",
+        "B": "concentrar os controles na autenticação, pois a validade da credencial torna dispensável a segmentação.",
+        "C": "substituir as camadas por um único controle, tratando sua aprovação como garantia de proteção integral.",
+        "D": "dispensar a resposta operacional, pois a repetição de controles preventivos substitui a investigação.",
+        "E": "acionar os controles de detecção e resposta e revisar a barreira falha, mantendo camadas complementares."
+      },
+      "gabarito": "E",
+      "resolucao": "Defesa em profundidade combina barreiras para que a falha de uma delas não esgote a proteção. Detecção e resposta continuam relevantes após uma prevenção falhar; a análise também deve orientar a correção da barreira. A simples presença de uma credencial válida não elimina os demais controles.",
+      "justificativas": {
+        "A": "Não atende: a monitoração é especialmente útil para identificar atividades que superaram a prevenção.",
+        "B": "Não atende: concentra a proteção e descarta uma camada que pode limitar o alcance da atividade.",
+        "C": "Não atende: uma barreira única não preserva a proteção por camadas complementares.",
+        "D": "Não atende: repetir prevenção não executa as atividades de investigação e resposta.",
+        "E": "Atende: mantém a complementaridade e usa o incidente para melhorar o controle que falhou."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "NIST CSRC Glossary — defense-in-depth",
+          "url": "https://csrc.nist.gov/glossary/term/defense_in_depth",
+          "localizador": "Definitions, especialmente entradas de NIST SP 800-53 Rev. 5 e NISTIR 8183: barreiras em várias camadas e tecnologias heterogêneas para tratar ataques que ultrapassem um controle. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Defesa em profundidade: resposta ao fracasso de uma barreira preventiva.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-11-0020",
+      "numero": 43,
+      "materia": "Segurança da Informação",
+      "topico": "OpenID Connect: validação do nonce vinculado à requisição de autenticação",
+      "versao": "v01",
+      "enunciado": "Um cliente OpenID Connect 1.0 iniciou uma autenticação com nonce N1, guardado na sessão correspondente. Recebeu um ID Token com assinatura, emissor, audiência e prazo válidos, mas com a claim nonce igual a N2, diferente de N1. O servidor de autorização recebeu N1 na requisição; não há outra autenticação pendente nessa sessão.\n\nQuanto à vinculação dessa resposta à autenticação iniciada, o cliente deve",
+      "alternativas": {
+        "A": "aceitar o token, pois a assinatura válida substitui a comparação do nonce.",
+        "B": "rejeitar o token, pois o nonce recebido não corresponde ao enviado nessa autenticação.",
+        "C": "substituir N1 por N2 na sessão e aceitar o token após essa atualização.",
+        "D": "aceitar o token, pois nonce identifica o servidor emissor e pode variar em cada resposta.",
+        "E": "ignorar a claim nonce e usar a audiência como identificador exclusivo dessa tentativa."
+      },
+      "gabarito": "B",
+      "resolucao": "Quando nonce foi enviado na requisição, o valor no ID Token deve coincidir com ele. Essa comparação vincula a resposta à tentativa de autenticação e ajuda a mitigar replay. As outras validações aprovadas não dispensam a verificação que falhou; mudar o valor esperado a partir da resposta a inutilizaria.",
+      "justificativas": {
+        "A": "Não atende: verificar a assinatura não demonstra correspondência com o nonce da sessão.",
+        "B": "Atende: rejeita a resposta cujo vínculo com a tentativa iniciada não foi confirmado.",
+        "C": "Não atende: ajustar o valor esperado ao recebido elimina a finalidade da comparação.",
+        "D": "Não atende: a identidade do emissor é tratada por iss, não por um nonce livremente substituível.",
+        "E": "Não atende: a audiência identifica o destinatário do token e pode se repetir em muitas tentativas."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "OpenID Foundation — OpenID Connect Core 1.0, errata set 2",
+          "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+          "localizador": "Seção 2 ID Token, claim nonce, e seção 3.1.3.7 ID Token Validation, item 11: nonce recebido precisa coincidir com o enviado na requisição de autenticação; mitiga replay. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico OpenID Connect: validação do nonce vinculado à requisição de autenticação.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

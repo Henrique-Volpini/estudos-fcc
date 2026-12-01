@@ -1,0 +1,84 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_estilo",
+  "perfil": "ESTILO_FCC",
+  "fase": "primeira leitura dos textos públicos, antes das referências e comentários do elaborador B",
+  "data": "2026-12-01",
+  "questoes": [
+    {
+      "id": "BAN-DS-04-0025",
+      "versao": "v01",
+      "observacao": "Duas consultas completas sobre tabelas com dados enumerados; comando pede dois conjuntos ordenados de IDs, com opções de pares homogêneos. Código legível e sem comentários explicativos de solução."
+    },
+    {
+      "id": "BAN-DS-04-0026",
+      "versao": "v01",
+      "observacao": "Tabela de dados, consulta com função de janela e ordenação final; comando de sequência resultante. Cinco sequências numéricas comparáveis; informações suficientes para identificar a tarefa sem julgamento técnico."
+    },
+    {
+      "id": "BAN-DS-04-0027",
+      "versao": "v01",
+      "observacao": "DDL e estado inicial, com cinco instruções de inserção. Comando de identificação da inserção aceita; avaliação independente das opções está expressa, evitando leitura cumulativa."
+    },
+    {
+      "id": "BAN-DS-04-0028",
+      "versao": "v01",
+      "observacao": "Bloco PL/pgSQL completo em contexto de versão e dados declarados; comando pede o par de valores em ponto nomeado do fluxo. Opções são pares e uma hipótese de exceção, relacionada ao comando."
+    },
+    {
+      "id": "BAN-DS-04-0029",
+      "versao": "v01",
+      "observacao": "Bloco PL/SQL com procedimento e duas chamadas; comando solicita valores finais de duas variáveis. Cinco pares homogêneos. A habilitação de saída e ausência de erros são premissas editoriais delimitadoras."
+    },
+    {
+      "id": "BAN-DS-04-0030",
+      "versao": "v01",
+      "observacao": "Cenário dimensional com grão definido, tabela de contas e datas e objetivo de total em data específica; alternativas associam número e interpretação, em paralelo. Não são proposições abstratas sem contexto."
+    },
+    {
+      "id": "BAN-DS-05-0021",
+      "versao": "v01",
+      "observacao": "Código JavaScript curto com laço e funções, versão explícita; comando de dois valores. Alternativas curtas e homogêneas; não há exigência editorial de contexto bancário adicional."
+    },
+    {
+      "id": "BAN-DS-05-0022",
+      "versao": "v01",
+      "observacao": "Regras CSS completas com orientação de escrita e condições de grade; comando de dimensões da área, em par numérico. As cinco opções usam a mesma unidade definida no comando."
+    },
+    {
+      "id": "BAN-DS-05-0023",
+      "versao": "v01",
+      "observacao": "Schema Object indentado, versão OpenAPI declarada e comando interrogativo de validade do corpo. Cinco objetos JSON são respostas do mesmo tipo, sem mistura de comandos e explicações."
+    },
+    {
+      "id": "BAN-DS-05-0024",
+      "versao": "v01",
+      "observacao": "Três casos I–III com condições e exceções explicitadas; comando APENAS destacado e alternativas de combinações. Formato requer comparação com referência FCC de proposições, além dos itens de código."
+    },
+    {
+      "id": "BAN-DS-05-0025",
+      "versao": "v01",
+      "observacao": "Código Vue com duas primitivas importadas e premissas sobre efeitos/dependências; comando reúne valores e comportamento da última leitura. Alternativas apresentam o mesmo triplo seguido de explicação."
+    },
+    {
+      "id": "BAN-DS-06-0017",
+      "versao": "v01",
+      "observacao": "Cenário de porta e adaptadores, mudança delimitada e pergunta de duas quantidades. A descrição extensa separa contrato de implementação; opções são pares numéricos comparáveis."
+    },
+    {
+      "id": "BAN-DS-06-0018",
+      "versao": "v01",
+      "observacao": "Duas tarefas e consumidores, instantes/durações explícitos, comando de comportamento no cenário. Cinco afirmações causais respondem ao mesmo fluxo; sem necessidade de formato de proposições."
+    },
+    {
+      "id": "BAN-DS-06-0019",
+      "versao": "v01",
+      "observacao": "Política de estados descrita e sequência de eventos; comando pede três estados em instantes determinados. Cinco triplos homogêneos, vocabulário constante; tamanho do cenário tem função delimitadora."
+    },
+    {
+      "id": "BAN-DS-06-0020",
+      "versao": "v01",
+      "observacao": "Cenário de termos de negócio e código divergente; comando pede ação da equipe segundo DDD. Alternativas de intervenção no vocabulário e artefatos, completas e em paralelo."
+    }
+  ]
+}

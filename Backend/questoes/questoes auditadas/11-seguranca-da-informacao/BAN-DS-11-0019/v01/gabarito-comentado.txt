@@ -1,0 +1,34 @@
+ID: BAN-DS-11-0019
+Versão: v01
+Gabarito proposto: E
+O que o comando pede: selecionar a alternativa que atende ao cenário e à determinação expressa.
+
+RESOLUÇÃO
+Defesa em profundidade combina barreiras para que a falha de uma delas não esgote a proteção. Detecção e resposta continuam relevantes após uma prevenção falhar; a análise também deve orientar a correção da barreira. A simples presença de uma credencial válida não elimina os demais controles.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: a monitoração é especialmente útil para identificar atividades que superaram a prevenção.
+B) Não atende: concentra a proteção e descarta uma camada que pode limitar o alcance da atividade.
+C) Não atende: uma barreira única não preserva a proteção por camadas complementares.
+D) Não atende: repetir prevenção não executa as atividades de investigação e resposta.
+E) Atende: mantém a complementaridade e usa o incidente para melhorar o controle que falhou.
+
+FONTES TÉCNICAS CONSULTADAS
+- NIST CSRC Glossary — defense-in-depth | https://csrc.nist.gov/glossary/term/defense_in_depth | Definitions, especialmente entradas de NIST SP 800-53 Rev. 5 e NISTIR 8183: barreiras em várias camadas e tecnologias heterogêneas para tratar ataques que ultrapassem um controle. Consulta efetiva pela web em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Segurança da Informação. Delimita o escopo; não é fundamentação técnica da resposta.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; questão 32; página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração.
+- Aplicação nesta questão autoral: Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Defesa em profundidade: resposta ao fracasso de uma barreira preventiva.
+- Limites da referência: Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca.
+
+VERIFICAÇÕES REALIZADAS
+Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.
+Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.
+Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.
+
+PENDÊNCIAS
+Nenhuma de elaboração. Aguardando auditorias independentes.

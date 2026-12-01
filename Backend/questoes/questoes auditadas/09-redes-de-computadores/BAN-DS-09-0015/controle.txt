@@ -1,0 +1,16 @@
+ID: BAN-DS-09-0015
+Matéria: 09 - Redes de computadores
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/09-redes-de-computadores.txt
+Tópico do conteúdo: elementos de interconexão; IPv4 e IPv6; protocolos de roteamento OSPF e BGP;
+Objetivo da questão: OSPFv2: caminhos intra-área de igual custo após alteração de enlace
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.

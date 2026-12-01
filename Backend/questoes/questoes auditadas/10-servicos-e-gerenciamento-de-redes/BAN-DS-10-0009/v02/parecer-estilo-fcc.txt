@@ -1,0 +1,45 @@
+Simulado: SIM-005
+Questão: BAN-DS-10-0009
+Versão examinada: v02
+Responsável: /root/s5_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-12-01
+Resultado: APROVADA
+Parecer anterior substituído: nenhum da mesma versão; parecer v01 preservado em Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-estilo-fcc.txt.
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/questao.txt — primeira leitura do corpo público.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/controle.txt — identificação e versão atual v02.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/gabarito-comentado.txt — seção de referências FCC, após primeira leitura.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/resposta-a-revisao.txt — resposta ao achado de pistas.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-estilo-fcc.txt — parecer anterior do perfil, preservado.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-estilo-v02.json — observação independente de v02, anterior às referências.
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt — questão 32, página 8, novamente consultada.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/referencias-estilo-consultadas.txt — identidade, origem e limites da amostra.
+
+PRIMEIRA LEITURA SEM GABARITO
+O cenário agora descreve a captura, os protocolos e as mensagens observadas, sem antecipar a associação entre cada protocolo e sua função. O comando solicita identificar essa associação. As cinco alternativas permanecem afirmações paralelas de funções de sinalização, transporte ou reserva, vinculadas ao mesmo cenário. A estrutura é de aplicação de conhecimento técnico a uma situação delimitada, com comando direto e cinco afirmações comparáveis. Não há formato especial de código, proposições ou inglês a exigir referência adicional.
+
+CRITÉRIOS EXAMINADOS
+- Primeira leitura anterior às referências e à resposta do autor: atendida, com registro independente de v02 no arquivo indicado.
+- Identidade e origem da referência: TRT4, Analista Judiciário — TI, 2022, A14 Tipo 001, questão 32, página 8; identidade e cabeçalho confirmados na extração, cópia secundária identificada no registro de consulta.
+- Comando e cenário: o novo comando pede uma descrição correta das funções em uma captura. A referência contextualiza um mecanismo e solicita uma afirmação correspondente. Ambos mantêm uma tarefa direta, em linguagem técnica objetiva, sem impor cenário ou comprimento fixos.
+- Organização e alternativas: cinco afirmações completas com as mesmas entidades SIP/RTP, apresentadas como funções alternativas. A organização responde a um comando comum e continua compatível com a estrutura assertiva observada na referência.
+- Vocabulário: termos de captura, mensagens e mídia cumprem função no cenário. Não há introdução de gíria, instruções de produção ou comentário explicativo de resposta no corpo público.
+- Formato particular: não há inglês, proposições numeradas, consulta ou programa a exigir exemplo adicional; a enumeração de protocolos e mensagens é parte do contexto técnico, sem impor transformação de formato.
+- Autoria: cenário de telefonia e alternativas não reproduzem o texto do exemplo sobre configuração de microsserviços. A revisão alterou o contexto público mantendo construção própria.
+- Revisão: a abertura foi modificada como descrito na resposta ao achado, e a preservação das opções não gerou nova incompatibilidade editorial. Todos os critérios de estilo foram reavaliados na v02, independentemente da aprovação anterior.
+- Suficiência e limites: referência verificável suficiente para comparação de construção; não se inferem frequência da FCC ou dificuldade calibrada. A aprovação não certifica a atribuição técnica das funções.
+
+ACHADOS
+Nenhum achado impeditivo em ESTILO_FCC na v02. A retirada da associação antecipada na abertura é observável no texto; a decisão formal sobre pistas pertence ao auditor desse perfil.
+
+REFERÊNCIAS DE ESTILO
+TRT da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; FCC, 2022; caderno A14, Tipo 001; questão 32; página 8. Origem efetivamente consultada: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, marcador da página 8. PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf. Características comparadas: contexto técnico, comando direto e cinco afirmações sobre comportamento. O exemplo não é fonte técnica da solução de VoIP e não estabelece uma regra universal de formato.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma no escopo ESTILO_FCC.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC após reavaliação completa da v02: a nova abertura mantém contexto e comando reconhecíveis, as opções respondem à mesma tarefa e a construção encontra respaldo no exemplo efetivamente relido. O parecer de v01 permanece restrito àquela versão; este é o retorno vigente de estilo para v02. Não há aprovação em nome dos demais perfis nem certificação técnica do gabarito.

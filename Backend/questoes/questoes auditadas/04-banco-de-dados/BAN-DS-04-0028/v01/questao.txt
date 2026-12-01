@@ -1,0 +1,24 @@
+ID: BAN-DS-04-0028
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PL/pgSQL: SELECT INTO sem STRICT, ausência de linha e FOUND
+
+ENUNCIADO
+No PostgreSQL 15, a tabela tarifa(id integer PRIMARY KEY, valor integer) contém somente (1, 12) e (2, 18). Executa-se o bloco PL/pgSQL:
+
+DO $$
+DECLARE
+  v_valor integer := 99;
+BEGIN
+  SELECT valor INTO v_valor FROM tarifa WHERE id = 9;
+  RAISE NOTICE 'valor=%, found=%', v_valor, FOUND;
+END;
+$$;
+
+Imediatamente antes do RAISE NOTICE, os valores de v_valor e FOUND são, respectivamente,
+
+A) 99 e true.
+B) 99 e false.
+C) NULL e true.
+D) NULL e false.
+E) indefinidos, pois o SELECT lança NO_DATA_FOUND.

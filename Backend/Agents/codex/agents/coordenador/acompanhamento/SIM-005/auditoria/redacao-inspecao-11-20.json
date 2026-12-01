@@ -1,0 +1,122 @@
+[
+  {
+    "id": "BAN-DS-03-0032",
+    "numero": 11,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "02a6e9b09542df19ea41436f83d7297d8da8a0899c476a5d1ce43f8fb90cd384",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Microsoft — C Additive Operators | https://learn.microsoft.com/en-us/cpp/c-language/c-additive-operators?view=msvc-170 | Operadores aditivos de C e remissão a Additive Operators: + and -. Consulta efetiva em 2026-12-01.\n- Microsoft — Additive Operators: + and - | https://learn.microsoft.com/en-us/cpp/cpp/additive-operators-plus-and?view=msvc-170 | Pointer addition e Pointer subtraction; avanço por elementos e resultado ptrdiff_t na subtração de ponteiros do mesmo array. Regras comuns ao caso de C analisado; não há uso de recurso exclusivo de C++. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; operadores e precedência; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-03-0033",
+    "numero": 12,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "5c42a0da39a456ede35a5d5241b1e1bc731236dbd453eafb79cb8d6511555bef",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- PHP Group — PHP Manual, Comparison Operators | https://www.php.net/manual/en/language.operators.comparison.php | Tabela Comparison Operators: == Equal e === Identical; regras de comparação de string numérica com número, aplicáveis a PHP 8.3. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — conhecimento das linguagens PHP, Python, C, Java e C#; tipos primitivos de dados; operadores e precedência; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-03-0034",
+    "numero": 13,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "29491d3c3cc0b2931da81c509cb01dde9ddc8b209ca8d84c70f33a9684279baa",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Barbara Liskov e Jeannette Wing — A Behavioral Notion of Subtyping, ACM TOPLAS 16(6), 1994 | https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf | Seção 5.2.1, páginas impressas 1822–1823, páginas 12–13 do PDF; pre-condition rule, post-condition rule e preservação do comportamento dos métodos. Contrato e exemplo autorais. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — princípios de orientação a objetos e princípios SOLID; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-03-0035",
+    "numero": 14,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "d14bcdfb5b27beabcd3097caab73b7b8f460d840c012e639c370b05fc5ceaf1f",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Vincent Driessen — A successful Git branching model, 05/01/2010 | https://nvie.com/posts/a-successful-git-branching-model/ | Seções Hotfix branches, Creating the hotfix branch e Finishing a hotfix branch; origem em master, integração em master/develop e exceção para release ativo, explicitamente ausente no cenário. A nota de 2020 do autor delimita a aplicabilidade do modelo, sem torná-lo obrigatório para todo projeto. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROGRAMAÇÃO — fluxos de trabalho colaborativos (GitFlow, pull requests e code review); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando os três perfis independentes de conformidade."
+  },
+  {
+    "id": "BAN-DS-04-0025",
+    "numero": 15,
+    "versao": "v01",
+    "gabarito": "C",
+    "sha256Textos": "fc90f0f04ba6c6db9e2060f9ff6ca3be787338dcf78b2651439622842967da3d",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- PostgreSQL 15 — Subquery Expressions | https://www.postgresql.org/docs/15/functions-subquery.html | Seções 9.23.1 EXISTS e 9.23.3 NOT IN: existência de linhas e resultado desconhecido causado por NULL. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-04-0026",
+    "numero": 16,
+    "versao": "v01",
+    "gabarito": "E",
+    "sha256Textos": "2dbed986379fc3702b2794550f986a024670866f38e5c908a72b69d46874f115",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- PostgreSQL 15 — Window Functions | https://www.postgresql.org/docs/15/functions-window.html | Tabela 9.63, função lag(value, offset, default); separação por partição e ordenação da janela. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-04-0027",
+    "numero": 17,
+    "versao": "v01",
+    "gabarito": "A",
+    "sha256Textos": "bf3fd4e5c77e4d241c0d5ab47c96c4d27723e6968032224cbbcf904cecd5b46e",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- PostgreSQL 15 — Constraints | https://www.postgresql.org/docs/15/ddl-constraints.html | Seção 5.4.3 Unique Constraints: unicidade de grupos de colunas e cláusula NULLS NOT DISTINCT; seções 5.4.2 e 5.4.4: NOT NULL e chave primária. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: PostgreSQL versões 14 e 15; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-04-0028",
+    "numero": 18,
+    "versao": "v01",
+    "gabarito": "D",
+    "sha256Textos": "26548725a74716b657697648fafd74ba8e292a7795b404fb224d07e7fcbcfbb6",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- PostgreSQL 15 — PL/pgSQL Basic Statements | https://www.postgresql.org/docs/15/plpgsql-statements.html | Seção 43.5.3 Executing a Command with a Single-Row Result, parágrafo If STRICT is not specified; seção 43.5.5 Obtaining the Result Status, SELECT INTO e FOUND. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-04-0029",
+    "numero": 19,
+    "versao": "v01",
+    "gabarito": "B",
+    "sha256Textos": "a7c5527bf7644abb7002f8014271dcef28a2c730f4b91acc4075324f17fc9b06",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Oracle Database 19c — Subprogram Parameters | https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/subprogram-parameters.html | Subprogram Parameter Modes, tabelas 8-1 e 8-2: IN recebe valor; IN OUT recebe valor inicial e devolve valor atualizado; nota sobre término normal. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: SQL, PL/SQL e PL/pgSQL; Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  },
+  {
+    "id": "BAN-DS-04-0030",
+    "numero": 20,
+    "versao": "v01",
+    "gabarito": "C",
+    "sha256Textos": "4150f7ea97edbefd4df6421e220bf82f012e55a6e776bae3ebdda688386f3310",
+    "componentesEstruturais": "IDs, versões, cinco opções/comentários, letra única, resolução, caminhos e correspondência TXT/JSON conferidos.",
+    "alertasAutomaticos": [],
+    "fontes": "- Kimball Group — Additive, Semi-Additive, and Non-Additive Facts | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/ | Parágrafo que classifica saldos como medidas semi-aditivas, com restrição de soma na dimensão tempo. Consulta efetiva em 2026-12-01.\n- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: conceitos de modelagem dimensional (fatos, dimensões, métricas, esquemas estrela e floco de neve); Delimitação do escopo.",
+    "referenciaEstiloPresente": true,
+    "pendenciasDeclaradas": "Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE."
+  }
+]

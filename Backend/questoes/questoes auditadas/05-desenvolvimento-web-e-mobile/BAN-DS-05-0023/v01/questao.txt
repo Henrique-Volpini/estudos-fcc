@@ -1,0 +1,24 @@
+ID: BAN-DS-05-0023
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: OpenAPI 3.0.3: presença obrigatória de propriedade que aceita valor nulo
+
+ENUNCIADO
+O corpo JSON de uma requisição é validado exclusivamente pelo seguinte Schema Object de um contrato OpenAPI 3.0.3, sem outras restrições:
+
+type: object
+required: [codigo]
+properties:
+  codigo:
+    type: string
+    nullable: true
+  apelido:
+    type: string
+
+Qual corpo atende ao schema?
+
+A) {}
+B) {"codigo": 7}
+C) {"codigo": "Q", "apelido": null}
+D) {"apelido": "Lia"}
+E) {"codigo": null, "apelido": "Lia"}

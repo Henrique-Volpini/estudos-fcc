@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0009
+Versão: v02
+Matéria: Serviços e gerenciamento de redes
+Tópico: VoIP: distinção entre sinalização SIP e mídia RTP
+
+ENUNCIADO
+Uma equipe analisa uma captura de tráfego de uma chamada de telefonia IP. Foram identificados os protocolos SIP e RTP, mensagens INVITE e BYE e um fluxo contínuo de pacotes com amostras de voz. A equipe precisa distinguir as funções dos protocolos nessa comunicação.
+
+A descrição correta dessas funções é
+
+A) SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.
+B) SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.
+C) SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.
+D) SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.
+E) SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes.

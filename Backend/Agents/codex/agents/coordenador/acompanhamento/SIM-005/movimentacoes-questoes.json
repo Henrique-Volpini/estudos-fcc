@@ -1,0 +1,302 @@
+[
+  {
+    "id": "BAN-DS-01-0017",
+    "origem": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0017",
+    "destino": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0017",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-01-0018",
+    "origem": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0018",
+    "destino": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0018",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-01-0019",
+    "origem": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0019",
+    "destino": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0019",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-01-0020",
+    "origem": "Backend/questoes/questoes pendentes/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0020",
+    "destino": "Backend/questoes/questoes auditadas/01-processo-de-desenvolvimento-de-software/BAN-DS-01-0020",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-02-0013",
+    "origem": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0013",
+    "destino": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0013",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-02-0014",
+    "origem": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0014",
+    "destino": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0014",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-02-0015",
+    "origem": "Backend/questoes/questoes pendentes/02-gestao-e-governanca-de-ti/BAN-DS-02-0015",
+    "destino": "Backend/questoes/questoes auditadas/02-gestao-e-governanca-de-ti/BAN-DS-02-0015",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0029",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0029",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0029",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0030",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0030",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0030",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0031",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0031",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0031",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0032",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0032",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0032",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0033",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0033",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0033",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0034",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0034",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0034",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-03-0035",
+    "origem": "Backend/questoes/questoes pendentes/03-programacao/BAN-DS-03-0035",
+    "destino": "Backend/questoes/questoes auditadas/03-programacao/BAN-DS-03-0035",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-04-0025",
+    "origem": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0025",
+    "destino": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0025",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-04-0026",
+    "origem": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0026",
+    "destino": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0026",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-04-0027",
+    "origem": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0027",
+    "destino": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0027",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-04-0028",
+    "origem": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0028",
+    "destino": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0028",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-04-0029",
+    "origem": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0029",
+    "destino": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0029",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-04-0030",
+    "origem": "Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0030",
+    "destino": "Backend/questoes/questoes auditadas/04-banco-de-dados/BAN-DS-04-0030",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-05-0021",
+    "origem": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0021",
+    "destino": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0021",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-05-0022",
+    "origem": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0022",
+    "destino": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0022",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-05-0023",
+    "origem": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0023",
+    "destino": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0023",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-05-0024",
+    "origem": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0024",
+    "destino": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0024",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-05-0025",
+    "origem": "Backend/questoes/questoes pendentes/05-desenvolvimento-web-e-mobile/BAN-DS-05-0025",
+    "destino": "Backend/questoes/questoes auditadas/05-desenvolvimento-web-e-mobile/BAN-DS-05-0025",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-06-0017",
+    "origem": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0017",
+    "destino": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0017",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-06-0018",
+    "origem": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0018",
+    "destino": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0018",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-06-0019",
+    "origem": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0019",
+    "destino": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0019",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-06-0020",
+    "origem": "Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0020",
+    "destino": "Backend/questoes/questoes auditadas/06-arquitetura-de-sistemas/BAN-DS-06-0020",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-07-0013",
+    "origem": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0013",
+    "destino": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0013",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-07-0014",
+    "origem": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0014",
+    "destino": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0014",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-07-0015",
+    "origem": "Backend/questoes/questoes pendentes/07-devops-e-devsecops/BAN-DS-07-0015",
+    "destino": "Backend/questoes/questoes auditadas/07-devops-e-devsecops/BAN-DS-07-0015",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-08-0009",
+    "origem": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0009",
+    "destino": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0009",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-08-0010",
+    "origem": "Backend/questoes/questoes pendentes/08-sistemas-operacionais/BAN-DS-08-0010",
+    "destino": "Backend/questoes/questoes auditadas/08-sistemas-operacionais/BAN-DS-08-0010",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-09-0013",
+    "origem": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0013",
+    "destino": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0013",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-09-0014",
+    "origem": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0014",
+    "destino": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0014",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-09-0015",
+    "origem": "Backend/questoes/questoes pendentes/09-redes-de-computadores/BAN-DS-09-0015",
+    "destino": "Backend/questoes/questoes auditadas/09-redes-de-computadores/BAN-DS-09-0015",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-10-0009",
+    "origem": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009",
+    "destino": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-10-0010",
+    "origem": "Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010",
+    "destino": "Backend/questoes/questoes auditadas/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0010",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-11-0017",
+    "origem": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0017",
+    "destino": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0017",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-11-0018",
+    "origem": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0018",
+    "destino": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0018",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-11-0019",
+    "origem": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0019",
+    "destino": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0019",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-11-0020",
+    "origem": "Backend/questoes/questoes pendentes/11-seguranca-da-informacao/BAN-DS-11-0020",
+    "destino": "Backend/questoes/questoes auditadas/11-seguranca-da-informacao/BAN-DS-11-0020",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-12-0009",
+    "origem": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009",
+    "destino": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0009",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-12-0010",
+    "origem": "Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0010",
+    "destino": "Backend/questoes/questoes auditadas/12-computacao-em-nuvem/BAN-DS-12-0010",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-13-0005",
+    "origem": "Backend/questoes/questoes pendentes/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005",
+    "destino": "Backend/questoes/questoes auditadas/13-git-kubernetes-rancher-deploy-e-cicd/BAN-DS-13-0005",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-14-0005",
+    "origem": "Backend/questoes/questoes pendentes/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005",
+    "destino": "Backend/questoes/questoes auditadas/14-requisitos-testes-integracao-e-documentacao/BAN-DS-14-0005",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-15-0005",
+    "origem": "Backend/questoes/questoes pendentes/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005",
+    "destino": "Backend/questoes/questoes auditadas/15-governanca-de-dados-autenticacao-e-acesso/BAN-DS-15-0005",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-16-0009",
+    "origem": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0009",
+    "destino": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0009",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  },
+  {
+    "id": "BAN-DS-16-0010",
+    "origem": "Backend/questoes/questoes pendentes/16-ingles-tecnico/BAN-DS-16-0010",
+    "destino": "Backend/questoes/questoes auditadas/16-ingles-tecnico/BAN-DS-16-0010",
+    "motivo": "Três confirmações favoráveis legítimas da versão atual; promoção pelo coordenador."
+  }
+]

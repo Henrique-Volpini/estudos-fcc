@@ -1,0 +1,192 @@
+{
+  "elaborador": "09",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-09-0013",
+      "numero": 35,
+      "materia": "Redes de computadores",
+      "topico": "IPv6: equivalência de representação textual com compressão de zeros",
+      "versao": "v01",
+      "enunciado": "Um endereço IPv6 foi registrado como\n\n2001:0db8:0000:0000:0034:0000:0000:009a\n\nA representação abaixo que é sintaticamente válida e identifica exatamente esse mesmo endereço é",
+      "alternativas": {
+        "A": "2001:db8::34::9a",
+        "B": "2001:db8:34::9a",
+        "C": "2001:db8::34:0:9a",
+        "D": "2001:db8::34:0:0:9a",
+        "E": "2001:db8:0:0:3400::9a"
+      },
+      "gabarito": "D",
+      "resolucao": "Em 2001:db8::34:0:0:9a há seis grupos explícitos; :: representa os dois grupos de zeros que faltam. A expansão produz 2001:0db8:0000:0000:0034:0000:0000:009a. Zeros à esquerda podem ser omitidos, mas a posição e o valor dos grupos devem ser preservados.",
+      "justificativas": {
+        "A": "Não atende: duas ocorrências de :: tornam a representação inválida.",
+        "B": "Não atende: coloca o grupo 34 na terceira posição, diferente da quinta posição original.",
+        "C": "Não atende: com cinco grupos explícitos, :: insere três zeros e desloca 34 para a sexta posição.",
+        "D": "Atende: a expansão dos dois grupos omitidos reproduz todos os oito grupos originais.",
+        "E": "Não atende: 3400 representa valor diferente de 0034; zeros à direita não podem ser descartados."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 4291, IP Version 6 Addressing Architecture",
+          "url": "https://www.rfc-editor.org/rfc/rfc4291.html",
+          "localizador": "Seção 2.2, página 4: omissão de zeros à esquerda nos grupos e ocorrência única de :: para comprimir grupos contíguos de 16 bits iguais a zero. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico IPv6: equivalência de representação textual com compressão de zeros.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-09-0014",
+      "numero": 36,
+      "materia": "Redes de computadores",
+      "topico": "Ethernet: aprendizagem por MAC de origem e flooding de destino desconhecido",
+      "versao": "v01",
+      "enunciado": "Um switch possui somente três portas, P1, P2 e P3, todas ativas na mesma VLAN. A tabela MAC está inicialmente vazia. Primeiro chega a P1 um quadro unicast com origem A e destino B. Depois chega a P2 um quadro unicast com origem B e destino A. Não há outros quadros, expiração de entradas, limitações de aprendizagem ou filtros.\n\nAs portas de saída do primeiro e do segundo quadro são, respectivamente,",
+      "alternativas": {
+        "A": "P2; P1 e P3.",
+        "B": "P2 e P3; P1.",
+        "C": "P1, P2 e P3; P1.",
+        "D": "P2 e P3; P1 e P3.",
+        "E": "P3; P2."
+      },
+      "gabarito": "B",
+      "resolucao": "No primeiro quadro, o switch aprende A em P1, mas ainda não conhece B: envia às demais portas da VLAN, P2 e P3. No segundo, aprende B em P2 e já conhece A em P1: encaminha somente a P1. A aprendizagem usa o endereço de origem; a decisão de saída considera o destino.",
+      "justificativas": {
+        "A": "Não atende: B era desconhecido no primeiro quadro, e A já era conhecido no segundo.",
+        "B": "Atende: aplica flooding inicialmente e encaminhamento seletivo após aprender A.",
+        "C": "Não atende: o primeiro quadro não deve voltar à própria porta de entrada P1.",
+        "D": "Não atende: o segundo quadro tem destino A conhecido e não exige cópia para P3.",
+        "E": "Não atende: não há fundamento para selecionar apenas P3 inicialmente ou devolver o segundo a P2."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Cisco — Unicast Flooding in Switched Campus Networks, documento 23563",
+          "url": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6000-series-switches/23563-143.html",
+          "localizador": "Seções Problem Definition e Cause 1: Asymmetric Routing: encaminhamento por MAC de destino na VLAN, flooding de destino desconhecido e aprendizagem de MAC de origem. Consulta complementada pelo exemplo de switch aprendendo S1 no mesmo documento. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico Ethernet: aprendizagem por MAC de origem e flooding de destino desconhecido.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    },
+    {
+      "id": "BAN-DS-09-0015",
+      "numero": 37,
+      "materia": "Redes de computadores",
+      "topico": "OSPFv2: caminhos intra-área de igual custo após alteração de enlace",
+      "versao": "v01",
+      "enunciado": "Em uma única área OSPFv2, R1 alcança R4 somente por três caminhos: direto, de custo 12; por R2, com custos 3 e 5; por R3, com custos 6 e 3. Os custos são os da direção de R1 para R4 e já incluem todos os enlaces de cada caminho. Não há rotas externas ou de outros protocolos.\n\nO custo do enlace direto é reduzido de 12 para 8 e ocorre nova convergência. R1 está configurado para instalar até dois próximos saltos OSPF de igual custo. Os próximos saltos instalados para R4 e o custo das rotas são",
+      "alternativas": {
+        "A": "somente R4, custo 8.",
+        "B": "somente R2, custo 8.",
+        "C": "R2 e R3, custo 8.",
+        "D": "R3 e R4, custo 9.",
+        "E": "R2 e R4, custo 8."
+      },
+      "gabarito": "E",
+      "resolucao": "Antes da mudança, o caminho por R2 soma 3+5=8 e o por R3 soma 6+3=9. Após a redução, o direto também custa 8. Portanto R2 e R4 são os dois próximos saltos de menor custo. A quantidade de saltos não desfaz o empate em custo OSPF nesse cenário.",
+      "justificativas": {
+        "A": "Não atende: omite o caminho por R2, que também custa 8 e cabe no limite de dois caminhos.",
+        "B": "Não atende: omite o enlace direto, cujo novo custo é 8.",
+        "C": "Não atende: o caminho por R3 custa 9, superior ao mínimo.",
+        "D": "Não atende: mistura o caminho de custo 9 com o direto, que custa 8.",
+        "E": "Atende: conserva os dois próximos saltos cujo custo acumulado mínimo é 8."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 2328, OSPF Version 2",
+          "url": "https://www.rfc-editor.org/rfc/rfc2328.html",
+          "localizador": "Seções 2.4 Equal-cost multipath, página 26, e 16.1 Calculating the shortest-path tree, definição de Distance from root: custo acumulado e conservação de múltiplos próximos saltos de mesmo custo. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 13 ===, questão 57; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Redes de computadores. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Pedido técnico com resposta por valor ou identificação curta, apresentado em cinco alternativas comparáveis. A referência não é evidência de frequência nem de um método específico de cálculo. Dados e alternativas autorais aplicam essa construção ao tópico OSPFv2: caminhos intra-área de igual custo após alteração de enlace.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

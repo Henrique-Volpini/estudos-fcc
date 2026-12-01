@@ -1,0 +1,43 @@
+Simulado: SIM-005
+Questão: BAN-DS-04-0026
+Versão examinada: v01
+Responsável: /root/s5_aud_estilo
+Perfil: ESTILO_FCC
+Data: 2026-12-01
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0026/v01/questao.txt (v01; texto público e identificação).
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0026/controle.txt (ID e versão atual conferidos).
+- Backend/questoes/questoes pendentes/04-banco-de-dados/BAN-DS-04-0026/v01/gabarito-comentado.txt (somente seção REFERÊNCIAS REAIS DE ESTILO FCC, após primeira leitura).
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-estilo-v01-lote-b.json (registro independente anterior à consulta das referências).
+- Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt.
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/referencias-estilo-consultadas.txt (consulta independente e limites das evidências).
+
+PRIMEIRA LEITURA SEM GABARITO
+Tabela de dados, consulta com função de janela e ordenação final; comando de sequência resultante. Cinco sequências numéricas comparáveis; informações suficientes para identificar a tarefa sem julgamento técnico.
+A observação foi registrada antes de acessar a seção de referências do elaborador; não houve resolução ou certificação técnica do item por este auditor.
+
+CRITÉRIOS EXAMINADOS
+- Ordem de leitura: atendida; registro por ID no arquivo acima, anterior à consulta das referências.
+- Identidade e origem dos exemplos: conferidas na referência identificada abaixo; material local e/ou acervo secundário explicitado, sem inventar dados originais não obtidos.
+- Comando, cenário e organização: O recorte editorial descrito na primeira leitura é coerente com o comando e a organização observados na referência. Cenário, nomes, operações e alternativas foram construídos para o objetivo novo; não há reprodução observável do enunciado de referência. Para leitura sequencial de código, a evidência complementar amplia a comparação além da conversão XML/JSON da questão 43.
+- Vocabulário e opções: linguagem técnica usada de forma compatível com a tarefa; alternativas respondem ao mesmo comando no formato concreto registrado na primeira leitura. Não foi exigida igualdade de comprimento.
+- Formato particular: Formato de fragmento/código: há contexto, sequência e cinco resultados candidatos; convenções de apresentação são declaradas no próprio item. Referência complementar usada para evitar extrapolação de um único exemplo de representação.
+- Autoria e comparação: não observada simples troca de nomes ou números do exemplo; os dados e alternativas têm construção própria para outro objetivo.
+- Suficiência da evidência: suficiente para comparação editorial pontual. Não foram inferidas frequência da banca, calibração de dificuldade ou regra universal a partir dos exemplos.
+
+ACHADOS
+Nenhum achado impeditivo no escopo ESTILO_FCC.
+
+REFERÊNCIAS DE ESTILO
+TRT da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; FCC, 2022; A14, Tipo 001; questão 43, página 10. Origem efetivamente consultada: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, marcador da página correspondente; PDF/cópia secundária identificado em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/referencias-estilo-consultadas.txt. Característica comparada: Fragmento técnico completo fornecido e cinco representações candidatas para a transformação pedida. Complemento de formato: FCC, TRT14/2022, Analista Judiciário — TI, Q2016873 do acervo Qconcursos; caderno e paginação originais não obtidos; URL e consulta do código completo em Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/referencias-estilo-consultadas.txt, seção EVIDÊNCIA COMPLEMENTAR.
+Limites: comparação de construção editorial, sem uso da prova antiga como fonte técnica para as condições novas. Diferenças de tema, extensão e edição técnica não foram convertidas em defeito por si sós.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+nenhuma no escopo ESTILO_FCC.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em ESTILO_FCC porque a forma concreta registrada na primeira leitura encontra respaldo nos exemplos efetivamente examinados e não foi encontrado defeito editorial impeditivo neste perfil. A conclusão não substitui os outros dois auditores e não certifica a resposta ou as fontes técnicas.

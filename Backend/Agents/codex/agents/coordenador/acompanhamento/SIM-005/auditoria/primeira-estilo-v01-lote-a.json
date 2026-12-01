@@ -1,0 +1,89 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_estilo",
+  "perfil": "ESTILO_FCC",
+  "fase": "primeira leitura dos textos públicos, antes das referências e comentários do elaborador A",
+  "data": "2026-12-01",
+  "questoes": [
+    {
+      "id": "BAN-DS-01-0017",
+      "versao": "v01",
+      "observacao": "Cenário de Sprint com proposta de interpretação do guia, seguido de comando afirmativo. Cinco afirmações sobre a atividade e responsabilidades, sem termos internos de produção."
+    },
+    {
+      "id": "BAN-DS-01-0018",
+      "versao": "v01",
+      "observacao": "Três casos de uso com condições de inclusão/extensão em texto; comando especifica sentido origem-destino. As cinco opções são pares de relações na mesma notação."
+    },
+    {
+      "id": "BAN-DS-01-0019",
+      "versao": "v01",
+      "observacao": "Requisito mensurável e distribuição numérica de ensaio; comando pede avaliação de atendimento. Opções combinam conclusão e razão, com mesmos limites de referência."
+    },
+    {
+      "id": "BAN-DS-01-0020",
+      "versao": "v01",
+      "observacao": "Duas práticas descritas em sequência e pergunta de denominação respectivamente. Pares de termos em cinco opções curtas, sem necessidade de longa narrativa adicional."
+    },
+    {
+      "id": "BAN-DS-02-0013",
+      "versao": "v01",
+      "observacao": "Mudança de contexto de governança e proposta gerencial a avaliar; comando pede orientação sobre desenho. Opções de ação em infinitivo mantêm o mesmo objeto institucional."
+    },
+    {
+      "id": "BAN-DS-02-0014",
+      "versao": "v01",
+      "observacao": "Dois documentos e papéis de cliente/provedor delimitados; comando pede classificação em ordem. Cinco respostas em pares com justificativas, todas vinculadas aos documentos."
+    },
+    {
+      "id": "BAN-DS-02-0015",
+      "versao": "v01",
+      "observacao": "Melhoria contínua com meta, piloto e comparação de medição. Comando de etapa PDCA; opções apresentam nome da etapa e explicação correspondente."
+    },
+    {
+      "id": "BAN-DS-03-0029",
+      "versao": "v01",
+      "observacao": "Programa Python integral com sequência de mudanças; comando de saída. Alternativas homogêneas preservam sintaxe das listas e dos resultados impressos."
+    },
+    {
+      "id": "BAN-DS-03-0030",
+      "versao": "v01",
+      "observacao": "Programa Java com classe e ponto de entrada, seguido de comando de texto exibido. Cinco strings de formato comparável, compatível com questão de leitura de código."
+    },
+    {
+      "id": "BAN-DS-03-0031",
+      "versao": "v01",
+      "observacao": "Programa C# com imports e ponto de entrada; comando de três linhas, com convenção de separador explicitada. Alternativas homogêneas apresentam triplas de linhas."
+    },
+    {
+      "id": "BAN-DS-03-0032",
+      "versao": "v01",
+      "observacao": "Programa C com includes e premissas delimitadoras das operações; comando de saída numérica. Cinco triplos homogêneos, sem exigir representação gráfica de ponteiros."
+    },
+    {
+      "id": "BAN-DS-03-0033",
+      "versao": "v01",
+      "observacao": "Programa PHP curto com comparações e impressão; comando de texto exibido. Cinco strings binárias de igual formato; não são rótulos de correção editorial."
+    },
+    {
+      "id": "BAN-DS-03-0034",
+      "versao": "v01",
+      "observacao": "Contrato de interface descrito e comando de identificar implementação que viola o contrato. Cinco comportamentos em frases paralelas. A forma é afirmativa de seleção de violação, sem comando genérico de INCORRETA."
+    },
+    {
+      "id": "BAN-DS-03-0035",
+      "versao": "v01",
+      "observacao": "Cenário GitFlow com ramos e condição sobre release; comando de fluxo hotfix. Opções paralelas de origem e reintegração, permitindo comparar o mesmo procedimento."
+    },
+    {
+      "id": "BAN-DS-16-0009",
+      "versao": "v01",
+      "observacao": "Texto técnico curto em inglês, explicitamente autoral, seguido de pergunta em português sobre finalidade expressa. Cinco interpretações em português; depende da compreensão do trecho, exigindo referência FCC da competência."
+    },
+    {
+      "id": "BAN-DS-16-0010",
+      "versao": "v01",
+      "observacao": "Texto técnico em inglês com graus de orientação e comando em português de informação expressa. Cinco interpretações comparáveis de três ações; não há pergunta de conhecimento técnico externo."
+    }
+  ]
+}

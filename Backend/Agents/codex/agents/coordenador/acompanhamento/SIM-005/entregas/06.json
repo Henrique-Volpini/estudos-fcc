@@ -1,0 +1,259 @@
+{
+  "elaborador": "06",
+  "responsavel": "/root/s5_elab_b",
+  "questoes": [
+    {
+      "id": "BAN-DS-06-0017",
+      "numero": 26,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Arquitetura hexagonal: múltiplos adaptadores concretos para uma mesma porta",
+      "versao": "v01",
+      "enunciado": "Uma aplicação de câmbio utiliza arquitetura hexagonal. Para a única interação de obtenção de cotação, o núcleo define a porta CotarMoeda, com um contrato estável independente de protocolo. Há dois adaptadores que implementam esse contrato: um acessa um provedor REST e outro fornece cotações fixas em testes.\n\nSerá acrescentado um terceiro adaptador para um provedor SOAP. Ele atenderá ao mesmo contrato, e a composição da aplicação escolherá a implementação a utilizar. Não haverá nova interação nem alteração no contrato do núcleo. Desconsiderando outras funções da aplicação, após essa inclusão, as quantidades de portas de cotação e de implementações de adaptadores descritas serão, respectivamente,",
+      "alternativas": {
+        "A": "1 e 2.",
+        "B": "1 e 3.",
+        "C": "2 e 3.",
+        "D": "3 e 1.",
+        "E": "3 e 3."
+      },
+      "gabarito": "B",
+      "justificativas": {
+        "A": "Não atende: a porta continua única, mas o adaptador SOAP se soma aos dois adaptadores existentes.",
+        "B": "Atende: os três adaptadores atendem ao mesmo contrato de cotação, representado por uma única porta.",
+        "C": "Não atende: a adição de uma tecnologia externa não exige outra porta quando a finalidade e o contrato são os mesmos.",
+        "D": "Não atende: inverte os papéis; REST, teste e SOAP são três implementações externas do contrato único.",
+        "E": "Não atende: confunde quantidade de adaptadores com quantidade de portas; uma porta pode possuir implementações alternativas."
+      },
+      "resolucao": "Uma porta representa o contrato de uma interação com determinada finalidade. Um adaptador concretiza esse contrato para uma tecnologia ou situação externa. Como CotarMoeda permanece o único contrato e já admite duas implementações, o adaptador SOAP é a terceira implementação da mesma porta. O desenho não impõe uma correspondência de uma porta para cada protocolo nem uma quantidade fixa de seis portas.",
+      "fontes": [
+        {
+          "titulo": "Alistair Cockburn — Hexagonal architecture, artigo original de 2005",
+          "url": "https://alistair.cockburn.us/hexagonal-architecture",
+          "localizador": "Nature of the Solution: protocolo da porta definido pela finalidade da conversa e vários adaptadores que atendem à mesma porta; exemplos de interface, testes e persistência. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 13 ===, questão 57. Leitura editorial em 2026-12-01. Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 57,
+          "pagina": 13,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico seguido de comando para determinar uma grandeza; cinco alternativas numéricas curtas. O cálculo usa dados autorais e premissas suficientes; as alternativas mantêm a apresentação numérica direta.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0018",
+      "numero": 27,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Mensageria: consumidores concorrentes e ordem de conclusão das tarefas",
+      "versao": "v01",
+      "enunciado": "Um intermediário entrega tarefas de uma única fila FIFO a dois consumidores concorrentes. Em uma execução sem falhas ou reentregas, entrega a tarefa A ao consumidor C1 no instante 0 s e a tarefa B ao consumidor C2 no instante 1 s, nessa ordem.\n\nCada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,",
+      "alternativas": {
+        "A": "A conclui antes de B, pois FIFO estabelece a mesma ordem para a entrega e para a conclusão.",
+        "B": "B somente inicia após a conclusão de A, pois consumidores da mesma fila processam de forma serial.",
+        "C": "C1 e C2 processam cópias de A e B, pois cada consumidor recebe todas as tarefas da fila.",
+        "D": "A é cancelada quando B termina, pois a confirmação de uma tarefa encerra as demais em processamento.",
+        "E": "B conclui antes de A, embora A tenha sido entregue primeiro, pois as tarefas são processadas em paralelo."
+      },
+      "gabarito": "E",
+      "justificativas": {
+        "A": "Não atende: FIFO organiza a entrega; os tempos e o paralelismo definidos não preservam a ordem de término.",
+        "B": "Não atende: C2 inicia B em 1 s, por determinação expressa, sem aguardar C1.",
+        "C": "Não atende: consumidores concorrentes dividem as tarefas; o cenário entrega A a C1 e B a C2, sem copiar ambas para cada um.",
+        "D": "Não atende: o término de B não cancela a tarefa distinta que C1 está processando.",
+        "E": "Atende: B termina em 1 + 2 = 3 s; A termina em 0 + 8 = 8 s, apesar da ordem de entrega A, B."
+      },
+      "resolucao": "A conclusão de A ocorre em 8 s. B é entregue depois, mas conclui em 3 s. A ordem de retirada ou entrega de uma fila não estabelece, por si só, a ordem de conclusão quando consumidores trabalham em paralelo e as tarefas têm durações diferentes. A afirmação limita-se à execução descrita, que exclui falhas e reentregas.",
+      "fontes": [
+        {
+          "titulo": "RabbitMQ — Work Queues, tutorial oficial",
+          "url": "https://www.rabbitmq.com/tutorials/tutorial-two-python",
+          "localizador": "What This Tutorial Focuses On e Round-robin dispatching: tarefas compartilhadas entre múltiplos trabalhadores e paralelização. Tempos de execução são dados autorais do enunciado. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "RabbitMQ — Queues, documentação oficial",
+          "url": "https://www.rabbitmq.com/docs/queues#message-ordering",
+          "localizador": "Message Ordering: ordem FIFO de enfileiramento e entrega; distinção das condições com consumidores ativos e reentregas. O cenário fixa as entregas e exclui reentregas. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: arquiteturas orientadas a eventos, filas e mensageria; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0019",
+      "numero": 28,
+      "materia": "Arquitetura de sistemas",
+      "topico": "Circuit breaker: transições após falha, prazo de abertura e tentativa de recuperação",
+      "versao": "v01",
+      "enunciado": "Um cliente utiliza circuit breaker com a seguinte política: no estado fechado, duas falhas consecutivas abrem o circuito; no estado aberto, chamadas comuns são rejeitadas sem acessar o serviço; após 10 s nesse estado, o circuito passa a semiaberto e admite uma chamada de teste. Se essa chamada falhar, o circuito volta a aberto; se tiver sucesso, volta a fechado.\n\nPartindo do estado fechado, ocorrem duas falhas consecutivas. Não há nova chamada durante os 10 s seguintes. Encerrado esse prazo, uma chamada de teste é admitida e falha.\n\nOs estados imediatamente após a segunda falha, após o prazo de 10 s antes da chamada de teste, e após a falha dessa chamada são, respectivamente,",
+      "alternativas": {
+        "A": "fechado, aberto e semiaberto.",
+        "B": "aberto, fechado e semiaberto.",
+        "C": "semiaberto, aberto e fechado.",
+        "D": "aberto, semiaberto e aberto.",
+        "E": "aberto, semiaberto e fechado."
+      },
+      "gabarito": "D",
+      "justificativas": {
+        "A": "Não atende: o limiar de duas falhas já abre o circuito, e a tentativa de recuperação só aparece após o prazo.",
+        "B": "Não atende: o prazo permite uma tentativa em semiaberto; ele não demonstra recuperação para fechar o circuito.",
+        "C": "Não atende: semiaberto não é o estado alcançado ao atingir o limiar inicial de falhas.",
+        "D": "Atende: o limiar abre o circuito; o prazo leva ao semiaberto; a falha da chamada de teste o abre novamente.",
+        "E": "Não atende: a última transição seria para fechado se a chamada de teste tivesse sucesso; ela falhou."
+      },
+      "resolucao": "As duas falhas acionam o limiar e colocam o circuito em aberto. O prazo de abertura termina sem provar a recuperação do serviço, por isso se permite apenas a chamada de teste no estado semiaberto. A falha dessa chamada restabelece o estado aberto e o período de proteção. Os valores de limiar e prazo são a política explícita da questão, e não constantes universais do padrão.",
+      "fontes": [
+        {
+          "titulo": "Microsoft — Circuit Breaker pattern",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+          "localizador": "Solution, Closed, Open e Half-Open: bloqueio temporário, admissão limitada de teste e retorno ao estado aberto se a tentativa falha. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões de resiliência: API Gateway, Service Discovery, circuit breaker, retries e timeouts; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    },
+    {
+      "id": "BAN-DS-06-0020",
+      "numero": 29,
+      "materia": "Arquitetura de sistemas",
+      "topico": "DDD: linguagem ubíqua compartilhada entre conversas, modelo e código",
+      "versao": "v01",
+      "enunciado": "Dentro de um mesmo contexto delimitado, especialistas e desenvolvedores de uma instituição distinguem dois conceitos: reservar recursos, mantendo-os retidos provisoriamente, e liquidar uma operação, efetuando a transferência definitiva. Nas reuniões usam esses termos, mas o código e os testes chamam ambas as ações de processar, exigindo traduções frequentes para explicar qual regra foi implementada.\n\nPara aplicar a linguagem ubíqua de DDD a esse problema, a equipe deve",
+      "alternativas": {
+        "A": "construir em conjunto os significados de reserva e liquidação e expressar essa distinção de modo consistente nas conversas, no modelo, no código e nos testes.",
+        "B": "preservar processar no modelo e no código e concentrar os significados de reserva e liquidação em um glossário utilizado pelos especialistas nas reuniões.",
+        "C": "adotar termos técnicos escolhidos pelos desenvolvedores no modelo e no código, deixando aos especialistas a tradução para os conceitos empregados nas reuniões.",
+        "D": "padronizar reserva e liquidação nas telas e nos documentos, mantendo a distinção entre as regras fora do vocabulário dos testes e do modelo.",
+        "E": "selecionar reserva como nome único para as duas ações no modelo e nos testes, mantendo liquidação apenas como expressão informal utilizada pelos especialistas."
+      },
+      "gabarito": "A",
+      "justificativas": {
+        "A": "Atende: a linguagem é compartilhada por especialistas e desenvolvedores e conecta o entendimento dos conceitos à representação no software.",
+        "B": "Não atende: mantém a tradução entre a linguagem das conversas e a do modelo e do código, justamente o problema descrito.",
+        "C": "Não atende: estabelece uma linguagem técnica separada para os desenvolvedores, em vez de uma linguagem construída e usada pela equipe.",
+        "D": "Não atende: a linguagem fica restrita à apresentação e à documentação, sem alcançar o modelo e os testes que representam as regras.",
+        "E": "Não atende: apaga do vocabulário do modelo uma distinção de domínio relevante que a equipe já identificou."
+      },
+      "resolucao": "Linguagem ubíqua é desenvolvida conjuntamente e deve representar os conceitos do domínio de forma coerente no contexto delimitado. O problema é a distância entre os termos compartilhados nas conversas e a representação genérica no software. A distinção entre reservar e liquidar precisa integrar o modelo e suas expressões em código e testes, com significados acordados. Um glossário isolado ou a imposição de termos de apenas um grupo mantém a tradução e não resolve a divergência descrita.",
+      "fontes": [
+        {
+          "titulo": "Vaughn Vernon — Getting Started with Domain-Driven Design, How To Do DDD",
+          "url": "https://www.informit.com/articles/article.aspx?p=1944876&seqNum=3",
+          "localizador": "Ubiquitous Language: linguagem desenvolvida conjuntamente por especialistas e desenvolvedores; Table 1.5 e discussão sobre expressar os conceitos de domínio no código. Artigo do autor publicado pela editora InformIT em 9/11/2012. Consulta efetiva em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===, questão 32. Leitura editorial em 2026-12-01. Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Arquitetura de sistemas, item: padrões arquiteturais MVC, DDD (Domain-Driven Design), arquitetura hexagonal e arquiteturas cloud-native; Delimitação do escopo."
+        }
+      ],
+      "autor": "/root/s5_elab_b",
+      "dificuldadeEstimada": "média",
+      "verificacoes": [
+        "Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.",
+        "Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.",
+        "Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo."
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.",
+          "limites": "Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral."
+        }
+      ]
+    }
+  ]
+}

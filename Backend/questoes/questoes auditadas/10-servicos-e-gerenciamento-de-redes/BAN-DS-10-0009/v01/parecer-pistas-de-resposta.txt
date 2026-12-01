@@ -1,0 +1,50 @@
+Simulado: SIM-005
+Questão: BAN-DS-10-0009
+Versão examinada: v01
+Responsável: /root/s5_aud_pistas
+Papel: AUDITOR
+Perfil: PISTAS_DE_RESPOSTA
+Data: 2026-12-01
+Resultado: REVISAR
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-pistas-v01-34.json — leitura do corpo público e alternativas de BAN-DS-10-0009 v01, registrada antes da consulta à letra proposta.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/questao.txt — identificação e comparação do corpo com o material público, versão v01.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/controle.txt — identificação, autoria e versão atual completa.
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/gabarito-comentado.txt — somente a letra proposta para comparação de pistas; o arquivo integra mecanicamente o hash, sem avaliação técnica de resolução ou fontes.
+- Backend/Agents/codex/agents/regras gerais/auditores.txt
+- Backend/Agents/codex/agents/regras gerais/modelo-de-parecer.txt
+- Backend/Agents/codex/agents/auditores/02-pistas-de-resposta.txt
+
+PRIMEIRA LEITURA SEM GABARITO
+Pista observável: a frase inicial já diz SIP para estabelecer as chamadas e RTP para transportar o áudio, enquanto a opção A repete SIP sinaliza início/encerramento e RTP transporta áudio. A correspondência pode ser feita sem conhecimento de INVITE, BYE ou dos protocolos; A é favorecida pelo próprio enunciado.
+
+CRITÉRIOS EXAMINADOS
+- Revelação dentro do texto público: não atendido. A primeira frase já fornece a associação SIP/estabelecimento e RTP/áudio, repetida pela opção A (achado 01).
+- Correspondência exclusiva de palavras/siglas: não atendido. A opção A reproduz as duas atribuições já expressas na abertura; a correspondência dispensa interpretar a captura.
+- Concordância e encaixe gramatical: atendido. As cinco alternativas foram lidas como complementos ou respostas ao comando, sem uma única concordância que permita selecionar uma letra. Trechos identificadores: A) SIP sinaliza o início e o encerramento da sessão; RTP transporta  | B) SIP transporta as amostras de áudio; RTP negocia o início e o enc | C) SIP e RTP transportam apenas sinalização; a voz é conteúdo obriga | D) SIP transporta as amostras de áudio; RTP reserva a capacidade dos | E) SIP reserva a capacidade dos enlaces; RTP garante entrega e atras
+- Singularidade de tratamento editorial: atendido. Não foram encontradas marcas de resposta, explicação anexada apenas a uma opção ou detalhamento que produzisse vantagem extrínseca; diferenças de extensão foram avaliadas no contexto do comando, sem usar comprimento como reprovação isolada.
+- Distratores e relação com o comando: atendido. As opções respondem à tarefa apresentada. Seu descarte demanda interpretação dos dados, do texto ou das distinções conceituais; não foi identificado defeito de linguagem que elimine uma opção e indique mecanicamente a proposta.
+- Marcas, formatação e metadados: atendido. O corpo público não exibe letra de gabarito, selo de correção, histórico de produção ou comentários internos. Identificadores em código e dados fazem parte do cenário.
+- Negativas e exceções: não se aplica a seleção de alternativa INCORRETA/EXCEÇÃO. Delimitadores de cenário, APENAS em combinações e negações dentro de hipóteses foram lidos no seu papel substantivo, sem indício de destaque revelador.
+
+COMPARAÇÃO POSTERIOR COM A LETRA PROPOSTA
+A primeira leitura favoreceu A pela associação já declarada no texto. A consulta posterior mostrou Gabarito proposto: A, confirmando que a pista favorece a resposta proposta; não foi refeita a solução técnica.
+
+ACHADO 01
+Localização e trecho: primeira frase do enunciado: "utiliza SIP para estabelecer as chamadas e RTP para transportar o áudio"; opção A: "SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio".
+Problema: o próprio cenário fornece a associação que o comando solicita identificar.
+Efeito: A pode ser favorecida pelo pareamento de duas afirmações já dadas em português, dispensando saber o papel de SIP/RTP e interpretar INVITE/BYE. A alternativa favorecida é A, também indicada no gabarito consultado apenas na segunda fase.
+Ajuste solicitado: reformular a abertura para que não apresente a associação resolvida entre protocolo e função, preservando os dados necessários da captura e um comando que exija a distinção pretendida. Cabe ao elaborador definir a nova redação e conferir a fundamentação.
+Evidência: correspondência direta entre as duas atribuições da frase inicial e as duas atribuições da opção A. O achado já consta da primeira leitura salva antes do gabarito.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável neste perfil. Não foi feita comparação com prova FCC nem certificação de estilo.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Achado 01: retirar a associação resolvida do texto público e encaminhar nova versão para todos os perfis. Nenhuma dúvida técnica foi certificada.
+
+JUSTIFICATIVA DA DECISÃO
+REVISAR no perfil PISTAS_DE_RESPOSTA: a correspondência direta do cenário com A oferece vantagem independente do conhecimento sobre os protocolos. A decisão não contesta nem certifica o gabarito técnico.

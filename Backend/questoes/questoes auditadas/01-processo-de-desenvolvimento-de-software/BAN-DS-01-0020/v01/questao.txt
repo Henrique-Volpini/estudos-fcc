@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0020
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: XP: programação em pares e propriedade coletiva do código
+
+ENUNCIADO
+Uma equipe adota Extreme Programming (XP). Dois desenvolvedores trabalham na mesma tarefa e estação, alternando quem escreve o código e quem examina sua direção e implicações. Além disso, qualquer integrante pode corrigir um arquivo necessário à tarefa, observando os testes e as convenções da equipe, mesmo que outro integrante o tenha criado.
+
+As práticas descritas são, respectivamente,
+
+A) programação em pares e integração contínua.
+B) revisão posterior de código e propriedade individual.
+C) programação em pares e propriedade coletiva do código.
+D) planejamento de iteração e propriedade coletiva do código.
+E) revisão posterior de código e integração contínua.

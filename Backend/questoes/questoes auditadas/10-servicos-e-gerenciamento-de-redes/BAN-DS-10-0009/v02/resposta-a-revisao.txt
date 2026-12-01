@@ -1,0 +1,15 @@
+ID: BAN-DS-10-0009
+Versão de origem: v01
+Nova versão: v02
+Pareceres recebidos: Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-pistas-de-resposta.txt; /root/s5_aud_pistas; perfil PISTAS_DE_RESPOSTA; resultado REVISAR.
+
+APONTAMENTO 1
+Referência no parecer: ACHADO 01; primeira frase do enunciado v01 e alternativa A.
+Problema apontado: a abertura associa SIP ao estabelecimento das chamadas e RTP ao transporte de áudio, repetindo a associação solicitada pelo comando e presente em A.
+Resposta do elaborador: concordo. A informação que deveria ser recuperada pelo conhecimento dos protocolos havia sido fornecida na abertura, favorecendo a alternativa proposta pela correspondência verbal.
+Alteração realizada: o enunciado v02 informa apenas quais protocolos e elementos foram identificados na captura. Foram retiradas as atribuições de função e a frase que excluía encapsulamento de mídia no SIP. O comando solicita identificar as funções. As alternativas permanecem na ordem original; a resolução e o comentário de A foram ajustados à nova redação e as cinco alternativas foram novamente examinadas.
+Evidência: comparação entre v01/questao.txt e v02/questao.txt: nenhum protocolo recebe uma função na abertura de v02. Fundamentação técnica mantida por RFC 3261, Abstract e seção 2, e RFC 3550, Abstract e seção 1, efetivamente consultadas na elaboração; os localizadores completos continuam no gabarito de v02.
+Situação do apontamento: respondido para reavaliação independente nos três perfis. O elaborador não emite aprovação de auditoria.
+
+PENDÊNCIAS RESTANTES
+Nenhuma de elaboração. Aguardando reauditoria de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE para v02.

@@ -1,0 +1,34 @@
+ID: BAN-DS-02-0014
+Versão: v01
+Gabarito proposto: D
+O que o comando pede: Distinguir SLA com cliente interno e OLA entre equipes do provedor.
+
+RESOLUÇÃO
+O cliente do serviço pode ser interno. Assim, o compromisso de nível do serviço entre negócios e a TI provedora é um SLA. Já os compromissos entre equipes que apoiam a operação da TI provedora caracterizam um OLA. O papel desempenhado por cada parte, e não apenas sua localização na instituição, distingue os documentos.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte o acordo com o cliente e os compromissos internos de suporte.
+B) Não atende: um cliente interno também pode celebrar SLA com o provedor.
+C) Não atende: infraestrutura foi apresentada como parte da TI, sem fornecedor externo.
+D) Atende: distingue a relação cliente–provedor da relação operacional dentro do provedor.
+E) Não atende: o acordo entre equipes provedoras apoia o SLA, sem se tornar por isso um SLA com o cliente.
+
+FONTES TÉCNICAS CONSULTADAS
+- IBM Redbooks — Best Practices for SOA Management, Redpaper REDP-4233, 2007 | https://www.redbooks.ibm.com/redpapers/pdfs/redp4233.pdf | Seção 2.2.1, Relationship of non-functional requirements and SLAs, página impressa 24, página 37 do PDF; cliente interno/externo e função de OLAs. Referência conceitual de SLA/OLA, sem atribuição à ITIL Version 5. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — gestão de níveis de serviço (SLAs e OLAs); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 33; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Descrição de duas funções e identificação em pares; aplicado aos documentos de relação com cliente interno e de suporte operacional.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

@@ -1,0 +1,136 @@
+{
+  "elaborador": "10",
+  "responsavel": "/root/s5_elab_c",
+  "questoes": [
+    {
+      "id": "BAN-DS-10-0009",
+      "numero": 38,
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "VoIP: distinção entre sinalização SIP e mídia RTP",
+      "versao": "v02",
+      "enunciado": "Uma equipe analisa uma captura de tráfego de uma chamada de telefonia IP. Foram identificados os protocolos SIP e RTP, mensagens INVITE e BYE e um fluxo contínuo de pacotes com amostras de voz. A equipe precisa distinguir as funções dos protocolos nessa comunicação.\n\nA descrição correta dessas funções é",
+      "alternativas": {
+        "A": "SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.",
+        "B": "SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.",
+        "C": "SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.",
+        "D": "SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.",
+        "E": "SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes."
+      },
+      "gabarito": "A",
+      "resolucao": "SIP realiza a sinalização da sessão; INVITE e BYE são mensagens desse protocolo. RTP transporta a mídia em tempo real. RTP não fornece, isoladamente, reserva de recursos, garantia de entrega ou atraso constante; tais garantias não decorrem da adoção desses dois protocolos.",
+      "justificativas": {
+        "A": "Atende: atribui a sinalização de sessão ao SIP e o transporte da mídia ao RTP.",
+        "B": "Não atende: inverte as funções de sinalização e transporte de mídia.",
+        "C": "Não atende: RTP transporta mídia; IP não define conteúdo obrigatório de voz.",
+        "D": "Não atende: troca a função do SIP e atribui reserva de recursos ao RTP.",
+        "E": "Não atende: SIP não é reserva de enlace e RTP não fornece as garantias enunciadas."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "IETF — RFC 3261, SIP: Session Initiation Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc3261.html",
+          "localizador": "Abstract e seção 2 Overview of SIP Functionality: sinalização para criar, modificar e encerrar sessões, incluindo telefonia IP. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "IETF — RFC 3550, RTP: A Transport Protocol for Real-Time Applications",
+          "url": "https://www.rfc-editor.org/rfc/rfc3550.html",
+          "localizador": "Abstract e seção 1 Introduction: funções de transporte de áudio/vídeo em tempo real e ausência de garantia de qualidade de serviço pelo RTP isoladamente. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico VoIP: distinção entre sinalização SIP e mídia RTP.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte.",
+        "Revisão v02: retirada da abertura a associação entre cada protocolo e sua função, conforme achado 01 de /root/s5_aud_pistas. O cenário mantém os protocolos e elementos observados sem oferecer a associação solicitada. Cinco alternativas e fundamentação reconferidas analiticamente; não houve execução ou captura real de rede."
+      ]
+    },
+    {
+      "id": "BAN-DS-10-0010",
+      "numero": 39,
+      "materia": "Serviços e gerenciamento de redes",
+      "topico": "Web Proxy: identificação do papel reverso diante dos servidores de aplicação",
+      "versao": "v01",
+      "enunciado": "Um banco disponibiliza o endereço público portal.exemplo. As requisições recebidas nesse endereço chegam a um servidor HTTP, que as encaminha aos servidores internos de aplicação e devolve as respostas aos clientes. Os clientes utilizam a URL do portal e não configuram esse servidor como intermediário de sua navegação em outros sites.\n\nO papel exercido pelo servidor HTTP nesse fluxo é o de",
+      "alternativas": {
+        "A": "proxy direto dos clientes, selecionando qualquer destino externo da navegação.",
+        "B": "servidor DNS recursivo, resolvendo nomes antes de cada resposta HTTP.",
+        "C": "proxy reverso dos serviços internos, recebendo o tráfego destinado ao portal.",
+        "D": "cliente DHCP dos navegadores, distribuindo endereços aos usuários externos.",
+        "E": "agente SNMP das aplicações, convertendo requisições HTTP em consultas à MIB."
+      },
+      "gabarito": "C",
+      "resolucao": "O intermediário representa o serviço publicado: recebe tráfego destinado ao portal, consulta backends e responde ao cliente. Esse é o fluxo de proxy reverso. No proxy direto, o intermediário atua para clientes que o usam para alcançar outros destinos.",
+      "justificativas": {
+        "A": "Não atende: o cenário publica um serviço e não descreve navegação dos clientes por proxy direto.",
+        "B": "Não atende: resolver nomes não é a atividade HTTP de intermediação dos backends descrita.",
+        "C": "Atende: identifica a representação dos serviços internos diante dos clientes externos.",
+        "D": "Não atende: o fluxo não distribui parâmetros de rede nem executa DHCP.",
+        "E": "Não atende: as requisições são encaminhadas às aplicações, sem conversão para SNMP."
+      },
+      "autor": "/root/s5_elab_c",
+      "dificuldadeEstimada": "média",
+      "fontes": [
+        {
+          "titulo": "Apache HTTP Server 2.4 — Reverse Proxy Guide",
+          "url": "https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html",
+          "localizador": "Introdução e seção Simple reverse proxying: recepção de requisições dos clientes, encaminhamento a backends e devolução da resposta pelo proxy reverso. Consulta efetiva pela web em 2026-12-01."
+        },
+        {
+          "titulo": "FCC — TRT4, Analista Judiciário, Tecnologia da Informação, 2022, A14 Tipo 001",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "arquivo": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt",
+          "localizador": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; === PAGINA 8 ===, questão 32; texto efetivamente lido em 2026-12-01."
+        },
+        {
+          "titulo": "Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas",
+          "arquivo": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt",
+          "localizador": "Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; bloco Serviços e gerenciamento de redes. Delimita o escopo; não é fundamentação técnica da resposta."
+        }
+      ],
+      "referenciasEstilo": [
+        {
+          "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+          "cargo": "Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação",
+          "ano": 2022,
+          "caderno": "A14, Tipo 001",
+          "questao": 32,
+          "pagina": 8,
+          "origem": "Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; cópia secundária do PDF em https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf",
+          "caracteristicaAplicada": "Contexto técnico delimitado e comando direto, seguido de cinco afirmações sobre comportamento ou escolha de configuração. Dados e alternativas autorais aplicam essa construção ao tópico Web Proxy: identificação do papel reverso diante dos servidores de aplicação.",
+          "limites": "Evidência editorial pontual, sem certificação técnica da questão autoral nem generalização da frequência desse formato na banca."
+        }
+      ],
+      "verificacoes": [
+        "Documental: fontes primárias listadas efetivamente consultadas pela web; verificados os recortes e localizadores indicados.",
+        "Analítica: cenário resolvido e cinco alternativas examinadas separadamente, com conferência da resposta única. Não foi executado o ambiente técnico descrito.",
+        "Editorial: exemplos FCC acima lidos e aplicados à construção autoral; objetivos comparados aos itens de SIM-001 a SIM-004 para evitar repetição do mesmo recorte."
+      ]
+    }
+  ]
+}

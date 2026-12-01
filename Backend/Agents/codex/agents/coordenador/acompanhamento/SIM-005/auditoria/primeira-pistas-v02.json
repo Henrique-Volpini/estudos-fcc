@@ -1,0 +1,16 @@
+{
+  "simulado": "SIM-005",
+  "responsavel": "/root/s5_aud_pistas",
+  "fase": "PRIMEIRA_LEITURA_SEM_GABARITO",
+  "registradoEm": "2026-12-01T09:24:03.517868-03:00",
+  "questoes": [
+    {
+      "id": "BAN-DS-10-0009",
+      "versao": "v02",
+      "sha256Textos": "b776523bef32bbbd08600a0fd074ef3d82464de504e24a9b2ff31c54f641db66",
+      "corpoPublico": "Uma equipe analisa uma captura de tráfego de uma chamada de telefonia IP. Foram identificados os protocolos SIP e RTP, mensagens INVITE e BYE e um fluxo contínuo de pacotes com amostras de voz. A equipe precisa distinguir as funções dos protocolos nessa comunicação.\n\nA descrição correta dessas funções é\n\nA) SIP sinaliza o início e o encerramento da sessão; RTP transporta a mídia de áudio.\nB) SIP transporta as amostras de áudio; RTP negocia o início e o encerramento da sessão.\nC) SIP e RTP transportam apenas sinalização; a voz é conteúdo obrigatório do protocolo IP.\nD) SIP transporta as amostras de áudio; RTP reserva a capacidade dos enlaces para a chamada.\nE) SIP reserva a capacidade dos enlaces; RTP garante entrega e atraso constante dos pacotes.",
+      "observacao": "O cenário informa que foram observados SIP, RTP, INVITE/BYE e amostras de voz, sem atribuir a cada protocolo sua função. As cinco opções propõem associações em formato paralelo. A opção A já não reproduz uma associação dada no enunciado: sua escolha exige a distinção entre sinalização e mídia. Não identifiquei comentário resolvido, repetição exclusiva reveladora, concordância seletiva, detalhe editorial singular, distrator descartável por linguagem, marca de correção ou negativa que favoreça alguma letra.",
+      "alternativaFavorecida": null
+    }
+  ]
+}

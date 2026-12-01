@@ -1,0 +1,35 @@
+ID: BAN-DS-02-0013
+Versão: v01
+Gabarito proposto: A
+O que o comando pede: Aplicar os fatores de desenho à revisão de prioridades e níveis-alvo diante de mudança do contexto.
+
+RESOLUÇÃO
+No COBIT 2019, o modelo de referência serve de ponto de partida para um desenho adaptado. Mudanças na estratégia, na função da TI e nas exigências de conformidade justificam reavaliar os fatores de desenho e suas consequências para prioridades e níveis-alvo. Não é necessário aguardar uma edição nova do framework.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Atende: aplica a adaptação do desenho às características atuais da instituição.
+B) Não atende: mudar nomes não reavalia os efeitos da nova estratégia e da conformidade.
+C) Não atende: um nível uniforme ignora a priorização orientada pelos fatores de desenho.
+D) Não atende: conformidade influencia o desenho e não transfere a decisão organizacional ao fornecedor.
+E) Não atende: a revisão do contexto não depende de mudança da edição do COBIT.
+
+FONTES TÉCNICAS CONSULTADAS
+- ISACA — Designing Your Organization’s Custom COBIT, 04/03/2019 | https://www.isaca.org/resources/news-and-trends/industry-news/2019/designing-your-organizations-custom-cobit | Parágrafos sobre contexto, processo iterativo de desenho, fatores e determinação de prioridades e target capability levels. Consulta efetiva em 2026-12-01.
+- ISACA — COBIT Design Factors, 04/02/2019 | https://www.isaca.org/resources/news-and-trends/industry-news/2019/cobit-design-factors | Seção COBIT Design Factors: The Solution; princípios Dynamic governance system e Tailored to enterprise needs. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; GESTÃO E GOVERNANÇA DE TECNOLOGIA DA INFORMAÇÃO — COBIT 2019; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 32; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de cinco afirmações discriminando uma orientação válida; aplicado à mudança do contexto de governança.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

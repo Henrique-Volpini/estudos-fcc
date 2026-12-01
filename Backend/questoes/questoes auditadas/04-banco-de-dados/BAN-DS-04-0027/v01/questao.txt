@@ -1,0 +1,23 @@
+ID: BAN-DS-04-0027
+Versão: v01
+Matéria: Banco de Dados
+Tópico: PostgreSQL 15: unicidade composta com NULLS NOT DISTINCT
+
+ENUNCIADO
+No PostgreSQL 15, cria-se e preenche-se a tabela:
+
+CREATE TABLE identificacao (
+  id integer PRIMARY KEY,
+  sistema text NOT NULL,
+  apelido text,
+  UNIQUE NULLS NOT DISTINCT (sistema, apelido)
+);
+INSERT INTO identificacao VALUES (1, 'X', NULL), (2, 'Y', 'ana');
+
+Cada inserção abaixo é avaliada isoladamente sobre esse estado inicial. Não existem outras restrições nem gatilhos. A inserção aceita é
+
+A) INSERT INTO identificacao VALUES (3, 'Y', NULL);
+B) INSERT INTO identificacao VALUES (3, 'X', NULL);
+C) INSERT INTO identificacao VALUES (3, 'Y', 'ana');
+D) INSERT INTO identificacao VALUES (1, 'Z', 'bia');
+E) INSERT INTO identificacao VALUES (3, NULL, 'bia');

@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0025
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+Em I, o teste para 20 é falso. Para 10 e 30, a comparação com 20 é diferente, mas a comparação com NULL é desconhecida; NOT IN não se torna verdadeiro. O WHERE conserva apenas condições verdadeiras, portanto I não retorna linhas. Em II, a igualdade i.id = c.id é verdadeira somente para o candidato 20. Para 10 e 30 não há linha correspondente, logo NOT EXISTS é verdadeiro e ambos são retornados.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: para 10 e 30, a presença do nulo torna NOT IN desconhecido; essas linhas não passam pelo WHERE da consulta I.
+B) Não atende: inverte os resultados; NOT EXISTS encontra ausência de correspondência para 10 e 30.
+C) Atende: I não seleciona linhas; em II, apenas 20 possui uma linha com igualdade verdadeira na subconsulta.
+D) Não atende: 10 e 30 têm o mesmo comportamento em cada consulta; nenhum deles encontra igualdade com o valor 20.
+E) Não atende: a subconsulta de II encontra o impedimento de ID 20, e NOT EXISTS o exclui.
+
+FONTES TÉCNICAS CONSULTADAS
+- PostgreSQL 15 — Subquery Expressions | https://www.postgresql.org/docs/15/functions-subquery.html | Seções 9.23.1 EXISTS e 9.23.3 NOT IN: existência de linhas e resultado desconhecido causado por NULL. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: uso de subconsultas, Common Table Expressions (CTEs) e funções analíticas (window functions); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 43 | página 10.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Fragmento técnico e condições fornecidos no enunciado, seguidos de cinco representações alternativas da saída solicitada. Os dados e o código autorais são completos; as cinco alternativas representam resultados ou instâncias comparáveis, sem copiar o XML/JSON da referência.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

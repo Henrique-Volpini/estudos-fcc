@@ -1,0 +1,16 @@
+{
+  "simulado": "SIM-005",
+  "apiListagem": 200,
+  "reconhecidoComoPendente": true,
+  "apiDetalhe": 200,
+  "questoes": 50,
+  "respondidas": 0,
+  "textosPublicosPreservados": true,
+  "gabaritoOcultoAntesDaResposta": true,
+  "arquivos": [
+    "controle.txt",
+    "gabarito-comentado.txt",
+    "simulado.json",
+    "simulado.txt"
+  ]
+}

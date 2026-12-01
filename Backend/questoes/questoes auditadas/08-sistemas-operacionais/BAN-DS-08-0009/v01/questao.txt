@@ -1,0 +1,15 @@
+ID: BAN-DS-08-0009
+Versão: v01
+Matéria: Sistemas Operacionais
+Tópico: Sincronização: exclusão mútua com semáforo compartilhado
+
+ENUNCIADO
+Duas threads executam repetidamente uma atualização não atômica da variável compartilhada total. Cada atualização lê total, soma um e grava o resultado. Um semáforo S será usado exclusivamente por essas threads. As operações wait e post são atômicas; wait só permite prosseguir quando obtém uma unidade disponível. Não há falhas nem caminhos que omitam a liberação.
+
+A configuração que assegura exclusão mútua durante cada atualização é
+
+A) iniciar S em 1; executar wait(S) antes de ler total e post(S) depois de gravá-lo.
+B) iniciar S em 2; executar wait(S) antes de ler total e post(S) depois de gravá-lo.
+C) iniciar S em 0; executar wait(S) antes de ler total e post(S) depois de gravá-lo.
+D) iniciar S em 1; executar post(S) antes de ler total e wait(S) depois de gravá-lo.
+E) iniciar S em 1; executar wait(S) após ler total e post(S) após calcular a soma.

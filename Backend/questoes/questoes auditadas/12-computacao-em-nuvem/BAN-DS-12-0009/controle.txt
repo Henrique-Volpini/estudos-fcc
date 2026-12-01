@@ -1,0 +1,16 @@
+ID: BAN-DS-12-0009
+Matéria: 12 - Computação em nuvem
+Arquivo do elaborador: Backend/Agents/codex/agents/elaboradores/12-computacao-em-nuvem.txt
+Tópico do conteúdo: escalabilidade; uso de serviços gerenciados de banco de dados, mensageria, armazenamento e integração.
+Objetivo da questão: Nuvem: classificação de alterações verticais e horizontais de capacidade
+Tarefa de origem: SIM-005, lote C; ID reservado no plano do coordenador.
+Responsável pela elaboração: /root/s5_elab_c
+Dificuldade estimada: média
+Estado: PENDENTE_AUDITORIA
+Versão atual completa: v01
+Versão em elaboração: nenhuma
+Enunciado atual: Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/v01/questao.txt
+Gabarito atual: Backend/questoes/questoes pendentes/12-computacao-em-nuvem/BAN-DS-12-0009/v01/gabarito-comentado.txt
+Pendências: nenhuma de elaboração; aguardando três auditorias independentes.
+Histórico:
+- 2026-12-01 | v01 | /root/s5_elab_c | Questão autoral elaborada, fontes efetivamente consultadas e alternativas conferidas.

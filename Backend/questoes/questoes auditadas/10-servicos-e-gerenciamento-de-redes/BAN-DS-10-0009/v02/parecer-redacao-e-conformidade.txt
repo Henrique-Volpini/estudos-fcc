@@ -1,0 +1,54 @@
+Simulado: SIM-005
+Questão: BAN-DS-10-0009
+Versão examinada: v02
+Responsável: /root/s5_aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-12-01
+Resultado: APROVADA
+Parecer anterior substituído: nenhum na mesma versão; parecer v01 preservado em Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-redacao-e-conformidade.txt
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/questao.txt (primeiro somente ENUNCIADO e alternativas, v02).
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/controle.txt (versão atual completa v02, após a primeira leitura).
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/gabarito-comentado.txt (v02, após a primeira leitura).
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v02/resposta-a-revisao.txt (origem v01 e nova versão v02).
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-redacao-e-conformidade.txt (histórico deste perfil, v01).
+- Backend/questoes/questoes pendentes/10-servicos-e-gerenciamento-de-redes/BAN-DS-10-0009/v01/parecer-pistas-de-resposta.txt (achado 01 recebido pelo elaborador, v01).
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-redacao-v02.json (registro independente anterior ao acesso aos demais componentes).
+- Backend/Agents/codex/agents/regras gerais/auditores.txt; modelo-de-parecer.txt na mesma pasta.
+- Backend/Agents/codex/agents/auditores/03-redacao-e-conformidade.txt.
+
+PRIMEIRA LEITURA SEM GABARITO
+A captura, os protocolos, as mensagens e o fluxo de voz estão identificados. O comando pede descrição de funções e todas as alternativas apresentam associações de SIP/RTP em frases completas. A v02 não define previamente a associação entre cada protocolo e sua função. Não há comando negativo, frase truncada, instrução interna ou defeito impeditivo de redação na leitura pública.
+Essa observação foi salva antes da consulta ao controle, ao gabarito e à resposta à revisão. A aprovação anterior da v01 não foi usada como aprovação automática da v02.
+
+CRITÉRIOS EXAMINADOS
+- Ortografia, pontuação, concordância e termos: atendidos. A nova abertura identifica a equipe e a captura; SIP, RTP, INVITE e BYE conservam grafia técnica. Não foram encontrados defeitos de escrita impeditivos no enunciado ou nos comentários.
+- Clareza do comando: atendida. “A descrição correta dessas funções é” solicita selecionar uma descrição referente aos protocolos da captura.
+- Negativas e exceções: não há seleção de alternativa INCORRETA/EXCEÇÃO; critério de destaque de comando negativo não aplicável. Não há dupla negação que prejudique a leitura.
+- Identificação do cenário e dos dados: atendida. A chamada de telefonia IP, os protocolos, as mensagens e as amostras de voz estão identificados. Não se exige identificação de um elemento sem referente textual.
+- Alternativas paralelas, completas e pertinentes: atendidas. As cinco opções descrevem funções atribuídas aos protocolos e respondem ao mesmo comando; não há duplicação textual, frase incompleta ou opção desvinculada do cenário.
+- Ausência de template, instruções internas, caracteres corrompidos e trechos desconexos: atendida na leitura da v02 e dos componentes.
+- Preservação de termos, código e idioma: atendida para os nomes técnicos. Não há bloco de código, consulta ou texto inglês de compreensão a alterar/traduzir neste item. Não houve execução de ambiente nem certificação do significado técnico dos termos.
+- ID e versão: atendidos. BAN-DS-10-0009 e v02 constam dos cabeçalhos dos dois textos, do controle e da pasta examinada; os caminhos atuais do controle apontam aos textos v02.
+- Cinco alternativas A–E: atendido. Exatamente A, B, C, D e E, sem rótulos ausentes ou repetidos.
+- Letra única e gabarito separado: atendido. Gabarito proposto: A; o enunciado termina na alternativa E e não inclui resolução/comentários.
+- Resolução presente e legível: atendido. A fundamentação apresenta a distinção das funções e trata das garantias mencionadas nas opções, sem texto truncado. Sua validade técnica não foi certificada por este perfil.
+- Comentários de A–E: atendidos. A explica a associação proposta; B descreve a inversão; C, D e E identificam a atribuição que o elaborador considera inadequada. São explicações vinculadas às opções, sem rótulo circular isolado.
+- Coerência textual da letra: atendida. A é a única alternativa tratada como “Atende” e o campo de gabarito também indica A. As demais são descritas como “Não atende”.
+- Fontes/localizadores e campos: atendidos. Fontes RFC 3261 e RFC 3550 têm URLs e seções; a referência editorial FCC e a delimitação de escopo estão preenchidas. Pendências de elaboração explicitamente indicadas como nenhuma. A avaliação não validou tecnicamente essas fontes.
+- Resposta à revisão: atendida. O arquivo identifica a v01, a v02, o parecer real de pistas e o achado 01; descreve a reformulação da abertura, a preservação da ordem das alternativas e o ajuste da fundamentação. Na comparação textual, a nova abertura deixa de atribuir previamente cada função ao protocolo. A decisão sobre a retirada da pista pertence ao auditor de pistas.
+- Preservação da versão anterior: atendida. Enunciado, gabarito e pareceres v01 continuam disponíveis; o parecer deste perfil na v01 foi lido e preservado. A v02 recebeu avaliação completa própria.
+
+ACHADOS
+Nenhum achado impeditivo no escopo REDACAO_E_CONFORMIDADE.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável a este perfil. Conferida apenas a presença dos componentes de referência na entrega.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma impeditiva neste perfil. As decisões de ESTILO_FCC e PISTAS_DE_RESPOSTA devem ser emitidas pelos respectivos responsáveis para a v02.
+
+JUSTIFICATIVA DA DECISÃO
+APROVADA em REDACAO_E_CONFORMIDADE: a nova versão mantém tarefa clara, opções legíveis e paralelas e componentes com identificação/caminhos consistentes. A resposta ao achado anterior está presente e as versões foram preservadas. A letra declarada e o tratamento textual nos comentários coincidem. A aprovação restringe-se a este perfil e não certifica tecnicamente conceitos, fontes, resolução ou gabarito.

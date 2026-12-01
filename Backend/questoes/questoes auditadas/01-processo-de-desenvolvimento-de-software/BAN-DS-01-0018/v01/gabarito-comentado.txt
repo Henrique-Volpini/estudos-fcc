@@ -1,0 +1,34 @@
+ID: BAN-DS-01-0018
+Versão: v01
+Gabarito proposto: B
+O que o comando pede: Associar reutilização obrigatória e acréscimo condicional às relações include/extend e suas direções.
+
+RESOLUÇÃO
+O comportamento reutilizado integra o caso que o inclui: include parte de Solicitar limite e aponta para Validar identidade. Já Notificar representante acrescenta comportamento condicional ao caso base completo: extend parte da extensão e aponta para Solicitar limite.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: inverte tanto a origem de include quanto a de extend.
+B) Atende: a inclusão aponta para Validar identidade, e a extensão aponta para o caso base Solicitar limite.
+C) Não atende: troca os papéis de inclusão e extensão nos dois comportamentos.
+D) Não atende: a inclusão está adequada, mas a extensão deve partir de Notificar representante.
+E) Não atende: troca as relações de reutilização obrigatória e de acréscimo condicional.
+
+FONTES TÉCNICAS CONSULTADAS
+- OMG — Unified Modeling Language 2.5, formal/2015-03-01 | https://www.omg.org/spec/UML/2.5/PDF | Seções 18.1.3.2 Extends e 18.1.3.3 Includes, páginas impressas 638–639, páginas 680–681 do PDF; semântica e direção das relações. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos de Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt; PROCESSO DE DESENVOLVIMENTO DE SOFTWARE — UML 2.5; Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região; Analista Judiciário — Área Apoio Especializado — Tecnologia da Informação; 2022.
+- Caderno, questão e página: A14, Tipo 001; 33; 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt, seção === PAGINA 8 ===; PDF https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf; cópia secundária identificada em Backend/Agents/conteudo/referencias-fcc/fontes.json.
+- Característica observada e aplicação nesta questão autoral: Cenário de trabalho de analista que exige associar corretamente dois elementos técnicos; aplicado a duas relações e às respectivas direções.
+- Limites da referência: Exemplo efetivamente lido para construção editorial; não é fonte técnica da solução nem evidência de frequência de formatos.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias efetivamente consultadas nos localizadores informados.
+- Analítica: cinco alternativas examinadas nas condições declaradas; uma resposta atende ao comando.
+- Editorial: referência FCC identificada efetivamente lida; texto autoral; objetivo comparado às questões anteriores do SIM-001 ao SIM-004.
+- Não houve execução de programa ou simulação desta questão; conferência documental e analítica.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando os três perfis independentes de conformidade.

@@ -1,0 +1,15 @@
+ID: BAN-DS-01-0017
+Versão: v01
+Matéria: Processo de desenvolvimento de software
+Tópico: Scrum: refinamento do Product Backlog e planejamento da Sprint
+
+ENUNCIADO
+Durante uma Sprint, o Product Owner e os Developers detalham e dividem itens do Product Backlog que poderão ser selecionados no planejamento seguinte. Um integrante propõe interromper essa atividade, alegando que o Scrum Guide 2020 exige realizá-la como evento formal entre duas Sprints.
+
+De acordo com o Guia, a equipe deve considerar que
+
+A) o refinamento é um evento que sucede a Sprint Review e antecede a Sprint Retrospective.
+B) o refinamento transfere ao Scrum Master a responsabilidade por selecionar os itens da próxima Sprint.
+C) o detalhamento durante a Sprint exige cancelar a Sprint atual para preservar a ordenação do backlog.
+D) o refinamento é uma atividade contínua, e os Developers selecionam itens em discussão com o Product Owner no Sprint Planning.
+E) o detalhamento substitui o Sprint Planning quando os itens já têm tamanho suficiente para uma Sprint.

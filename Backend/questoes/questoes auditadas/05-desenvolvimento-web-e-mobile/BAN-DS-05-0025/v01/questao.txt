@@ -1,0 +1,22 @@
+ID: BAN-DS-05-0025
+Versão: v01
+Matéria: Desenvolvimento de aplicações web e mobile
+Tópico: Vue.js 3: invalidação e reutilização do resultado de computed
+
+ENUNCIADO
+Em um módulo Vue.js 3 com Composition API, ref e computed são importados do pacote vue. Executa-se, de forma síncrona:
+
+const quantidade = ref(3);
+const dobro = computed(() => quantidade.value * 2);
+const a = dobro.value;
+quantidade.value = 4;
+const b = dobro.value;
+const c = dobro.value;
+
+O getter de dobro depende somente de quantidade.value e não produz efeitos colaterais. Não há outras alterações de estado. Os valores de a, b e c, e o comportamento da última leitura, são
+
+A) 6, 6 e 6; o valor calculado é fixado quando computed é criado.
+B) 6, 8 e 8; o getter é executado novamente em toda leitura, mesmo sem mudança de dependências.
+C) 6, 8 e 8; a leitura de c reutiliza o resultado calculado na leitura de b.
+D) 6, 6 e 8; o novo valor só fica disponível depois de uma leitura intermediária.
+E) 8, 8 e 8; a alteração da referência atualiza retroativamente o valor guardado em a.

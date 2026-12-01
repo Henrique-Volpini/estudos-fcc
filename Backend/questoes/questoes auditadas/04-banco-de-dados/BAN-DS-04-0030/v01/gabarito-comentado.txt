@@ -1,0 +1,33 @@
+ID: BAN-DS-04-0030
+Versão: v01
+Gabarito proposto: C
+O que o comando pede: selecionar a única alternativa que atende ao comando nas condições declaradas.
+
+RESOLUÇÃO
+As linhas são posições, não fluxos. Para a data solicitada, o total é 120 + 230 = 350. Esse saldo é semi-aditivo: pode ser somado entre contas na mesma data, mas sua soma ao longo dos dias não representa o saldo de encerramento. As outras operações propostas respondem a perguntas diferentes ou acumulam posições indevidamente.
+
+ANÁLISE INDIVIDUAL DAS ALTERNATIVAS
+A) Não atende: 650 soma posições de dias diferentes, contando os saldos de encerramento mais de uma vez no tempo.
+B) Não atende: 325 é a média dos totais diários 300 e 350, mas não se pediu saldo médio.
+C) Atende: na data de 6 de outubro, 120 + 230 = 350; a soma entre contas é válida nessa posição temporal.
+D) Não atende: 50 representa a variação do total, não o saldo de encerramento solicitado.
+E) Não atende: 175 é a média entre contas; os saldos das duas contas podem ser somados na mesma data.
+
+FONTES TÉCNICAS CONSULTADAS
+- Kimball Group — Additive, Semi-Additive, and Non-Additive Facts | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/ | Parágrafo que classifica saldos como medidas semi-aditivas, com restrição de soma na dimensão tempo. Consulta efetiva em 2026-12-01.
+- Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt | Backend/Agents/conteudo/materia/conhecimentos-especificos-desenvolvimento-de-sistemas.txt, bloco Banco de Dados, item: conceitos de modelagem dimensional (fatos, dimensões, métricas, esquemas estrela e floco de neve); Delimitação do escopo.
+
+REFERÊNCIAS REAIS DE ESTILO FCC
+- Órgão, cargo e ano: Tribunal Regional do Trabalho da 4ª Região | Analista Judiciário — Área Apoio Especializado — Especialidade Tecnologia da Informação | 2022.
+- Caderno, questão e página: A14, Tipo 001 | questão 32 | página 8.
+- Origem verificável: Backend/Agents/conteudo/referencias-fcc/trt4-2022-ti-a14-001.txt; PDF correspondente: https://arquivos.qconcursos.com/prova/arquivo_prova/88707/fcc-2022-trt-4-regiao-rs-analista-judiciario-especialidade-tecnologia-da-informacao-prova.pdf
+- Característica observada e aplicação nesta questão autoral: Cenário técnico seguido de comando direto; as cinco alternativas são afirmações comparáveis sobre o comportamento ou organização solicitados. Foram criados cenário e distratores próprios para distinguir a interpretação que atende ao comando nas condições declaradas.
+- Limites da referência: Exemplo editorial consultado na cópia local da prova; não mede frequência da banca nem comprova a correção técnica do item autoral.
+
+VERIFICAÇÕES REALIZADAS
+- Documental: fontes primárias online efetivamente consultadas em 2026-12-01 nas seções registradas.
+- Analítica: solução desenvolvida e cinco alternativas conferidas pelo elaborador; não se declara execução do banco, navegador, framework ou sistema descrito.
+- Editorial: referência FCC local lida; cotejados enunciados e tópicos anteriores dos blocos 04, 05 e 06 para rodízio do objetivo.
+
+PENDÊNCIAS
+Nenhuma de elaboração; aguardando avaliações independentes de ESTILO_FCC, PISTAS_DE_RESPOSTA e REDACAO_E_CONFORMIDADE.

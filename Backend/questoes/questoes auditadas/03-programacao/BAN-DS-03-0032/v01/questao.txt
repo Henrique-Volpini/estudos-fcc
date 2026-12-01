@@ -1,0 +1,28 @@
+ID: BAN-DS-03-0032
+Versão: v01
+Matéria: Programação
+Tópico: C: aritmética de ponteiros e diferença dentro do mesmo array
+
+ENUNCIADO
+Em C11, considere o programa abaixo. Os valores intermediários cabem nos tipos utilizados e todas as operações com ponteiros permanecem no array declarado.
+
+#include <stdio.h>
+#include <stddef.h>
+
+int main(void) {
+    int v[] = {11, 22, 33, 44, 55};
+    int *p = v + 1;
+    int *q = v + 4;
+    ptrdiff_t d = q - p;
+    p += 2;
+    printf("%td %d %d", d, *p, *(q - 1));
+    return 0;
+}
+
+O texto exibido é
+
+A) 3 44 44
+B) 3 33 44
+C) 4 44 55
+D) 3 44 55
+E) 4 33 44

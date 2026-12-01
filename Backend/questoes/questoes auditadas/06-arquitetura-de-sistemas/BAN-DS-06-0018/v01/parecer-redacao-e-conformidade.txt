@@ -1,0 +1,52 @@
+Simulado: SIM-005
+Questão: BAN-DS-06-0018
+Versão examinada: v01
+Responsável: /root/s5_aud_redacao
+Perfil: REDACAO_E_CONFORMIDADE
+Data: 2026-12-01
+Resultado: APROVADA
+Parecer anterior substituído: nenhum
+Escopo: avaliação de conformidade no perfil indicado; sem certificação técnica do gabarito.
+
+ARQUIVOS CONSULTADOS
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0018/v01/questao.txt (v01; trecho ENUNCIADO e alternativas, na primeira leitura pública).
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0018/controle.txt (controle da v01).
+- Backend/questoes/questoes pendentes/06-arquitetura-de-sistemas/BAN-DS-06-0018/v01/gabarito-comentado.txt (v01; após a primeira leitura).
+- Backend/Agents/codex/agents/regras gerais/auditores.txt.
+- Backend/Agents/codex/agents/regras gerais/modelo-de-parecer.txt.
+- Backend/Agents/codex/agents/auditores/03-redacao-e-conformidade.txt.
+- Backend/Agents/codex/agents/regras gerais/modelo-de-entrega.txt (formato fornecido no contexto de instruções da tarefa).
+- Backend/Agents/codex/agents/coordenador/acompanhamento/SIM-005/auditoria/primeira-redacao-v01.json (observação independente deste ID).
+
+PRIMEIRA LEITURA SEM GABARITO
+Instantes de entrega, processamento independente e durações estão descritos sem referência temporal ambígua. As alternativas tratam comportamento da mesma execução.
+A observação foi registrada antes de abrir o controle, a letra proposta e a resolução da questão.
+
+CRITÉRIOS EXAMINADOS
+- Ortografia, pontuação, concordância e consistência de termos: atendidos; não se observou defeito impeditivo na leitura pública e nos comentários. Grafia técnica e trechos de código/consulta foram preservados.
+- Clareza do comando: atendida. Trecho final: Cada consumidor inicia imediatamente a tarefa recebida, sem aguardar a conclusão da tarefa do outro. A exige exatamente 8 s de processamento e B exige exatamente 2 s. Não há outras tarefas nem custos adicionais de tempo. Nesse cenário,
+- Negações e exceções: não há comando para selecionar uma alternativa INCORRETA ou EXCEÇÃO sem destaque. Condições negativas e restrições do cenário são legíveis; no item com seleção de casos, APENAS está destacado quando aplicável.
+- Identificação do cenário e dos dados: atendida. Instantes de entrega, processamento independente e durações estão descritos sem referência temporal ambígua. As alternativas tratam comportamento da mesma execução.
+- Paralelismo e relação das alternativas com o comando: atendidos. As cinco opções são completas e se referem ao mesmo comando; não há duplicação textual nem opção truncada.
+- Ausência de frases truncadas, restos de template, instruções internas e caracteres corrompidos: atendida no texto público e nos componentes examinados. As evidências estão na leitura do enunciado e nas opções A–E.
+- Preservação de código, consultas, termos e idioma: atendida. A avaliação não executou código, refez cálculo ou traduziu automaticamente os trechos em inglês. Quando não há código/consulta/inglês, esse cuidado específico não se aplica.
+- ID e versão consistentes: atendido. BAN-DS-06-0018, v01, controle, cabeçalhos do enunciado/gabarito e pasta correspondente conferidos; caminhos internos do controle apontam aos textos examinados.
+- Quantidade e identificação das alternativas: atendidas. Exatamente A, B, C, D e E, sem repetição ou ausência de rótulo.
+- Separação e unicidade da letra de gabarito: atendidas. Campo Gabarito proposto contém somente E; a resposta permanece em arquivo separado do enunciado.
+- Presença e legibilidade da resolução: atendidas. Início da fundamentação: A conclusão de A ocorre em 8 s. B é entregue depois, mas conclui em 3 s. A ordem de retirada ou entrega de uma fila não estabelece, por si só, a ordem de conclusão quando consumidores trabalham em paralelo e as tarefas t
+- Comentários individuais: atendidos. Há explicação legível vinculada a cada alternativa A–E; o texto identifica a razão de atendimento ou não atendimento, sem se limitar a um rótulo circular.
+- Coerência textual entre letra e comentário de resposta: atendida. Letra E; comentário: Atende: B termina em 1 + 2 = 3 s; A termina em 0 + 8 = 8 s, apesar da ordem de entrega A, B.
+- Fontes, localizadores, campos preenchidos e pendências: atendidos. Títulos registrados: RabbitMQ — Work Queues, tutorial oficial; RabbitMQ — Queues, documentação oficial; FCC — TRT4/2022 — Analista Judiciário, Tecnologia da Informação — A14, Tipo 001; Conteúdo programático local — Conhecimentos específicos, Desenvolvimento de Sistemas. As seções de fontes técnicas e referências de estilo estão preenchidas; os localizadores aparecem junto das fontes. Conferência somente formal, sem validação técnica das referências.
+- Revisão e preservação de versão anterior: não aplicável; trata-se da primeira versão v01, sem resposta a parecer anterior exigível.
+
+ACHADOS
+Nenhum achado impeditivo no escopo avaliado.
+
+REFERÊNCIAS DE ESTILO
+Não aplicável a este perfil. A presença da seção de referências foi conferida; os exemplos FCC não foram usados para julgar estilo ou conteúdo nesta avaliação.
+
+PENDÊNCIAS E ESCLARECIMENTOS
+Nenhuma impeditiva no perfil REDACAO_E_CONFORMIDADE.
+
+JUSTIFICATIVA DA DECISÃO
+A versão v01 de BAN-DS-06-0018 apresenta tarefa identificável, enunciado e opções legíveis e componentes formais consistentes. A letra declarada é a mesma tratada como atendimento ao comando nos comentários; não houve defeito impeditivo de redação ou da entrega. APROVADA exclusivamente em REDACAO_E_CONFORMIDADE; esta decisão não certifica tecnicamente a solução, as fontes ou o gabarito nem substitui os demais perfis.
